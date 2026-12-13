@@ -1,6 +1,12 @@
 """Borradores de ficha para los candidatos a asunto.
 
-Por cada publicación elegida se mandan dos pedidos al modelo de mayor calidad:
+Las fichas nuevas salen de la cadena de 3 pasos (ingesta/cadena.py). De este
+módulo se siguen usando la selección de candidatos, la descarga del texto
+oficial y el armado del .md. Los pedidos de un solo prompt de abajo
+(solicitud_ficha, solicitud_preguntas, enviar, manejar) quedan solo para
+recoger lotes enviados por versiones anteriores.
+
+Flujo anterior: por cada publicación elegida se mandan dos pedidos al modelo de mayor calidad:
 1. La ficha en lenguaje simple, con la función de citas de la API: cada frase
    vuelve con el fragmento literal del documento oficial que la respalda.
 2. El banco de preguntas de comprensión, cada una con su cita textual, que acá
