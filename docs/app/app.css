@@ -283,3 +283,9 @@ h1:focus { outline: none; }
 .rubro-barra .pista { display: block; height: 8px; background: #e7e5df; border-radius: 4px; overflow: hidden; }
 .rubro-barra .pista i { display: block; height: 100%; background: #0068a8; border-radius: 4px; }
 .rubro-barra .r-monto { font-size: .9rem; }
+.chips.cot a.chip-boton { display: inline-flex; align-items: center; gap: 4px; text-decoration: none; }
+.indicador.ancho { grid-column: 1 / -1; }
+.indicador.plata-ind { background: var(--ocre-claro); }
+.indicador.plata-ind b { font-size: 18px; }
+.segmento.cuatro .chip-boton:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.perfil .chips.cot { margin: 8px 0; }

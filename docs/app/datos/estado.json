@@ -1,18 +1,10 @@
 {
   "version": 1,
-  "estado": "problema",
-  "fecha_datos": "2026-12-11",
-  "ultima_ingesta": "2026-12-11T16:20:55+00:00",
+  "estado": "aviso",
+  "fecha_datos": "2026-12-12",
+  "ultima_ingesta": "2026-12-12T04:19:37+00:00",
   "proxima_programada": "2026-12-14T11:17:00+00:00",
   "problemas": [
-    {
-      "nivel": "problema",
-      "texto": "La última corrida de la ingesta (11/12 13:18) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
-    },
-    {
-      "nivel": "aviso",
-      "texto": "hcdn: la descarga falló (HTTPError: 422 Client Error: Unprocessable Entity for url: https://www.hcdn.gob.ar/proyectos/buscador/api/v1/proyectos?pagina=51&fecha_desde=2026-10-06&fecha_hasta=2026-12-11). Puede ser el sitio caído o un cambio de formato: correr «python -m ingesta diagnostico»."
-    },
     {
       "nivel": "aviso",
       "texto": "concejo_smt: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
@@ -22,19 +14,19 @@
       "texto": "Enlace roto en la app (404): https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
     }
   ],
-  "issue": "https://github.com/Fedemdq82/lupa-ciudadana/issues/56",
+  "issue": null,
   "robots": [
     {
       "id": "ingesta",
       "nombre": "Lectura diaria de boletines y Congreso",
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:17",
-      "estado": "problema",
-      "ultima": "2026-12-11T16:18:59Z",
-      "resultado": "failure",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48823538154",
+      "estado": "ok",
+      "ultima": "2026-12-12T04:18:28Z",
+      "resultado": "success",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48929984516",
       "proxima": "2026-12-14T11:17:00+00:00",
-      "detalle": "La última corrida de la ingesta (11/12 13:18) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
+      "detalle": "concejo_smt: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
     },
     {
       "id": "compras_nacion",
@@ -42,9 +34,9 @@
       "donde": "Servidores de GitHub",
       "cuando": "Lunes a viernes, 9:00",
       "estado": "ok",
-      "ultima": "2026-12-11T14:47:56Z",
+      "ultima": "2026-12-12T04:55:52Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48806264639",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48933420413",
       "proxima": "2026-12-14T12:00:00+00:00",
       "detalle": null
     },
@@ -54,9 +46,9 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 10:37",
       "estado": "ok",
-      "ultima": "2026-12-11T14:37:08Z",
+      "ultima": "2026-12-12T02:26:20Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48804292340",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48919167864",
       "proxima": "2026-12-14T13:37:00+00:00",
       "detalle": null
     },
@@ -66,12 +58,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada 2 horas",
       "estado": "ok",
-      "ultima": "2026-12-11T14:47:45Z",
+      "ultima": "2026-12-12T20:00:02Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48806231562",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/49019506868",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-11T16:21:51+00:00"
+  "generado": "2026-12-13T08:53:10+00:00"
 }
