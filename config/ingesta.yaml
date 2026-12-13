@@ -6,8 +6,26 @@ dias_iniciales: 3
 
 modelos:
   clasificar: claude-haiku-5-5   # barato, para todo lo que entra
-  redactar: claude-opus-5-5      # máxima calidad, solo para los candidatos
-  auditar: claude-sonnet-5-5     # segunda mirada sobre cada ficha
+  # redactar y auditar: solo los usa el flujo anterior de un solo prompt,
+  # que ya no envía pedidos nuevos (queda para recoger lotes viejos).
+  redactar: claude-opus-5-5
+  auditar: claude-sonnet-5-5
+
+# Fichas en 3 pasos (ingesta/cadena.py). Las variables de entorno
+# LUPA_MODELO_BARATO y LUPA_MODELO_PRINCIPAL pisan los modelos de acá.
+cadena:
+  modelo_barato: claude-haiku-5-5     # paso 1 (Extractor) y paso 3 (Auditor)
+  modelo_principal: claude-opus-5-5   # solo paso 2 (Traductor)
+  esfuerzo_barato: low
+  esfuerzo_principal: high
+  # Freno de costo: una norma más larga no se manda entera; se divide por
+  # secciones (artículos, capítulos, anexos) de hasta este tamaño.
+  max_caracteres_por_llamada: 50000
+  # Si harían falta más secciones que esto, va a revisión manual sin llamar a la API.
+  max_secciones: 4
+  # Freno de costo: si el Auditor rechaza, el Traductor reintenta una sola vez
+  # con el feedback. El código no acepta más de 1 aunque se cambie acá.
+  reintentos_traductor: 1
 
 esfuerzo:
   clasificar: low

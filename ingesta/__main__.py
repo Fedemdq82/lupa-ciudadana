@@ -18,7 +18,7 @@ import sys
 import traceback
 from datetime import date, timedelta
 
-from . import almacen, auditar, clasificar, config, fichas, http, lotes, motor_cli
+from . import almacen, auditar, cadena, clasificar, config, fichas, http, lotes, motor_cli
 from .conectores import todos
 
 SOLAPAMIENTO = {"hcdn": 15, "senado": 7, "infoleg": 21, "saij_provincial": 30,
@@ -116,6 +116,8 @@ def descargar(args) -> dict:
     return reporte
 
 
+# "redactar" y "auditar" quedan solo para recoger lotes enviados por versiones
+# anteriores: las fichas nuevas salen de la cadena de 3 pasos (cadena.py).
 MANEJADORES = {
     "clasificar": (clasificar.manejar, clasificar.revertir),
     "redactar": (fichas.manejar, fichas.revertir),
@@ -134,14 +136,16 @@ def procesar(args) -> None:
     if not motor_cli.disponible():
         print("Recogiendo lotes pendientes de corridas anteriores")
         lotes.recoger(MANEJADORES)
-    for paso, enviar in (("Clasificar", clasificar.enviar), ("Redactar fichas", fichas.enviar),
-                         ("Auditar fichas", auditar.enviar)):
-        print(paso)
-        if enviar():
-            pendientes = lotes.recoger(MANEJADORES, esperar_minutos=esperar)
-            if pendientes:
-                print(f"  {pendientes} lote(s) siguen en curso; se recogen en la próxima corrida")
-                return
+    print("Clasificar")
+    if clasificar.enviar():
+        pendientes = lotes.recoger(MANEJADORES, esperar_minutos=esperar)
+        if pendientes:
+            print(f"  {pendientes} lote(s) siguen en curso; se recogen en la próxima corrida")
+            return
+    # Extractor (modelo barato) -> Traductor (modelo principal) -> Auditor
+    # (modelo barato), con reintento único, límite de tamaño y caché por hash.
+    print("Fichas en 3 pasos")
+    cadena.ejecutar()
 
 
 def estado(_args) -> None:

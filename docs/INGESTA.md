@@ -12,15 +12,56 @@ los datos se guardan en [`datos/`](../datos/README.md).
 ## Flujo
 
 ```
-fuentes oficiales ──► descargar ──► clasificar ──► redactar ficha ──► auditar ──► revisión humana
-                     (hash SHA-256)  (Haiku 5.5)    (Opus 5.5, con     (Sonnet 5.5     (paso 3)
-                                                     citas)             + métricas)
+fuentes oficiales ──► descargar ──► clasificar ──► ficha en 3 pasos ──────────────────────► revisión humana
+                     (hash SHA-256)  (Haiku 5.5)    1. Extractor (modelo barato)              (paso 3)
+                                                    2. Traductor (modelo principal)
+                                                    3. Auditor (modelo barato, guardian/)
 ```
 
 Estados de cada publicación: `descargado` → `clasificando` → `clasificado` →
-`redactando` → `ficha_borrador` → `auditando` → `en_revision_humana`. Además:
-`duplicado` (la misma norma llegó por otra fuente) y `revision_manual` (no se
-pudo obtener el texto o es demasiado largo).
+`en_revision_humana`. Además: `duplicado` (la misma norma llegó por otra
+fuente) y `revision_manual` (no se pudo obtener el texto, es demasiado largo,
+el Extractor citó algo que no está en el documento o el Auditor rechazó la
+ficha dos veces). Los estados `redactando`, `ficha_borrador` y `auditando`
+son del flujo anterior de un solo prompt y solo aparecen en items viejos.
+
+### Ficha en 3 pasos
+
+Código en [`ingesta/cadena.py`](../ingesta/cadena.py), esquemas JSON estrictos
+(pydantic) en [`ingesta/esquemas.py`](../ingesta/esquemas.py) y auditor en
+[`guardian/auditor.py`](../guardian/auditor.py).
+
+1. **Extractor** (`prompts/extraer_ficha.md`, modelo barato): lee el texto
+   oficial y devuelve solo un JSON con qué cambia, montos y plazos, grupos
+   afectados, lo que el documento no informa y la cita textual exacta de cada
+   dato. El código verifica que cada cita aparezca tal cual en el texto.
+2. **Traductor** (`prompts/traducir_ficha.md` + `prompts/guia_estilo.md`,
+   modelo principal): recibe únicamente ese JSON, nunca el texto legal, y
+   redacta la ficha. Cada frase indica qué citas del paso 1 la respaldan.
+3. **Auditor** (`prompts/auditar_coloquial.md`, modelo barato): primero
+   controles sin IA (citas que no existen, palabras de la lista negra de la
+   guía y de la lista de palabras valorativas) y después el modelo compara la
+   ficha contra las citas del paso 1. Devuelve `aprobado` y la lista de
+   errores (alucinación, sesgo político, lista negra). Si está
+   `guardian/validacion.py`, también corre ese validador sin IA antes del
+   Auditor.
+
+Modelos: sección `cadena` de [`config/ingesta.yaml`](../config/ingesta.yaml),
+o las variables de entorno `LUPA_MODELO_BARATO` y `LUPA_MODELO_PRINCIPAL`.
+
+Frenos de costo:
+
+- **Un solo reintento.** Si la ficha se rechaza (validador o Auditor), el
+  Traductor la rehace una vez con el feedback. Si vuelve a fallar, se guarda
+  en `datos/fichas/` con estado `revision_manual` y no se gasta nada más.
+- **Límite de tamaño.** Una norma de más de 50.000 caracteres no se manda
+  entera: se divide por artículos, capítulos o anexos y el Extractor procesa
+  cada sección. Si harían falta más de `max_secciones` (4) pedidos, queda
+  para revisión manual sin llamar a la API.
+- **Caché por hash.** Antes de llamar a la API se busca el SHA-256 del texto
+  en `datos/cache_fichas/`. Si esa norma ya se procesó (aunque haya llegado
+  por otra fuente), se reutiliza el resultado. Para forzar que se rehaga,
+  borrar ese archivo.
 
 `python -m ingesta estado` muestra cuántas hay en cada uno.
 
@@ -123,13 +164,13 @@ mayor importancia. Así se controla el costo.
 
 - Las instrucciones a la IA están en [`prompts/`](../prompts/) y cada salida guarda
   el hash de la versión que la produjo.
-- La ficha se redacta con la función de citas de la API: cada frase vuelve con
-  el fragmento literal del documento. El borrador `.md` muestra esas citas como
-  notas al pie.
-- Las preguntas de comprensión traen su cita textual y el código verifica que
-  aparezca tal cual en el documento. Las que no, se descartan.
-- Un segundo modelo audita cada borrador buscando afirmaciones sin respaldo,
-  lenguaje valorativo, desequilibrios y omisiones.
+- Cada frase de la ficha y cada pregunta de comprensión remite a una cita del
+  Extractor, y el código verifica que esa cita aparezca tal cual en el
+  documento. El borrador `.md` muestra las citas como notas al pie.
+- Quien redacta (el Traductor) no ve el texto legal: solo los datos extraídos.
+  Así no puede agregar nada que no esté respaldado por una cita.
+- Un auditor revisa cada ficha buscando alucinaciones, sesgo político y
+  palabras de la lista negra.
 - Métricas sin IA en cada ficha: porcentaje de frases con cita, palabras
   valorativas de una lista pública y cantidad de preguntas verificadas. Con
   menos de 90 % de frases citadas, cualquier palabra valorativa o menos de 6
@@ -144,17 +185,21 @@ espejo y la evaluación de los usuarios después de votar.
 ## Costos
 
 Con la suscripción de Claude no hay costo por token (ver Puesta en marcha).
-Con clave de API, todo va por la Message Batches API, que cobra la mitad. Estimación con 150
-publicaciones por día y 3 fichas por día hábil:
+Con clave de API, la clasificación va por la Message Batches API, que cobra la
+mitad. Las fichas en 3 pasos son pedidos sincrónicos (cada paso depende del
+anterior), pero el modelo principal ya no lee el texto legal entero: solo el
+JSON del Extractor. Estimación con 150 publicaciones por día y 3 fichas por
+día hábil:
 
 | Tarea | Modelo | US$ por mes |
 |---|---|---|
 | Clasificar ~4.500 publicaciones | Claude Haiku 5.5 | ~1 |
-| Redactar ~66 fichas y bancos de preguntas | Claude Opus 5.5 | ~16 |
-| Auditar ~66 fichas | Claude Sonnet 5.5 | ~3 |
-| **Total** | | **~20** |
+| Extraer y auditar ~66 fichas | Claude Haiku 5.5 | ~1 |
+| Traducir ~66 fichas (con el reintento, peor caso el doble) | Claude Opus 5.5 | ~5 a 10 |
+| **Total** | | **~7 a 12** |
 
-El gasto real queda registrado por lote en `datos/costos/AAAA-MM.json`, para
+El gasto real queda registrado en `datos/costos/AAAA-MM.json` (las fichas,
+como tarea `fichas_3_pasos`) y en cada ficha, en `cadena.llamadas`, para
 publicarlo. GitHub Actions es gratis en repositorios públicos.
 
 ## Puesta en marcha

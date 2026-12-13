@@ -21,7 +21,7 @@ PALABRAS_VALORATIVAS = [
     "excelente", "pesimo", "pesima", "clave", "fundamental", "crucial", "audaz",
     "insolito", "insolita", "vergonzoso", "vergonzosa", "privilegio", "privilegios",
 ]
-SECCIONES_SIN_CITA = ("puntos para la revision experta",)
+SECCIONES_SIN_CITA = ("puntos para la revision experta", "lo que el documento no informa")
 
 
 def normalizar(t: str) -> str:
