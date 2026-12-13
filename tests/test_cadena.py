@@ -422,3 +422,21 @@ def test_texto_anterior_va_al_extractor_como_contexto_no_citable():
     assert "<texto_anterior>" in bloques[1]["text"] and "QUINIENTOS" in bloques[1]["text"]
     _, trad = next(x for x in m.pedidos if x[0] == "traductor")
     assert "QUINIENTOS" not in json.dumps(trad, ensure_ascii=False)
+
+
+def test_ejemplo_concreto_va_despues_de_a_quien_afecta_y_sin_cita():
+    ext = Extraccion.model_validate(EXTRACCION)
+    f = FichaTraducida.model_validate(ficha(ejemplo_concreto="Caso hipotético: una persona que cobra un sueldo."))
+    bloques = cadena.a_bloques(f, ext)
+    titulos = [b["texto"].strip() for b in bloques if b["texto"].startswith("## ")]
+    assert titulos.index("## Un ejemplo concreto") == titulos.index("## A quién afecta") + 1
+    from ingesta import metricas
+    assert metricas.cobertura_citas(bloques)["porcentaje_con_cita"] == 100.0
+    mala = FichaTraducida.model_validate(ficha(ejemplo_concreto="Caso hipotético con motosierra."))
+    assert [e.tipo for e in auditor.controles_locales(mala, ext, ["motosierra"])] == ["lista_negra"]
+
+
+def test_lista_negra_de_la_guia_real_si_esta():
+    if not guia.RUTA.exists():
+        pytest.skip("prompts/guia_estilo.md todavía no está en esta rama")
+    assert len(guia.lista_negra_de(guia.texto())) >= 10

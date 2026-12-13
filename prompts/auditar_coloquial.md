@@ -12,6 +12,9 @@ Para cada frase de la ficha, compará con las citas que indica:
   También si una pregunta para especialistas sugiere la respuesta.
 - `lista_negra`: usa una palabra o expresión de la lista negra de la guía de
   estilo.
+- El `ejemplo_concreto` no lleva citas, pero es `alucinacion` si usa una
+  regla, plazo o consecuencia que no está en las citas, y `otro` si no dice
+  que es un caso hipotético.
 - `cita_invalida`: la frase indica una cita que no la respalda.
 - `otro`: otro problema que impida publicarla.
 

@@ -411,12 +411,15 @@ def a_bloques(ficha: FichaTraducida, ext: Extraccion) -> list[dict]:
     bloques = []
     for campo, titulo in SECCIONES:
         frases = getattr(ficha, campo)
-        if not frases:
-            continue
-        bloques.append({"texto": f"## {titulo}\n", "citas": []})
-        for f in frases:
-            citas = [{"texto_citado": ext.cita(i)} for i in f.cita_ids if ext.cita(i)]
-            bloques.append({"texto": f.texto.strip() + "\n", "citas": citas})
+        if frases:
+            bloques.append({"texto": f"## {titulo}\n", "citas": []})
+            for f in frases:
+                citas = [{"texto_citado": ext.cita(i)} for i in f.cita_ids if ext.cita(i)]
+                bloques.append({"texto": f.texto.strip() + "\n", "citas": citas})
+        if campo == "a_quien_afecta" and ficha.ejemplo_concreto.strip():
+            # Orden de la guía de estilo: el ejemplo va después de "A quién afecta".
+            bloques.append({"texto": "## Un ejemplo concreto\n", "citas": []})
+            bloques.append({"texto": ficha.ejemplo_concreto.strip() + "\n", "citas": []})
     if ficha.no_informa:
         bloques.append({"texto": "## Lo que el documento no informa\n", "citas": []})
         bloques += [{"texto": x.strip() + "\n", "citas": []} for x in ficha.no_informa]

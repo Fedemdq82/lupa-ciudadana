@@ -49,9 +49,9 @@ def controles_locales(ficha: FichaTraducida, extraccion: Extraccion,
         for t in guia.encontrar(f.texto, terminos):
             errores.append(ErrorAuditoria(tipo="lista_negra", frase=f.texto,
                                           explicacion=f"Usa «{t}», que está en la lista negra"))
-    otros = [ficha.titulo, *ficha.no_informa, *ficha.puntos_revision_experta,
+    otros = [ficha.titulo, ficha.ejemplo_concreto, *ficha.no_informa, *ficha.puntos_revision_experta,
              *(p.pregunta for p in ficha.preguntas), *(o for p in ficha.preguntas for o in p.opciones)]
-    for texto in otros:
+    for texto in filter(None, otros):
         for t in guia.encontrar(texto, terminos):
             errores.append(ErrorAuditoria(tipo="lista_negra", frase=texto,
                                           explicacion=f"Usa «{t}», que está en la lista negra"))

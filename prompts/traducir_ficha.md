@@ -12,6 +12,11 @@ Redactá la ficha que va a leer cualquier persona antes de opinar:
 - `que_cambia`, `a_quien_afecta`, `montos_y_plazos`: frases cortas.
 - Cada frase lleva en `cita_ids` los ids de las citas del JSON que la
   respaldan. Una frase sin cita no se publica.
+- `ejemplo_concreto`: un caso hipotético cotidiano, como indica la guía de
+  estilo. Empieza con "Caso hipotético", usa solo reglas, plazos y montos que
+  ya están en `que_cambia` y no lleva citas. Si la norma no tiene un efecto
+  cotidiano, escribí: "Esta norma no tiene un efecto que se pueda mostrar con
+  un caso cotidiano."
 - `no_informa`: copiá lo que el JSON dice que el documento no informa, en
   lenguaje simple ("El documento no informa ...").
 - `puntos_revision_experta`: tres a seis preguntas abiertas y neutrales para

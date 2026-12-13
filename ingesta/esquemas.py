@@ -105,6 +105,9 @@ class FichaTraducida(Estricto):
     que_cambia: list[Frase] = Field(min_length=1)
     a_quien_afecta: list[Frase] = Field(default_factory=list)
     montos_y_plazos: list[Frase] = Field(default_factory=list)
+    ejemplo_concreto: str = Field(default="", description=(
+        "Caso hipotético cotidiano que usa solo reglas de que_cambia; empieza con 'Caso hipotético'. "
+        "Sin citas, porque es una ilustración"))
     no_informa: list[str] = Field(default_factory=list)
     puntos_revision_experta: list[str] = Field(default_factory=list,
                                                description="Preguntas abiertas para especialistas; sin citas")
@@ -119,7 +122,7 @@ class FichaTraducida(Estricto):
 
     def texto_plano(self) -> str:
         """Todo lo que lee el ciudadano, sin ids de cita."""
-        partes = [self.titulo, *(f.texto for _, f in self.frases()), *self.no_informa,
+        partes = [self.titulo, *(f.texto for _, f in self.frases()), self.ejemplo_concreto, *self.no_informa,
                   *self.puntos_revision_experta]
         for p in self.preguntas:
             partes += [p.pregunta, *p.opciones]
