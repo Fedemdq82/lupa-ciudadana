@@ -24,6 +24,25 @@ pudo obtener el texto o es demasiado largo).
 
 `python -m ingesta estado` muestra cuántas hay en cada uno.
 
+### Paso previo opcional: texto anterior de lo que se modifica
+
+Antes de redactar, `ingesta/texto_anterior.py` revisa si la norma dice
+"modifícase / sustitúyese / derógase / incorpórase el artículo N de la Ley X"
+(o, si el texto es corto, si cita un artículo de otra norma). Cuando lo
+detecta, busca en InfoLEG el texto actualizado de esa norma, recorta el
+artículo citado y lo guarda en la ficha como `texto_anterior`, para comparar
+"antes vs. ahora". Al modelo le llega como texto aparte, nunca como documento
+citable: la ficha cita solo la norma nueva.
+
+Dónde busca, en orden: las normas de InfoLEG ya descargadas por el conector
+semanal (índice local) y, si no está, `argentina.gob.ar/normativa/<tipo>-<número>/texto`.
+
+El paso no puede frenar la ingesta: los pedidos no reintentan, tienen timeout
+propio y un tiempo total por norma (`texto_anterior` en `config/ingesta.yaml`).
+Si algo falla, cada referencia queda con `texto_vigente: null` y un `motivo`
+("timeout", "norma no encontrada", "artículo no encontrado...") y la ficha se
+redacta igual que sin este paso. Para apagarlo: `texto_anterior.activo: false`.
+
 ## Fuentes
 
 | Fuente | Qué trae | Cómo se accede | Frecuencia |

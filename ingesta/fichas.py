@@ -18,7 +18,7 @@ from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 
-from . import almacen, config, http, lotes, metricas
+from . import almacen, config, http, lotes, metricas, texto_anterior
 from .modelo import sha256
 
 DIR = almacen.RAIZ / "fichas"
@@ -98,17 +98,21 @@ def _documento(r: dict, texto: str, citas: bool) -> dict:
     return bloque
 
 
-def solicitud_ficha(r: dict, texto: str) -> dict:
+def solicitud_ficha(r: dict, texto: str, anterior: list[dict] | None = None) -> dict:
     cfg = config.ingesta()
     sistema, _ = config.prompt("redactar_ficha")
+    contenido = [_documento(r, texto, citas=True)]
+    # Texto vigente de lo que la norma modifica (paso previo opcional). Va como
+    # texto suelto, no como documento: así la función de citas no puede citarlo
+    # como si fuera la norma nueva.
+    if (contexto := texto_anterior.como_contexto(anterior)):
+        contenido.append({"type": "text", "text": contexto})
+    contenido.append({"type": "text", "text": "Redactá el borrador de ficha de este documento oficial."})
     return {
         "model": cfg["modelos"]["redactar"],
         "max_tokens": 16000,
         "system": sistema,
-        "messages": [{"role": "user", "content": [
-            _documento(r, texto, citas=True),
-            {"type": "text", "text": "Redactá el borrador de ficha de este documento oficial."},
-        ]}],
+        "messages": [{"role": "user", "content": contenido}],
         "output_config": {"effort": cfg["esfuerzo"]["redactar"]},
     }
 
@@ -168,12 +172,16 @@ def enviar() -> str | None:
             "documento": {"url": origen, "sha256": sha256(texto), "caracteres": len(texto)},
             "estado": "redactando", "creada": almacen.ahora(),
         }
+        # Paso previo opcional: nunca lanza; si falla, la lista queda vacía.
+        anterior = texto_anterior.preparar(r, texto)
+        if anterior:
+            ficha["texto_anterior"] = anterior
         DIR.mkdir(parents=True, exist_ok=True)
         ruta(r["id"], "txt").write_text(texto, encoding="utf-8")  # texto exacto que vio el modelo
         almacen.escribir(ruta(r["id"]), ficha)
         _, v_ficha = config.prompt("redactar_ficha")
         _, v_preg = config.prompt("preguntas")
-        solicitudes.append((r["id"], solicitud_ficha(r, texto), {"parte": "ficha", "prompt": v_ficha}))
+        solicitudes.append((r["id"], solicitud_ficha(r, texto, anterior), {"parte": "ficha", "prompt": v_ficha}))
         solicitudes.append((r["id"], solicitud_preguntas(r, texto), {"parte": "preguntas", "prompt": v_preg}))
         almacen.actualizar(r, estado="redactando")
     print(f"  {len(solicitudes) // 2} fichas para redactar")
