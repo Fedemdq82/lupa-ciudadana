@@ -42,3 +42,15 @@ importancia_minima_consulta: 3
 # Si un texto lo supera, la ficha no se genera y queda marcada para revisión
 # manual (nunca se recorta en silencio).
 max_caracteres_texto: 600000
+
+# Paso previo opcional antes de redactar (ingesta/texto_anterior.py): si la
+# norma es corta o dice "modifícase / sustitúyese / derógase el artículo...",
+# se busca en InfoLEG el texto vigente del artículo citado para comparar
+# "antes vs. ahora". Si la búsqueda falla o tarda, la ficha sigue sin él.
+texto_anterior:
+  activo: true
+  max_caracteres_corto: 3000     # debajo de esto también se buscan citas sin verbo
+  timeout_segundos: 10           # por pedido HTTP, sin reintentos
+  tiempo_total_segundos: 30      # tope de todas las búsquedas de una norma
+  max_referencias: 5             # artículos distintos por norma
+  max_caracteres_articulo: 4000  # recorte del texto vigente de cada artículo
