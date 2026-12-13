@@ -179,6 +179,25 @@ mayor importancia. Así se controla el costo.
   revisores de posturas opuestas. Los argumentos a favor y en contra los aportan
   expertos identificados en la revisión humana, no la IA.
 
+### Validación sin IA entre el Traductor y el Auditor
+
+`guardian/validacion.py` revisa cada ficha que sale del Traductor antes de pagar
+el Auditor. Es Python puro, sin llamadas a ningún modelo, así que cualquiera
+puede repetir el resultado:
+
+- **Lista negra:** ningún término de la sección "Lista negra" de
+  `prompts/guia_estilo.md` (sin distinguir tildes, mayúsculas ni plural).
+- **Legibilidad:** promedio de palabras por oración (máximo 18) e índice de
+  Flesch-Szigriszt, `206,835 − 62,3 × sílabas/palabras − palabras/oraciones`,
+  con piso 55 ("normal" en la escala INFLESZ). Con menos de 30 palabras el
+  índice se informa pero no rechaza.
+
+Si no pasa, `ResultadoValidacion.feedback()` arma las correcciones concretas
+(término y reemplazo, oraciones para partir) para el reintento del Traductor.
+El reintento comparte el tope único de costo: si el segundo intento tampoco
+pasa, la ficha va a revisión manual sin llamar al Auditor. Los umbrales están
+en `Umbrales`. Para probar a mano: `python -m guardian.validacion ficha.md`.
+
 Pendiente para pasos siguientes: auditor de un segundo proveedor, prueba de
 espejo y la evaluación de los usuarios después de votar.
 
