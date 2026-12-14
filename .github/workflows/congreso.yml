@@ -7,8 +7,12 @@ name: Congreso
 # tarda más (recorre los proyectos de los 329 legisladores).
 on:
   schedule:
-    # 13:37 UTC = 10:37 en Argentina, de lunes a viernes, después de la lectura diaria.
+    # Horario principal (el guardián toma esta primera línea): 13:37 UTC =
+    # 10:37 en Argentina, de lunes a viernes, después de la lectura diaria.
     - cron: "37 13 * * 1-5"
+    # Respaldos, 12:51 y 16:23 en Argentina: solo si hoy todavía no anduvo.
+    - cron: "51 15 * * 1-5"
+    - cron: "23 19 * * 1-5"
   workflow_dispatch:
   # Al cambiar el código desde una rama claude/** corre ahí mismo y guarda los
   # datos en esa rama, para probar antes de fusionar.
@@ -18,6 +22,7 @@ on:
 
 permissions:
   contents: write
+  actions: read   # para ver si hoy ya corrió
 
 defaults:
   run:
@@ -28,7 +33,26 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Solo en las corridas programadas: si hoy ya hubo una que anduvo, las de
+  # respaldo no hacen nada (ver .github/scripts/ya-corrio.sh).
+  hace-falta:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      correr: ${{ steps.ver.outputs.correr }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+      - id: ver
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/scripts/ya-corrio.sh congreso.yml
+
   congreso:
+    needs: hace-falta
+    if: ${{ !cancelled() && needs.hace-falta.outputs.correr != 'no' }}
     runs-on: ${{ vars.RUNNER_INGESTA || 'ubuntu-latest' }}
     timeout-minutes: 180
     env:

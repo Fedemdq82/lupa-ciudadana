@@ -6,7 +6,12 @@ name: Compras nacionales
 
 on:
   schedule:
-    - cron: "0 12 * * 1-5"   # 9:00 de Argentina, de lunes a viernes
+    # Principal (el guardián toma esta primera línea): 9:47 de Argentina, de
+    # lunes a viernes. Minuto 47 y no en punto: GitHub está menos cargado.
+    - cron: "47 12 * * 1-5"
+    # Respaldos, 11:19 y 14:53 de Argentina: solo si hoy todavía no anduvo.
+    - cron: "19 14 * * 1-5"
+    - cron: "53 17 * * 1-5"
   workflow_dispatch:
     inputs:
       dias:
@@ -16,13 +21,33 @@ on:
 
 permissions:
   contents: write
+  actions: read   # para ver si hoy ya corrió
 
 concurrency:
   group: compras-nacion
   cancel-in-progress: false
 
 jobs:
+  # Solo en las corridas programadas: si hoy ya hubo una que anduvo, las de
+  # respaldo no hacen nada (ver .github/scripts/ya-corrio.sh).
+  hace-falta:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      correr: ${{ steps.ver.outputs.correr }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+      - id: ver
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/scripts/ya-corrio.sh compras-nacion.yml
+
   compras:
+    needs: hace-falta
+    if: ${{ !cancelled() && needs.hace-falta.outputs.correr != 'no' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:

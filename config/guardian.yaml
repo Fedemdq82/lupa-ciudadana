@@ -13,27 +13,27 @@ robots:
     nombre: Lectura diaria de boletines y Congreso
     de: de la ingesta
     donde: Tu PC en Argentina
-    cuando: Lunes a viernes, 8:17
+    cuando: Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)
     en_pc: true
     disparar_si_atrasa: true
   - id: compras_nacion
     workflow: compras-nacion.yml
     nombre: Compras del país
     donde: Servidores de GitHub
-    cuando: Lunes a viernes, 9:00
+    cuando: Lunes a viernes, 9:47 (respaldos 11:19 y 14:53)
     disparar_si_atrasa: true
   - id: congreso
     workflow: congreso.yml
     nombre: Qué hace cada legislador
     donde: Tu PC en Argentina
-    cuando: Lunes a viernes, 10:37
+    cuando: Lunes a viernes, 10:37 (respaldos 12:51 y 16:23)
     en_pc: true
     disparar_si_atrasa: true
   - id: guardian
     workflow: guardian.yml
     nombre: Guardián
     donde: Servidores de GitHub
-    cuando: Cada 2 horas
+    cuando: Cada hora
     solo_resultado: true
 
 # Horas de atraso toleradas antes de avisar que la corrida programada no arrancó.

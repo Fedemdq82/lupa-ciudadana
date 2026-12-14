@@ -6,9 +6,11 @@ name: Guardián
 # docs/app/datos/estado.json (la app muestra la última actualización).
 on:
   schedule:
-    # Cada 2 horas, en un minuto poco usado: GitHub atrasa más las corridas a
-    # la hora en punto. Varias por día compensan las que se atrasen o salteen.
-    - cron: "37 */2 * * *"
+    # Cada hora, en un minuto poco usado: GitHub atrasa más las corridas a la
+    # hora en punto. En diciembre de 2026 GitHub lanzaba menos de 1 de cada 5
+    # corridas programadas de este repositorio; con más intentos por día
+    # alguna llega, y el guardián dispara a mano lo que no arrancó.
+    - cron: "37 * * * *"
   # Apenas termina cada ingesta, para avisar de un fallo sin esperar.
   workflow_run:
     workflows: ["Ingesta diaria", "Compras nacionales"]
