@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 
-from . import almacen, config, lotes
+from . import almacen, config, filtro, lotes
 
 LARGO_EXTRACTO = 6000  # la clasificación mira el comienzo del texto, no la norma entera
 
@@ -65,6 +65,10 @@ def solicitud(r: dict) -> dict:
         "categoria_sugerida": (config.categoria_por_comision((r.get("extra") or {}).get("comision"))
                                or config.categoria_por_organismo(r.get("organismo"))),
     }
+    if r.get("filtro"):  # lo que vieron las reglas sin IA, como pista
+        f = r["filtro"]
+        datos["filtro_sin_ia"] = {"decision": f.get("decision"), "motivo": f.get("motivo"),
+                                  "senales_de_impacto": f.get("senales")}
     cfg = config.ingesta()
     return {
         "model": cfg["modelos"]["clasificar"],
@@ -81,6 +85,12 @@ def solicitud(r: dict) -> dict:
 
 def enviar() -> str | None:
     nuevos = marcar_duplicados()
+    # Antes de la IA: lo administrativo o de forma se archiva por reglas fijas
+    # (config/filtro.yaml) y no gasta pedidos. Ver ingesta/filtro.py.
+    antes = len(nuevos)
+    nuevos = filtro.filtrar(nuevos)
+    if antes - len(nuevos):
+        print(f"  {antes - len(nuevos)} archivadas por reglas (administrativas o de forma)")
     print(f"  {len(nuevos)} publicaciones para clasificar")
     _, version = config.prompt("clasificar")
     solicitudes = [(r["id"], solicitud(r), {"prompt": version}) for r in nuevos]
@@ -115,3 +125,5 @@ def manejar(item_id: str, meta: dict, msg) -> None:
         c["candidato_asunto"] = False  # regla dura, no depende del modelo
     c.update(modelo=msg.model, prompt=meta.get("prompt"), fecha=almacen.ahora())
     almacen.actualizar(r, clasificacion=c, estado="clasificado")
+    # Si la IA la ve administrativa o ceremonial, se archiva con su motivo.
+    filtro.archivar_si_administrativo(r, c)

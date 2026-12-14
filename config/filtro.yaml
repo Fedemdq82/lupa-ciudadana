@@ -1,0 +1,127 @@
+# Filtro de publicaciones sin interés público (ingesta/filtro.py).
+#
+# Corre ANTES de la IA, sobre las normas de los boletines oficiales (no sobre
+# proyectos de ley). Cada publicación termina en una de tres decisiones:
+#
+#   descartar  -> no va a la IA ni a ficha. Queda ARCHIVADA (no se borra) con
+#                 el motivo y un resumen de una línea, en datos/archivo/.
+#   pasa       -> va siempre a la IA (cambia reglas, plata o derechos).
+#   duda       -> decide el puntaje de impacto: con 0 señales se archiva; con
+#                 1 o más va a la IA, que puede archivarla si la ve
+#                 administrativa.
+#
+# Cómo se lee una publicación: se busca la parte que "manda" (lo que sigue a
+# RESUELVE:, DECRETA:, DISPONE:, etc., o el Artículo 1°) y se mira con qué
+# frase EMPIEZA. Los considerandos y el VISTO no cuentan.
+#
+# Las frases se escriben en minúscula y sin tildes ("designase" cubre
+# "Desígnase", "DESÍGNASE" y "Desígnese"). Son expresiones regulares: "|"
+# es "o", "\b" es borde de palabra, ".*" es "cualquier cosa en el medio".
+# Cambiar esta lista es cambiar reglas públicas: queda en el historial.
+
+# Rubros del boletín que nunca se descartan (leyes, DNU).
+rubros_pasan_siempre:
+  - leyes
+  - ley
+  - decretos de necesidad y urgencia
+
+# Rubros que se descartan enteros: son trámites de particulares.
+rubros_descartar:
+  avisos oficiales: Aviso oficial (notificación o trámite puntual)
+  edictos: Edicto (trámite de un particular)
+  concursos oficiales: Concurso para cubrir un cargo
+  remates oficiales: Remate
+  sociedades: Edicto de sociedad (trámite de un particular)
+  convocatorias: Convocatoria a asamblea
+
+# Comienzos que se descartan. La clave es la frase, el valor es el motivo
+# que queda en el archivo. Se revisan ANTES que los de "pasa", porque son más
+# específicos: "Modifícase el organigrama" se descarta aunque empiece con
+# "Modifícase".
+descartar:
+  # Nombramientos
+  'designase|designanse|designese|designar\b': Nombramiento
+  'dase por designad|danse por designad|dese por designad': Nombramiento
+  'nombrase|nombrese|nombramientos?\b|designaci[oó]n(es)?\b': Nombramiento
+  'asignase transitoriamente|asignanse transitoriamente|asignar transitoriamente': Nombramiento (función transitoria)
+  # Renuncias y bajas
+  'aceptase la renuncia|aceptanse las renuncias|aceptase,? a partir|aceptar la renuncia|renuncia\b': Renuncia
+  'limitase|limitanse|limitar,?\b|dase por concluid|danse por concluid|dar por concluid': Fin de una designación
+  'dase de baja|danse de baja|dar de baja': Baja de personal
+  # Prórrogas de cargos
+  'prorrogase.*designaci|prorroganse.*designaci|prorrogar.*designaci': Prórroga de una designación
+  'dase por prorrogad.*designaci|danse por prorrogad.*designaci': Prórroga de una designación
+  'prorrogase,? a partir|prorroganse,? a partir|prorrogase,? por el termino|prorroganse,? por el termino': Prórroga de una designación
+  # Correcciones
+  'rectificase|rectificanse|rectificar\b|rectificacion': Corrección de un error
+  'fe de erratas': Corrección de un error
+  # Personal
+  'asignase la bonificacion|asignanse las bonificaciones|bonificacion por desempeno': Bonificación a empleados
+  'otorgase licencia|concedese licencia|licencia sin goce|licencia con goce': Licencia de un empleado
+  'trasladase|traslado\b|adscribese|adscripcion': Traslado o adscripción de personal
+  'apruebase la (asignacion|promocion) de grado|promocion de grado|reubicase': Carrera de un empleado
+  # Trámites de un particular
+  'rechazase|rechazanse|rechazar\b|recurso\b': Recurso de un particular
+  'no hacer lugar|no ha lugar|hacer lugar': Recurso de un particular
+  'inscribase|inscribanse|inscribir\b|ordenase la inscripcion|inscripcion\b': Inscripción en un registro
+  'tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia': Licencia de una empresa (radio, TV, internet)
+  'cancelase la matricula|cancelar la matricula|retirase la matricula': Matrícula de una entidad
+  'otorgase (la )?personeria|apruebase la constitucion|apruebese la constitucion|aprobar la constitucion|apruebanse los estatutos|apruebase el estatuto|apruebase la reforma (del|de) estatuto': Trámite de una asociación o fundación
+  'declarase clausurada|archivense las actuaciones|archivese|sobreseese|sobreseer': Cierre de un sumario o expediente
+  'considerese configurado el abandono|declarase el abandono': Bienes abandonados
+  '((disponer|dispongase|disponese) (el )?)?expurgo|destruccion de (los )?expedientes': Destrucción de expedientes archivados
+  'concedese licencia|conceder licencia|concedese la vacacion|conceder la vacacion': Licencia de un empleado
+  'apruebase la estructura organizativa|apruebanse las estructuras|modificar el organigrama|modificase el organigrama|suprimense las unidades|suprimase la unidad': Estructura interna de un organismo
+  'dispongase la desafectacion|disponese la desafectacion|desafectase|cese\b': Baja de personal
+  'cedase sin cargo|transfierase sin cargo|donase|aceptase la donacion': Cesión o donación entre organismos
+  'aplicase (al|a la) |aplicar (al|a la) (senor|senora|firma|empresa)': Sanción a un particular
+  'promuevase|reconocese los servicios|reconocense los servicios': Trámite de un empleado
+
+# Comienzos que pasan SIEMPRE: cambian reglas, montos o derechos.
+pasa:
+  'establecese|establecense|establecer\b': Establece una regla
+  'modificase la ley|modificase el (decreto|articulo)|modificanse|modificase\b|modificar\b': Modifica una norma
+  'sustituyese|sustituyense|sustituir\b': Reemplaza el texto de una norma
+  'incorporase|incorporanse|incorporar\b': Agrega algo a una norma
+  'fijase|fijanse|fijar\b': Fija un monto, plazo o valor
+  'crease|creanse|crear\b': Crea algo nuevo
+  'derogase|deroganse|derogar\b': Deroga una norma
+  'prohibese|prohibense|prohibir\b': Prohíbe algo
+  'actualizase|actualizanse|actualizar\b': Actualiza un valor
+  'promulgase|promulgar\b|vetase|observase': Ley promulgada o vetada
+  'apruebase el (presupuesto|cuadro tarifario|regimen|reglamento|procedimiento|protocolo)|apruebanse las tarifas|apruebase la reglamentacion|reglamentase': Aprueba reglas o tarifas
+  'convocase a (audiencia|consulta) publica|convocar a (audiencia|consulta) publica': Convoca a la ciudadanía a opinar
+  'suspendese la aplicacion|suspendase la aplicacion': Suspende una norma
+  # Edictos de fideicomisos en los que el Estado pone la plata (por ejemplo, las
+  # comunas de Tucumán con la Caja Popular como fiduciaria). Llegan por la
+  # sección de sociedades, pero manejan fondos públicos.
+  'fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)': Fideicomiso con fondos públicos
+
+# Palabras que impiden descartar por regla: si aparecen en la parte que manda,
+# la publicación pasa a "duda" aunque el rubro o el comienzo digan descartar.
+# Ejemplo: un aviso oficial del ENRE que convoca a audiencia pública por tarifas.
+rescate:
+  - audiencia publica
+  - consulta publica
+  - cuadro tarifario
+  - tarifa
+  - precio
+  - impuesto
+  - alicuota
+
+# Puntaje de impacto (sin IA): cuántos de estos grupos aparecen en la parte
+# que manda. Cada grupo suma 1, aunque aparezca varias veces.
+impacto:
+  plata: '\$\s?\d|\bpesos\b|\bmonto|presupuest|subsidi|\bfondo (fiduciario|nacional|provincial|especial)|\bpartida|incremento|aumento|financiamiento|\bcredito'
+  impuestos: 'impuest|\btasa\b|\btasas\b|alicuota|arancel|gravamen|tribut|contribucion|exencion|retencion|percepcion|\biva\b|ganancias'
+  precios: 'precio|tarifa|cuadro tarifario|\bcanon\b|\bcuota|valor (de|del) (la|los|las)? ?(unidad|modulo|boleto)|boleto'
+  derechos: 'prohib|obligatori|\bmulta|sancion|requisito|\bderecho|deberan|\bbeneficiari|beneficio|habilita|\bregimen'
+  servicios: 'servicio publico|transporte|\bsalud\b|hospital|educacion|escuela|\bagua\b|energia|electric|\bgas\b|combustible|telecomunicacion|internet|jubilac|pension|vivienda|medicament'
+
+# Con menos de este puntaje, lo que quedó en "duda" se archiva sin IA.
+puntaje_minimo_duda: 1
+
+# Estas categorías de la IA archivan la publicación (con el motivo que dio la IA).
+categorias_archivar:
+  - administrativo_rutinario
+  - ceremonial

@@ -5,6 +5,7 @@
     python -m ingesta procesar --esperar 45   # clasifica, redacta y audita con IA
     python -m ingesta diaria               # las dos cosas, como corre en GitHub Actions
     python -m ingesta estado               # cuántos items hay en cada estado
+    python -m ingesta filtro               # cuánto archivaría el filtro, sin tocar nada
     python -m ingesta relevar URL          # enlaces de un sitio, para armar un conector
     python -m ingesta historico --desde 2021-01-01   # histórico sin IA, para análisis
 """
@@ -18,7 +19,7 @@ import sys
 import traceback
 from datetime import date, timedelta
 
-from . import almacen, auditar, cadena, clasificar, config, fichas, http, lotes, motor_cli
+from . import almacen, auditar, cadena, clasificar, config, fichas, filtro, http, lotes, motor_cli
 from .conectores import todos
 
 SOLAPAMIENTO = {"hcdn": 15, "senado": 7, "infoleg": 21, "saij_provincial": 30,
@@ -171,6 +172,10 @@ def main(argv=None) -> int:
     sp = sub.add_parser("procesar")
     sp.add_argument("--esperar", type=float, default=45)
     sub.add_parser("estado")
+    sp = sub.add_parser("filtro", help="cuánto descartaría el filtro de publicaciones administrativas")
+    sp.add_argument("--fuente", action="append", help="limitar a una fuente (repetible)")
+    sp.add_argument("--detalle", choices=("descartar", "pasa", "duda"),
+                    help="listar una línea por publicación con esa decisión")
     sub.add_parser("diagnostico", help="qué responde cada sitio oficial")
     sp = sub.add_parser("historico", help="descarga histórica sin IA, para análisis")
     sp.add_argument("--desde", default="2021-01-01")
@@ -196,6 +201,15 @@ def main(argv=None) -> int:
         return 0
     if args.cmd == "estado":
         estado(args)
+        return 0
+    if args.cmd == "filtro":
+        items = [r for r in almacen.items() if not args.fuente or r["fuente"] in args.fuente]
+        filtro.imprimir_informe(filtro.informe(items))
+        if args.detalle:
+            print(f"\nPublicaciones con decisión '{args.detalle}':")
+            for r in items:
+                if filtro.aplica(r) and (d := filtro.evaluar(r)).decision == args.detalle:
+                    print(f"  [{d.motivo[:45]}] {d.resumen}")
         return 0
     if args.cmd == "procesar":
         procesar(args)
