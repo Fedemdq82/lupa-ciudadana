@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351720",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1495/2026",
+  "fecha": "2026-12-14",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351720/20261214",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1495/2026",
+  "organismo": "",
+  "sumario_oficial": "DECTO-2026-1495-APN-PTE - Promúlgase la Ley N° 27.831.",
+  "texto": "Ciudad de Buenos Aires, 11/12/2026\nEn uso de las facultades conferidas por el artículo 78 de la CONSTITUCIÓN NACIONAL, promúlgase la Ley Nº 27.831 (IF-2026-114198866-APN-DSGA#SLYT) sancionada por el H. CONGRESO DE LA NACIÓN en su sesión del día 19 de noviembre de 2026.\nDese para su publicación a la Dirección Nacional del Registro Oficial, gírese copia al H. CONGRESO DE LA NACIÓN y comuníquese al MINISTERIO DE JUSTICIA. Cumplido, archívese.\nMILEI - Diego César Santilli - Juan Bautista Mahiques\ne. 14/12/2026 N° 93621/26 v. 14/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1495-2026",
+    "rubro": "LEYES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351720",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-14T17:58:24+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351720.html.gz",
+    "sha256": "d30d2f71c36aa3a72bbc0754dbfc14ec83e94fb9e884e668773df1cc8b89b6df",
+    "bytes": 52224
+  },
+  "texto_sha256": "953e673c768eac8effff00e9e6349e1eaf6e0204421a07ebd156d0e9aa1db174",
+  "estado": "descargado"
+}

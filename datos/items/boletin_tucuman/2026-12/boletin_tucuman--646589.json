@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646589",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2938/1 del 19/11/2026",
+  "fecha": "2026-12-14",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646589/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2938/1",
+  "organismo": null,
+  "sumario_oficial": "DECRETO N° 2.938/1, del 19/11/2026. \r\nVISTO, que se encuentra de regreso en la Provincia el Vice-Gobernador de la Provincia, C.P.N. Miguel Ángel Acevedo, y \r\nCONSIDERANDO: \r\nQue corresponde dar cumplimiento con lo dispuesto por el Artículo 91° de la Constitución de la Provincia. \r\nPor ello, \r\n\r\nEL PRESIDENTE SUBROGANTE DE LA H. LEGISLATURA EN EJERCICIO DEL PODER EJECUTIVO \r\nDECRETA: \r\n\r\nARTICULO 1°.- Queda interinamente en ejercicio del Poder Ejecutivo de la Provincia el señor Vice-Gobernador de la Provincia, C.P.N. Miguel Ángel Acevedo \r\nARTICULO 2°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción. \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "texto": "DECRETO N° 2938/1 del 19/11/2026\nBoletin n°: 31.341 - Aviso n°: 276.397 - Fecha Boletín: 14/12/2026\nDECRETO N° 2.938/1, del 19/11/2026. \r\nVISTO, que se encuentra de regreso en la Provincia el Vice-Gobernador de la Provincia, C.P.N. Miguel Ángel Acevedo, y \r\nCONSIDERANDO: \r\nQue corresponde dar cumplimiento con lo dispuesto por el Artículo 91° de la Constitución de la Provincia. \r\nPor ello, \r\n\r\nEL PRESIDENTE SUBROGANTE DE LA H. LEGISLATURA EN EJERCICIO DEL PODER EJECUTIVO \r\nDECRETA: \r\n\r\nARTICULO 1°.- Queda interinamente en ejercicio del Poder Ejecutivo de la Provincia el señor Vice-Gobernador de la Provincia, C.P.N. Miguel Ángel Acevedo \r\nARTICULO 2°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción. \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646589/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2938-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31341,
+    "numero_aviso": 276397,
+    "edicion": "Número 31.341 del lunes, 14 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646589",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-14T18:00:57+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646589.html.gz",
+    "sha256": "2bd9842c507d197edc57a0cf80253a681ce4fbfac42d8e97c967ec638606701b",
+    "bytes": 5284
+  },
+  "texto_sha256": "3e1ea0b48de80572d0acb59738feb8036426e252e4c13fcc3424d6b4d3d37cff",
+  "estado": "descargado"
+}

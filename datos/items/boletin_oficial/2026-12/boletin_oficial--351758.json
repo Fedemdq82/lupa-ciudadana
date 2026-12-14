@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351758",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1074/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-14",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351758/20261214",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1074/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1074-APN-ENACOM#JGM FECHA 4/12/2026\nEX-2026-88673161- APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.-OTORGAR al señor Santiago Franco ARIAS Licencia para la prestación de Servicios de TIC, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacionales. 2.- INSCRIBIR al señor Santiago Franco ARIAS en el Registro de Servicios TIC, el Servicio de Valor Agregado – Acceso a Internet. 3.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL de garantizar la disponibilidad de frecuencias del espectro radioeléctrico para la prestación del servicio registrado, debiendo la autorización y/o el permiso de uso de frecuencias del espectro radioeléctrico tramitarse ante este ENACOM. 4.- Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL.- Firmado: Andrés MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 14/12/2026 N° 93412/26 v. 14/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1074-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351758",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-14T17:59:04+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351758.html.gz",
+    "sha256": "8da5599b529068f62138e0e0dacdad4d7b4f446ac75415c3bdd72341c1b6d454",
+    "bytes": 53298
+  },
+  "texto_sha256": "8aac5cfcb8075ce3de9f22d3036bdb1d3f5dbb40980235ef6ceb303f5c524780",
+  "estado": "descargado"
+}

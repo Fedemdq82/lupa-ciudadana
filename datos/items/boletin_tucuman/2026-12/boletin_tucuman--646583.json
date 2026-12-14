@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646583",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 573 (DFFSyS ) del 10/12/2026",
+  "fecha": "2026-12-14",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646583/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 573",
+  "organismo": "DFFSyS ",
+  "sumario_oficial": "DIRECCION DE FLORA Y FAUNA SILVESTRE Y SUELO.\r\nRESOLUCIÓN Nº573/(DFFSyS), del 10/12/2026.\r\nEXPEDIENTE Nº2670/330-C-2026. \r\nVISTO la necesidad de disponer la veda de la práctica de la pesca deportiva sobre todas las especies de la fauna ictícola en los ríos de todo el ámbito provincial, a partir del 16 de Diciembre de 2026; y\r\nCONSIDERANDO: \r\nQue el Estado Provincial tiene la Obligación de velar por la protección, conservación de sus recursos, garantizando el uso sostenible, y la conservación de la fauna acuática;\r\nQue a fs. 01obra informe técnico del Área de Piscicultura, dependiente del Dpto. Recursos Naturales y Fiscalización, en conjunto con otros organismos provinciales en el cual manifiesta que se vienen realizando diferentes campañas de monitoreo, en los distintos ríos de las provincia, con el fin de determinar el periodo reproductivo de toda la fauna ictícola nativa y establecer la fecha adecuada para la veda deportiva de las distintas especies, la misma resulta conveniente a fi",
+  "texto": "RESOLUCIONES N° 573 (DFFSyS ) del 10/12/2026\nBoletin n°: 31.341 - Aviso n°: 276.389 - Fecha Boletín: 14/12/2026\nDIRECCION DE FLORA Y FAUNA SILVESTRE Y SUELO.\r\nRESOLUCIÓN Nº573/(DFFSyS), del 10/12/2026.\r\nEXPEDIENTE Nº2670/330-C-2026. \r\nVISTO la necesidad de disponer la veda de la práctica de la pesca deportiva sobre todas las especies de la fauna ictícola en los ríos de todo el ámbito provincial, a partir del 16 de Diciembre de 2026; y\r\nCONSIDERANDO: \r\nQue el Estado Provincial tiene la Obligación de velar por la protección, conservación de sus recursos, garantizando el uso sostenible, y la conservación de la fauna acuática;\r\nQue a fs. 01obra informe técnico del Área de Piscicultura, dependiente del Dpto. Recursos Naturales y Fiscalización, en conjunto con otros organismos provinciales en el cual manifiesta que se vienen realizando diferentes campañas de monitoreo, en los distintos ríos de las provincia, con el fin de determinar el periodo reproductivo de toda la fauna ictícola nativa y establecer la fecha adecuada para la veda deportiva de las distintas especies, la misma resulta conveniente a fin de preservar la población y posibilitar el desarrollo de la campaña de desove natural en la provincia, disponiendo las restricción de las actividades extractivas y evitando los impactos negativos en los ambientes naturales, especialmente en los ámbitos críticos para el desove natural. De este monitoreo se pudo determinar que desde mediados de noviembre ya hay hembras maduras remontando los ríos;\r\nQue a fs. 02/03 la jefa del Departamento de Recursos Naturales y Fiscalización adjunta proyecto de Resolución, según el cual el período de veda sobre todas las especies de fauna ictícola en todo el ámbito provincial comenzaría a partir del día 16 de diciembre del corriente año, hasta tanto los técnicos indiquen la factibilidad de su levantamiento;\r\nQue el Artículo 55 de la Ley Provincial 6292 (Texto Consolidado) establece que: “La Dirección de Flora, Fauna Silvestre y Suelos, determinará la habilitación de los diferentes Ambientes acuáticos para la práctica de la pesca deportiva, fijará los períodos de veda por especie, la cantidad y tamaño de piezas a extraerse por personas y por jornadas, así como la modalidad de pesca.”\r\nQue a fs. 05 la Asesoría Letrada dependiente de la Subsecretaría de Desarrollo Productivo emite Dictamen Legal Nº 1139 del 04/12/2026 favorable;       \r\nPor ello;\r\n\r\nEL DIRECTOR DE FLORA, FAUNA, SILVESTRE Y SUELOS\r\nRESUELVE:\r\n\r\nARTÍCULO 1º.- Establecer la veda de la pesca deportiva sobre todas las especies de la fauna ictícola en cursos de agua permanente y temporarios de todo el ámbito provincial a partir del 16 de diciembre del corriente año hasta tanto los técnicos indiquen la factibilidad de su levantamiento, en virtud de lo considerado precedentemente.\r\nARTÍCULO 2º.- Dar estricto cumplimiento a todas las disposiciones actuales sobre la materia en la Provincia. Las transgresiones a la presente Resolución serán sancionadas de acuerdo a lo establecido en la legislación vigente. \r\nARTÍCULO 3º.- Registrar, publicar en el Boletín Oficial y página web del Ministerio de Economía y Producción, cumplido archivar.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646583/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-573-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31341,
+    "numero_aviso": 276389,
+    "edicion": "Número 31.341 del lunes, 14 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646583",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-14T18:00:50+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646583.html.gz",
+    "sha256": "e963437090b7c0f2554b169f5d6b572d0c2cde89e59e842b5d37e8c0afe4facb",
+    "bytes": 7876
+  },
+  "texto_sha256": "deb9d812664ab3fef71945b886dc5da5960f60370889ee21a64a6001b987173c",
+  "estado": "descargado"
+}

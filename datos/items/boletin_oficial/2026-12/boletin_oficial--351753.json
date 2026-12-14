@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351753",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución General 20/2026 - COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77",
+  "fecha": "2026-12-14",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351753/20261214",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución General 20/2026",
+  "organismo": "COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77",
+  "sumario_oficial": "",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO Y CONSIDERANDO:\nEl traslado de las dependencias administrativas de la Comisión Arbitral al edificio de la calle San Martin N° 483, Piso 3°, Edificio Estrella, de la Ciudad Autónoma de Buenos Aires.\nPor ello,\nLA COMISIÓN ARBITRAL (CONVENIO MULTILATERAL DEL 18.8.77)\nRESUELVE:\nARTÍCULO 1° - A todos los efectos administrativos y procesales, la Comisión Arbitral constituye domicilio en San Martin N° 483, Piso 3°, de la Ciudad Autónoma de Buenos Aires, a partir del 1° de febrero de 2027.\nARTÍCULO 2° - El horario de atención en el domicilio indicado en el artículo 1°, será de 10:00 a 15:00 hs., en días hábiles administrativos.\nARTÍCULO 3°.- Publíquese por un (1) día en el Boletín Oficial de la República Argentina e inclúyase, conforme a lo establecido en la Resolución General N° 3/2026, en la edición electrónica del ORDENAMIENTO JURÍDICO DE LAS NORMAS DE LA COMISIÓN ARBITRAL, alojado en el sitio web de la COMARB: ca.gob.ar, en el Título IV RESOLUCIONES GENERALES, Subtitulo f) “Horario y Domicilio de la CA”; notifíquese a las jurisdicciones adheridas y archívese.\nFernando Mauricio Biale - Luis María Capellano\ne. 14/12/2026 N° 93283/26 v. 14/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-general-20-2026",
+    "rubro": "RESOLUCIONES GENERALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351753",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-14T17:58:59+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351753.html.gz",
+    "sha256": "86e2d0c079e157e2beef948702d52d226fb36522e032ccdd15d455200abd956a",
+    "bytes": 53458
+  },
+  "texto_sha256": "d86a702a1a821f1bcdfef9d73d2530f3ffada2a2689037c6b60bdf58d3b28f0e",
+  "estado": "descargado"
+}

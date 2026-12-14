@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351723",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1492/2026 - MINISTERIO DE DEFENSA",
+  "fecha": "2026-12-14",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351723/20261214",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1492/2026",
+  "organismo": "MINISTERIO DE DEFENSA",
+  "sumario_oficial": "DECTO-2026-1492-APN-PTE - Promociones.",
+  "texto": "Ciudad de Buenos Aires, 11/12/2026\nVISTO el Expediente N° EX-2026-85605715-APN-DPM#EA, la Ley para el Personal Militar N° 19.101 y sus modificaciones, lo informado por el Jefe del ESTADO MAYOR GENERAL DEL EJÉRCITO y lo propuesto por el señor Ministro de Defensa, y\nCONSIDERANDO:\nQue, con el propósito de satisfacer las necesidades orgánicas del EJÉRCITO ARGENTINO, resulta necesario promover al grado inmediato superior a determinado personal que ha cumplido las exigencias que establece la citada Ley para el Personal Militar N° 19.101 y sus modificaciones.\nQue los servicios de asesoramiento jurídico permanentes del EJÉRCITO ARGENTINO y del MINISTERIO DE DEFENSA han tomado la intervención que les compete.\nQue el PODER EJECUTIVO NACIONAL se encuentra facultado para dictar la medida, en virtud de lo establecido en el artículo 99, inciso 12 de la CONSTITUCIÓN NACIONAL y en el artículo 45 de la Ley para el Personal Militar N° 19.101 y sus modificaciones.\nPor ello,\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1º.- Promuévese al grado inmediato superior, con fecha 31 de diciembre de 2026, al personal de Oficiales del Cuerpo de Comando -Armas y Especialidades- y del Cuerpo Profesional del EJÉRCITO ARGENTINO que se menciona en el ANEXO I (IF-2026-110691511-APN-DGAMPD#MD), que forma parte integrante del presente decreto.\nARTÍCULO 2º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - TG Carlos Alberto Presti\nNOTA: El/los Anexo/s que integra/n este(a) Decreto se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 14/12/2026 N° 93617/26 v. 14/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1492-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351723",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-14T17:58:27+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351723.html.gz",
+    "sha256": "efa67786cce5f648826ac2d1968a4ec8def08effeab6b6185022cbf079d15ba1",
+    "bytes": 55525
+  },
+  "texto_sha256": "21248af9edc3ca73bdfd956713e4f5bf62765dcc8ac30b53348c8afbf73e4b0f",
+  "estado": "descargado"
+}

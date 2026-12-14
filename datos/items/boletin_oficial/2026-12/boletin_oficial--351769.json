@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351769",
+  "tipo": "norma_vigente",
+  "titulo": "Comunicación \"A\" 8519/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-14",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351769/20261214",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Comunicación \"A\" 8519/2026",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "10/12/2026\nA LAS ENTIDADES FINANCIERAS:\nRef.: LISOL 1-1163 OPRAC 1-1329. Financiamiento al sector público no financiero. Programa Global de Emisión de Títulos de Deuda para 2026 de la provincia de Córdoba.\nNos dirigimos a Uds. para comunicarles que esta Institución adoptó la resolución que, en su parte pertinente, dispone:\n“- No formular observaciones, en el marco de la restricción contenida en el punto 2.1. del texto ordenado sobre Financiamiento al Sector Público no Financiero, a que las entidades financieras puedan adquirir títulos públicos a ser emitidos –en pesos a tasa variable, ajustables por CER y/o dólar linked– por la provincia de Córdoba por un valor nominal en circulación de hasta la suma de USD450.000.000 (dólares estadounidenses cuatrocientos cincuenta millones), en el marco del Programa Global de Emisión de Títulos de Deuda para 2026 en el mercado local –según lo previsto en las Leyes provinciales 10.835 y 11.088– y de acuerdo con las condiciones establecidas en la nota NO-2026-117409716-APN-SH#MEC de la Secretaría de Hacienda del Ministerio de Economía de la Nación, sin perjuicio de la observancia por parte de las entidades financieras intervinientes de las disposiciones en materia de fraccionamiento del riesgo crediticio previstas en ese ordenamiento.”\nSaludamos a Uds. atentamente.\nBANCO CENTRAL DE LA REPUBLICA ARGENTINA\nDarío C. Stefanelli, Gerente Principal de Emisión y Aplicaciones Normativas - Marina Ongaro, Subgerenta General de Regulación Financiera.\ne. 14/12/2026 N° 93387/26 v. 14/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "comunicacion-a-8519-2026",
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351769",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-14T17:59:15+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351769.html.gz",
+    "sha256": "f5cd1ea8ed312468ac5349cd0c39f08b9ecec511ae0ba6ab0de3250b4e5e4d3b",
+    "bytes": 53714
+  },
+  "texto_sha256": "030cbc5f0f94b640e59cd03173ae8c95fcd6b8a4a458484ad7cb0e6197c9be06",
+  "estado": "descargado"
+}

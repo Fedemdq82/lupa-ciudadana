@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646591",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2881/10 (MI) del 17/11/2026",
+  "fecha": "2026-12-14",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646591/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2881/10",
+  "organismo": "MI",
+  "sumario_oficial": "DECRETO N° 2.881/10 (MI), del 17/11/2026. \r\nVISTO, que el señor Secretario de Estado de Deportes, dependiente del Ministerio de Interior, Diego José Erroz, solicita se le conceda 05 días hábiles de licencias por Vacación Anual Ordinaria año 2026, a partir del día 20/11/2026 hasta el día 21/11/2026, inclusive, y \r\nCONSIDERANDO: \r\nQue en tal sentido corresponde dictar el pertinente acto administrativo, designando asimismo al funcionario que se hará cargo del Despacho de la citada Secretaría de Estado, mientras dure la ausencia de su titular. \r\nQue, en consecuencia, se hace necesario otorgar la correspondiente autorización de conformidad con lo dispuesto mediante Decreto N° 1.231/1 de fecha 20/04/2016. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Concédese al señor Secretaria de Estado de Deportes, dependiente del Ministerio de Interior, Diego José Erroz, DNI N° 26.896.061, cinco (05) días hábiles de licencias por Vacación Anual Ordinaria año 2026, a partir d",
+  "texto": "DECRETO N° 2881/10 (MI) del 17/11/2026\nBoletin n°: 31.341 - Aviso n°: 276.402 - Fecha Boletín: 14/12/2026\nDECRETO N° 2.881/10 (MI), del 17/11/2026. \r\nVISTO, que el señor Secretario de Estado de Deportes, dependiente del Ministerio de Interior, Diego José Erroz, solicita se le conceda 05 días hábiles de licencias por Vacación Anual Ordinaria año 2026, a partir del día 20/11/2026 hasta el día 21/11/2026, inclusive, y \r\nCONSIDERANDO: \r\nQue en tal sentido corresponde dictar el pertinente acto administrativo, designando asimismo al funcionario que se hará cargo del Despacho de la citada Secretaría de Estado, mientras dure la ausencia de su titular. \r\nQue, en consecuencia, se hace necesario otorgar la correspondiente autorización de conformidad con lo dispuesto mediante Decreto N° 1.231/1 de fecha 20/04/2016. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Concédese al señor Secretaria de Estado de Deportes, dependiente del Ministerio de Interior, Diego José Erroz, DNI N° 26.896.061, cinco (05) días hábiles de licencias por Vacación Anual Ordinaria año 2026, a partir del día 20/11/2026 hasta el día 27/11/2026, inclusive. \r\nARTICULO 2°.- Encárgase la atención del Despacho de la citada Secretaría de Estado, mientras dure la ausencia de su titular, al Subsecretario de Deportes, Sr. Walter Maximiliano Gemán. \r\nARTICULO 3°.- El presente Decreto será refrendado por el señor Ministro de Interior. \r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646591/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2881-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31341,
+    "numero_aviso": 276402,
+    "edicion": "Número 31.341 del lunes, 14 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646591",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-14T18:00:59+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646591.html.gz",
+    "sha256": "abd39226fbebf1ea4004790fe2073d82c5674ec868b8197cd5ce555d00f08af6",
+    "bytes": 6086
+  },
+  "texto_sha256": "4ffbe8525ccf752bf5cab61bdc813d6de72d6ec55d012d9414363edf682363b1",
+  "estado": "descargado"
+}

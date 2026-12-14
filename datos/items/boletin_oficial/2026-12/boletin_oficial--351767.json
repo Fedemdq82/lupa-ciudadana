@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351767",
+  "tipo": "norma_vigente",
+  "titulo": "Concurso Oficial - UNIVERSIDAD NACIONAL DE LA PAMPA - FACULTAD DE CIENCIAS HUMANAS",
+  "fecha": "2026-12-14",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351767/20261214",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Concurso Oficial",
+  "organismo": "UNIVERSIDAD NACIONAL DE LA PAMPA - FACULTAD DE CIENCIAS HUMANAS",
+  "sumario_oficial": "",
+  "texto": "La Facultad de Ciencias Humanas de la Universidad Nacional de La Pampa convoca a Concursos de Cargos Regulares de Profesores/as, aprobados por Resoluciones N°421 y N°422 de 2026 del Consejo Superior de la UNLPam.\nDepartamento de Historia\nCantidad\nCargo y Dedicación\nActividad Curricular\nCarrera/s\n1\nProfesor/a Adjunto/a – Dedicación Simple\nHistoria Antigua I\nProfesorado/Licenciatura en Historia\n1\nProfesor/a Adjunto/a – Dedicación Simple\nHistoria Moderna\nProfesorado/Licenciatura en Historia\nPeríodo de Inscripción: 01 al 23 de febrero de 2027.\nHorario: desde las 08:00 del 01 de febrero hasta las 12:00 del día 23 de febrero de 2027.\nRecepción de solicitudes de inscripción:\nAl momento de inscribirse, las y los aspirantes deberán completar el formulario web de acuerdo con lo establecido por Res. 051-CS-23, en tiempo y forma, publicado a tal fin en la página web de la Facultad:\nhttps://www.humanas.unlpam.edu.ar/llamadosSeleccion#ConcursosDocentes\nA este formulario, quien se inscribe deberá anexar la siguiente documentación:\n• Copia del documento nacional de identidad (formato foto digital o pdf)\n• Currículum vitae en versión PDF y en formato editable.\n• Imagen de copia certificada (autenticada) del título que le habilita al cargo en que se inscribe, y de los títulos de posgrado en caso de corresponder (formato foto digital o pdf)\n• Toda otra documentación requerida en el Artículo 6° de la Resolución N° 051/2023 de Consejo Superior.\nEric Morales Schmuker, Decano.\ne. 14/12/2026 N° 93280/26 v. 14/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "CONCURSOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351767",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-14T17:59:13+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351767.html.gz",
+    "sha256": "9d528bb70831b3e7748457258647ac96dec49bad3c0f0c9c00f0a4d88e7633e7",
+    "bytes": 52195
+  },
+  "texto_sha256": "4bc72bb0a0f1218fac71606eee60dcb77236a1cbc912856087b0b6fd8b5f8fcb",
+  "estado": "descargado"
+}

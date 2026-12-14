@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646596",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2937/1 del 18/11/2026",
+  "fecha": "2026-12-14",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646596/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2937/1",
+  "organismo": null,
+  "sumario_oficial": "DECRETO N° 2.937/1, del 18/11/2026. \r\nVISTO, que el Titular del Poder Ejecutivo debe ausentarse de la Provincia en misión oficial, el día 18 de noviembre del corriente año, y \r\nCONSIDERANDO: \r\nQue al no encontrarse el señor Vice-Gobernador de la Provincia, C.P.N. Miguel Ángel Acevedo. \r\nQue corresponde dar cumplimiento con lo dispuesto por el Artículo 91º de la Constitución de la Provincia. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Queda interinamente en ejercicio del Poder Ejecutivo de la Provincia el señor Presidente Subrogante de la H. Legislatura, Dn. Sergio Francisco Mansilla. \r\nARTICULO 2°.- El presente decreto será refrendado por el señor Ministro de Gobierno y Justicia. \r\nARTICULO 3º.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "texto": "DECRETO N° 2937/1 del 18/11/2026\nBoletin n°: 31.341 - Aviso n°: 276.396 - Fecha Boletín: 14/12/2026\nDECRETO N° 2.937/1, del 18/11/2026. \r\nVISTO, que el Titular del Poder Ejecutivo debe ausentarse de la Provincia en misión oficial, el día 18 de noviembre del corriente año, y \r\nCONSIDERANDO: \r\nQue al no encontrarse el señor Vice-Gobernador de la Provincia, C.P.N. Miguel Ángel Acevedo. \r\nQue corresponde dar cumplimiento con lo dispuesto por el Artículo 91º de la Constitución de la Provincia. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Queda interinamente en ejercicio del Poder Ejecutivo de la Provincia el señor Presidente Subrogante de la H. Legislatura, Dn. Sergio Francisco Mansilla. \r\nARTICULO 2°.- El presente decreto será refrendado por el señor Ministro de Gobierno y Justicia. \r\nARTICULO 3º.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646596/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2937-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31341,
+    "numero_aviso": 276396,
+    "edicion": "Número 31.341 del lunes, 14 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646596",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-14T18:01:00+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646596.html.gz",
+    "sha256": "7e64d435605697bb97686927cb60adabfcde152f08bd8a567f8a4087764b294a",
+    "bytes": 5374
+  },
+  "texto_sha256": "13e8457ea1ab31272c6d8a1a5c82045db9676c32c2980c1f32059650a1b21209",
+  "estado": "descargado"
+}

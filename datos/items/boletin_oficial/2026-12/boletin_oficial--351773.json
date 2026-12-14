@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351773",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+  "fecha": "2026-12-14",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351773/20261214",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+  "sumario_oficial": "",
+  "texto": "SINTESIS: RESOL-2026-525-APN-SSN#MEC Fecha: 10/12/2026\nVisto el EX-2026-48492773-APN-GA#SSN...Y CONSIDERANDO... EL SUPERINTENDENTE DE SEGUROS DE LA NACIÓN RESUELVE: Autorizar la fusión por absorción de GGAL SEGUROS S.A.U. y GALICIA SEGUROS S.A.U., en calidad de sociedades absorbidas, por parte de SEGUROS GALICIA S.A., en calidad de sociedad absorbente, conforme el Acuerdo Definitivo de Fusión de fecha 29 de abril de 2026, protocolizado mediante Escritura Pública N° 156, pasada al Folio N° 443 del Registro Notarial N° 377 de la Ciudad de Buenos Aires. Conformar, a partir de la fecha en que se haga efectiva la fusión por absorción autorizada en el artículo 1° de la presente Resolución, el aumento de capital y la reforma de los artículos 5°, 19, 26 y 32 del Estatuto Social de SEGUROS GALICIA S.A., de acuerdo a lo resuelto en la Asamblea General Extraordinaria de fecha 3 de diciembre de 2025. Revocar, a partir de la fecha en que se haga efectiva la fusión por absorción autorizada en el artículo 1° de la presente Resolución, las autorizaciones para operar como entidades aseguradoras oportunamente conferidas a GGAL SEGUROS S.A.U., entidad inscripta bajo el N° 0516, y GALICIA SEGUROS S.A.U., entidad inscripta bajo el N° 0589, conforme lo previsto en el inciso d) del artículo 48 de la Ley N° 20.091.\nFdo. Guillermo PLATE – Superintendente de Seguros de la Nación.\nNOTA: La versión completa de la presente Resolución puede ser consultada en https://kronos.ssn.gob.ar/ o personalmente en Avda. Julio A. Roca 721 de esta Ciudad de Buenos Aires.\nRamon Luis Conde, a cargo de Despacho, Gerencia Administrativa.\ne. 14/12/2026 N° 93172/26 v. 14/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351773",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-14T17:59:19+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351773.html.gz",
+    "sha256": "d41cfc83898c4114279cd91f538eb51cf238af0d1bb5dce118a71faeb3503632",
+    "bytes": 53445
+  },
+  "texto_sha256": "81de2fd7bc34dd63ff892b7925d3ab328b3d92b21ca66dd24d26a41e8292cf71",
+  "estado": "descargado"
+}

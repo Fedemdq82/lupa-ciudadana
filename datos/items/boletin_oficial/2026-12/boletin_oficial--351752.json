@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351752",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución General 19/2026 - COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77",
+  "fecha": "2026-12-14",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351752/20261214",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución General 19/2026",
+  "organismo": "COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77",
+  "sumario_oficial": "",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO:\nLa Resolución General Nº 9/2025 que aprueba el Sistema Informático de Recaudación, Control e Información de Percepciones “SIRCIP” y la Disposición de Presidencia N° 12/2026 (modificada por la Disposición N° 13/2026); y,\nCONSIDERANDO:\nQue es necesario establecer las fechas de vencimiento para la presentación y pago de las declaraciones juradas por parte de los agentes de percepción del Sistema Informático de Recaudación, Control e Información de Percepciones “SIRCIP” para el período fiscal 2027.\nPor ello,\nLA COMISIÓN ARBITRAL (CONVENIO MULTILATERAL DEL 18.08.77)\nRESUELVE:\nARTÍCULO 1º.- Establécese el calendario de vencimientos que se detalla en el anexo que se aprueba como parte integrante de la presente Resolución, para la presentación de declaraciones juradas y pagos por parte de los agentes de percepción del impuesto sobre los ingresos brutos incluidos en el Sistema Informático de Recaudación, Control e Información de Percepciones “SIRCIP”, durante el ejercicio fiscal 2027, que se detalla en el anexo que se aprueba como parte integrante de la presente Resolución.\nARTÍCULO 2º.- Establécese que de fijarse un nuevo feriado o día no laborable nacional que coincidiera con alguna fecha de vencimiento de las previstas en el anexo a que refiere el artículo anterior, el mismo operará el día hábil inmediato siguiente. En tal caso, también se correrán sucesivamente las subsiguientes fechas de vencimiento de ese mes.\nARTÍCULO 3º.- Publíquese por un (1) día en el Boletín Oficial de la República Argentina e inclúyase, conforme a lo establecido en la Resolución General N° 3/2026, en la edición electrónica del ORDENAMIENTO JURÍDICO DE LAS NORMAS DE LA COMISIÓN ARBITRAL, alojado en el sitio web de la COMARB (ca.gob.ar), en el Título IV “Resoluciones Generales”, Subtítulo e) “Vencimientos”, Acápite “SIRCIP”; notifíquese a las jurisdicciones adheridas y archívese.\nFernando Mauricio Biale - Luis María Capellano\nNOTA: El/los Anexo/s que integra/n este(a) Resolución General se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 14/12/2026 N° 93492/26 v. 14/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-general-19-2026",
+    "rubro": "RESOLUCIONES GENERALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351752",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-14T17:58:58+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351752.html.gz",
+    "sha256": "1b2f68c864134fbebb6ea366b04803f7b7d31f5a4471ae9c876248973475bd86",
+    "bytes": 56156
+  },
+  "texto_sha256": "78775fd77ace3e5a6ded9d5630cfa99f8253506b9a46cb88eb2366466f5d47ff",
+  "estado": "descargado"
+}
