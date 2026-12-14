@@ -60,8 +60,10 @@ Frenos de costo:
   para revisión manual sin llamar a la API.
 - **Caché por hash.** Antes de llamar a la API se busca el SHA-256 del texto
   en `datos/cache_fichas/`. Si esa norma ya se procesó (aunque haya llegado
-  por otra fuente), se reutiliza el resultado. Para forzar que se rehaga,
-  borrar ese archivo.
+  por otra fuente), se reutiliza el resultado. Si el paso previo trajo el
+  texto anterior de InfoLEG, ese texto también entra en el hash: una norma
+  procesada sin él (porque InfoLEG no respondió) se rehace cuando aparece.
+  Para forzar que se rehaga, borrar ese archivo.
 
 `python -m ingesta estado` muestra cuántas hay en cada uno.
 
