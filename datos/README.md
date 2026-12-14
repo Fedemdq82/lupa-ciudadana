@@ -10,6 +10,7 @@ ver qué se descargó, cuándo y con qué hash.
 | `originales/<fuente>/<AAAA-MM>/` | El documento tal como lo sirvió la fuente, comprimido con gzip. `gunzip -c archivo.gz \| sha256sum` tiene que dar el `sha256` guardado en el item |
 | `indices/` | Ids ya descargados de cada fuente, para no repetir pedidos |
 | `fichas/` | Borradores de ficha: `.md` para leer, `.json` con citas y métricas, `.txt` con el texto exacto que vio el modelo |
+| `archivo/<AAAA-MM>.csv` | Publicaciones que el filtro archivó por administrativas o de forma, con un resumen de una línea, el motivo y la regla que decidió (ver docs/INGESTA.md). No se borran: el item sigue en `items/` con estado `archivado` |
 | `cache_fichas/` | Resultado de la ficha en 3 pasos por SHA-256 del texto oficial, para no pagar dos veces la misma norma. Borrar un archivo fuerza a rehacerla |
 | `estado/` | Hasta qué fecha llegó cada fuente |
 | `corridas/` | Reporte de salud de cada día |

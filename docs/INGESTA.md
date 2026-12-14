@@ -12,14 +12,15 @@ los datos se guardan en [`datos/`](../datos/README.md).
 ## Flujo
 
 ```
-fuentes oficiales ──► descargar ──► clasificar ──► ficha en 3 pasos ──────────────────────► revisión humana
+fuentes oficiales ──► descargar ──► filtro ──► clasificar ──► ficha en 3 pasos ──────────────────────► revisión humana
                      (hash SHA-256)  (Haiku 5.5)    1. Extractor (modelo barato)              (paso 3)
                                                     2. Traductor (modelo principal)
                                                     3. Auditor (modelo barato, guardian/)
 ```
 
 Estados de cada publicación: `descargado` → `clasificando` → `clasificado` →
-`en_revision_humana`. Además: `duplicado` (la misma norma llegó por otra
+`en_revision_humana`. Además: `archivado` (el filtro la vio administrativa o
+de forma; ver abajo), `duplicado` (la misma norma llegó por otra
 fuente) y `revision_manual` (no se pudo obtener el texto, es demasiado largo,
 el Extractor citó algo que no está en el documento o el Auditor rechazó la
 ficha dos veces). Los estados `redactando`, `ficha_borrador` y `auditando`
@@ -66,6 +67,44 @@ Frenos de costo:
   Para forzar que se rehaga, borrar ese archivo.
 
 `python -m ingesta estado` muestra cuántas hay en cada uno.
+
+### Filtro de publicaciones sin interés público
+
+Buena parte del Boletín Oficial es administrativa o de forma: nombramientos,
+renuncias, prórrogas de cargos, correcciones de errores, edictos y trámites de
+un particular. Antes de la IA, [`ingesta/filtro.py`](../ingesta/filtro.py)
+decide qué hacer con cada norma de un boletín (los proyectos de ley no pasan
+por acá). Las reglas son públicas y se cambian sin tocar código, en
+[`config/filtro.yaml`](../config/filtro.yaml).
+
+1. **Reglas fijas, sin IA.** Se busca la parte que "manda" (lo que sigue a
+   RESUELVE:, DECRETA:, "ha resuelto:", o el Artículo 1°) y se mira con qué
+   frase empieza. "Desígnase", "Acéptase la renuncia", "Rectifícase" o
+   "Prorrógase la designación" se descartan. "Establécese", "Modifícase la
+   Ley", "Fíjase", "Créase" o "Derógase" pasan siempre. Las leyes y los DNU
+   pasan siempre; los edictos, avisos, concursos y remates se descartan, salvo
+   que mencionen una audiencia pública, una tarifa, un precio o un impuesto.
+2. **Puntaje de impacto, sin IA.** Lo que quedó en duda se puntúa de 0 a 5:
+   un punto por cada grupo que aparece en la parte que manda (plata,
+   impuestos, precios, derechos y servicios). Con 0 se archiva; con 1 o más va
+   a la clasificación con IA, que recibe el puntaje como pista y tiene la
+   última palabra: si la ve `administrativo_rutinario` o `ceremonial`, también
+   se archiva. Lo que las reglas marcaron "pasa" no lo archiva la IA.
+3. **Archivo, no basura.** Nada se borra. El item queda en estado `archivado`
+   con el motivo, la regla que decidió y un resumen de una línea, y se agrega
+   una fila a `datos/archivo/<AAAA-MM>.csv` (se abre con Excel) para auditar.
+
+Para ver cuánto archivaría sin tocar nada:
+
+```bash
+python -m ingesta filtro                               # totales por fuente y motivo
+python -m ingesta filtro --fuente boletin_tucuman --detalle descartar   # una línea por publicación
+```
+
+Medición con lo descargado hasta el 14/12/2026: en el Boletín nacional se
+archivan 3 de cada 4 publicaciones (193 de 253) y pasan seguras 31; en el de
+Tucumán se archivan 55 de 131 y la mitad queda para la IA, porque allí el
+título no dice qué hace la norma.
 
 ### Paso previo opcional: texto anterior de lo que se modifica
 
