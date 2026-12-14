@@ -18,7 +18,8 @@ Frenos de costo:
   manual sin llamar a la API.
 - Caché por hash: antes de llamar a la API se busca el SHA-256 del texto en
   datos/cache_fichas/. Si esa norma ya se procesó, se reutiliza el resultado
-  (y si solo se había hecho la extracción, se reutiliza esa parte).
+  (y si solo se había hecho la extracción, se reutiliza esa parte). Si hay
+  texto anterior (InfoLEG), entra en el hash: con o sin él son entradas distintas.
 
 Modelos: config/ingesta.yaml (sección `cadena`), o las variables de entorno
 LUPA_MODELO_BARATO y LUPA_MODELO_PRINCIPAL, que tienen prioridad.
@@ -186,6 +187,16 @@ def dividir(texto: str, maximo: int) -> list[str]:
 
 # --------------------------------------------------------------- freno: caché
 
+def clave_cache(texto: str, contexto: str | None = None) -> str:
+    """Hash del texto oficial y, si lo hay, del texto anterior que va de contexto.
+    Así, si InfoLEG falló en una corrida y responde en otra, la ficha se rehace
+    con el texto anterior en vez de quedar fija la versión sin él. Sin contexto
+    la clave es la misma de siempre (sha256 del texto), y la caché vieja sirve."""
+    if not contexto:
+        return sha256(texto)
+    return sha256(texto + "\n<texto_anterior>\n" + contexto)
+
+
 def ruta_cache(hash_texto: str):
     return CACHE / f"{hash_texto}.json"
 
@@ -317,7 +328,7 @@ def generar(titulo: str, texto: str, motor: Motor | None = None, aj: Ajustes | N
     from guardian import auditor
 
     aj = aj or ajustes()
-    hash_texto = sha256(texto)
+    hash_texto = clave_cache(texto, contexto)
     previo = leer_cache(hash_texto) if usar_cache else {}
     if previo.get("resultado"):
         return Resultado(**{**previo["resultado"], "desde_cache": True, "llamadas": []})
