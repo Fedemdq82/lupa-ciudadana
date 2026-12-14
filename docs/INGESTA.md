@@ -103,7 +103,7 @@ python -m ingesta filtro --fuente boletin_tucuman --detalle descartar   # una l�
 
 Medición con lo descargado hasta el 14/12/2026: en el Boletín nacional se
 archivan 3 de cada 4 publicaciones (193 de 253) y pasan seguras 31; en el de
-Tucumán se archivan 55 de 131 y la mitad queda para la IA, porque allí el
+Tucumán se archivan 26 de 131 (los edictos de fideicomisos de las comunas pasan, porque manejan plata pública) y la mitad queda para la IA, porque allí el
 título no dice qué hace la norma.
 
 ### Paso previo opcional: texto anterior de lo que se modifica

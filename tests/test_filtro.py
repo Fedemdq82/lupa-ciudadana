@@ -130,6 +130,15 @@ def test_rubro_de_edictos_se_descarta():
     assert d.decision == "descartar" and d.regla == "rubro: sociedades"
 
 
+def test_fideicomiso_de_una_comuna_no_se_archiva_aunque_sea_edicto():
+    item = Item(fuente="boletin_tucuman", id_externo="f1", tipo="norma_vigente",
+                titulo="FIDEICOMISO FONDO FIDUCIARIO COMUNA DE RACO", fecha="2026-12-10",
+                url="https://ejemplo.gob.ar/f1", texto="POR 1 DÍA - FIDEICOMISO. Se hace saber que... " * 10,
+                extra={"rubro": "SOCIEDADES"})
+    d = _eval(item)
+    assert d.decision == "pasa" and d.motivo == "Fideicomiso con fondos públicos"
+
+
 def test_rescate_aviso_con_audiencia_publica_no_se_descarta():
     texto = ("El ENTE NACIONAL REGULADOR DEL GAS convoca a audiencia pública para tratar el "
              "cuadro tarifario de transición de las distribuidoras. " * 5)

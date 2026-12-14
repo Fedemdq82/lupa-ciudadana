@@ -92,6 +92,10 @@ pasa:
   'apruebase el (presupuesto|cuadro tarifario|regimen|reglamento|procedimiento|protocolo)|apruebanse las tarifas|apruebase la reglamentacion|reglamentase': Aprueba reglas o tarifas
   'convocase a (audiencia|consulta) publica|convocar a (audiencia|consulta) publica': Convoca a la ciudadanía a opinar
   'suspendese la aplicacion|suspendase la aplicacion': Suspende una norma
+  # Edictos de fideicomisos en los que el Estado pone la plata (por ejemplo, las
+  # comunas de Tucumán con la Caja Popular como fiduciaria). Llegan por la
+  # sección de sociedades, pero manejan fondos públicos.
+  'fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)': Fideicomiso con fondos públicos
 
 # Palabras que impiden descartar por regla: si aparecen en la parte que manda,
 # la publicación pasa a "duda" aunque el rubro o el comienzo digan descartar.
