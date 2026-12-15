@@ -4,9 +4,9 @@
  "anio": 2026,
  "fuente": "https://www.boletinoficial.gob.ar/seccion/tercera",
  "desde": "2026-11-02",
- "buscado": "2026-12-14",
+ "buscado": "2026-12-15",
  "pareto": 0.8,
- "total_ars": 3840820315.47,
+ "total_ars": 3850420315.47,
  "por_rubro": [
   {
    "clave": "obras",
@@ -14,7 +14,7 @@
    "icono": "🏗️",
    "total": 981539124.89,
    "compras": 4,
-   "participacion": 25.6
+   "participacion": 25.5
   },
   {
    "clave": "limpieza",
@@ -22,7 +22,7 @@
    "icono": "🧹",
    "total": 958762239.21,
    "compras": 6,
-   "participacion": 25.0
+   "participacion": 24.9
   },
   {
    "clave": "alquileres",
@@ -36,9 +36,9 @@
    "clave": "otros",
    "nombre": "Otras compras",
    "icono": "📦",
-   "total": 370217698.71,
-   "compras": 6,
-   "participacion": 9.6
+   "total": 379817698.71,
+   "compras": 7,
+   "participacion": 9.9
   },
   {
    "clave": "oficina",
@@ -108,7 +108,7 @@
    "decreto": "Licitación Pública 1/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 15.6,
+   "participacion": 15.5,
    "rubro": "limpieza",
    "rubro_por": "palabras"
   },
@@ -241,7 +241,7 @@
    "decreto": "Licitación Pública de Etapa Única Nacional 31-0043-LPU24",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 6.8,
+   "participacion": 6.7,
    "rubro": "oficina",
    "rubro_por": "palabras"
   },
@@ -554,6 +554,28 @@
    "boletin": "",
    "en_pareto": false,
    "participacion": 0.3,
+   "rubro": "otros",
+   "rubro_por": "otros"
+  },
+  {
+   "id": "bo3-2422268",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL JUNÍN",
+   "procedimiento": "Contratación Directa 21/2026",
+   "objeto": "Servicio de mantenimiento integral de edificio sede del distrito pehuajó de esta arca - dirección regional junin",
+   "fecha_boletin": "15/12/2026",
+   "fecha": "2026-12-15",
+   "aviso": "2422268",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422268/20261215",
+   "adjudicatarios": [
+    "BARROS"
+   ],
+   "monto": 9600000.0,
+   "moneda": "ARS",
+   "cita": "$9.600.000.",
+   "decreto": "Contratación Directa 21/2026",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 0.2,
    "rubro": "otros",
    "rubro_por": "otros"
   },
