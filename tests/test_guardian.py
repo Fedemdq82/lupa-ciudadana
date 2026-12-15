@@ -2,6 +2,7 @@ import json
 from datetime import date, datetime, timezone
 
 from guardian import (Hallazgo, armar_estado, claves_en_cuerpo, cuerpo_issue, dias_habiles_entre, estado_robot,
+                      hace_falta_plan_b,
                       enlaces, horarios, leer_cron, muestra_por_sitio, revisar_corridas,
                       revisar_datos)
 
@@ -148,3 +149,20 @@ def test_guardian_sin_horario_solo_mira_resultado():
 
 def test_estado_incluye_robots():
     assert armar_estado([], None, None, None, [{"id": "x"}])["robots"] == [{"id": "x"}]
+
+
+INGESTA_PC = {"id": "ingesta", "nombre": "la ingesta", "en_pc": True, "plan_b": True}
+
+
+def test_plan_b_si_la_pc_no_responde():
+    ahora = utc(2026, 12, 15, 13, 0)
+    en_cola = run(5, utc(2026, 12, 15, 11, 45), status="queued", conclusion=None)
+    assert hace_falta_plan_b([en_cola], ahora, CFG, INGESTA_PC)
+    # Esperando hace menos de una hora: todavía no.
+    assert not hace_falta_plan_b([en_cola], utc(2026, 12, 15, 12, 30), CFG, INGESTA_PC)
+    # Ya se lanzó el plan B para esta espera: no se repite.
+    b = dict(run(6, utc(2026, 12, 15, 12, 50), status="in_progress", conclusion=None),
+             display_title="Ingesta diaria: plan B en GitHub")
+    assert not hace_falta_plan_b([b, en_cola], ahora, CFG, INGESTA_PC)
+    # Robots sin plan B (Congreso, compras) nunca.
+    assert not hace_falta_plan_b([en_cola], ahora, CFG, {"id": "congreso", "en_pc": True})

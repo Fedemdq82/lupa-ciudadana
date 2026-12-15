@@ -165,6 +165,29 @@ def revisar_corridas(runs: list[dict], ultimo_horario: datetime | None, ahora: d
     return hallazgos, disparar
 
 
+# Título que lleva la corrida del plan B (run-name en ingesta-diaria.yml).
+PLAN_B = "plan B en GitHub"
+
+
+def hace_falta_plan_b(runs: list[dict], ahora: datetime, cfg: dict, robot: dict) -> bool:
+    """Plan B: si una corrida de un robot de la PC lleva más de `horas_en_cola`
+    esperando (la PC está apagada o sin internet), se lanza otra igual en los
+    servidores de GitHub. Allí se actualiza todo menos lo que solo responde
+    desde Argentina (Diputados), que no avanza su cursor y se completa en la
+    próxima corrida de la PC. La corrida que espera en la PC no se cancela: corre
+    cuando la PC vuelva. Se lanza una sola vez por cada espera."""
+    if not robot.get("plan_b"):
+        return False
+    limite = timedelta(hours=cfg.get("horas_en_cola", 1))
+    esperando = [parse_iso(r["created_at"]) for r in runs
+                 if r["status"] in EN_COLA and ahora - parse_iso(r["created_at"]) > limite]
+    if not esperando:
+        return False
+    desde = min(esperando)
+    return not any(PLAN_B in (r.get("display_title") or "") and parse_iso(r["created_at"]) >= desde
+                   for r in runs)
+
+
 def estado_robot(robot: dict, runs: list[dict], hallazgos: list[Hallazgo],
                  proximo: datetime | None) -> dict:
     """Una fila de la tabla de robots que muestra la app: verde o rojo."""
