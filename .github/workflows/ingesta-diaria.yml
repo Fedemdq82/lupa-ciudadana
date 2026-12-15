@@ -2,11 +2,15 @@ name: Ingesta diaria
 
 on:
   schedule:
-    # 11:00 UTC = 8:00 en Argentina, de lunes a viernes, después de que sale
-    # el Boletín Oficial.
-    # Minuto 17 y no en punto: a la hora en punto GitHub está más cargado y
-    # atrasa o saltea más corridas. Si igual se atrasa, el guardián la dispara.
-    - cron: "17 11 * * 1-5"
+    # Horario principal (el guardián toma esta primera línea): 11:43 UTC =
+    # 8:43 en Argentina, de lunes a viernes, después de que sale el Boletín
+    # Oficial. Minuto 43: lejos de la hora en punto y de los cuartos de hora,
+    # que es cuando GitHub está más cargado y atrasa o saltea corridas.
+    - cron: "43 11 * * 1-5"
+    # Respaldos, 10:13 y 13:29 en Argentina: solo hacen algo si hoy todavía no
+    # hubo una corrida que anduvo (ver el trabajo "hace-falta").
+    - cron: "13 13 * * 1-5"
+    - cron: "29 16 * * 1-5"
   workflow_dispatch:
     inputs:
       forzar_semanales:
@@ -24,6 +28,7 @@ on:
 
 permissions:
   contents: write
+  actions: read   # para ver si hoy ya corrió
 
 # Los pasos están escritos en bash. En un runner Windows se usa el bash que
 # trae Git for Windows, así no dependen de PowerShell.
@@ -36,7 +41,26 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Solo en las corridas programadas: si hoy ya hubo una que anduvo, las de
+  # respaldo no hacen nada (ver .github/scripts/ya-corrio.sh).
+  hace-falta:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      correr: ${{ steps.ver.outputs.correr }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+      - id: ver
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/scripts/ya-corrio.sh ingesta-diaria.yml
+
   ingesta:
+    needs: hace-falta
+    if: ${{ !cancelled() && needs.hace-falta.outputs.correr != 'no' }}
     # Algunos sitios (el portal de datos de Diputados) solo aceptan conexiones
     # desde Argentina. Para cubrirlos, registrar un runner propio en una
     # máquina en el país y crear la variable del repositorio

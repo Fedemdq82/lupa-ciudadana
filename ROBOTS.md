@@ -5,10 +5,10 @@ todos juntos. Los horarios son de Argentina.
 
 | Robot | Qué hace | Dónde corre | Cuándo | Archivo |
 |---|---|---|---|---|
-| Lectura diaria | Baja el Boletín Oficial de la Nación y de Tucumán, el Senado, Diputados, la Legislatura y el Concejo de San Miguel; arma las fichas de la app. | Tu PC en Argentina (runner propio) | Lunes a viernes, 8:17 | `.github/workflows/ingesta-diaria.yml` |
-| Congreso | Baja senadores y diputados, los proyectos que firmó cada uno y cómo votó cada uno en cada votación; arma "Qué hace cada legislador". Solo baja lo nuevo. | Tu PC en Argentina (runner propio) | Lunes a viernes, 10:37 | `.github/workflows/congreso.yml` |
-| Compras del país | Baja las adjudicaciones de la tercera sección del Boletín Oficial de la Nación y arma "En qué gasta el Estado" para el país. | Servidores de GitHub | Lunes a viernes, 9:00 | `.github/workflows/compras-nacion.yml` |
-| Guardián | Revisa a los otros dos y a sí mismo: que hayan arrancado, que no hayan fallado y que cada fuente siga trayendo datos. Escribe el estado que muestra la app y abre un aviso (issue) que te llega por mail. | Servidores de GitHub | Cada 2 horas y apenas termina cada uno de los otros dos | `.github/workflows/guardian.yml` |
+| Lectura diaria | Baja el Boletín Oficial de la Nación y de Tucumán, el Senado, Diputados, la Legislatura y el Concejo de San Miguel; arma las fichas de la app. | Tu PC en Argentina (runner propio) | Lunes a viernes, 8:43 (respaldos 10:13 y 13:29) | `.github/workflows/ingesta-diaria.yml` |
+| Congreso | Baja senadores y diputados, los proyectos que firmó cada uno y cómo votó cada uno en cada votación; arma "Qué hace cada legislador". Solo baja lo nuevo. | Tu PC en Argentina (runner propio) | Lunes a viernes, 10:37 (respaldos 12:51 y 16:23) | `.github/workflows/congreso.yml` |
+| Compras del país | Baja las adjudicaciones de la tercera sección del Boletín Oficial de la Nación y arma "En qué gasta el Estado" para el país. | Servidores de GitHub | Lunes a viernes, 9:47 (respaldos 11:19 y 14:53) | `.github/workflows/compras-nacion.yml` |
+| Guardián | Revisa a los otros dos y a sí mismo: que hayan arrancado, que no hayan fallado y que cada fuente siga trayendo datos. Escribe el estado que muestra la app y abre un aviso (issue) que te llega por mail. | Servidores de GitHub | Cada hora y apenas termina cada uno de los otros dos | `.github/workflows/guardian.yml` |
 
 | Autoaprendizaje | Repasa todo el histórico, mide cuánto aciertan las reglas de temas y de lenguaje simple y propone reglas nuevas. Sin IA. Lo que aprende llega como PR para revisar. Ver `docs/APRENDIZAJE.md`. | Servidores de GitHub | Domingos, 9:00 | `.github/workflows/aprendizaje.yml` |
 
@@ -71,15 +71,24 @@ falló, abrí el enlace y mirá el error. Para correrlo a mano: Actions → Guar
 
 **Ningún robot corrió en todo el día**
 
-GitHub a veces atrasa o saltea las corridas programadas. El guardián dispara a
-mano la lectura diaria y las compras si pasan 2 horas sin que arranquen. Si el
-guardián tampoco corrió, revisá en Actions que los workflows no estén
+GitHub a veces atrasa o saltea las corridas programadas (en diciembre de 2026
+lanzaba menos de 1 de cada 5 en este repositorio). Hay tres defensas:
+
+1. Cada robot diario tiene un horario principal en un minuto poco usado (nunca
+   en punto) y dos **respaldos** más tarde. Un respaldo primero mira si hoy ya
+   hubo una corrida que anduvo; si la hubo, no hace nada.
+2. El guardián corre cada hora y dispara a mano lo que lleva más de 2 horas
+   sin arrancar.
+3. Si todo eso falla, se puede lanzar a mano: Actions → el robot → Run workflow.
+
+Si el guardián tampoco corrió, revisá en Actions que los workflows no estén
 desactivados (GitHub los apaga si el repositorio pasa 60 días sin cambios).
 
 ## Para cambiar algo
 
-- Horarios: la línea `cron` de cada workflow (está en hora UTC: 11:17 UTC son
-  8:17 en Argentina). Si cambiás un horario, actualizá también el campo
+- Horarios: la línea `cron` de cada workflow (está en hora UTC: 11:43 UTC son
+  8:43 en Argentina). La primera línea es el horario principal, que es el que
+  mira el guardián; las otras son respaldos. Si cambiás un horario, actualizá también el campo
   `cuando` en `config/guardian.yaml` y esta tabla.
 - Qué vigila el guardián y con cuánta tolerancia: `config/guardian.yaml`.
 - Más detalle técnico: `docs/INGESTA.md` (lectura diaria y guardián) y

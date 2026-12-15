@@ -345,7 +345,7 @@ workflow.
 
 ## Guardián: avisos automáticos
 
-`.github/workflows/guardian.yml` corre cada 2 horas en los servidores de GitHub
+`.github/workflows/guardian.yml` corre cada hora en los servidores de GitHub
 (no en la PC de la ingesta, así avisa aunque esté apagada) y apenas termina
 cada ingesta. Revisa:
 
