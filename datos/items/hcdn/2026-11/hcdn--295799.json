@@ -36,5 +36,19 @@
   "id": "hcdn--295799",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:24+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Competitividad financiera (proyecto de mensaje retirado)",
+    "importancia": 1,
+    "motivo_importancia": "El proyecto fue retirado según la observación del título (\"PROYECTO RETIRADO EN TP N° 169\"), por lo que no tiene efecto normativo. No hay texto disponible para determinar su contenido ni sus destinatarios; se asigna la importancia mínima compatible con los datos.",
+    "afectados": [
+      "No determinado con los datos disponibles"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:03:02+00:00"
+  }
 }

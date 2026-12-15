@@ -34,5 +34,20 @@
   "id": "hcdn--296129",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:53+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Equipamiento de diagnóstico por imágenes en hospital pediátrico (resonador magnético)",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución no vinculante que solicita al Poder Ejecutivo garantizar el funcionamiento, mantenimiento y disponibilidad de un único equipo (resonador magnético de 1,5 tesla) de un hospital pediátrico nacional; el alcance se limita a un establecimiento y a sus pacientes. El texto disponible no incluye el cuerpo del proyecto, por lo que no se conocen medidas concretas.",
+    "afectados": [
+      "pacientes pediátricos que requieren estudios de resonancia magnética en el Hospital Garrahan",
+      "personal médico y técnico del Hospital Garrahan"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:23:04+00:00"
+  }
 }

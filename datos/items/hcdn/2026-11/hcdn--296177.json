@@ -34,5 +34,20 @@
   "id": "hcdn--296177",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:25+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Obra vial: pedido de informe sobre el estado de la obra del puente sobre el río Santa Cruz en la Ruta Nacional 3",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informe al Poder Ejecutivo sobre una obra en un puente de la Ruta Nacional 3 en la localidad de Piedra Buena; alcanza a un tramo puntual y no modifica normas ni derechos generales. El texto disponible no incluye el contenido completo ni plazos de la obra.",
+    "afectados": [
+      "habitantes de Piedra Buena",
+      "usuarios de la Ruta Nacional 3 en el tramo del puente sobre el río Santa Cruz"
+    ],
+    "ambito_territorial": "Piedra Buena, provincia de Santa Cruz",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:24:58+00:00"
+  }
 }

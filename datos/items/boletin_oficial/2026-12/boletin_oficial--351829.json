@@ -30,5 +30,32 @@
     "bytes": 63371
   },
   "texto_sha256": "9ccf6b046e5dac1a10161f1d9a8a41ed16f0859a2ba315d9dab7e653300e854a",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, derechos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Resolución Conjunta 7/2026 (MINISTERIO DE SEGURIDAD NACIONAL Y MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO): Declarar reunidos los requisitos establecidos en el artículo 25 inciso d) del Decreto N° 918/12 y sus modificatorios para la inscripción en el REGISTRO PÚBLICO…"
+  },
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Procedimiento de inclusión y exclusión de personas y entidades vinculadas al terrorismo y su financiamiento en el RePET",
+    "importancia": 2,
+    "motivo_importancia": "El texto disponible (primeros 6000 caracteres de los considerandos) describe un procedimiento de inclusión y exclusión de personas y entidades en listas de terrorismo y su financiamiento, con base en compromisos internacionales y en el Código Penal. No se ve la parte resolutiva, por lo que el alcance concreto no puede determinarse; se asigna importancia 2 por ser alcance acotado a personas y entidades incluidas y a organismos competentes.",
+    "afectados": [
+      "personas humanas y jurídicas que sean incluidas o excluidas del RePET",
+      "entidades vinculadas a actos de terrorismo o su financiamiento",
+      "organismos nacionales competentes en seguridad y prevención del financiamiento del terrorismo"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:10:53+00:00"
+  }
 }

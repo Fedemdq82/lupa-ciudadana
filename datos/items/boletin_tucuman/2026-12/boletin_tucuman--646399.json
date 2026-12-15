@@ -32,5 +32,30 @@
     "bytes": 6227
   },
   "texto_sha256": "704c44bbb935ffa305ed0e7950236dc8c59b28060a69e9402edc3fed53224ca3",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Resolución 104 (DGR): Aprobar la versión 64.0 del programa aplicativo denominado “RÉGIMEN DE REGULARIZACIÓN DE DEUDAS FISCALES DCTO."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Régimen de regularización de deudas fiscales provinciales (Decreto 1243/3 (ME)-2021, prorrogado hasta el 30/12/2026)",
+    "importancia": 3,
+    "motivo_importancia": "Aprueba la versión 64.0 del programa aplicativo para acogerse al régimen de regularización de deudas fiscales provinciales, adecuado a la prórroga hasta el 30/12/2026 y a deudas vencidas y exigibles al 30/09/2026 inclusive; alcanza a contribuyentes con deudas fiscales provinciales en esas condiciones.",
+    "afectados": [
+      "contribuyentes con deudas fiscales provinciales vencidas y exigibles al 30/09/2026",
+      "contribuyentes que se acojan al régimen de regularización de deudas fiscales"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:15:17+00:00"
+  }
 }

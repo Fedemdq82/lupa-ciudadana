@@ -32,5 +32,38 @@
     "bytes": 8070
   },
   "texto_sha256": "625b11931b9fecd281faa82b2e343e016361aef47ace880986ad847711c30a8f",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "servicios"
+    ],
+    "resumen": "Decreto 2831/14 (MGyJ): Otórgase un subsidio, con cargo de oportuna rendición de cuentas, por la suma total de $18.924.400 (pesos dieciocho millones novecientos veinticuatro mil cuatr…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Subsidio individual a padres para gastos de viaje de alumnos de 6to grado de una escuela",
+    "importancia": 1,
+    "motivo_importancia": "Otorga un subsidio por $18.924.400 con cargo de rendición de cuentas a padres de alumnos de 6to grado de la Escuela N° 2 \"Provincia de San Luis\" (Ranchillos, Cruz Alta) para gastos de traslado, estadía y comidas de un viaje a San Pedro de Colalao los días 26 y 27 de noviembre. Es un acto administrativo de alcance individual, sin efecto general sobre derechos u obligaciones.",
+    "afectados": [
+      "padres de alumnos de 6to grado de la Escuela N° 2 \"Provincia de San Luis\" (Ranchillos, Departamento de Cruz Alta)",
+      "alumnos de 6to grado de la Escuela N° 2 \"Provincia de San Luis\""
+    ],
+    "ambito_territorial": "Provincia de Tucumán (Departamento de Cruz Alta, localidad de Ranchillos)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:15:45+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Otorga un subsidio por $18.924.400 con cargo de rendición de cuentas a padres de alumnos de 6to grado de la Escuela N° 2 \"Provincia de San Luis\" (Ranchillos, Cruz Alta) para gastos de traslado, estadía y comidas de un viaje a San Pedro de Colalao los días 26 y 27 de noviembre. Es un acto administrativo de alcance individual, sin efecto general sobre derechos u obligaciones.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Decreto 2831/14 (MGyJ): Otórgase un subsidio, con cargo de oportuna rendición de cuentas, por la suma total de $18.924.400 (pesos dieciocho millones novecientos veinticuatro mil cuatr…",
+    "fecha": "2026-12-15T16:15:45+00:00"
+  }
 }

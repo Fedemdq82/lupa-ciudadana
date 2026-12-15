@@ -30,5 +30,29 @@
     "bytes": 53079
   },
   "texto_sha256": "7f810e35480a42b1f30b832420b2a7a16dd8ff9326360d1da55d05efbea2cadf",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Resolución Sintetizada 1090/2026 (ENTE NACIONAL DE COMUNICACIONES): REVOCAR por las razones expuestas en los considerandos la Resolución Nº 461/26, dictada por este ENACOM en virtud de la cual se otorgó licencia y Registro del…"
+  },
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Revocación de licencia y registro del Servicio de Transporte de Señales de Radiodifusión",
+    "importancia": 2,
+    "motivo_importancia": "Revoca la Resolución 461/26 de ENACOM, que había otorgado licencia y registro para el servicio de transporte de señales de radiodifusión a una sola empresa, y ordena asentar la revocación en los registros. El alcance se limita a un prestador, y el texto no incluye los considerandos que fundan la decisión.",
+    "afectados": [
+      "WARNER BROS. ENTERTAINMENT LATIN AMERICA S.R.L. (titular de la licencia y registro revocados)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:03:26+00:00"
+  }
 }

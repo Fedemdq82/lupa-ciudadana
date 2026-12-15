@@ -30,5 +30,12 @@
     "bytes": 53442
   },
   "texto_sha256": "960d498a21d59f8e92509512ff48cc530afee714436d2ebde66e9fb79ae2f5ab",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN): Autorizar la fusión por absorción de GALICIA RETIRO COMPAÑÍA DE SEGUROS S.A.U., en calidad de sociedad absorbida, por parte de GALICIA SEGUROS DE RETIRO S.A.U.…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

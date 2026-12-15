@@ -36,5 +36,22 @@
   "id": "hcdn--296073",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:55+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Protección de niñas, niños y adolescentes en entornos digitales y redes sociales (régimen integral)",
+    "importancia": 3,
+    "motivo_importancia": "El título indica la creación de un régimen integral de protección para niñas, niños y adolescentes en entornos digitales y redes sociales, con alcance nacional. No viene texto del articulado, así que no se puede determinar el detalle de obligaciones ni el impacto; se asigna importancia 3 por el alcance indicado en el título.",
+    "afectados": [
+      "niñas, niños y adolescentes",
+      "familias",
+      "plataformas de redes sociales y servicios digitales",
+      "organismos de protección de la niñez"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:19:02+00:00"
+  }
 }

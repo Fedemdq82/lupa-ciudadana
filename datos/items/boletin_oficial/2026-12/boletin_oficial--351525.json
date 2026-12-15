@@ -30,5 +30,12 @@
     "bytes": 55036
   },
   "texto_sha256": "4cb98e666fa620d9329f6f6d730fab99bc69e934030e5a6504526a688dac522b",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Comunicación \"B\" 13269/2026 (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): Comunicación \"B\" 13269/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

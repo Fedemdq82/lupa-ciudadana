@@ -30,5 +30,30 @@
     "bytes": 56156
   },
   "texto_sha256": "78775fd77ace3e5a6ded9d5630cfa99f8253506b9a46cb88eb2366466f5d47ff",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 1,
+    "senales": [
+      "impuestos"
+    ],
+    "resumen": "Resolución General 19/2026 (COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77): Establécese el calendario de vencimientos que se detalla en el anexo que se aprueba como parte integrante de la presente Resolución, para la presentación de de…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Calendario de vencimientos de declaraciones juradas y pagos de agentes de percepción de Ingresos Brutos (SIRCIP) para el ejercicio fiscal 2027",
+    "importancia": 3,
+    "motivo_importancia": "Fija las fechas de presentación y pago de declaraciones juradas para los agentes de percepción de Ingresos Brutos incluidos en el SIRCIP durante 2027. Es una regulación técnica de alcance sectorial, con consecuencias para quienes deben cumplir esas obligaciones; el texto no indica montos ni cambios de alícuotas.",
+    "afectados": [
+      "agentes de percepción de Ingresos Brutos incluidos en el SIRCIP",
+      "jurisdicciones adheridas al Convenio Multilateral del 18.8.77"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:07:34+00:00"
+  }
 }

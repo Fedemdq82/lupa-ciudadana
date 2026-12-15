@@ -30,5 +30,31 @@
     "bytes": 53807
   },
   "texto_sha256": "cfef1322aa3bcc15f407608580553a2a4258bb75f56998c8c0a666e66de9c050",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Aviso oficial (notificación o trámite puntual), pero menciona \"cuadro tarifario\": no se descarta por regla",
+    "regla": "rubro: avisos oficiales",
+    "puntaje": 2,
+    "senales": [
+      "precios",
+      "servicios"
+    ],
+    "resumen": "Aviso Oficial (MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA): Aviso Oficial - MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA"
+  },
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Solicitud de conformidad para aplicar tarifas de prestación adicional de transporte de energía eléctrica firme en el MEM",
+    "importancia": 2,
+    "motivo_importancia": "Aviso de trámite puntual que alcanza a seis cooperativas eléctricas de la provincia de Córdoba, que solicitaron aplicar tarifas de su cuadro tarifario a la prestación adicional de transporte firme; abre un plazo de 10 días para objeciones. No establece una norma de alcance general.",
+    "afectados": [
+      "Cooperativas eléctricas de la provincia de Córdoba: Cooperativa Limitada de Electricidad de Santa Eufemia, Cooperativa de Servicios Públicos San Agustín, Cooperativa de Obras y Servicios Públicos El Arañado, Cooperativa de Obras, Servicios Públicos y Sociales de Manfredi, Cooperativa de Obras y Servicios Públicos de Leones, Cooperativa de Obras y Servicios Públicos y Sociales de Arroyo Cabral",
+      "Agentes del Mercado Eléctrico Mayorista (MEM)"
+    ],
+    "ambito_territorial": "Provincia de Córdoba",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:04:24+00:00"
+  }
 }

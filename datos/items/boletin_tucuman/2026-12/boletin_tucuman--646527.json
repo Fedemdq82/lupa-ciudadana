@@ -32,5 +32,32 @@
     "bytes": 4657
   },
   "texto_sha256": "75e3fd349f56fc81a5fc750fba4b1b81da3d47a70f1cba851664696aca83855a",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 4794 (DGC): DGC"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Resolución de la DGC sin texto disponible",
+    "importancia": 1,
+    "motivo_importancia": "Solo se dispone del título y del encabezado (\"Resolución 4794 (DGC)\"), sin contenido normativo, por lo que no se puede determinar a quién alcanza ni qué cambia; se asigna la importancia mínima compatible con los datos.",
+    "afectados": [],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:19:06+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Solo se dispone del título y del encabezado (\"Resolución 4794 (DGC)\"), sin contenido normativo, por lo que no se puede determinar a quién alcanza ni qué cambia; se asigna la importancia mínima compatible con los datos.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 4794 (DGC): DGC",
+    "fecha": "2026-12-15T16:19:06+00:00"
+  }
 }

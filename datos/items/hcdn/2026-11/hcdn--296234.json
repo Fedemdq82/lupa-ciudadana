@@ -34,5 +34,19 @@
   "id": "hcdn--296234",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:12+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Homenaje: solicitud de incorporar el nombre del científico Miguel Ignacio Lillo en el salón \"Los científicos argentinos\" de la Casa Rosada",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de comunicación que solicita un homenaje simbólico al científico tucumano Miguel Ignacio Lillo, sin efecto normativo sobre derechos u obligaciones.",
+    "afectados": [
+      "ninguno en particular (homenaje simbólico)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:28:54+00:00"
+  }
 }

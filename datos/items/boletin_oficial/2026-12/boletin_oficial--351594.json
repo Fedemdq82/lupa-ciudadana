@@ -30,5 +30,12 @@
     "bytes": 55418
   },
   "texto_sha256": "b1903f2fbe7352e2d9c7bcdfd778ccf7cd7606c8538b9d84f65a87f5b2b1c32f",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "dase por designad|danse por designad|dese por designad",
+    "decidio": "reglas",
+    "resumen": "Resolución 1795/2026 (MINISTERIO DE SALUD): Dase por designada, a partir del 22 de octubre del 2026, a la licenciada Paula Jorgelina BARRIOS, DNI Nº 29.186.353, en el cargo extraescalafonario de SECRETAR…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

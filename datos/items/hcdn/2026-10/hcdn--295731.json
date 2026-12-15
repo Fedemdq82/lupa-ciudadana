@@ -35,5 +35,21 @@
   "id": "hcdn--295731",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:29+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Declaración de emergencia hídrica, económica y sanitaria en siete provincias",
+    "importancia": 3,
+    "motivo_importancia": "El título propone declarar por 365 días una emergencia hídrica, económica y sanitaria en Misiones, Formosa, Corrientes, Chaco, Santa Fe, Entre Ríos y Buenos Aires. El alcance es regional y abarca a una población numerosa, pero el texto disponible solo contiene el título y el sumario, sin medidas concretas, por lo que el efecto sobre los destinatarios no puede determinarse; se asigna importancia 3 por esta falta de detalle.",
+    "afectados": [
+      "habitantes de las provincias de Misiones, Formosa, Corrientes, Chaco, Santa Fe, Entre Ríos y Buenos Aires",
+      "sectores económicos y productivos de las provincias alcanzadas (no especificados en el texto disponible)",
+      "sistemas de salud y de agua potable de las provincias alcanzadas (no especificados en el texto disponible)"
+    ],
+    "ambito_territorial": "Provincias de Misiones, Formosa, Corrientes, Chaco, Santa Fe, Entre Ríos y Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:53:14+00:00"
+  }
 }

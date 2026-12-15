@@ -34,5 +34,20 @@
   "id": "hcdn--295676",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:32+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un foro regional de comunicación turística",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución que declara de interés de la Cámara un evento de dos días (14 y 15 de noviembre) en La Rioja; no crea obligaciones ni derechos generales.",
+    "afectados": [
+      "participantes del foro regional de comunicación turística del NOA",
+      "sector turístico y de comunicación de la región NOA"
+    ],
+    "ambito_territorial": "La Rioja",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:49:14+00:00"
+  }
 }

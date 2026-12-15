@@ -36,5 +36,20 @@
   "id": "hcdn--295704",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:30+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Régimen de protección y desarrollo estratégico del sistema nuclear",
+    "importancia": 3,
+    "motivo_importancia": "El título indica un régimen sectorial para el sistema nuclear argentino, pero no hay texto disponible para conocer sus alcances, obligaciones ni efectos concretos; se asigna importancia 3 por ser una regulación sectorial cuyo alcance preciso no puede determinarse con los datos disponibles.",
+    "afectados": [
+      "sector nuclear",
+      "entidades que integran el sistema nuclear argentino"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:51:09+00:00"
+  }
 }

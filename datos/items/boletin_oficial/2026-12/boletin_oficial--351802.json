@@ -30,5 +30,12 @@
     "bytes": 56797
   },
   "texto_sha256": "419a5dc5bd93b440efe908f913a50cec91ac8f58b610fcc1476954829899b50a",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "designase|designanse|designese|designar\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución 75/2026 (AGENCIA NACIONAL DE PUERTOS Y NAVEGACIÓN): Desígnase, a partir del dictado de la presente medida, al Mg. URETA SAENZ PEÑA, Javier, D.N.I N° 29.480.711, en el cargo de Gerente de la Gerencia de Sustentab…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

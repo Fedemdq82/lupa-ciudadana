@@ -35,5 +35,19 @@
   "id": "hcdn--295841",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Régimen de tráfico vecinal fronterizo: marco general y creación",
+    "importancia": 2,
+    "motivo_importancia": "El título indica la creación de un marco general para el tráfico vecinal fronterizo, pero no hay texto disponible para conocer el detalle de las obligaciones o beneficios. Por eso se asigna la importancia más baja compatible con lo que dice el título: alcance acotado a personas que cruzan la frontera en el marco de ese régimen. Es un proyecto en trámite.",
+    "afectados": [
+      "habitantes de zonas fronterizas que realizan tráfico vecinal"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:06:06+00:00"
+  }
 }

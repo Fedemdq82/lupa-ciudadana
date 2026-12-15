@@ -35,5 +35,21 @@
   "id": "hcdn--296038",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:13+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Puertos: rechazo a la prórroga de la intervención del Puerto de Ushuaia (Resolución 69/2026 ANPyN)",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza al Puerto de Ushuaia y a quienes operan o utilizan sus servicios; el proyecto expresa rechazo a la prórroga de la intervención dispuesta por la Resolución 69/2026 de la Agencia Nacional de Puertos y Navegación, sin modificar normas de efecto general. Los datos disponibles no incluyen el texto del proyecto.",
+    "afectados": [
+      "operadores portuarios del Puerto de Ushuaia",
+      "usuarios y prestadores de servicios del Puerto de Ushuaia",
+      "Agencia Nacional de Puertos y Navegación"
+    ],
+    "ambito_territorial": "Ushuaia, provincia de Tierra del Fuego",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:16:30+00:00"
+  }
 }

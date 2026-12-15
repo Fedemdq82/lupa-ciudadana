@@ -35,5 +35,21 @@
   "id": "hcdn--296052",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:11+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Pedido de informes sobre la prórroga de la intervención del Puerto de Ushuaia",
+    "importancia": 2,
+    "motivo_importancia": "Pedido de informes de un legislador al Poder Ejecutivo sobre la prórroga de la intervención del Puerto de Ushuaia. Alcance limitado a un puerto en una zona; no contiene efectos normativos generales. Solo se dispone del título y el sumario, sin texto del cuerpo, por lo que se asigna el nivel más bajo compatible con lo que indica.",
+    "afectados": [
+      "Puerto de Ushuaia",
+      "operadores y usuarios del Puerto de Ushuaia",
+      "Poder Ejecutivo nacional (destinatario del pedido de informes)"
+    ],
+    "ambito_territorial": "Ushuaia, provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:17:41+00:00"
+  }
 }

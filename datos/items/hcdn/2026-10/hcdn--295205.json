@@ -36,5 +36,21 @@
   "id": "hcdn--295205",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:53+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Rechazo al DNU 366/2025, que modifica las leyes 346, 25871, 24521 y 26206 (control de decretos de necesidad y urgencia)",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución que expresa rechazo al DNU 366/2025 y no modifica normas. Según el título, el proyecto fue retirado en la sesión TP N° 151. No hay texto disponible para evaluar más alcance; se asigna la importancia más baja compatible con lo que indican los datos.",
+    "afectados": [
+      "personas extranjeras y migrantes",
+      "estudiantes e instituciones de educación superior",
+      "sistema educativo nacional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:23:03+00:00"
+  }
 }

@@ -35,5 +35,21 @@
   "id": "hcdn--296015",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:32+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Expropiación de inmueble para construcción de rotonda vial",
+    "importancia": 2,
+    "motivo_importancia": "Declara de utilidad pública y sujeta a expropiación una fracción de un inmueble en Cafayate (Salta) para construir una rotonda en el cruce de las Rutas Nacionales 40 y 68. El alcance es local y limitado a un cruce y a los propietarios de la fracción. El texto disponible es solo el sumario oficial; no hay comienzo del texto para verificar detalles de la tasación ni del financiamiento.",
+    "afectados": [
+      "propietarios de la fracción del inmueble a expropiar en Cafayate",
+      "usuarios de las Rutas Nacionales 40 y 68 en el cruce de Cafayate",
+      "Poder Ejecutivo nacional como expropiante"
+    ],
+    "ambito_territorial": "Cafayate, provincia de Salta",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:58:40+00:00"
+  }
 }

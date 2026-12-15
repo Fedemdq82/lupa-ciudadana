@@ -32,5 +32,12 @@
     "bytes": 8448
   },
   "texto_sha256": "d9c3ce298f636371f08af48da88fcd1d5e78b976c57223bfdad338a757917bdc",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Resolución 427 (DGR): AUTORIZAR el expurgo de un total de 3057 (tres mil cincuenta y siete) expedientes archivados y/o concluidos, con una antigüedad de más de 10 (diez) años, que c…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

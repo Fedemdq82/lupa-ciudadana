@@ -30,5 +30,12 @@
     "bytes": 59335
   },
   "texto_sha256": "fc05fa49ba7f0cf2916251c00bccd60083dc8465f9b44693579cee168d71f4ee",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PASO DE LOS LIBRES): de la ley 22.415 (Código Aduanero), para que dentro del plazo de diez (10) días hábiles perentorios comparezcan en los Sumarios Contenciosos respectivos a pres…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

@@ -31,5 +31,35 @@
     "bytes": 9250
   },
   "texto_sha256": "cf77d486550ac8afdca6cdd9c8be6bfd19797283c82e50806f27ad748f9bee74",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: ley",
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Ley 10030: \"LEY JOAQUIN\" Artículo 1º.- Objeto."
+  },
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Seguridad en instalaciones deportivas (arcos, tableros, postes de red)",
+    "importancia": 3,
+    "motivo_importancia": "Obliga a clubes, instituciones educativas de gestión pública y privada y otras organizaciones civiles con actividades deportivas en la provincia a implementar medidas de seguridad en arcos, tableros, postes y elementos similares, con certificación de aptitud técnica y adecuación en un año; el detalle de las medidas se fijará en la reglamentación.",
+    "afectados": [
+      "clubes con actividades deportivas",
+      "instituciones de educación de gestión pública",
+      "instituciones de educación de gestión privada",
+      "organizaciones civiles con actividades deportivas",
+      "niñas, niños y adolescentes que practican deporte en esas instituciones"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:14:55+00:00"
+  }
 }

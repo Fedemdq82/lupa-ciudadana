@@ -30,5 +30,36 @@
     "bytes": 67437
   },
   "texto_sha256": "61e1edb1c7db5f0d8e6c274bc68b1e6d59103ab2362bcf7ac7181ed385d83cd8",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, derechos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Resolución 597/2026 (MINISTERIO DE JUSTICIA): Apruébase el “PROGRAMA DE MODERNIZACIÓN DE LOS SISTEMAS DE INFORMACIÓN DE JUSTICIA PENAL” en la órbita de la DIRECCIÓN NACIONAL DE POLÍTICA CRIMINAL EN MATERIA…"
+  },
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Estadísticas de justicia penal y ejecución de la pena (SNEJ y SNEEP)",
+    "importancia": 2,
+    "motivo_importancia": "Regula la articulación técnica entre la Dirección Nacional de Política Criminal y el Registro Nacional de Reincidencia para los sistemas de estadísticas judiciales y de ejecución penal, con alcance sobre organismos informantes (tribunales penales, Ministerio Público, fuerzas de seguridad y servicios penitenciarios). Los considerandos no establecen obligaciones para la población general; el texto disponible es solo el comienzo y no incluye la parte resolutiva.",
+    "afectados": [
+      "tribunales con competencia penal",
+      "Ministerio Público ante tribunales penales",
+      "Policía Federal Argentina",
+      "policías provinciales y demás fuerzas de seguridad",
+      "servicios penitenciarios",
+      "Registro Nacional de Reincidencia",
+      "Dirección Nacional de Política Criminal en materia de Justicia y Legislación Penal"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:03:16+00:00"
+  }
 }

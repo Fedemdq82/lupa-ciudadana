@@ -35,5 +35,20 @@
   "id": "hcdn--295475",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:44+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de iniciativa \"Carrozas sustentables\" en el marco de la 75° Fiesta Nacional de los Estudiantes 2026",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración de interés ceremonial, sin efectos normativos generales. Se refiere a una iniciativa impulsada por el Ministerio de Ambiente y Cambio Climático de la provincia de Jujuy en el marco de una fiesta estudiantil.",
+    "afectados": [
+      "estudiantes participantes de la 75° Fiesta Nacional de los Estudiantes 2026",
+      "Ministerio de Ambiente y Cambio Climático de la provincia de Jujuy"
+    ],
+    "ambito_territorial": "Provincia de Jujuy",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:34:54+00:00"
+  }
 }

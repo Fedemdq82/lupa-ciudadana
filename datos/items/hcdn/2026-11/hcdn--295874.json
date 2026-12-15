@@ -34,5 +34,19 @@
   "id": "hcdn--295874",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:19+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un premio científico (20° edición del Premio L'Oréal-UNESCO \"Por las Mujeres en la Ciencia\")",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que declara de interés de la Cámara la 20° edición de un premio, sin efectos normativos sobre derechos u obligaciones. Es un acto ceremonial.",
+    "afectados": [
+      "científicas y mujeres vinculadas a la investigación científica (destinatarias del premio)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:08:50+00:00"
+  }
 }

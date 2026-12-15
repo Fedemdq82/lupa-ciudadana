@@ -35,5 +35,20 @@
   "id": "hcdn--295952",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:15+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Régimen nacional de doble carrera para estudiantes-deportistas (modificación de la Ley de Educación Superior 24521)",
+    "importancia": 2,
+    "motivo_importancia": "El título indica un régimen nacional que modifica la Ley 24521 de Educación Superior para estudiantes-deportistas, pero no hay texto disponible para conocer las obligaciones, los beneficios ni los destinatarios exactos. Por eso se asigna la importancia más baja compatible con lo que dice el título, que alcanzaría a un grupo acotado de estudiantes del nivel superior.",
+    "afectados": [
+      "estudiantes-deportistas de instituciones de educación superior",
+      "instituciones de educación superior"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:13:47+00:00"
+  }
 }

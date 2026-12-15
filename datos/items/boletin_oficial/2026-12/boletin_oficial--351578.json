@@ -30,5 +30,12 @@
     "bytes": 52730
   },
   "texto_sha256": "3d3249fe040705a16ee3432c9b6b4b9ce806eebcabe66a310e70e012f4d436bb",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1472/2026 (MINISTERIO PÚBLICO): Nómbrase FISCAL ANTE LOS JUZGADOS NACIONALES EN LO CRIMINAL Y CORRECCIONAL DE LA CAPITAL FEDERAL, FISCALÍA N° 49, a la doctora María Noel FERNÁNDEZ RIVERA (D.N…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

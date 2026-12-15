@@ -34,5 +34,21 @@
   "id": "hcdn--295620",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:35+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Restricciones y cupos al comercio exterior por motivos económicos (modificaciones al Código Aduanero, Ley 22415)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto modifica el Código Aduanero para limitar el uso discrecional de prohibiciones, restricciones o cupos a exportaciones e importaciones por motivos económicos. Alcanza a operadores de comercio exterior en todo el país. No hay texto disponible para evaluar la magnitud del cambio, por lo que se asigna la importancia más baja compatible con el título.",
+    "afectados": [
+      "importadores",
+      "exportadores",
+      "operadores de comercio exterior"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:45:18+00:00"
+  }
 }

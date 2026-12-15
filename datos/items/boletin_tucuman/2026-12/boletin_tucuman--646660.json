@@ -32,5 +32,12 @@
     "bytes": 6392
   },
   "texto_sha256": "7050152bfa87bb7b80b668e07a69ac805d1f6188e20fced6af1ca588b437d10e",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 2921/14 (SERIE): Concédase a la señora Secretaria de Estado de Relaciones Internacionales y Empresariales, Lic. María Virginia Avila, el uso de tres (3) días hábiles de Licenci…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

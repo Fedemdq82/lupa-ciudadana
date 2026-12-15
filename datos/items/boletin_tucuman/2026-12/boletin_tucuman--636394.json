@@ -31,5 +31,12 @@
     "bytes": 8800
   },
   "texto_sha256": "82ea7b7593d57f301e01a9e6e0b7d5990a3dab2997196e9cd2b4e3a34281529f",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Destrucción de expedientes archivados",
+    "regla": "((disponer|dispongase|disponese) (el )?)?expurgo|destruccion de (los )?expedientes",
+    "decidio": "reglas",
+    "resumen": "Resolución 525 (SI.PRO.SA.): Disponer el expurgo y destrucción de los expedientes detallados en el anexo del presente acto resolutivo, conforme Decreto N.º 277/3 (MEyP) de fecha 5/2/2024 y…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

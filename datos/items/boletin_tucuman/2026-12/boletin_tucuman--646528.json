@@ -32,5 +32,32 @@
     "bytes": 6940
   },
   "texto_sha256": "d33a0a37e3e294954a6b115008bfd160048c273ff66ead8cfd5695dff27b7397",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, impuestos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "impuestos",
+      "servicios"
+    ],
+    "resumen": "Decreto 2933/3 (SH): Otórgase al Servicio Provincial de Agua Potable y Saneamiento - Se.P.APyS.- un Aporte Financiero No Reintegrable por la suma de PESOS CUARENTA MILLONES ($40.00…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Aporte financiero no reintegrable al Servicio Provincial de Agua Potable y Saneamiento (Se.PAP.yS.) para gastos de funcionamiento de septiembre de 2026",
+    "importancia": 2,
+    "motivo_importancia": "Otorga un aporte único de $40.000.000 del Tesoro Provincial a un solo organismo para gastos de funcionamiento de un mes, y autoriza la orden de pago correspondiente; no crea ni modifica obligaciones generales.",
+    "afectados": [
+      "Servicio Provincial de Agua Potable y Saneamiento (Se.PAP.yS.)",
+      "Dirección de Administración del Ministerio de Economía y Producción"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:19:10+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 52941
   },
   "texto_sha256": "8ac4aa73261762ad1c13cd84d3f8e836758ee37e58058bbf68a7af5a919f7a1b",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE SEMILLAS): Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

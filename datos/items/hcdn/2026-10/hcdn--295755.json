@@ -35,5 +35,20 @@
   "id": "hcdn--295755",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:26+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Régimen de tráfico vecinal fronterizo de exportación (restricciones de la RG ARCA 5910/2026)",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución de la Cámara de Diputados que expresa rechazo a restricciones de la Resolución General 5910/2026 de ARCA sobre el régimen de tráfico vecinal fronterizo de exportación. No tiene efecto normativo directo. Alcanza a quienes operan bajo ese régimen en zonas de frontera. El texto disponible es solo el título y el sumario, sin detalle de las restricciones ni de los destinatarios, por lo que se asigna la importancia más baja compatible con lo que se informa.",
+    "afectados": [
+      "residentes de zonas fronterizas que operan bajo el régimen de tráfico vecinal fronterizo de exportación",
+      "comerciantes y operadores de exportación vecinal fronteriza"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:54:53+00:00"
+  }
 }

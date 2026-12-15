@@ -34,5 +34,20 @@
   "id": "hcdn--296371",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por la donación de una vivienda para un espacio cultural y patrimonial",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito por la donación de la última vivienda del expresidente Raúl Alfonsín para crear un espacio cultural en Chascomús. No tiene efectos normativos generales y alcanza a un espacio local.",
+    "afectados": [
+      "familia de Raúl Alfonsín",
+      "vecinos de Chascomús"
+    ],
+    "ambito_territorial": "Chascomús, provincia de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:38:22+00:00"
+  }
 }

@@ -31,5 +31,33 @@
     "bytes": 7816
   },
   "texto_sha256": "348f6bbf74624090c5828700b09b5f778c959b6eae51aa990e50ff01c949a62d",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, precios, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "precios",
+      "servicios"
+    ],
+    "resumen": "Decreto 2898/3 (SH): del Decreto N° 2751/3(S.H.)-2026, corresponde dictar la pertinente medida administrativa tendiente a realizar una adecuación presupuestaria para dotar de crédi…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Modificación del Presupuesto 2026: crédito para subsidios al transporte público automotor de pasajeros",
+    "importancia": 3,
+    "motivo_importancia": "Reasigna $8.300.000.000 del Presupuesto General 2026 desde transferencias a instituciones culturales y sociales sin fines de lucro hacia subsidios a empresas privadas de transporte público automotor de pasajeros, y exceptúa esa suma de normas de administración de créditos. Es una reasignación presupuestaria con efecto acotado al sector del transporte público provincial.",
+    "afectados": [
+      "empresas privadas de transporte público automotor de pasajeros",
+      "usuarios del transporte público automotor de pasajeros",
+      "instituciones culturales y sociales sin fines de lucro (partida reducida)"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:12:53+00:00"
+  }
 }

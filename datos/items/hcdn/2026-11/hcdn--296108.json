@@ -34,5 +34,21 @@
   "id": "hcdn--296108",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:53+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Código Procesal Civil y Comercial de la Nación: plazo común para alegar en el proceso civil y comercial",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto modifica el Código Procesal Civil y Comercial de la Nación en lo relativo al plazo común para alegar; alcanza a las partes, abogados y tribunales de los procesos civiles y comerciales regidos por ese código. El texto completo no fue provisto, por lo que el alcance exacto del cambio no puede determinarse y se asigna importancia 3 como efecto sectorial acotado.",
+    "afectados": [
+      "partes en procesos civiles y comerciales",
+      "abogados litigantes",
+      "tribunales civiles y comerciales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:21:47+00:00"
+  }
 }

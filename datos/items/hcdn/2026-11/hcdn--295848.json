@@ -35,5 +35,19 @@
   "id": "hcdn--295848",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:22+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Organización de la Oficina de Presupuesto del Congreso: autonomía funcional, metodológica y financiera (Ley 27343)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto modifica la Ley 27343 sobre la Oficina de Presupuesto del Congreso de la Nación para fortalecer su autonomía funcional, metodológica y financiera. Alcanza a un organismo del Poder Legislativo. No se dispone del texto del articulado, así que no se pueden describir los cambios concretos; se asigna la importancia más baja compatible con los datos disponibles.",
+    "afectados": [
+      "Oficina de Presupuesto del Congreso de la Nación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:06:42+00:00"
+  }
 }

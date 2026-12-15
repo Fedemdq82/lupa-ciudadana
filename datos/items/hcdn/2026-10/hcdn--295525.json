@@ -36,5 +36,21 @@
   "id": "hcdn--295525",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:39+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Educación en derechos de los animales: concientización y capacitación, modificación de la Ley 26206 de Educación Nacional",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto modifica la Ley de Educación Nacional 26206 para incorporar educación, concientización y capacitación en derechos de los animales. Alcanzaría a los establecimientos y al sistema educativo nacional, con efecto curricular acotado a ese ámbito. No hay texto del articulado disponible para precisar el alcance.",
+    "afectados": [
+      "estudiantes del sistema educativo nacional",
+      "docentes",
+      "establecimientos educativos"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:38:19+00:00"
+  }
 }

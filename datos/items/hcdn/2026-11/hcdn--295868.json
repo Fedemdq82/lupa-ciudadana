@@ -35,5 +35,20 @@
   "id": "hcdn--295868",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Reordenamiento vial y funcional del centro de frontera Puerto Iguazú–Foz do Iguaçu",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que solicita al Poder Ejecutivo arbitrar medios para autorizar e impulsar el reordenamiento vial y funcional del centro de frontera de Puerto Iguazú. Alcance limitado a una zona fronteriza. No hay texto disponible más allá del título, por lo que no se conocen medidas concretas, plazos ni recursos.",
+    "afectados": [
+      "Personas y vehículos que cruzan el centro de frontera entre Puerto Iguazú (Misiones) y Foz do Iguaçu (Brasil)",
+      "Habitantes de Puerto Iguazú"
+    ],
+    "ambito_territorial": "Puerto Iguazú, provincia de Misiones",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:08:23+00:00"
+  }
 }

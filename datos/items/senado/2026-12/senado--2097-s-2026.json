@@ -24,5 +24,22 @@
   "id": "senado--2097-s-2026",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-12T04:19:34+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Ejecución de la pena privativa de la libertad: régimen de prisión domiciliaria (modificación de la Ley 24.660)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto modifica la Ley 24.660 de ejecución de la pena privativa de la libertad para restablecer un carácter excepcional, acotado y controlado a la prisión domiciliaria, según el título. No hay texto del articulado disponible, por lo que no se puede determinar el alcance de las modificaciones; se asigna importancia 3 por tratarse de una regulación de un régimen penal específico cuyo efecto recae sobre personas condenadas o procesadas que acceden a esa modalidad.",
+    "afectados": [
+      "personas privadas de la libertad que acceden o podrían acceder a prisión domiciliaria",
+      "personas condenadas bajo el régimen de ejecución penal de la Ley 24.660",
+      "jueces de ejecución y tribunales competentes",
+      "servicio penitenciario"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:40:10+00:00"
+  }
 }

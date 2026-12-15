@@ -34,5 +34,20 @@
   "id": "hcdn--295988",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:27+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Pliego de designación de vocal de la Cámara Nacional de Apelaciones en lo Criminal y Correccional de la Capital Federal (Vocalía N° 9)",
+    "importancia": 2,
+    "motivo_importancia": "Solicita al Senado el acuerdo para designar a un magistrado en una vocalía de la Cámara Criminal y Correccional de la Capital Federal; alcanza a una única vacante de un órgano judicial de segunda instancia y no establece cambios de alcance general.",
+    "afectados": [
+      "Magistrados y funcionarios de la Cámara Nacional de Apelaciones en lo Criminal y Correccional de la Capital Federal",
+      "Justiciables sometidos a la competencia de esa Cámara"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:57:45+00:00"
+  }
 }

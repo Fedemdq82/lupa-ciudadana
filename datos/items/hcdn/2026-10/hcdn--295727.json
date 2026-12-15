@@ -36,5 +36,22 @@
   "id": "hcdn--295727",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:29+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Bienestar animal: prohibición del testeo en animales de productos cosméticos, de aseo, perfumes y absorbentes",
+    "importancia": 3,
+    "motivo_importancia": "El título indica que el proyecto prohibiría el testeo en animales de productos cosméticos, de aseo, perfumes y absorbentes, lo que alcanzaría a los fabricantes y comercializadores de esos productos. No hay texto articulado disponible, así que el alcance preciso (plazos, excepciones, controles) no puede determinarse.",
+    "afectados": [
+      "fabricantes y comercializadores de productos cosméticos, de aseo, perfumes y absorbentes",
+      "laboratorios de ensayo y testeo",
+      "consumidores de estos productos",
+      "animales utilizados en ensayos"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:52:53+00:00"
+  }
 }

@@ -34,5 +34,20 @@
   "id": "hcdn--295678",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:32+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por aniversario de hospital de rehabilitación",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa beneplácito por el 70° aniversario del Hospital de Rehabilitación Integral \"Dr. Carlos Vera Candioti\" en la ciudad de Santa Fe. Es un acto ceremonial sin efectos normativos; el texto completo no fue provisto, por lo que la clasificación se basa en el título y el sumario.",
+    "afectados": [
+      "Hospital de Rehabilitación Integral \"Dr. Carlos Vera Candioti\"",
+      "personal y pacientes de la institución"
+    ],
+    "ambito_territorial": "Ciudad de Santa Fe, provincia de Santa Fe",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:49:23+00:00"
+  }
 }

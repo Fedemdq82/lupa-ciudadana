@@ -35,5 +35,20 @@
   "id": "hcdn--296032",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:13+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Garantías económicas mínimas para asociados de trabajo en actividades con habilitación estatal personal",
+    "importancia": 2,
+    "motivo_importancia": "Solo se dispone del título y del sumario: el proyecto establece un régimen de garantías económicas mínimas para asociados de trabajo en actividades sujetas a habilitación estatal personal. No hay texto disponible que indique el alcance, los montos ni la cantidad de personas alcanzadas, por lo que se asigna la importancia más baja compatible con lo informado.",
+    "afectados": [
+      "asociados de trabajo",
+      "personas que desarrollan actividades sujetas a habilitación estatal personal"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:15:58+00:00"
+  }
 }

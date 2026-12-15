@@ -35,5 +35,21 @@
   "id": "hcdn--295612",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:45+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Régimen previsional diferencial y jubilación anticipada para personal de salud en áreas de frontera",
+    "importancia": 3,
+    "motivo_importancia": "Proyecto que crea un régimen de jubilación anticipada para personal de salud de establecimientos públicos en áreas de desarrollo de frontera, con aporte patronal adicional. Alcance acotado a un sector y a zonas específicas, sin texto completo para evaluar el número de destinatarios.",
+    "afectados": [
+      "personal de salud de establecimientos públicos en áreas de desarrollo de frontera",
+      "empleadores públicos de establecimientos de salud en provincias con cajas previsionales transferidas",
+      "Estado nacional y provincial (aporte patronal adicional y autoridad de aplicación)"
+    ],
+    "ambito_territorial": "Áreas de desarrollo de frontera de provincias con cajas previsionales transferidas",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:44:41+00:00"
+  }
 }

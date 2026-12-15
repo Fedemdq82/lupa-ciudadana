@@ -32,5 +32,34 @@
     "bytes": 4657
   },
   "texto_sha256": "8ad569dfd05bf02f064789495b946c85a1ec9f979555bdb2bb37653a9aef23dd",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 4792 (DGC): DGC"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Resolución de la DGC de Tucumán sin texto disponible (tipo de acto no determinado)",
+    "importancia": 1,
+    "motivo_importancia": "Solo se dispone del título y del sumario (\"DGC\"), sin texto que indique el contenido ni a quién alcanza; se asigna la importancia mínima compatible con los datos disponibles.",
+    "afectados": [
+      "No determinable con los datos disponibles"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:19:02+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Solo se dispone del título y del sumario (\"DGC\"), sin texto que indique el contenido ni a quién alcanza; se asigna la importancia mínima compatible con los datos disponibles.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 4792 (DGC): DGC",
+    "fecha": "2026-12-15T16:19:02+00:00"
+  }
 }

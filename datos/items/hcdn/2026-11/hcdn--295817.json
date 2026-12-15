@@ -35,5 +35,20 @@
   "id": "hcdn--295817",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:23+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Régimen de autorización de navegación en el mar territorial y la zona económica exclusiva",
+    "importancia": 2,
+    "motivo_importancia": "El título indica un régimen de autorización para la navegación en el mar territorial y la zona económica exclusiva, pero no hay texto disponible para conocer requisitos, destinatarios ni efectos. Con la información disponible, el alcance no puede determinarse más allá de su materia, por lo que se asigna la importancia más baja compatible.",
+    "afectados": [
+      "embarcaciones que navegan en el mar territorial argentino",
+      "embarcaciones que operan en la zona económica exclusiva argentina"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:04:26+00:00"
+  }
 }

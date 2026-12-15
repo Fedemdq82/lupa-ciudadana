@@ -35,5 +35,21 @@
   "id": "hcdn--295640",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:35+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Preocupación por la desaparición de una docente rural (proyecto de resolución)",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución no vinculante que expresa preocupación por la desaparición de una docente de la Escuela Nº 626 del paraje El Maleza; alcance limitado a un caso individual y a la comunidad educativa de esa escuela. El comienzo del texto no fue provisto, así que la clasificación se basa solo en el título y el sumario.",
+    "afectados": [
+      "Docente rural Nanci Estela Godoy",
+      "Comunidad educativa de la Escuela Nº 626 del paraje El Maleza",
+      "Familia de la docente"
+    ],
+    "ambito_territorial": "Provincia de Corrientes",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:46:40+00:00"
+  }
 }

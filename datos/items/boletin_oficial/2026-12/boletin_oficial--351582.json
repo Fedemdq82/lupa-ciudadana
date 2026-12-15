@@ -30,5 +30,31 @@
     "bytes": 62872
   },
   "texto_sha256": "975f08d4fccc7c43f673cd9167c7036ad9dc150c32fa33215912b4dc8bc5d2e9",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Resolución 309/2026 (JEFATURA DE GABINETE DE MINISTROS - SECRETARÍA DE TURISMO, AMBIENTE Y DEPORTES): Apruébase el Convenio Marco de Colaboración Recíproca entre la SECRETARÍA DE TURISMO, AMBIENTE Y DEPORTES de la VICEJEFATURA DE GABINETE de la JEFATURA DE GABI…"
+  },
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Convenio de cooperación en promoción turística y aporte financiero para un evento protocolar (Best Tourism Villages 2026)",
+    "importancia": 2,
+    "motivo_importancia": "Aprueba un convenio marco y un acta acuerdo entre la Secretaría de Turismo, Ambiente y Deportes y el Ente de Turismo de la Ciudad de Buenos Aires, con un aporte de $38.000.000 para un evento protocolar del 10/12/2026 en la Ciudad. El alcance es limitado a dos organismos y a un evento puntual. El texto recibido está truncado en el artículo 2°, por lo que no se conocen las disposiciones posteriores.",
+    "afectados": [
+      "Ente de Turismo de la Ciudad Autónoma de Buenos Aires",
+      "Gobierno de la Ciudad Autónoma de Buenos Aires",
+      "Delegación oficial de ONU Turismo"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:02:51+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 58348
   },
   "texto_sha256": "8cc8f2bd9f7ae36df3aca9d2b3bc01c0c325145f02f6a8a06d701d66f78fc793",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Cesión o donación entre organismos",
+    "regla": "cedase sin cargo|transfierase sin cargo|donase|aceptase la donacion",
+    "decidio": "reglas",
+    "resumen": "Disposición 134/2026 (SECRETARÍA GENERAL - SUBSECRETARÍA DE GESTIÓN INSTITUCIONAL): Cédase sin cargo a la SECRETARÍA NACIONAL DE NIÑEZ, ADOLESCENCIA Y FAMILIA del MINISTERIO DE CAPITAL HUMANO, en los términos del artículo 4° de la Ley N.º 25.6…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

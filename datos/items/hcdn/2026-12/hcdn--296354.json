@@ -37,5 +37,22 @@
   "id": "hcdn--296354",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Creación de un programa nacional de acompañamiento integral en las fases del climaterio y de una red sanitaria de atención integral, con modificación de la Ley 26150 de Educación Sexual Integral",
+    "importancia": 3,
+    "motivo_importancia": "El título indica la creación de un programa nacional de salud para las fases del climaterio y una red sanitaria, y la modificación de la Ley 26150; no hay texto disponible que precise población alcanzada, obligaciones ni impacto fiscal, por lo que se asigna el nivel intermedio con la información disponible.",
+    "afectados": [
+      "mujeres en etapa de climaterio",
+      "personas alcanzadas por la Ley 26150 de Educación Sexual Integral",
+      "establecimientos y equipos de salud",
+      "estudiantes del sistema educativo"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:37:06+00:00"
+  }
 }

@@ -34,5 +34,20 @@
   "id": "hcdn--295753",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:27+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por 10 años de labor periodística en la difusión del deporte adaptado",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución ceremonial que expresa beneplácito por los 10 años de labor del periodista Pablo \"Vasco\" Perret en la difusión diaria del deporte adaptado; no crea obligaciones ni derechos.",
+    "afectados": [
+      "periodistas deportivos",
+      "personas con discapacidad que practican deporte adaptado"
+    ],
+    "ambito_territorial": "Santa Cruz",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:54:43+00:00"
+  }
 }

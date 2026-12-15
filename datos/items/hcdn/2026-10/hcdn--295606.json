@@ -34,5 +34,20 @@
   "id": "hcdn--295606",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:41+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Pedido de informes a funcionario de la Procuración Penitenciaria sobre personas privadas de libertad en comisarías",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que requiere un informe a un único funcionario (Procurador Penitenciario Adjunto) sobre su actuación respecto de personas detenidas en comisarías de CABA y los traslados dispuestos; no crea obligaciones generales. Alcance limitado a un organismo y a un grupo acotado de personas. No hay texto adicional para evaluar.",
+    "afectados": [
+      "personas privadas de su libertad alojadas en comisarías de CABA",
+      "Procuración Penitenciaria de la Nación"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:44:16+00:00"
+  }
 }

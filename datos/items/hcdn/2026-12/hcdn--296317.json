@@ -35,5 +35,19 @@
   "id": "hcdn--296317",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:59+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Derogación de DNU 1443/26 sobre salida de tropas nacionales para el ejercicio militar PASSEX",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone derogar un único decreto de necesidad y urgencia que autoriza la salida de tropas nacionales para un ejercicio militar específico (PASSEX). El alcance es limitado a ese ejercicio y a las tropas participantes; no hay texto adicional que indique otros efectos.",
+    "afectados": [
+      "Fuerzas Armadas (personal militar participante en el ejercicio PASSEX)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:34:16+00:00"
+  }
 }

@@ -37,5 +37,22 @@
   "id": "hcdn--295716",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:31+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Pedido de informes y citación a funcionarios por el ingreso y egreso al país de un senador extranjero y su grupo familiar",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución que cita a tres funcionarios nacionales para dar explicaciones sobre el ingreso y egreso del país de un senador brasileño y su familia entre el 27 y el 28 de octubre de 2026. Alcance muy limitado: involucra a pocas personas y no crea obligaciones generales para la población.",
+    "afectados": [
+      "Senador brasileño Flavio Bolsonaro y su grupo familiar",
+      "Jefe de Gabinete de Ministros",
+      "Ministra de Seguridad de la Nación",
+      "Ministro de Relaciones Exteriores, Comercio Internacional y Culto"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:52:05+00:00"
+  }
 }

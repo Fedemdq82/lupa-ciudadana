@@ -34,5 +34,21 @@
   "id": "hcdn--296253",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:56+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Control parlamentario de la Cuenta de Inversión 2024 (comunicación de incumplimiento de plazo)",
+    "importancia": 1,
+    "motivo_importancia": "Es una comunicación procedural de la comisión parlamentaria a ambas Cámaras informando que no pudo emitir su dictamen sobre la Cuenta de Inversión 2024 dentro del plazo legal; no crea ni modifica derechos u obligaciones de la población.",
+    "afectados": [
+      "Honorable Senado de la Nación",
+      "Honorable Cámara de Diputados de la Nación",
+      "Comisión parlamentaria de control de cuentas públicas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:29:58+00:00"
+  }
 }

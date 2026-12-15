@@ -31,5 +31,34 @@
     "bytes": 4639
   },
   "texto_sha256": "72a90dd547de0374a5f691454965cc744f2c6eef4309ca4003cfe63cfd5671f1",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "ESTADOS CONTABLES OCTUBRE 2026: ."
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Publicación de estados contables (aviso de octubre 2026)",
+    "importancia": 1,
+    "motivo_importancia": "Aviso de publicación de estados contables de octubre de 2026 en el Boletín Oficial de Tucumán, sin efecto general sobre derechos u obligaciones; el texto disponible es solo el encabezado.",
+    "afectados": [
+      "sociedades y entidades que publican estados contables en el boletín oficial"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:14:29+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Aviso de publicación de estados contables de octubre de 2026 en el Boletín Oficial de Tucumán, sin efecto general sobre derechos u obligaciones; el texto disponible es solo el encabezado.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "ESTADOS CONTABLES OCTUBRE 2026: .",
+    "fecha": "2026-12-15T16:14:29+00:00"
+  }
 }

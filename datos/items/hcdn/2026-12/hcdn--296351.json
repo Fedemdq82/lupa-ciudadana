@@ -36,5 +36,22 @@
   "id": "hcdn--296351",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Crédito, garantías, mercado de capitales y financiamiento productivo",
+    "importancia": 3,
+    "motivo_importancia": "El sumario oficial indica que el proyecto busca modernizar el crédito y las garantías, desarrollar el mercado de capitales y ampliar el financiamiento productivo. No hay texto disponible, así que no se puede determinar el alcance de cada medida; se asigna importancia 3 por ser una regulación del sistema financiero de alcance no determinado en los datos.",
+    "afectados": [
+      "entidades del sistema financiero",
+      "empresas que acceden a crédito o garantías",
+      "pymes",
+      "inversores y participantes del mercado de capitales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:36:51+00:00"
+  }
 }

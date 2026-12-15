@@ -30,5 +30,30 @@
     "bytes": 60693
   },
   "texto_sha256": "d820ea3ade82123cc77f67c8ff7aa51a656a0021326642f2081080d9df890e1e",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición 1062/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárense homologados el acuerdo, anexos y acta complementaria celebrados entre el SINDICATO ARGENTINO DE TELEVISIÓN, TELECOMUNICACIONES, SERVICIOS AUDIOVISUA…"
+  },
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Homologación de acuerdo salarial en el marco del CCT 223/75 (televisión, telecomunicaciones y servicios audiovisuales)",
+    "importancia": 3,
+    "motivo_importancia": "Homologa un acuerdo salarial entre el SATTSAID y la ATVC que alcanza a los trabajadores representados por ese sindicato en empresas del sector TIC, video y conectividad, con vigencia limitada al plazo del acuerdo. Es un efecto sectorial acotado y no modifica regímenes generales.",
+    "afectados": [
+      "trabajadores representados por el SATTSAID en el sector de televisión, telecomunicaciones, servicios audiovisuales, interactivos y de datos",
+      "empresas del sector TIC, video y conectividad representadas por la ATVC"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:08:57+00:00"
+  }
 }

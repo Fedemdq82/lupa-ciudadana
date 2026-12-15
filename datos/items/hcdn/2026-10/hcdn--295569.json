@@ -34,5 +34,20 @@
   "id": "hcdn--295569",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:38+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Transporte aéreo: frecuencia de vuelos entre San Fernando del Valle de Catamarca y CABA",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de declaración que expresa que vería con agrado que el Poder Ejecutivo adopte medidas para restablecer una segunda frecuencia diaria de vuelos en la ruta Catamarca–CABA. No tiene efecto normativo directo; alcance limitado a una ruta aérea y a sus usuarios. El texto disponible solo contiene el título y el sumario.",
+    "afectados": [
+      "pasajeros de la ruta aérea San Fernando del Valle de Catamarca–Ciudad Autónoma de Buenos Aires",
+      "habitantes de la provincia de Catamarca que viajan a CABA"
+    ],
+    "ambito_territorial": "Provincia de Catamarca (ruta hacia la Ciudad Autónoma de Buenos Aires)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:41:30+00:00"
+  }
 }

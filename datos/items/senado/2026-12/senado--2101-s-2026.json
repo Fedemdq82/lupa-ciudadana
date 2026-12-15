@@ -24,5 +24,19 @@
   "id": "senado--2101-s-2026",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-12T04:19:33+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por premio estudiantil de investigación económica (Premio Dr. Raúl Prebisch, BCRA)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito por el primer premio obtenido por un estudiante universitario en un concurso anual de investigación económica. No tiene efecto normativo sobre derechos u obligaciones.",
+    "afectados": [
+      "Thomas Joaquín Acuña Becerra (estudiante universitario premiado)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:40:29+00:00"
+  }
 }

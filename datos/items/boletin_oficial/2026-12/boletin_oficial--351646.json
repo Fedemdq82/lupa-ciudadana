@@ -30,5 +30,12 @@
     "bytes": 59436
   },
   "texto_sha256": "af0b88e300c7448e683c7148d4003a2c2d303e6aa7b678fed3fbdb2b6132e6bd",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA FORMOSA): C.A.), bajo apercibimiento de tenérselo por constituido en sede de esta División (Art. 1.004 C.A.) Al mismo tiempo, de optar por acogerse a los beneficios esta…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

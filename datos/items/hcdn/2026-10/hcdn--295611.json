@@ -35,5 +35,22 @@
   "id": "hcdn--295611",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:46+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Iniciativa legislativa popular: modernización del procedimiento de adhesión y recolección digital de firmas",
+    "importancia": 3,
+    "motivo_importancia": "Modifica la Ley 24747 de iniciativa legislativa popular para incorporar la presentación y recolección digital de adhesiones, y propone como régimen permanente la prueba piloto autorizada por la Cámara Nacional Electoral. Alcanza a los promotores de iniciativas populares y a los electores que adhieren, con efecto sectorial acotado al procedimiento de participación ciudadana.",
+    "afectados": [
+      "promotores de iniciativas legislativas populares",
+      "electores que adhieren a iniciativas legislativas populares",
+      "Cámara Nacional Electoral",
+      "organismos que verifican firmas y admisibilidad de las iniciativas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:44:35+00:00"
+  }
 }

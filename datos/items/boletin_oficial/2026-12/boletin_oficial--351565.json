@@ -30,5 +30,12 @@
     "bytes": 52821
   },
   "texto_sha256": "0a25e9637f943fd81e3e992b2411e30389f4714f2862e4b53d1c47fca2923aea",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1463/2026 (MINISTERIO PÚBLICO): Nómbrase DEFENSORA PÚBLICA OFICIAL ANTE LOS JUZGADOS NACIONALES EN LO CRIMINAL Y CORRECCIONAL Y ANTE LA CÁMARA NACIONAL DE APELACIONES EN LO CRIMINAL Y CORRECC…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

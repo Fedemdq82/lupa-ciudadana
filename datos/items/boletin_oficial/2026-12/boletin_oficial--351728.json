@@ -30,5 +30,12 @@
     "bytes": 64678
   },
   "texto_sha256": "c3dd26afbf1e67e7a12fdf430179bbbc36ee59edcccbd40d3de302fd9815fe4f",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Baja de personal",
+    "regla": "dispongase la desafectacion|disponese la desafectacion|desafectase|cese\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución 95/2026 (AGENCIA DE ADMINISTRACIÓN DE BIENES DEL ESTADO): Desaféctase, en los términos del artículo 29 del Anexo al Decreto Nº 2.670 de fecha 1º de diciembre de 2015 y sus modificatorios, el sector del bien inmueble p…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

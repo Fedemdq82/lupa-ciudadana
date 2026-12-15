@@ -34,5 +34,19 @@
   "id": "hcdn--295618",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:35+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Unidad de valor penal como unidad de cuenta para sanciones pecuniarias del Código Penal",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto crea una unidad de cuenta para determinar las sanciones pecuniarias (multas) del Código Penal de la Nación, lo que alcanza a las personas sujetas a esas multas en todo el país. Solo se dispone del título, sin texto del articulado, por lo que el alcance concreto no puede precisarse; se asigna importancia 3 por tratarse de una regulación técnica con efectos acotados a las sanciones pecuniarias.",
+    "afectados": [
+      "personas sujetas a sanciones pecuniarias (multas) previstas en el Código Penal de la Nación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:45:10+00:00"
+  }
 }

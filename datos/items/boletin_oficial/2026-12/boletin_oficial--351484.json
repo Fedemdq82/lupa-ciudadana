@@ -30,5 +30,34 @@
     "bytes": 64594
   },
   "texto_sha256": "4e765b892f9f9ef8789cfc051885256a04412ed27edb5e988294831695cdccb7",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: derechos, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 2122/2026 (MINISTERIO DE ECONOMÍA): Autorízase el llamado a Licitación Pública Nacional de Etapa Múltiple N° 504-0011-LPU26 para la selección del concesionario para la ejecución del proyecto deno…"
+  },
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Concesión de obra y servicio público de la Estación Terminal de Ómnibus Retiro (ETOR): aprobación de la documentación para la licitación de una iniciativa privada declarada de interés público",
+    "importancia": 3,
+    "motivo_importancia": "Alcanza a una única terminal de ómnibus de larga distancia en la Ciudad de Buenos Aires: el texto disponible (solo los considerandos) indica que se encamina la licitación de su remodelación y explotación comercial bajo régimen de concesión, lo que tiene consecuencias visibles para pasajeros, operadores y empresas del sector; no surge impacto fiscal, ya que el proyecto no exigiría erogaciones adicionales del Tesoro Nacional. La parte dispositiva no se incluyó en los datos recibidos.",
+    "afectados": [
+      "pasajeros que usan la Estación Terminal de Ómnibus Retiro",
+      "empresas de transporte de pasajeros por ómnibus",
+      "operador actual de la concesión de la ETOR (TEBA S.A.)",
+      "sociedades promotoras de la iniciativa privada (INVERLAT INVESTMENTS S.A., SERVICE TRADE S.A., INVERSIONES PEIROD S.A., BV INVESTMENT S.A.)",
+      "comercios y usuarios de los servicios complementarios de la terminal"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:01:36+00:00"
+  }
 }

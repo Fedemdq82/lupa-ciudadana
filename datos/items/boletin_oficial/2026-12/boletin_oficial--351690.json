@@ -30,5 +30,12 @@
     "bytes": 54903
   },
   "texto_sha256": "eddb57f4728b021742b9847322b32f817d7f7d121f0ffedcafa2dd89b86d3af5",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución 574/2026 (INSTITUTO NACIONAL DE SEMILLAS): Ordénase la inscripción en el Registro Nacional de la Propiedad de Cultivares, de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita d…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

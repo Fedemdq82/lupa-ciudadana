@@ -35,5 +35,20 @@
   "id": "hcdn--295497",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:42+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Repudio por la detención de representantes de la Asociación Gremial de Trabajadores del Subterráneo y Premetro (20/10/2026)",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución que expresa una opinión de la Cámara sobre un hecho puntual, sin efectos normativos generales ni cambios de derechos u obligaciones. Solo se dispone del título y del sumario; no hay texto de los considerandos ni del articulado, por lo que no se pueden verificar otras medidas incluidas en \"cuestiones conexas\".",
+    "afectados": [
+      "representantes de la Asociación Gremial de Trabajadores del Subterráneo y Premetro",
+      "trabajadores del subterráneo y premetro"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires (inferido del nombre del gremio y del servicio; el texto no lo indica expresamente)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:36:33+00:00"
+  }
 }

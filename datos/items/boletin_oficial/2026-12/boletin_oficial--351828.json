@@ -30,5 +30,31 @@
     "bytes": 58329
   },
   "texto_sha256": "25f69fe7e45220096c62999c55a8d76b453675fc57763332d1c00186607def30",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Reemplaza el texto de una norma",
+    "regla": "sustituyese|sustituyense|sustituir\\b",
+    "puntaje": 1,
+    "senales": [
+      "impuestos"
+    ],
+    "resumen": "Resolución General 5936/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO): Sustituir el anteúltimo párrafo del artículo 14 de la Resolución General N° 3.693, sus modificatorias y complementarias, por los siguientes: “Asimismo, a travé…"
+  },
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Régimen especial de casas particulares: acceso al Certificado Digital de Ingresos Laborales (CDIL)",
+    "importancia": 3,
+    "motivo_importancia": "Modifica el artículo 14 de la RG 3.693 para habilitar a los trabajadores de casas particulares a obtener el Certificado Digital de Ingresos Laborales, que acredita las relaciones laborales registradas de los últimos seis períodos fiscales mensuales. Es una regulación técnica y de procedimiento digital de alcance sectorial, sin cambio de obligaciones de fondo.",
+    "afectados": [
+      "trabajadores de casas particulares",
+      "empleadores de casas particulares",
+      "entidades financieras, organismos públicos y administradoras de alquileres que requieran ingresos laborales acreditados"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:10:48+00:00"
+  }
 }

@@ -30,5 +30,30 @@
     "bytes": 52936
   },
   "texto_sha256": "cfd741c5474c2ab84fbf26f89498136bb3d75977232fe3ac3ede3e6f01e124ef",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Prohíbe algo",
+    "regla": "prohibese|prohibense|prohibir\\b",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Aviso Oficial (SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN): Prohibir a LIBRA COMPAÑÍA ARGENTINA DE SEGUROS S.A. (CUIT 30-71233282-0) celebrar nuevos contratos de seguro, en los términos del inciso b) del artículo 86 de…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Sanción a una aseguradora: prohibición de celebrar nuevos contratos y requerimiento de plan de recomposición económico-financiera",
+    "importancia": 2,
+    "motivo_importancia": "La medida alcanza a una sola aseguradora (LIBRA Compañía Argentina de Seguros S.A.): le prohíbe celebrar nuevos contratos de seguro y le exige explicaciones y un Plan de Recomposición económico-financiera en 15 días corridos. No se indican otros destinatarios.",
+    "afectados": [
+      "LIBRA Compañía Argentina de Seguros S.A.",
+      "asegurados y potenciales asegurados de LIBRA Compañía Argentina de Seguros S.A."
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:06:21+00:00"
+  }
 }

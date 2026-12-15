@@ -35,5 +35,20 @@
   "id": "hcdn--295876",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:19+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés del 10° aniversario de un programa de capacitación laboral gratuita",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución ceremonial que declara de interés de la Cámara el 10° aniversario del programa \"Belleza por un Futuro\", de capacitación laboral gratuita desarrollado por la Fundación L'Oréal en Argentina. No modifica derechos ni obligaciones.",
+    "afectados": [
+      "participantes del programa de capacitación laboral gratuita \"Belleza por un Futuro\"",
+      "Fundación L'Oréal en la República Argentina"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:08:56+00:00"
+  }
 }

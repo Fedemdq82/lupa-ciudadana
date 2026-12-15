@@ -34,5 +34,20 @@
   "id": "hcdn--295692",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:41+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de jornadas nacionales y congreso internacional de derecho administrativo",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que declara de interés una reunión académica de dos días (29 y 30 de octubre de 2026) en Paraná; no crea obligaciones ni derechos generales. Es un acto ceremonial.",
+    "afectados": [
+      "participantes de las 52 Jornadas Nacionales y del 21 Congreso Internacional de Derecho Administrativo",
+      "comunidad jurídica y académica de derecho administrativo"
+    ],
+    "ambito_territorial": "Paraná, provincia de Entre Ríos",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:50:12+00:00"
+  }
 }

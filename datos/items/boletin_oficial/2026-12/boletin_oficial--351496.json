@@ -30,5 +30,34 @@
     "bytes": 63082
   },
   "texto_sha256": "5ebee49db4c959c05583e0e17bb92abd1120248f14b0a7226ce88b449b064d47",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Modifica una norma",
+    "regla": "modificase la ley|modificase el (decreto|articulo)|modificanse|modificase\\b|modificar\\b",
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "impuestos",
+      "derechos"
+    ],
+    "resumen": "Resolución General 5933/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO): Modificar la Resolución General N° 3.962 y su modificatoria, en la forma que se indica a continuación: a) Sustituir el artículo 1° por el siguiente: “ARTÍCULO…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Afectación de créditos aduaneros (beneficios de exportación y devoluciones de IVA) para cancelar obligaciones aduaneras",
+    "importancia": 3,
+    "motivo_importancia": "Alcanza a exportadores con beneficios de exportación en estado \"Devolución Generada\" pendientes de pago o con devoluciones de IVA por exportaciones autorizadas, que podrán afectar esos importes en la Cuenta Corriente Aduanera para cancelar obligaciones. Es una modificación técnica de un procedimiento de ARCA con efecto para un grupo sectorial acotado. El texto recibido está truncado a 6000 caracteres y no incluye el Anexo completo.",
+    "afectados": [
+      "exportadores",
+      "exportadores con certificado MiPyME (Grupo 2)",
+      "exportadores con devoluciones de IVA por operaciones de exportación autorizadas",
+      "exportadores con beneficios de exportación en estado 'Devolución Generada'"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:02:21+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 61305
   },
   "texto_sha256": "04a2f5f91a489224a878d066cacc47717ab580b44626b10b99f18520ff2e1ae5",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición 10/2026 (SUPERINTENDENCIA DE RIESGOS DEL TRABAJO - GERENCIA DE ASUNTOS LEGALES): Apruébase el “Procedimiento para la Tramitación y Aplicación del Instituto del Allanamiento”, que como Anexo I DI-2026-116760495-APN-GAL#SRT forma parte integr…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

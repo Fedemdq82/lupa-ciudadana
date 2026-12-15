@@ -35,5 +35,20 @@
   "id": "hcdn--296393",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Pedido de informes sobre la interrupción del sistema de solicitud de pasajes gratuitos para personas con discapacidad en el portal de la CNRT",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución que solicita información al Poder Ejecutivo sobre la interrupción del sistema de solicitud de pasajes gratuitos para personas con discapacidad; no modifica normas ni obligaciones, y su alcance es acotado a un trámite y a un organismo (CNRT).",
+    "afectados": [
+      "personas con discapacidad que solicitan pasajes gratuitos",
+      "Comisión Nacional de Regulación del Transporte (CNRT)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:39:18+00:00"
+  }
 }

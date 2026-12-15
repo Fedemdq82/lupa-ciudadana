@@ -30,5 +30,12 @@
     "bytes": 53077
   },
   "texto_sha256": "1d1a8cd9a50703e023c9fafdad89558b3113bd1b69b1dd8cd142e4111323a72b",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1098/2026 (ENTE NACIONAL DE COMUNICACIONES): Inscribir a la firma GLNET S.R.L. en el Registro de Servicios TIC, el Servicio de Radiodifusión por Suscripción.",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

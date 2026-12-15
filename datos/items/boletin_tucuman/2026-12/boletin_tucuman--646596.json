@@ -32,5 +32,12 @@
     "bytes": 5374
   },
   "texto_sha256": "13e8457ea1ab31272c6d8a1a5c82045db9676c32c2980c1f32059650a1b21209",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 2937/1: Queda interinamente en ejercicio del Poder Ejecutivo de la Provincia el señor Presidente Subrogante de la H. Legislatura, Dn. Sergio Francisco Mansilla.",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

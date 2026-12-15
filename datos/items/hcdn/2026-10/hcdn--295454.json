@@ -37,5 +37,21 @@
   "id": "hcdn--295454",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:45+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Protección del suministro de servicios públicos domiciliarios para usuarios en situación de vulnerabilidad social",
+    "importancia": 2,
+    "motivo_importancia": "Solo se dispone del título y el sumario, que no detallan el alcance, los servicios comprendidos ni los mecanismos. Según el título, crea un régimen de protección del suministro de servicios públicos domiciliarios para usuarios en situación de vulnerabilidad social y para clubes de barrio. Se asigna importancia 2 por falta de datos para evaluar el alcance; podría ser mayor al revisar el texto completo.",
+    "afectados": [
+      "usuarios de servicios públicos domiciliarios en situación de vulnerabilidad social",
+      "clubes de barrio",
+      "prestadores de servicios públicos domiciliarios"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:33:35+00:00"
+  }
 }

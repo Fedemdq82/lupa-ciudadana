@@ -35,5 +35,21 @@
   "id": "hcdn--295878",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:19+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Bono extraordinario previsional: pedido de informes sobre su congelamiento desde marzo de 2024",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución que cita a la ministra de Capital Humano a brindar informes; no modifica por sí mismo montos ni derechos. El tema alcanza a jubilados con haber mínimo, beneficiarios de la Pensión Universal para el Adulto Mayor y de pensiones no contributivas, pero el efecto del documento se limita a un pedido de información a un organismo.",
+    "afectados": [
+      "jubilados con haber mínimo",
+      "beneficiarios de la Pensión Universal para el Adulto Mayor (PUAM)",
+      "beneficiarios de pensiones no contributivas por invalidez y vejez"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:09:06+00:00"
+  }
 }

@@ -32,5 +32,29 @@
     "bytes": 6346
   },
   "texto_sha256": "48435d2eedafe5612b898b840f5ccda84b0458196db98e1042db63c3674419c0",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Decreto 2946/5 (MED): IMPÓNESE el nombre \"Gaspar Bernardo Lasalle\", a la Escuela Nº 134 de la Localidad de Mascio Sud, Departamento Simoca, establecimiento dependiente del Ministeri…"
+  },
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Imposición de nombre a un establecimiento educativo público",
+    "importancia": 2,
+    "motivo_importancia": "Impone el nombre \"Gaspar Bernardo Lasalle\" a una única escuela (N° 134, localidad de Mascio Sud, Departamento Simoca), dependiente del Ministerio de Educación de Tucumán. No modifica normas generales ni obligaciones de otros grupos.",
+    "afectados": [
+      "Comunidad educativa de la Escuela N° 134 de Mascio Sud"
+    ],
+    "ambito_territorial": "Provincia de Tucumán, Departamento Simoca (localidad de Mascio Sud)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:22:05+00:00"
+  }
 }

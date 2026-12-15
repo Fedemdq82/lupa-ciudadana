@@ -34,5 +34,21 @@
   "id": "hcdn--296147",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:28+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Autorización de fondeo de embarcaciones y traslado de pasajeros en helicópteros en el Parque Nacional Tierra del Fuego (12 al 18 de noviembre de 2026)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto expresa repudio a una autorización del intendente del Parque Nacional Tierra del Fuego para fondeo de embarcaciones y traslado de pasajeros por helicóptero en un período de una semana; el alcance es un único parque nacional y un plazo acotado. Solo se dispone del título y el sumario, sin texto del articulado ni fundamentos.",
+    "afectados": [
+      "Visitantes del Parque Nacional Tierra del Fuego",
+      "Operadores de embarcaciones y de helicópteros que realizan traslados en el parque",
+      "Administración del Parque Nacional Tierra del Fuego"
+    ],
+    "ambito_territorial": "Provincia de Tierra del Fuego (Parque Nacional Tierra del Fuego)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:00:12+00:00"
+  }
 }

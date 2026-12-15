@@ -34,5 +34,19 @@
   "id": "hcdn--296102",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:55+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Juicio político contra un ministro nacional",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que amplía, en la Cámara de Diputados, un pedido de juicio político contra el ministro de Relaciones Exteriores, Comercio Internacional y Culto por la causal de mal desempeño; alcanza a un único funcionario y no modifica normas de efecto general. No se dispone del texto completo, por lo que la importancia se asigna en el nivel más bajo compatible con los datos disponibles.",
+    "afectados": [
+      "Ministro de Relaciones Exteriores, Comercio Internacional y Culto, Pablo Quirno Magrane"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:21:18+00:00"
+  }
 }

@@ -35,5 +35,20 @@
   "id": "hcdn--295402",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:46+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Rechazo de DNU que autoriza la salida del territorio nacional de medios y personal de las Fuerzas Armadas para el ejercicio \"Arandu 2026\"",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone rechazar el DNU 1157/2026, que autoriza la salida de medios y personal de las Fuerzas Armadas del territorio nacional para un ejercicio específico. El alcance se limita al personal y los medios que participan en ese ejercicio. No se dispone del texto completo, por lo que se asigna la importancia más baja compatible con lo informado.",
+    "afectados": [
+      "Personal de las Fuerzas Armadas que participaría en el ejercicio",
+      "Medios de las Fuerzas Armadas asignados al ejercicio"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:31:53+00:00"
+  }
 }

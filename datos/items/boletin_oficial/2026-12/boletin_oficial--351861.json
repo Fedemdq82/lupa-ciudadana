@@ -30,5 +30,12 @@
     "bytes": 59680
   },
   "texto_sha256": "24776837e62ed6a3837ed1df655d6d041b941cb62c48a9d98c6b031e8c67ef37",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición 1076/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Procédase al registro del acuerdo celebrado entre el SINDICATO DE TRABAJADORES DE JUEGOS DE AZAR, ENTRETENIMIENTO, ESPARCIMIENTO, RECREACION Y AFINES DE LA REP…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

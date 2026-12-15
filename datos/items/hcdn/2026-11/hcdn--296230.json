@@ -34,5 +34,19 @@
   "id": "hcdn--296230",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:12+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito y reconocimiento deportivo",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito y reconocimiento a la patinadora pampeana Virginia Pordomingo por el subcampeonato en los World Skate Games ASU 2026 (Asunción, Paraguay, 2 al 18 de octubre). No tiene efectos normativos generales sobre derechos u obligaciones.",
+    "afectados": [
+      "deportista Virginia Pordomingo"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:28:38+00:00"
+  }
 }

@@ -34,5 +34,20 @@
   "id": "hcdn--296284",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:56+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Ratificación de cargo de Secretario Parlamentario de la Cámara de Diputados",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que ratifica en su cargo al Secretario Parlamentario de la Cámara de Diputados. Es un acto de organización interna del cuerpo, sin efectos generales sobre la población; el texto disponible no contiene más contenido que el título y el sumario.",
+    "afectados": [
+      "Honorable Cámara de Diputados de la Nación",
+      "Secretario Parlamentario del cuerpo (Dr. Adrián Francisco Pagán)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:31:54+00:00"
+  }
 }

@@ -36,5 +36,20 @@
   "id": "hcdn--295719",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:30+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Ingreso y egreso al país de un senador extranjero y su grupo familiar",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre el ingreso y egreso del país de un senador brasileño y su grupo familiar los días 27 y 28 de octubre de 2026. No crea ni modifica obligaciones generales y alcanza a un número muy reducido de personas y a los organismos consultados. El texto recibido es solo el título y el sumario, sin cuerpo del proyecto.",
+    "afectados": [
+      "Senador brasileño Flavio Bolsonaro y su grupo familiar",
+      "Poder Ejecutivo nacional (organismos a cargo del control migratorio y de la visita)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:52:20+00:00"
+  }
 }

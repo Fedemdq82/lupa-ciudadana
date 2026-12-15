@@ -30,5 +30,12 @@
     "bytes": 56064
   },
   "texto_sha256": "a4dfd657cf46cc3084d71e400bc33b6c6f1303aed35dba0a851a2c9b37101fa9",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (MINISTERIO DE JUSTICIA - DIRECCIÓN NACIONAL DEL DERECHO DE AUTOR): Aviso Oficial - MINISTERIO DE JUSTICIA - DIRECCIÓN NACIONAL DEL DERECHO DE AUTOR",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

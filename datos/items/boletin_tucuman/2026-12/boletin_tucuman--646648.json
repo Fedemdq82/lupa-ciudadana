@@ -32,5 +32,12 @@
     "bytes": 7040
   },
   "texto_sha256": "eace028630c1a9f7dfa638091359b95a05abaceebdc973a9d24140036398a916",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Trámite de una asociación o fundación",
+    "regla": "otorgase (la )?personeria|apruebase la constitucion|apruebese la constitucion|aprobar la constitucion|apruebanse los estatutos|apruebase el estatuto|apruebase la reforma (del|de) estatuto",
+    "decidio": "reglas",
+    "resumen": "Resolución 547 (DPJ): APRUEBESE la constitución y Estatuto Tipo de la “FUNDACION GENERACION EMPODERADA - GEMPO”, con domicilio declarado en la ciudad de Tafí Viejo, Dpto.",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

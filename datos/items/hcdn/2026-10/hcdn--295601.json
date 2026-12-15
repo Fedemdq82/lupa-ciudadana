@@ -34,5 +34,20 @@
   "id": "hcdn--295601",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:40+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Pedido de informe sobre el sistema de descuentos no obligatorios acordados con terceras entidades",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de comunicación que solicita al Poder Ejecutivo informes sobre el funcionamiento de un sistema de descuentos no obligatorios con terceras entidades. No crea ni modifica obligaciones por sí mismo. Solo se dispone el texto del título, sin cuerpo, por lo que no se puede determinar el alcance de los descuentos; se asigna importancia baja según lo disponible.",
+    "afectados": [
+      "Personas con descuentos no obligatorios aplicados sobre sus haberes o ingresos (según el título, posiblemente jubilados, pensionados o trabajadores)",
+      "Terceras entidades que acuerdan los descuentos"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:43:57+00:00"
+  }
 }

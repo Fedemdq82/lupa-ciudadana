@@ -34,5 +34,20 @@
   "id": "hcdn--296089",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:55+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Repudio a una resolución del Consejo Directivo de la Facultad de Ciencias Sociales (UBA) que declara de interés institucional un homenaje a Mario Roberto Santucho",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa repudio de la Cámara de Diputados por una resolución de una facultad de la UBA; no crea obligaciones ni derechos generales y no tiene efectos normativos sobre la población. Los datos disponibles son solo el título y el sumario, sin texto del cuerpo.",
+    "afectados": [
+      "Facultad de Ciencias Sociales de la Universidad de Buenos Aires",
+      "comunidad universitaria de la facultad"
+    ],
+    "ambito_territorial": "Nacional (Ciudad Autónoma de Buenos Aires, sede de la Facultad de Ciencias Sociales de la UBA)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:20:15+00:00"
+  }
 }

@@ -34,5 +34,19 @@
   "id": "hcdn--296255",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:40+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Acuerdo del Senado para promoción de categoría de funcionarios diplomáticos (de Ministro Plenipotenciario de Segunda Clase a Primera Clase)",
+    "importancia": 1,
+    "motivo_importancia": "Es un pedido de acuerdo del Senado para ascender de categoría a 23 funcionarios del Ministerio de Relaciones Exteriores, Comercio Internacional y Culto; es un trámite de personal sin efecto general sobre la población.",
+    "afectados": [
+      "funcionarios diplomáticos de categoría C (Ministro Plenipotenciario de Segunda Clase) del Ministerio de Relaciones Exteriores, Comercio Internacional y Culto"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:01:12+00:00"
+  }
 }

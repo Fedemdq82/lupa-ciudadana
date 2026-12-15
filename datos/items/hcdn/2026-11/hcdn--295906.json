@@ -34,5 +34,19 @@
   "id": "hcdn--295906",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:19+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un congreso internacional sobre relaciones interpersonales y cultura del cuidado",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución ceremonial que declara de interés de la Cámara el \"X Congreso Internacional de las Relaciones Interpersonales\", a realizarse los días 29 y 30 de noviembre de 2026 en Pilar, provincia de Buenos Aires. No tiene efectos normativos generales. No se dispone del texto del comienzo, así que la clasificación se basa en el título y sumario.",
+    "afectados": [
+      "organizadores y participantes del congreso"
+    ],
+    "ambito_territorial": "Pilar, provincia de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:11:02+00:00"
+  }
 }

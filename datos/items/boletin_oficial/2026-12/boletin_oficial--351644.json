@@ -30,5 +30,12 @@
     "bytes": 57931
   },
   "texto_sha256": "5e01e56606f08dd09b86366447e5a4fbfed046608cbbd4a3f3502df80fb99a6b",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Concurso para cubrir un cargo",
+    "regla": "rubro: concursos oficiales",
+    "decidio": "reglas",
+    "resumen": "Concurso Oficial (MINISTERIO PÚBLICO DE LA DEFENSA - DEFENSORÍA GENERAL DE LA NACIÓN): Inc. a), del Reglamento.",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

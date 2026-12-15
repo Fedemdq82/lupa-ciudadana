@@ -34,5 +34,20 @@
   "id": "hcdn--296368",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Repudio a expresiones y prácticas discriminatorias y xenófobas atribuidas al Presidente de la Nación y miembros de su gabinete",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa un repudio político de la Cámara sobre declaraciones y prácticas atribuidas al Presidente y a miembros del gabinete; no crea obligaciones ni derechos ni tiene efecto normativo general.",
+    "afectados": [
+      "sectores y grupos minoritarios de la sociedad mencionados en las expresiones cuestionadas",
+      "Presidente de la Nación y miembros del gabinete nacional (sujetos del repudio)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:38:11+00:00"
+  }
 }

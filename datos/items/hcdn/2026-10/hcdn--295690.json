@@ -34,5 +34,19 @@
   "id": "hcdn--295690",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:41+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito y reconocimiento a la delegación argentina en los XIII Juegos Suramericanos Santa Fe 2026",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito y reconocimiento por la actuación de la delegación argentina en los XIII Juegos Suramericanos, realizados en la provincia de Santa Fe del 12 al 26 de septiembre de 2026; no tiene efectos normativos generales.",
+    "afectados": [
+      "delegación argentina de deportistas en los XIII Juegos Suramericanos"
+    ],
+    "ambito_territorial": "Provincia de Santa Fe",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:50:05+00:00"
+  }
 }

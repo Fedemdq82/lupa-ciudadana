@@ -34,5 +34,19 @@
   "id": "hcdn--296172",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:25+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Distinción de honor a periodistas \"Magdalena Ruiz Guiñazu\"",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución del Senado que institúye una distinción de honor para personas físicas que ejercen la tarea periodística. No tiene efecto normativo general sobre derechos u obligaciones; el título es el único texto disponible, por lo que la clasificación se basa solo en él.",
+    "afectados": [
+      "periodistas (personas físicas que desarrollan la tarea periodística)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:24:41+00:00"
+  }
 }

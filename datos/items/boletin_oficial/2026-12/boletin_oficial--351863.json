@@ -30,5 +30,12 @@
     "bytes": 60713
   },
   "texto_sha256": "cc0fd49e8ec0ba92af558b76f51e698c70abae10f9a24239ebb40e461a0bc1d8",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición 1077/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárese homologado el acuerdo y anexo I obrantes en los documentos Nros.",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

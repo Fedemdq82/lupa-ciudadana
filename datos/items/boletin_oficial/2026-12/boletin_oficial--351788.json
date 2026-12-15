@@ -30,5 +30,12 @@
     "bytes": 60347
   },
   "texto_sha256": "6f658313f64df4932ac71c48763ca5e55b7bab478f12cf0fa731ae40e24fb41e",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición 1058/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárense homologados el acuerdo, y escalas salariales obrantes a páginas 3/8 documento Nº RE-2024-102882466-APN-DGD#MT del Expediente N° EX-2024-102886278- -…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

@@ -35,5 +35,21 @@
   "id": "hcdn--296127",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:53+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Creación de una academia nacional de arquitectura y urbanismo",
+    "importancia": 2,
+    "motivo_importancia": "El título indica la creación de un único organismo nacional (Academia Nacional de Arquitectura y Urbanismo), por lo que el alcance parece limitado a esa institución. No hay texto disponible para verificar funciones, financiamiento ni efectos sobre terceros, así que se asigna el nivel más bajo compatible con lo que se sabe.",
+    "afectados": [
+      "arquitectos",
+      "urbanistas",
+      "profesionales vinculados al urbanismo"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:22:56+00:00"
+  }
 }

@@ -36,5 +36,21 @@
   "id": "hcdn--295801",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:24+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Verificación de identidad digital mediante validación biométrica en plataformas digitales y redes sociales",
+    "importancia": 3,
+    "motivo_importancia": "El título indica la creación de un sistema de verificación de identidad por validación biométrica en plataformas digitales y redes sociales, en el ámbito del RENAPER. El texto no está disponible, por lo que no se puede determinar el detalle de obligaciones ni el alcance; se asigna importancia 3 por la falta de datos.",
+    "afectados": [
+      "usuarios de plataformas digitales y redes sociales",
+      "empresas que operan plataformas digitales y redes sociales",
+      "Registro Nacional de las Personas (RENAPER)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:03:14+00:00"
+  }
 }

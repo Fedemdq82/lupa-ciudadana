@@ -32,5 +32,31 @@
     "bytes": 5877
   },
   "texto_sha256": "337875fc6731237cf13257d64f171436c1eedf25199b565f28d540a8ce8350a9",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fideicomiso con fondos públicos",
+    "regla": "fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 100/10 (Comuna Rural Amberes): FIDEICOMISO FONDO FIDUCIARIO COMUNA DE AMBERES."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Constitución de fideicomiso de administración de fondos de la Comuna Rural de Amberes",
+    "importancia": 2,
+    "motivo_importancia": "Aviso de inscripción de un fideicomiso de administración de fondos cedidos por la Comuna Rural de Amberes, con plazo de seis años, para aplicar fondos a los fines de la Ley 8.773 y a recursos nacionales y provinciales que transfiera la comuna. Alcance limitado a un organismo municipal y a sus fondos.",
+    "afectados": [
+      "Comuna Rural de Amberes",
+      "Caja Popular de Ahorros de la Provincia (fiduciario)"
+    ],
+    "ambito_territorial": "Comuna Rural de Amberes, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:18:41+00:00"
+  }
 }

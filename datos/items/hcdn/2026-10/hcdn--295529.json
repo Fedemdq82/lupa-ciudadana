@@ -35,5 +35,20 @@
   "id": "hcdn--295529",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:39+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Penas por malos tratos y actos de crueldad contra animales (modificación de la Ley 14346)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto modifica las penas de la Ley 14346 sobre malos tratos y actos de crueldad contra animales. Solo se dispone del título y sumario, sin texto articulado, por lo que se asigna la importancia mínima compatible con el alcance declarado: alcanza a quienes cometen esos delitos y tiene un alcance acotado.",
+    "afectados": [
+      "personas que cometen malos tratos o actos de crueldad contra animales",
+      "tenedores y responsables de animales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:38:41+00:00"
+  }
 }

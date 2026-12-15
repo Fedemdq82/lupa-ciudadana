@@ -30,5 +30,30 @@
     "bytes": 62048
   },
   "texto_sha256": "ae893a89a65a5860cad6f8ca51f937f50d41c5712ff2b7ccf35efd4bcd5d04bb",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Aprueba reglas o tarifas",
+    "regla": "apruebase el (presupuesto|cuadro tarifario|regimen|reglamento|procedimiento|protocolo)|apruebanse las tarifas|apruebase la reglamentacion|reglamentase",
+    "puntaje": 1,
+    "senales": [
+      "precios"
+    ],
+    "resumen": "Disposición 16/2026 (MINISTERIO DE CAPITAL HUMANO - SUBSECRETARÍA DE SEGURIDAD SOCIAL): Apruébanse las tarifas sustitutivas del Convenio de Corresponsabilidad Gremial celebrado entre la UNIÓN DE SINDICATOS DE LA INDUSTRIA MADERERA DE LA REPÚBLICA…"
+  },
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Actualización de tarifas sustitutivas del Convenio de Corresponsabilidad Gremial de la actividad foresto industrial (Chaco)",
+    "importancia": 2,
+    "motivo_importancia": "Aprueba la actualización de las tarifas sustitutivas de un Convenio de Corresponsabilidad Gremial en seguridad social que alcanza solo a la actividad foresto industrial de la Provincia del Chaco. El texto recibido es parcial (primeros 6000 caracteres), por lo que se asigna el nivel más bajo compatible con lo que surge del documento.",
+    "afectados": [
+      "trabajadores de la actividad foresto industrial de la Provincia del Chaco comprendidos en el Convenio de Corresponsabilidad Gremial",
+      "empresas de la actividad foresto industrial de la Provincia del Chaco adheridas al convenio"
+    ],
+    "ambito_territorial": "Provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:03:54+00:00"
+  }
 }

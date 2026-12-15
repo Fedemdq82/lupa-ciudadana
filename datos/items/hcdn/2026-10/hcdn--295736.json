@@ -36,5 +36,21 @@
   "id": "hcdn--295736",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:30+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Pedido de informes al Poder Ejecutivo sobre el ingreso, tránsito y egreso del senador brasileño Flavio Bolsonaro y su grupo familiar",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto solicita informes al Poder Ejecutivo sobre la entrada, permanencia y salida del territorio argentino de un senador extranjero y su grupo familiar los días 27 y 28 de octubre de 2026. No crea ni modifica normas generales; alcanza a un número muy reducido de personas y a los organismos consultados. El texto completo no fue provisto, por lo que se clasifica con la importancia más baja compatible con lo informado.",
+    "afectados": [
+      "Senador brasileño Flavio Bolsonaro",
+      "Grupo familiar del senador Flavio Bolsonaro",
+      "Poder Ejecutivo nacional (organismos migratorios y de seguridad consultados)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:53:34+00:00"
+  }
 }

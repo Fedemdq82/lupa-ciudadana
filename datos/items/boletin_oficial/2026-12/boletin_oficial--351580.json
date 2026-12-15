@@ -30,5 +30,12 @@
     "bytes": 58278
   },
   "texto_sha256": "0e54871d25029c1c18f5a0bb2fb74ccfdb807f8e202945c4f0b851b36967844e",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Bienes abandonados",
+    "regla": "considerese configurado el abandono|declarase el abandono",
+    "decidio": "reglas",
+    "resumen": "Resolución 949/2026 (ADMINISTRACIÓN NACIONAL DE AVIACIÓN CIVIL): Considérese configurado el abandono de las aeronaves, sus partes o despojos correspondientes a las matrículas LV-WND, LV-HIN, LV-JJF, LV-WYL, N343RK, N359RA y…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

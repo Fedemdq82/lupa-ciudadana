@@ -30,5 +30,35 @@
     "bytes": 66853
   },
   "texto_sha256": "2f6c506ee94ee546d75e1c601336adaaa3e4c966b4a5830de6b63763cb83acac",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Reemplaza el texto de una norma",
+    "regla": "sustituyese|sustituyense|sustituir\\b",
+    "puntaje": 3,
+    "senales": [
+      "impuestos",
+      "precios",
+      "derechos"
+    ],
+    "resumen": "Resolución 252/2026 (MINISTERIO DE ECONOMÍA - SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA): Sustitúyese el Artículo 1º de la Resolución Nº 242 de fecha 11 de diciembre de 2025, y su modificatoria Resolución N° 53 de fecha 29 de abril de 2026, ambas de…"
+  },
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Cuotas arancelarias de exportación de carne bovina (Cuota Hilton con la Unión Europea y cupo de Estados Unidos): requisitos de elegibilidad y período de inscripción del ciclo 2027",
+    "importancia": 3,
+    "motivo_importancia": "Establece que todos los postulantes a los cupos de carne bovina deben acreditar al menos un año de experiencia exportadora, extiende esa condición a los Proyectos Conjuntos, aclara que la cesión de antecedentes no sirve para acreditar elegibilidad, fija la inscripción para el ciclo comercial 2027 del cupo de Estados Unidos y habilita adelantos de cupo; alcanza a los postulantes a estos contingentes de exportación, por lo que es un efecto sectorial acotado.",
+    "afectados": [
+      "exportadores de carne bovina",
+      "Proyectos Conjuntos entre productores exportadores y asociaciones de criadores con frigoríficos",
+      "establecimientos frigoríficos (categoría Industria)",
+      "nuevos postulantes a los cupos de carne bovina",
+      "Asociación de Productores Exportadores Argentinos (APEA)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:03:06+00:00"
+  }
 }

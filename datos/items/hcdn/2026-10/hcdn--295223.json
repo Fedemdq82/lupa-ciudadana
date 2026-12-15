@@ -34,5 +34,19 @@
   "id": "hcdn--295223",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Participación de la República Argentina en el \"Escudo de las Américas\" (pedido de informes al Poder Ejecutivo)",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que solicita información al Poder Ejecutivo sobre la participación argentina en el \"Escudo de las Américas\"; no crea obligaciones ni modifica normas, y el texto disponible solo contiene el título y sumario, por lo que no se puede determinar un alcance mayor.",
+    "afectados": [
+      "Poder Ejecutivo nacional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:24:15+00:00"
+  }
 }

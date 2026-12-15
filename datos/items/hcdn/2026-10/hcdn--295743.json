@@ -36,5 +36,19 @@
   "id": "hcdn--295743",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:27+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Creación de un mecanismo nacional de implementación y seguimiento de resoluciones del sistema internacional de protección de derechos humanos",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone crear un mecanismo nacional para implementar y dar seguimiento a resoluciones del sistema internacional de derechos humanos. Solo se dispone del título y no hay texto del articulado, por lo que el alcance y los destinatarios no pueden determinarse con mayor precisión; se asigna la importancia más baja compatible con los datos disponibles.",
+    "afectados": [
+      "Organismos del Estado nacional encargados del cumplimiento de resoluciones del sistema internacional de protección de derechos humanos"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:54:01+00:00"
+  }
 }

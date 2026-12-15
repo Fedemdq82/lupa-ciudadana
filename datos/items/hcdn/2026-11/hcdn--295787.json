@@ -35,5 +35,20 @@
   "id": "hcdn--295787",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:26+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Suspensión de juicios de ejecución fiscal y de medidas cautelares para pymes",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución no vinculante que solicita al Poder Ejecutivo incorporar a las pymes al régimen de suspensión del inicio de juicios de ejecución fiscal y de la traba de medidas cautelares; por sí mismo no modifica normas ni obligaciones, y no hay texto adicional que precise el alcance del régimen.",
+    "afectados": [
+      "pymes con deudas en ejecución fiscal",
+      "contribuyentes sujetos a juicios de ejecución fiscal"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:02:18+00:00"
+  }
 }

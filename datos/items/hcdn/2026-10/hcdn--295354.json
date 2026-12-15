@@ -37,5 +37,20 @@
   "id": "hcdn--295354",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Régimen especial de alquileres para familias (REALFAM)",
+    "importancia": 2,
+    "motivo_importancia": "El título indica un régimen especial de alquileres dirigido a familias, pero no hay texto disponible para conocer su alcance, destinatarios ni efectos, por lo que se asigna la importancia más baja compatible con los datos.",
+    "afectados": [
+      "familias inquilinas",
+      "locadores de inmuebles para vivienda"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:28:23+00:00"
+  }
 }

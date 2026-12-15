@@ -30,5 +30,33 @@
     "bytes": 61581
   },
   "texto_sha256": "377b845953655aae3d8b053b2f37a4ae7912897f4ed809464cdbc273b068d44b",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "servicios"
+    ],
+    "resumen": "Decreto 1487/2026 (CONTRATOS): Apruébase el Modelo de Contrato de Préstamo BID N° 6234/OC-AR a celebrarse entre la REPÚBLICA ARGENTINA y el BANCO INTERAMERICANO DE DESARROLLO (BID) por un mo…"
+  },
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Aprobación del Contrato de Préstamo BID N° 6234/OC-AR (hasta USD 400 millones) para el Programa de Extensión de la Jornada Escolar para la Mejora de Matemática en Segundo Ciclo de Primaria",
+    "importancia": 3,
+    "motivo_importancia": "Aprueba un préstamo del BID de hasta USD 400 millones para ampliar el tiempo de enseñanza de Matemática en el segundo ciclo de primarias estatales, principalmente en escuelas más vulnerables; el alcance es sectorial y el texto no define cambios de derechos ni la cantidad exacta de escuelas o alumnos alcanzados (el texto recibido está truncado).",
+    "afectados": [
+      "alumnos del segundo ciclo de escuelas primarias estatales",
+      "escuelas primarias estatales",
+      "docentes de escuelas primarias estatales",
+      "Ministerio de Capital Humano (Secretaría de Educación)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:04:36+00:00"
+  }
 }

@@ -35,5 +35,21 @@
   "id": "hcdn--295554",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:38+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Locaciones de vivienda: protección del inquilino (modificaciones al Código Civil y Comercial)",
+    "importancia": 4,
+    "motivo_importancia": "El proyecto modifica el Código Civil y Comercial en materia de protección de inquilinos de vivienda y deroga parcialmente el DNU 70/2023, por lo que alcanzaría a personas que alquilan vivienda y a locadores de todo el país. El texto disponible solo incluye título y sumario, sin detalle de los cambios concretos.",
+    "afectados": [
+      "inquilinos de vivienda",
+      "locadores (propietarios que alquilan vivienda)",
+      "inmobiliarias y administradores de alquileres"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:40:29+00:00"
+  }
 }

@@ -30,5 +30,39 @@
     "bytes": 60142
   },
   "texto_sha256": "f9e02cef81e750d8147b2d1c4ff8aa48397d5147f2054ad869d9fbee6910b234",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, derechos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 1818/2026 (MINISTERIO DE SALUD): Asígnese transitoriamente, a partir del 24 de junio del 2025, las funciones correspondientes al cargo de Coordinación de Atención Personal, de la Subgerencia d…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Asignación transitoria de funciones de un cargo vacante en la Superintendencia de Servicios de Salud (SINEP)",
+    "importancia": 1,
+    "motivo_importancia": "Asigna transitoriamente a una agente de planta permanente las funciones de un cargo vacante de Coordinación de Atención Personal en la Superintendencia de Servicios de Salud, con efecto desde el 24/06/2025. Es un trámite interno de personal sin efecto general sobre la población; el texto recibido está truncado y no incluye la totalidad de los artículos.",
+    "afectados": [
+      "agente de planta permanente de la Superintendencia de Servicios de Salud",
+      "personal de la Superintendencia de Servicios de Salud"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:10:34+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Asigna transitoriamente a una agente de planta permanente las funciones de un cargo vacante de Coordinación de Atención Personal en la Superintendencia de Servicios de Salud, con efecto desde el 24/06/2025. Es un trámite interno de personal sin efecto general sobre la población; el texto recibido está truncado y no incluye la totalidad de los artículos.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 1818/2026 (MINISTERIO DE SALUD): Asígnese transitoriamente, a partir del 24 de junio del 2025, las funciones correspondientes al cargo de Coordinación de Atención Personal, de la Subgerencia d…",
+    "fecha": "2026-12-15T16:10:34+00:00"
+  }
 }

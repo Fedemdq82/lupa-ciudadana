@@ -35,5 +35,25 @@
   "id": "hcdn--296186",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Presupuestos mínimos para conservación, restauración y retribución de servicios ecosistémicos (capital natural)",
+    "importancia": 3,
+    "motivo_importancia": "Según el sumario, es un marco nacional que crea una política y un registro de servicios ecosistémicos, un fondo, un banco de proyectos, una tasa nacional de registro y verificación, y un régimen de sanciones. El texto completo no fue provisto, por lo que se asigna importancia 3 por el alcance que surge del sumario; no se puede determinar el impacto fiscal ni las obligaciones concretas para cada sector.",
+    "afectados": [
+      "titulares de tierras y propietarios de predios con servicios ecosistémicos",
+      "productores agropecuarios y forestales",
+      "pueblos indígenas y comunidades campesinas",
+      "pequeños productores",
+      "provincias y municipios",
+      "organismos verificadores y certificadores",
+      "proveedores y compradores de servicios ecosistémicos"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:25:43+00:00"
+  }
 }

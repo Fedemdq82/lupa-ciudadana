@@ -35,5 +35,19 @@
   "id": "hcdn--295802",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:24+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Régimen de simplificación de saldos técnicos del Impuesto al Valor Agregado",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto crea un régimen de simplificación de saldos técnicos de IVA dirigido a empresas industriales. Alcanza a un sector productivo acotado. No hay texto disponible para medir el alcance fiscal ni los requisitos, por lo que se asigna la importancia sectorial mínima compatible con el título.",
+    "afectados": [
+      "empresas industriales con saldos técnicos de IVA a favor"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:03:19+00:00"
+  }
 }

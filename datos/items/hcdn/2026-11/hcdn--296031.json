@@ -37,5 +37,22 @@
   "id": "hcdn--296031",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:13+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Entornos saludables en ámbitos educativos, laborales, deportivos y comunitarios",
+    "importancia": 3,
+    "motivo_importancia": "El título indica un régimen nacional para entornos saludables en ámbitos educativos, laborales, deportivos y comunitarios, pero no hay texto disponible para conocer las obligaciones ni los destinatarios; se asigna el nivel mínimo compatible con un régimen nacional de alcance sectorial acotado.",
+    "afectados": [
+      "personas que asisten a establecimientos educativos",
+      "trabajadores y empleadores en ámbitos laborales",
+      "participantes de actividades deportivas",
+      "comunidades locales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:15:54+00:00"
+  }
 }

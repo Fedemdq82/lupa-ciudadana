@@ -31,5 +31,12 @@
     "bytes": 25236
   },
   "texto_sha256": "363f182be45b966abc1bbf090b6e99168a52325ec410b0dcf42e430120923e8d",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Recurso de un particular",
+    "regla": "no hacer lugar|no ha lugar|hacer lugar",
+    "decidio": "reglas",
+    "resumen": "Resolución 519 (DPJ): NO HACER LUGAR a la denuncia e impugnación formuladas por el asociado D'AMATO DARDO ENZO, D.N.I. N.º 25.211.182, mediante Expediente N.º 4875/211/2026, de fech…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

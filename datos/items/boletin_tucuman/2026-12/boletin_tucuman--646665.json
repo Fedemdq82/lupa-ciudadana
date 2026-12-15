@@ -32,5 +32,34 @@
     "bytes": 9969
   },
   "texto_sha256": "c484a7a0004ca048aa945922b617df9c8f9a07fb79d96ac6cc732bfedb8995e9",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: ley",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Ley 10038: PROGRAMA PROVINCIAL DE PROMOCION DIGITAL DE LOS VINOS TUCUMANOS Artículo 1º.- Créase el \"Programa Provincial de Promoción Digital de los Vinos Tucumanos\", con…"
+  },
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Promoción digital de vinos tucumanos (código QR oficial y plataforma digital)",
+    "importancia": 2,
+    "motivo_importancia": "Crea un programa provincial de adhesión voluntaria, con una plataforma digital y un código QR oficial para bodegas, viñateros y emprendimientos vitivinícolas inscriptos en Tucumán; la inscripción en el Registro Provincial de Bodegas y Emprendimientos Enoturísticos es obligatoria para acceder al QR. Alcance acotado a un sector provincial.",
+    "afectados": [
+      "bodegas inscriptas en Tucumán",
+      "productores viñateros de Tucumán",
+      "emprendimientos artesanales vitivinícolas inscriptos en Tucumán",
+      "restaurantes, bares, confiterías y alojamientos turísticos (puntos de exhibición del QR, de adhesión voluntaria)",
+      "municipios (invitados a adherir)"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:22:25+00:00"
+  }
 }

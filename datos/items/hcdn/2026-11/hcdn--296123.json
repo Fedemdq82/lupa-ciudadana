@@ -34,5 +34,19 @@
   "id": "hcdn--296123",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:54+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Reconocimiento a deportista por medalla de plata en natación",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa reconocimiento al nadador Lautaro Tedesco por la medalla de plata en los 200 metros en los Juegos Binacionales de La Araucanía. No modifica derechos ni obligaciones; es una declaración ceremonial.",
+    "afectados": [
+      "nadador Lautaro Tedesco"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:22:38+00:00"
+  }
 }

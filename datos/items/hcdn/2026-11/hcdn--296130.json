@@ -34,5 +34,19 @@
   "id": "hcdn--296130",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:53+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Reconocimiento a la trayectoria del arquitecto Víctor Saúl Pelli vinculada a la producción social del hábitat",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución ceremonial que expresa reconocimiento a la trayectoria de un arquitecto; no crea obligaciones ni derechos ni tiene efectos fiscales o regulatorios.",
+    "afectados": [
+      "arquitecto Víctor Saúl Pelli (homenajeado)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:23:07+00:00"
+  }
 }

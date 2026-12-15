@@ -34,5 +34,21 @@
   "id": "hcdn--295597",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:41+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Distinción honorífica: declaración de la Provincia de Santa Fe como Capital Nacional del Deporte",
+    "importancia": 1,
+    "motivo_importancia": "El proyecto declara a la Provincia de Santa Fe como Capital Nacional del Deporte con fines de reconocimiento y difusión, sin crear obligaciones ni derechos ni asignar recursos según el sumario oficial. Alcanza a la provincia en su carácter simbólico.",
+    "afectados": [
+      "habitantes de la Provincia de Santa Fe",
+      "clubes y ligas deportivas santafesinas",
+      "deportistas de la provincia"
+    ],
+    "ambito_territorial": "Provincia de Santa Fe",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:43:42+00:00"
+  }
 }

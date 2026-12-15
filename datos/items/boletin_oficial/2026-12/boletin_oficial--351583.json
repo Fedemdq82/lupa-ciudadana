@@ -30,5 +30,30 @@
     "bytes": 58229
   },
   "texto_sha256": "a1ea51e419fef84d1d16664d20f56943a86b9e8ef1601607a27bfad8ce433fc4",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Resolución 2125/2026 (MINISTERIO DE ECONOMÍA): Apruébase el Plan de Acción y Presupuesto para el ejercicio 2027 de la Superintendencia de Bienestar de la Policía Federal Argentina, actuante en el ámbito del…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Presupuesto: aprobación del Plan de Acción y Presupuesto 2027 de la Superintendencia de Bienestar de la Policía Federal Argentina",
+    "importancia": 2,
+    "motivo_importancia": "Aprueba el presupuesto 2027 de un único organismo (la obra social de la Policía Federal Argentina), con ingresos corrientes estimados en $350.054 millones y gastos corrientes en $343.867 millones; alcanza al organismo y a sus beneficiarios.",
+    "afectados": [
+      "Superintendencia de Bienestar de la Policía Federal Argentina",
+      "afiliados y beneficiarios de la obra social de la Policía Federal Argentina"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:02:55+00:00"
+  }
 }

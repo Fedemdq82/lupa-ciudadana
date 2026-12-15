@@ -31,5 +31,12 @@
     "bytes": 21425
   },
   "texto_sha256": "58faf5290f920f0fac8f611e47b37c5ab2c249faef9657e3c4226b7500f3d73c",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Recurso de un particular",
+    "regla": "no hacer lugar|no ha lugar|hacer lugar",
+    "decidio": "reglas",
+    "resumen": "Resolución 518 (DPJ): NO HACER LUGAR a la denuncia e impugnación formulada en todas sus partes por el Sr. SERGIO DANIEL LEAVY, D.N.I. N.º 18.366.256, mediante Expedientes N.º 4824/2…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

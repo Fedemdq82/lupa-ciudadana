@@ -34,5 +34,19 @@
   "id": "hcdn--296063",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:10+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Régimen tributario para damnificados por explosión e incendio en Remedios de Escalada",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto crea un régimen tributario dirigido a los damnificados por la explosión e incendio del 13 de noviembre de 2026 en Remedios de Escalada; alcanza a un grupo acotado de personas de una zona determinada. El texto de comienzo no está disponible, por lo que no se pueden precisar los beneficios ni los impuestos comprendidos.",
+    "afectados": [
+      "personas damnificadas por la explosión e incendio del 13 de noviembre de 2026 en Remedios de Escalada"
+    ],
+    "ambito_territorial": "Remedios de Escalada, provincia de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:18:29+00:00"
+  }
 }

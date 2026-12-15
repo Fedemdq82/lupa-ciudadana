@@ -35,5 +35,20 @@
   "id": "hcdn--295713",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:31+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Pedido de informes sobre la exoneración de una investigadora del INTA",
+    "importancia": 2,
+    "motivo_importancia": "Pedido de informes al Poder Ejecutivo sobre la exoneración de una investigadora del INTA dispuesta por su Consejo Directivo. Alcanza a una persona y al organismo, sin cambiar normas de efecto general. El texto disponible es solo el título y el sumario, sin detalle de los puntos consultados.",
+    "afectados": [
+      "Investigadora Virginia Carolina Aparicio",
+      "Personal científico-técnico del Instituto Nacional de Tecnología Agropecuaria (INTA)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:51:50+00:00"
+  }
 }

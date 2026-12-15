@@ -34,5 +34,19 @@
   "id": "hcdn--295446",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:46+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por el 115° aniversario de la localidad de Colonia Aborigen",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa beneplácito por la conmemoración del aniversario de una localidad chaqueña; no tiene efectos normativos sobre derechos u obligaciones.",
+    "afectados": [
+      "habitantes de la localidad de Colonia Aborigen"
+    ],
+    "ambito_territorial": "Provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:33:00+00:00"
+  }
 }

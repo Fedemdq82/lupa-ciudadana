@@ -30,5 +30,12 @@
     "bytes": 52714
   },
   "texto_sha256": "2607d5b39751a512d43da23a0cc96c48f5baeacee3d33e139741a6f76da6f0b8",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1475/2026 (MINISTERIO PÚBLICO): Nómbrase FISCAL ANTE LOS JUZGADOS NACIONALES EN LO CRIMINAL Y CORRECCIONAL DE LA CAPITAL FEDERAL, FISCALÍA N° 38, al doctor Gustavo AMELOTTI (D.N.I. N° 26.737.…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

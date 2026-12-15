@@ -30,5 +30,34 @@
     "bytes": 76439
   },
   "texto_sha256": "f4636aa4f2e14dde7ddb4f388b5f96ae0d8d87a3bd43d68168a105e5104222b6",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: derechos, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 1994/2026 (MINISTERIO DE ECONOMÍA): Iníciase, en el marco de lo establecido en el artículo 1° del decreto 286 del 24 de abril de 2025 y en el artículo 1° del decreto 1107 del 25 de septiembre de…"
+  },
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Privatización de las acciones de ENARSA en las sociedades TMB SA y TSM SA (centrales termoeléctricas)",
+    "importancia": 3,
+    "motivo_importancia": "Inicia la venta, mediante licitación pública nacional e internacional, de la totalidad de las acciones que ENARSA posee en TMB SA (Central Termoeléctrica Manuel Belgrano, 823 MW, Campana, Buenos Aires) y TSM SA (Central Termoeléctrica Timbúes, 865 MW, Santa Fe). Alcance sectorial acotado a dos sociedades; el texto recibido está truncado en los considerandos y no incluye el dispositivo resolutivo completo.",
+    "afectados": [
+      "ENARSA (Energía Argentina Sociedad Anónima)",
+      "Termoeléctrica Manuel Belgrano SA (TMB SA)",
+      "Termoeléctrica José de San Martín SA (TSM SA)",
+      "agentes generadores del MEM adheridos al FONINVEMEM",
+      "oferentes potencialmente interesados en la licitación"
+    ],
+    "ambito_territorial": "Provincias de Buenos Aires (Campana) y Santa Fe (Timbúes)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:04:57+00:00"
+  }
 }

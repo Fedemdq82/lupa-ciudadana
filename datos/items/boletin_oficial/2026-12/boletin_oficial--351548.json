@@ -30,5 +30,12 @@
     "bytes": 52611
   },
   "texto_sha256": "3e03a340f81355b64507cbb23119fe1f5f071f71ee5253f7cd2e24663825d4d0",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1459/2026 (JUSTICIA): Nómbrase JUEZA DEL JUZGADO FEDERAL DE PRIMERA INSTANCIA DE LA SEGURIDAD SOCIAL N° 8 DE LA CAPITAL FEDERAL a la doctora María de los Ángeles SAPIN (D.N.I. Nº 24…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

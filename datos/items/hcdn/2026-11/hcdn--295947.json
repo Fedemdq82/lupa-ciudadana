@@ -34,5 +34,20 @@
   "id": "hcdn--295947",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un documental sobre la historia del Canal 7",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución que declara de interés de la Cámara el documental \"ATC, la lucha continua\"; no tiene efectos normativos sobre derechos u obligaciones de la población.",
+    "afectados": [
+      "productores y realizadores del documental",
+      "público audiovisual"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:13:20+00:00"
+  }
 }

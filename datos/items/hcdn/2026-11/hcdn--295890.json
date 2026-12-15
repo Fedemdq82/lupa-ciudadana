@@ -36,5 +36,21 @@
   "id": "hcdn--295890",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:18+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Régimen de promoción de inversiones para la reactivación de yacimientos maduros y pozos inactivos convencionales (hidrocarburos)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto crea un régimen de promoción de inversiones para reactivar yacimientos maduros y pozos inactivos convencionales, con alcance sectorial en la actividad hidrocarburífera. No se dispone del texto del articulado, así que no se pueden verificar beneficios, plazos ni destinatarios exactos; se asigna importancia 3 por ser una regulación sectorial acotada.",
+    "afectados": [
+      "empresas operadoras de yacimientos de hidrocarburos convencionales",
+      "titulares de yacimientos maduros y pozos inactivos",
+      "provincias productoras de hidrocarburos (según adhesión al régimen)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:09:56+00:00"
+  }
 }

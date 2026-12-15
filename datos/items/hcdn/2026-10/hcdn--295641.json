@@ -35,5 +35,20 @@
   "id": "hcdn--295641",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:34+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Inclusión laboral de personas con discapacidad en el sector público nacional (pedido de informes)",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre el cumplimiento de la inclusión laboral de personas con discapacidad en el sector público nacional. No modifica normas ni obligaciones; solo solicita información. Como el texto completo no está disponible, se asigna la importancia más baja compatible con el título.",
+    "afectados": [
+      "personas con discapacidad",
+      "organismos del sector público nacional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:46:44+00:00"
+  }
 }

@@ -34,5 +34,20 @@
   "id": "hcdn--295838",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:23+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de la Cámara por designación de la localidad de Huaco como \"Kilómetro 0 del folclore nacional\"",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración ceremonial que expresa interés legislativo por la designación de la localidad de Huaco como \"Kilómetro 0 del folclore nacional\"; no crea obligaciones ni derechos y el texto disponible no describe efectos adicionales.",
+    "afectados": [
+      "habitantes de la localidad de Huaco",
+      "comunidad folclórica de la zona"
+    ],
+    "ambito_territorial": "Localidad de Huaco, departamento Jáchal, provincia de San Juan",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:05:52+00:00"
+  }
 }

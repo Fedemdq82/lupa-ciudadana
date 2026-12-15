@@ -34,5 +34,20 @@
   "id": "hcdn--296211",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Reconocimiento a una trayectoria institucional (proyecto de declaración)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que reconoce la labor de José Benjamín Pérez Matos, presidente fundador del Centro del Reino de Paz y Justicia, por más de 25 años de trabajo en la República Argentina. No tiene efecto normativo general.",
+    "afectados": [
+      "Presidente fundador del Centro del Reino de Paz y Justicia",
+      "Integrantes de la institución"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:27:28+00:00"
+  }
 }

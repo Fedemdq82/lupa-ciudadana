@@ -31,5 +31,12 @@
     "bytes": 12166
   },
   "texto_sha256": "79a6afff9a5b62dc6852bea027b527bc3d3bf3bab74d4e392b7e2bae765868b6",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Baja de personal",
+    "regla": "dispongase la desafectacion|disponese la desafectacion|desafectase|cese\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 2897/7 (SES): Dispónese la desafectación y cese inmediato del señor Benjamín Eduardo Díaz, DNI N° 44.189.351 Personal Transitorio Policial (PTP) del Departamento General de…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

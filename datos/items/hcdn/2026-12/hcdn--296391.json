@@ -35,5 +35,22 @@
   "id": "hcdn--296391",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Difusión de resultados de evaluaciones educativas identificando instituciones (DNU 1483/2026)",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución de pedido de informes al Poder Ejecutivo sobre el DNU 1483/2026, que habilita la difusión de resultados de evaluaciones educativas identificando a cada institución. No tiene efecto normativo directo; el texto disponible es solo el título y el sumario, sin contenido del DNU ni de las preguntas, por lo que se asigna la importancia más baja compatible con lo que se sabe.",
+    "afectados": [
+      "establecimientos educativos",
+      "estudiantes",
+      "docentes",
+      "familias de estudiantes"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:39:11+00:00"
+  }
 }

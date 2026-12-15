@@ -32,5 +32,12 @@
     "bytes": 6271
   },
   "texto_sha256": "653169ba7b7a77632a6da68e899b66c6faec2df51feeab9338daec7d6dfe0559",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Resolución 546 (DPJ): APRUEBESE la REFORMA DEL ESTATUTO DE LA FUNDACION DEPARTAMENTO JIMENEZ con domicilio legal en la Ciudad de YERBA BUENA, Dpto.",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

@@ -34,5 +34,20 @@
   "id": "hcdn--295985",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Pedido de acuerdo del Senado para designación de juez nacional de primera instancia en lo civil",
+    "importancia": 1,
+    "motivo_importancia": "Es una solicitud de acuerdo para un nuevo nombramiento de un juez en el Juzgado Nacional de Primera Instancia en lo Civil N° 33 de la Capital Federal; alcanza a un único cargo judicial y no contiene cambios de normas generales.",
+    "afectados": [
+      "Justiciables del Juzgado Nacional de Primera Instancia en lo Civil N° 33",
+      "Dr. Horacio Alejandro Liberti (candidato propuesto)"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires (Capital Federal)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:14:40+00:00"
+  }
 }

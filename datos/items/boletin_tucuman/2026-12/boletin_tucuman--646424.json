@@ -32,5 +32,12 @@
     "bytes": 9018
   },
   "texto_sha256": "50dd5631aa523b63971ee261453cf71b28292544432aba7a2365ef5477432d65",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de un empleado",
+    "regla": "concedese licencia|conceder licencia|concedese la vacacion|conceder la vacacion",
+    "decidio": "reglas",
+    "resumen": "Decreto 3026/1: Concédese la Vacación Anual Ordinaria prevista en la Ley Nº 5.473 (Art 26°- Texto Consolidado) y en el Decreto Nº 646/1-83 (Art. 34°), reglamentario de aquella…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

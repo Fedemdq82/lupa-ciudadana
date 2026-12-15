@@ -35,5 +35,22 @@
   "id": "hcdn--296165",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:25+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Protección de fauna marina: prohibición de captura, importación, exhibición y tenencia de orcas en cautiverio",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto prohíbe la captura, importación, exhibición y tenencia de orcas en cautiverio en todo el país, pero según el título y el sumario alcanza a una especie sin ejemplares en cautiverio declarados en el texto disponible, por lo que el alcance práctico parece limitado a establecimientos que podrían exhibir la especie y a las autoridades de fauna marina. El comienzo del texto no fue provisto, así que no se pueden verificar detalles de sanciones ni excepciones.",
+    "afectados": [
+      "establecimientos que exhiben fauna marina (parques acuáticos, delfinarios)",
+      "centros de rescate y rehabilitación de fauna marina",
+      "organismos de control de fauna marina y ambiente",
+      "público visitante de espectáculos con cetáceos"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:24:11+00:00"
+  }
 }

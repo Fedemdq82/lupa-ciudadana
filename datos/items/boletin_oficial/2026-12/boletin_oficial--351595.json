@@ -30,5 +30,12 @@
     "bytes": 55444
   },
   "texto_sha256": "9661c85e0b42e1cb384fe66539e57a47088804001f2e4c70746b47d6e8c5080e",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "dase por designad|danse por designad|dese por designad",
+    "decidio": "reglas",
+    "resumen": "Resolución 1796/2026 (MINISTERIO DE SALUD): Dase por designado, a partir del 13 de octubre del 2026, al contador Santiago TORRES, DNI Nº 14.518.296, en el cargo extraescalafonario de GERENTE DE ADMINISTR…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

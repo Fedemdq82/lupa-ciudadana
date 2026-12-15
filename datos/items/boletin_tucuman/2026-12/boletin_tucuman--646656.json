@@ -32,5 +32,38 @@
     "bytes": 6323
   },
   "texto_sha256": "351acd235774fed775321610ff8c3585ca2904ef97dc084298e6b5af60ec55b8",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "servicios"
+    ],
+    "resumen": "Decreto 2924/3 (MEyP): Autorízase al Sr. Ministro de Economía y Producción, C.P. Daniel Víctor Abad a trasladarse -utilizando la vía aérea- a la Ciudad Autónoma de Buenos Aires el dí…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Autorización de viaje oficial de ministro y encargado de la cartera",
+    "importancia": 1,
+    "motivo_importancia": "Autoriza al ministro de Economía y Producción de Tucumán a viajar a la Ciudad Autónoma de Buenos Aires el 30/11/2026 por una misión oficial, encarga la atención de la cartera al ministro de Gobierno y Justicia e imputa gastos de pasajes y viáticos a partidas presupuestarias. Es un trámite interno sin efecto general.",
+    "afectados": [
+      "Ministerio de Economía y Producción de Tucumán",
+      "Ministerio de Gobierno y Justicia de Tucumán (encargado de la atención de la cartera)"
+    ],
+    "ambito_territorial": "provincial/tucuman",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:21:53+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Autoriza al ministro de Economía y Producción de Tucumán a viajar a la Ciudad Autónoma de Buenos Aires el 30/11/2026 por una misión oficial, encarga la atención de la cartera al ministro de Gobierno y Justicia e imputa gastos de pasajes y viáticos a partidas presupuestarias. Es un trámite interno sin efecto general.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Decreto 2924/3 (MEyP): Autorízase al Sr. Ministro de Economía y Producción, C.P. Daniel Víctor Abad a trasladarse -utilizando la vía aérea- a la Ciudad Autónoma de Buenos Aires el dí…",
+    "fecha": "2026-12-15T16:21:53+00:00"
+  }
 }

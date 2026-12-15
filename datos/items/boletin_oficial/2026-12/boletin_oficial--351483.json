@@ -30,5 +30,31 @@
     "bytes": 65330
   },
   "texto_sha256": "780ac793d6509e877e0db9a85e8299ff20483fec10756cce59bada6c700b01cf",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Agrega algo a una norma",
+    "regla": "incorporase|incorporanse|incorporar\\b",
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 2121/2026 (MINISTERIO DE ECONOMÍA): Incorpóranse al Régimen de Control de Identificación de Pasajeros de los servicios de transporte por automotor de pasajeros de carácter interjurisdiccional apr…"
+  },
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Transporte automotor internacional de pasajeros: incorporación al Régimen de Control de Identificación de Pasajeros y declaración de Lista de Pasajeros",
+    "importancia": 3,
+    "motivo_importancia": "Incorpora a los servicios regulares internacionales de transporte automotor de pasajeros prestados por transportistas de bandera argentina, en el marco del ATIT, al Régimen de Control de Identificación de Pasajeros, y habilita la declaración de la Lista de Pasajeros por el Sistema Único de Datos. Es regulación técnica con efectos para un sector acotado; el texto recibido está truncado, por lo que la parte dispositiva no fue visible.",
+    "afectados": [
+      "empresas de transporte automotor de pasajeros de carácter internacional de bandera argentina",
+      "pasajeros de servicios regulares internacionales de transporte automotor"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:01:29+00:00"
+  }
 }

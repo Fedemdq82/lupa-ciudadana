@@ -32,5 +32,12 @@
     "bytes": 6046
   },
   "texto_sha256": "ae819b79bc839c2a81eb0ed3c7595a1c8b01c715448832ca1335864f490c3925",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 3145/3 (MEyP): Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido en el Decreto N° 1998/3 (ME)-2023.- ARTICULO 2º.- El presente Decreto ser…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

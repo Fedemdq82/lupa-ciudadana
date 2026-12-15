@@ -35,5 +35,20 @@
   "id": "hcdn--295999",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:15+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Ética en la función pública: modificaciones a la Ley 25188 sobre integridad, transparencia y lealtad constitucional",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto modifica la Ley 25188 de ética en el ejercicio de la función pública, según su título. Alcanza a quienes desempeñan funciones públicas nacionales. No hay texto disponible, así que no se pueden verificar los cambios concretos; se asigna importancia 3 por criterio de cautela.",
+    "afectados": [
+      "funcionarios y agentes públicos nacionales",
+      "personas comprendidas en el régimen de la Ley 25188"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:14:46+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 53445
   },
   "texto_sha256": "81de2fd7bc34dd63ff892b7925d3ab328b3d92b21ca66dd24d26a41e8292cf71",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN): Autorizar la fusión por absorción de GGAL SEGUROS S.A.U. y GALICIA SEGUROS S.A.U., en calidad de sociedades absorbidas, por parte de SEGUROS GALICIA S.A., en c…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

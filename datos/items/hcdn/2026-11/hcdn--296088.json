@@ -34,5 +34,19 @@
   "id": "hcdn--296088",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:55+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Declaraciones del Ministerio de Relaciones Exteriores sobre el proceso electoral de Brasil",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución no vinculante que expresa rechazo a declaraciones del ministro de Relaciones Exteriores, Comercio Internacional y Culto sobre el proceso electoral de Brasil; no crea obligaciones ni cambia derechos de la población.",
+    "afectados": [
+      "Ministerio de Relaciones Exteriores, Comercio Internacional y Culto"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:20:08+00:00"
+  }
 }

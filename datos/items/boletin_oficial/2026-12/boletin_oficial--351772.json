@@ -30,5 +30,12 @@
     "bytes": 55617
   },
   "texto_sha256": "b47fab56b9d2840f18eab15a1db4ef699847ee8bea76907d6ec55576c8355f38",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS): y sgtes del citado texto legal, registrándose el antecedente infraccional correspondiente.",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

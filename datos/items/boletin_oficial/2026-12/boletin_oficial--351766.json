@@ -30,5 +30,30 @@
     "bytes": 62025
   },
   "texto_sha256": "6fe8edf14adfa5d1853caa7c60f6e268fb36c795f2053e180d2367b27593bc14",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Deroga una norma",
+    "regla": "derogase|deroganse|derogar\\b",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Disposición 1406/2026 (POLICÍA DE SEGURIDAD AEROPORTUARIA): Derógase la Disposición PSA N° 752/12. ARTÍCULO 2º.- Apruébase el “Protocolo General de Actuación ante Personas con Discapacidad - PGA Nº 1”, que como Anexo (D…"
+  },
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Protocolo General de Actuación ante Personas con Discapacidad en procedimientos y controles de seguridad aeroportuaria",
+    "importancia": 3,
+    "motivo_importancia": "Modifica el protocolo interno de la Policía de Seguridad Aeroportuaria que alcanza al personal que realiza seguridad preventiva en aeropuertos y afecta el trato a pasajeros con discapacidad visible o invisible en controles de seguridad. Alcance sectorial acotado; el texto recibido es solo el comienzo y no incluye el articulado completo.",
+    "afectados": [
+      "personal de la Policía de Seguridad Aeroportuaria que cumple tareas de seguridad preventiva",
+      "pasajeros con discapacidad visible o invisible en aeropuertos del Sistema Nacional de Aeropuertos"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:08:48+00:00"
+  }
 }

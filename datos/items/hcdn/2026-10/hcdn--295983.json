@@ -34,5 +34,21 @@
   "id": "hcdn--295983",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:34+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por fiesta nacional",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito por la Fiesta Nacional del Algodón 2026, a realizarse en Presidencia Roque Sáenz Peña, Chaco, del 6 al 8 de noviembre. No crea obligaciones ni derechos generales.",
+    "afectados": [
+      "habitantes de Presidencia Roque Sáenz Peña",
+      "productores algodoneros",
+      "organizadores de la fiesta"
+    ],
+    "ambito_territorial": "Provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:57:32+00:00"
+  }
 }

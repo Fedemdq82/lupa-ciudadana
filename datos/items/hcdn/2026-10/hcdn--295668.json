@@ -34,5 +34,20 @@
   "id": "hcdn--295668",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:44+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de la participación escolar en una competencia de robótica (Infomatrix Sudamericana - Robomatrix Argentina 2026)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa el interés del Senado por la participación de la Escuela 4694 San Leonardo Murialdo y del CHIP 8203 Centro de Computación Educativa en un evento de robótica en Realicó. No crea obligaciones ni derechos generales; es un acto ceremonial de alcance limitado.",
+    "afectados": [
+      "estudiantes y docentes de la Escuela 4694 San Leonardo Murialdo",
+      "estudiantes y docentes del CHIP 8203 Centro de Computación Educativa"
+    ],
+    "ambito_territorial": "Ciudad de Rosario de la Frontera, provincia de Salta (la competencia se realiza en Realicó, provincia de La Pampa)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:48:40+00:00"
+  }
 }

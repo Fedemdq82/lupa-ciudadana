@@ -32,5 +32,32 @@
     "bytes": 5870
   },
   "texto_sha256": "e54f678ce2e01686b2c5697f35da9f82c20832641ac033d854b7d05d45570041",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fideicomiso con fondos públicos",
+    "regla": "fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 100/10 (Comuna Rural Escaba): FIDEICOMISO FONDO FIDUCIARIO COMUNA DE ESCABA."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Fideicomiso de administración de fondos de la Comuna Rural de Escaba",
+    "importancia": 2,
+    "motivo_importancia": "Aviso de inscripción de un contrato de fideicomiso por el que la Comuna Rural de Escaba cede fondos en propiedad fiduciaria a la Caja Popular de Ahorros de la Provincia, para aplicarlos a préstamos de la Ley 8.773 y a recursos nacionales y provinciales transferidos por la comuna. Alcance limitado a una comuna, con plazo de seis años.",
+    "afectados": [
+      "habitantes de la Comuna Rural de Escaba",
+      "Comuna Rural de Escaba (fiduciante y fideicomisaria)",
+      "Caja Popular de Ahorros de la Provincia (fiduciario)"
+    ],
+    "ambito_territorial": "Comuna Rural de Escaba, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:18:09+00:00"
+  }
 }

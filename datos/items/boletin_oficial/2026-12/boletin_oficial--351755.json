@@ -30,5 +30,33 @@
     "bytes": 71648
   },
   "texto_sha256": "10a2de89c256104f4553e10628b66a567713d281b449e6751b1ec9991f945159",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, impuestos, precios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "impuestos",
+      "precios"
+    ],
+    "resumen": "Resolución Conjunta 71/2026 (MINISTERIO DE ECONOMÍA - SECRETARÍA DE FINANZAS Y SECRETARÍA DE HACIENDA): Dispónese la emisión de la “Letra del Tesoro Nacional capitalizable en pesos con vencimiento 16 de abril de 2027”, que se colocará en el marco de las normas de…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Deuda pública: emisión de letras y bonos del Tesoro Nacional mediante licitación por efectivo",
+    "importancia": 3,
+    "motivo_importancia": "Dispone la emisión de cuatro letras del Tesoro y ampliaciones de tres bonos del Tesoro (en pesos, con ajuste CER, dual CER/TAMAR y vinculados al dólar) por hasta montos nominales determinados, a colocar en una licitación del 11/12/2026. Alcance acotado al mercado de deuda pública; el texto analizado es parcial (primeros 6000 caracteres) y no detalla el resto de las condiciones.",
+    "afectados": [
+      "Tesoro Nacional",
+      "inversores y suscriptores de títulos de deuda pública",
+      "entidades financieras que participan en licitaciones de deuda pública"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:07:52+00:00"
+  }
 }

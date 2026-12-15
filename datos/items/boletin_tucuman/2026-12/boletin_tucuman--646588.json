@@ -32,5 +32,37 @@
     "bytes": 6371
   },
   "texto_sha256": "ad4385c40b68c021e0d2e465dce58ac2d53970c7eabcc0c20b5939fdc2952fc8",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "ACUERDO N° 4757/ (TC) del 09/12/2026: de la Ley de Administración Financiera."
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Juicio de cuentas: declaración de rebeldía de funcionarios de una comuna rural por falta de regularización de un comprobante de observación",
+    "importancia": 2,
+    "motivo_importancia": "Declara la rebeldía de dos funcionarios de la Comuna Rural de Lamadrid (un Comisionado Comunal y una Secretaria Habilitada) en un juicio de cuentas por la falta de regularización del Comprobante de Observación N° 3196 por $216.872.335,56. Alcance limitado a un organismo municipal y dos personas; no tiene efecto general.",
+    "afectados": [
+      "Comisionado Comunal de la Comuna Rural de Lamadrid",
+      "Secretaria Habilitada de la Comuna Rural de Lamadrid"
+    ],
+    "ambito_territorial": "Comuna Rural de Lamadrid, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:20:19+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Declara la rebeldía de dos funcionarios de la Comuna Rural de Lamadrid (un Comisionado Comunal y una Secretaria Habilitada) en un juicio de cuentas por la falta de regularización del Comprobante de Observación N° 3196 por $216.872.335,56. Alcance limitado a un organismo municipal y dos personas; no tiene efecto general.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "ACUERDO N° 4757/ (TC) del 09/12/2026: de la Ley de Administración Financiera.",
+    "fecha": "2026-12-15T16:20:19+00:00"
+  }
 }

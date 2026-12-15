@@ -30,5 +30,30 @@
     "bytes": 56316
   },
   "texto_sha256": "5f35581e441df8933a251bd76456d7d9890ce6bddb53a3b7947a6c5a94d1f2e5",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Disposición 2542/2026 (MINISTERIO DE SALUD - SUBSECRETARÍA DE INSTITUTOS Y FISCALIZACIÓN): Renuévese el reconocimiento a la ASOCIACIÓN DE PSIQUIATRAS ARGENTINOS (APSA), CUIT 30-61997680-7 como Entidad Científica Certificante de la especialidad médica…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Reconocimiento de entidad certificante de especialidad médica (psiquiatría)",
+    "importancia": 2,
+    "motivo_importancia": "Renueva por cinco años, desde el 1 de noviembre de 2026, el reconocimiento de la Asociación de Psiquiatras Argentinos (APSA) como entidad certificante de la especialidad de psiquiatría, y habilita a la Dirección Nacional de Habilitación, Fiscalización y Sanidad de Fronteras a autorizar el anuncio como especialista a quienes presenten esa certificación. Alcance limitado a un organismo y a una especialidad médica.",
+    "afectados": [
+      "Asociación de Psiquiatras Argentinos (APSA)",
+      "médicos psiquiatras y profesionales que buscan anunciarse como especialistas en psiquiatría"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:02:30+00:00"
+  }
 }

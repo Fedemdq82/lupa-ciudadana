@@ -32,5 +32,36 @@
     "bytes": 16120
   },
   "texto_sha256": "d6df3d84114dc7376a4954cf38db72d47c0a0e72fa39c4db4635cf0f0c729360",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, precios, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "precios",
+      "servicios"
+    ],
+    "resumen": "Decreto 3059/3 (MEyP): Otórgase al personal permanente, transitorio, jornalizado y/o contratado cuyo haber se equipare a categorías presupuestarias de la Administración Pública Centr…"
+  },
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Ayuda social única para personal de la Administración Pública provincial (sumas no remunerativas)",
+    "importancia": 3,
+    "motivo_importancia": "Otorga por única vez una ayuda equivalente al 50% de una cuota mensual de las sumas no remunerativas y no bonificables, pagadera con el SAC 2026 (segundo semestre), a personal de distintos escalafones y organismos provinciales; el efecto es único y acotado al sector público provincial.",
+    "afectados": [
+      "personal permanente, transitorio, jornalizado y/o contratado de la Administración Pública Centralizada",
+      "personal de organismos descentralizados y autárquicos con escalas asimilables al Escalafón General",
+      "personal de comunas rurales",
+      "personal del Escalafón Seguridad",
+      "personal del Escalafón Docente",
+      "personal del Escalafón de Salud"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:20:03+00:00"
+  }
 }

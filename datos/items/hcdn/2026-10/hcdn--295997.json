@@ -34,5 +34,20 @@
   "id": "hcdn--295997",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:28+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Designación de defensor público oficial",
+    "importancia": 1,
+    "motivo_importancia": "Solicitud de acuerdo del Senado para designar a un defensor público oficial ante el Juzgado Federal de Primera Instancia N° 2 de Catamarca; es un trámite de designación con alcance limitado a ese organismo y no establece normas de efecto general. El texto disponible es solo el título y sumario.",
+    "afectados": [
+      "Juzgado Federal de Primera Instancia N° 2 de Catamarca",
+      "personas asistidas por la Defensoría Pública Oficial ante ese juzgado"
+    ],
+    "ambito_territorial": "Provincia de Catamarca",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:58:18+00:00"
+  }
 }

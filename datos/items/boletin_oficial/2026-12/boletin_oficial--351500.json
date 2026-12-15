@@ -30,5 +30,12 @@
     "bytes": 53070
   },
   "texto_sha256": "773aef329616b57a816b4e4af1df716e356efa7f6e67aae223b46e6f220eea1c",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1096/2026 (ENTE NACIONAL DE COMUNICACIONES): CANCELAR el Registro para la prestación del Servicio de Valor Agregado oportunamente otorgado a la firma SOLOIP S.R.L. mediante Resolución SC N°121, de fecha 2…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

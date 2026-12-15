@@ -30,5 +30,39 @@
     "bytes": 60502
   },
   "texto_sha256": "791c51c641e695ba17bdf4c5b2540f784f4ce1fc9b45684c4c6fd726b7bc00cd",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, derechos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 1820/2026 (MINISTERIO DE SALUD): Asígnense transitoriamente, a partir del 1º de agosto del 2026, las funciones correspondientes al cargo de Coordinación de Mantenimiento y Servicios Generales…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Asignación transitoria de funciones en la Superintendencia de Servicios de Salud",
+    "importancia": 1,
+    "motivo_importancia": "Dispone la asignación transitoria de funciones de un cargo vacante de Coordinación de Mantenimiento y Servicios Generales en la Superintendencia de Servicios de Salud, desde el 1 de agosto de 2026 y por hasta tres años; es un trámite interno del organismo sin efecto general sobre la población.",
+    "afectados": [
+      "personal de planta de la Superintendencia de Servicios de Salud",
+      "agentes alcanzados por el Título X del Convenio Colectivo SINEP"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:10:38+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Dispone la asignación transitoria de funciones de un cargo vacante de Coordinación de Mantenimiento y Servicios Generales en la Superintendencia de Servicios de Salud, desde el 1 de agosto de 2026 y por hasta tres años; es un trámite interno del organismo sin efecto general sobre la población.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 1820/2026 (MINISTERIO DE SALUD): Asígnense transitoriamente, a partir del 1º de agosto del 2026, las funciones correspondientes al cargo de Coordinación de Mantenimiento y Servicios Generales…",
+    "fecha": "2026-12-15T16:10:38+00:00"
+  }
 }

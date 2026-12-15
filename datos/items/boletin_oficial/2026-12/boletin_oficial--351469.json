@@ -30,5 +30,34 @@
     "bytes": 63000
   },
   "texto_sha256": "9554d94f7f52834b1f93b37aa616599fedf5e22cc5c126051ed3657e18737fb9",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Resolución 510/2026 (ADMINISTRACIÓN DE PARQUES NACIONALES): Déjase sin efecto la Resolución del Directorio RESFC-2025-390-APN-D#APNAC de fecha 5 de diciembre de 2025, de acuerdo a lo expuesto en los Considerandos de la…"
+  },
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Emergencia ígnea y prohibición temporaria del uso del fuego en Áreas Protegidas de la Región Patagónica",
+    "importancia": 3,
+    "motivo_importancia": "Declara emergencia ígnea y prohíbe el uso del fuego en las Áreas Protegidas de la Región Patagónica bajo jurisdicción de APN, incluido el Parque Nacional Lihué Calel, desde su dictado hasta el 30/04/2027, con excepciones para cocción en campamentos organizados de prestadores turísticos, pobladores, propiedades privadas y otros emprendimientos turísticos; el uso del fuego en el resto de las áreas queda sujeto a intervención favorable de la Dirección de Lucha contra Incendios Forestales. Alcance acotado a áreas protegidas, con efecto temporal. El texto recibido está truncado y no incluye la parte final (sanciones e instrucciones a intendencias), por lo que no se evalúa su contenido completo.",
+    "afectados": [
+      "visitantes y turistas de Áreas Protegidas patagónicas",
+      "pobladores dentro de Áreas Protegidas",
+      "propietarios de predios privados linderos o dentro de Áreas Protegidas",
+      "prestadores turísticos (concesionarios y permisionarios)",
+      "emprendimientos turísticos",
+      "Intendencias de los Parques Nacionales"
+    ],
+    "ambito_territorial": "Región Patagónica: Áreas Protegidas bajo jurisdicción de la Administración de Parques Nacionales, incluido el Parque Nacional Lihué Calel",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:01:02+00:00"
+  }
 }

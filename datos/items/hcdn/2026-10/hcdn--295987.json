@@ -34,5 +34,21 @@
   "id": "hcdn--295987",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:27+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Pedido de acuerdo del Senado para designar juez federal de primera instancia",
+    "importancia": 2,
+    "motivo_importancia": "Es una designación de un único magistrado para el Juzgado Federal de Primera Instancia de Clorinda, Formosa. Alcanza al organismo y a quienes tramitan causas federales en esa jurisdicción. El texto no describe cambios de normas generales.",
+    "afectados": [
+      "Juzgado Federal de Primera Instancia de Clorinda",
+      "justiciables con causas federales en Clorinda",
+      "Dr. Ricardo Fabián Rojas (candidato propuesto)"
+    ],
+    "ambito_territorial": "Clorinda, provincia de Formosa",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:57:40+00:00"
+  }
 }

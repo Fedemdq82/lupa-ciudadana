@@ -36,5 +36,19 @@
   "id": "hcdn--295712",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:30+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Pedido de informes verbales sobre el ingreso y egreso del país de un senador extranjero en aeronave privada",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes verbales al Ministro de Relaciones Exteriores sobre un hecho puntual (ingreso y egreso del país del senador brasileño Flavio Bolsonaro en una aeronave privada el 27 de octubre de 2026). No crea ni modifica obligaciones generales. No hay texto del cuerpo disponible, así que se asigna la importancia más baja compatible con lo que dice el título.",
+    "afectados": [
+      "Ministerio de Relaciones Exteriores, Comercio Internacional y Culto"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:51:44+00:00"
+  }
 }

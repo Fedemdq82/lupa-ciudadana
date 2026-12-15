@@ -30,5 +30,12 @@
     "bytes": 52555
   },
   "texto_sha256": "0aea257499e6d5e3d63ddfa27af9bded49b7647c89ce9f37ae5afb7c1edb978d",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL): incisos a, b y c, Decreto 1.759/72 (T. O. 2017 modificado por Decreto 695/24): TREINTA (30) días hábiles administrativos; RECONSIDERACIÓN art. 84 Decreto 1.759…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

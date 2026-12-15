@@ -35,5 +35,22 @@
   "id": "hcdn--295326",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Plan estratégico vitivinícola 2035 (agro, economías regionales)",
+    "importancia": 3,
+    "motivo_importancia": "El título indica la creación de un plan estratégico para el sector vitivinícola nacional hasta 2035, lo que alcanza a todo el sector. Sin texto disponible no se conocen sus medidas, instrumentos ni efectos concretos, por lo que se asigna importancia 3.",
+    "afectados": [
+      "productores de uva",
+      "bodegas y establecimientos vitivinícolas",
+      "trabajadores del sector vitivinícola",
+      "economías regionales vitivinícolas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:26:16+00:00"
+  }
 }

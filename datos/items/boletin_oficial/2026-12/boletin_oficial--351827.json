@@ -30,5 +30,12 @@
     "bytes": 55266
   },
   "texto_sha256": "83bd0569c3af4cfc1cf82887070bb761cf682fac57684305a68959d140f6e32f",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución 523/2026 (INSTITUTO NACIONAL DE SEMILLAS): Ordénase la inscripción en el Registro Nacional de la Propiedad de Cultivares, de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita d…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

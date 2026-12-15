@@ -35,5 +35,21 @@
   "id": "hcdn--295585",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:36+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Financiamiento educativo nacional y transferencias a jurisdicciones en el Presupuesto 2027 (pedido de informes)",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo que no modifica normas ni genera obligaciones directas. Solicita información sobre financiamiento educativo y transferencias a jurisdicciones previstas en el proyecto de Presupuesto 2027. El texto disponible solo incluye título y sumario, por lo que se asigna la importancia mínima compatible con lo informado.",
+    "afectados": [
+      "Poder Ejecutivo nacional (destinatario del pedido)",
+      "Provincias y Ciudad Autónoma de Buenos Aires (jurisdicciones receptoras de transferencias educativas)",
+      "Sistema educativo nacional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:42:46+00:00"
+  }
 }

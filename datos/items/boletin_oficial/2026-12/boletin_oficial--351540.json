@@ -30,5 +30,12 @@
     "bytes": 52927
   },
   "texto_sha256": "50ede36649496ccd3b1e004d6668111e8081a60430b5e2c7aef6460d8d88026f",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (TRIBUNAL FISCAL DE LA NACIÓN): Téngase por presentado al Dr. Ariel Ricardo Nassif, en representación de la demandada, a mérito del testimonio de poder que en copia acompaña, por parte y por…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

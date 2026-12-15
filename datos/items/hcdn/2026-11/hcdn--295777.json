@@ -35,5 +35,19 @@
   "id": "hcdn--295777",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:25+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Programa de entrenamiento para el trabajo (creación)",
+    "importancia": 2,
+    "motivo_importancia": "El título indica la creación de un programa de entrenamiento para el trabajo, pero no hay texto disponible que describa destinatarios, presupuesto ni alcance, por lo que se asigna la importancia mínima compatible con lo informado.",
+    "afectados": [
+      "personas en búsqueda de empleo o de capacitación laboral"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:01:29+00:00"
+  }
 }

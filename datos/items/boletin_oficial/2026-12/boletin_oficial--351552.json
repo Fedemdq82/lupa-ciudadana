@@ -30,5 +30,12 @@
     "bytes": 52589
   },
   "texto_sha256": "f1cde3f21277cca848235fabdf720142e9999805470fe02c6453b15778797e69",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1455/2026 (JUSTICIA): Nómbrase VOCAL DE LA CÁMARA NACIONAL DE APELACIONES DEL TRABAJO DE LA CAPITAL FEDERAL, SALA VIII, a la doctora Rosalía ROMERO (D.N.I. Nº 18.702.739).",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

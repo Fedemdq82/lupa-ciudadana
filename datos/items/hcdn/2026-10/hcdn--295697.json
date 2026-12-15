@@ -34,5 +34,20 @@
   "id": "hcdn--295697",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:42+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de jornada de sensibilización por el Día Mundial de la Diabetes",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que declara de interés una jornada de concientización a realizarse en Posadas el 14 de noviembre de 2026. No tiene efecto normativo general ni obligaciones para terceros.",
+    "afectados": [
+      "personas con diabetes",
+      "público en general de la ciudad de Posadas"
+    ],
+    "ambito_territorial": "Posadas, provincia de Misiones",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:50:34+00:00"
+  }
 }

@@ -34,5 +34,20 @@
   "id": "hcdn--295809",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:24+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Interconexión eléctrica y abastecimiento de energía eléctrica",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre la interconexión eléctrica Río Diamante - Charlone - O'Higgins y el abastecimiento eléctrico del sur santafesino. Alcanza a una zona acotada y no modifica normas ni obligaciones. No hay texto de cuerpo disponible, por lo que el alcance se infiere solo del título.",
+    "afectados": [
+      "usuarios del servicio eléctrico del sur de la provincia de Santa Fe",
+      "Poder Ejecutivo nacional (destinatario del pedido de informes)"
+    ],
+    "ambito_territorial": "Sur de la provincia de Santa Fe",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:03:53+00:00"
+  }
 }

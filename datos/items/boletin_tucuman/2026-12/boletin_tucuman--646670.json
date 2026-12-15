@@ -32,5 +32,12 @@
     "bytes": 5951
   },
   "texto_sha256": "3271da3a42ae418387366050d6dd5cb0f92ae08f67a95ad6edc4640f7312de5e",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 3142/3 (MEyP): Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido en el Decreto N° 1562/3 (MEyP)-2025.- ARTICULO 2º.- El presente Decreto s…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

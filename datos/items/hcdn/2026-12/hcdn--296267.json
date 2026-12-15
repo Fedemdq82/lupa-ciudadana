@@ -35,5 +35,20 @@
   "id": "hcdn--296267",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Programa federal de experiencia práctica en desarrollo de soluciones tecnológicas para estudiantes y jóvenes",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de ley que crea un programa para promover experiencia práctica en desarrollo de soluciones tecnológicas. Solo se dispone del título y el sumario; no hay texto ni detalles de presupuesto, cupos o requisitos, por lo que se asigna la importancia más baja compatible con los datos.",
+    "afectados": [
+      "estudiantes avanzados",
+      "jóvenes con competencias en áreas digitales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:30:41+00:00"
+  }
 }

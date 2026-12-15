@@ -35,5 +35,21 @@
   "id": "hcdn--295800",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:24+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Distribución por única vez del remanente del Fondo de Aportes del Tesoro Nacional a provincias para emergencias climáticas",
+    "importancia": 3,
+    "motivo_importancia": "Dispone la distribución única del 50% del remanente acumulado y no distribuido del Fondo de Aportes del Tesoro Nacional entre las provincias y la Ciudad Autónoma de Buenos Aires, destinado a emergencias climáticas. El texto disponible es solo el título, sin monto ni criterios de reparto, por lo que el alcance fiscal no puede precisarse.",
+    "afectados": [
+      "provincias",
+      "Ciudad Autónoma de Buenos Aires",
+      "población afectada por emergencias climáticas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:03:08+00:00"
+  }
 }

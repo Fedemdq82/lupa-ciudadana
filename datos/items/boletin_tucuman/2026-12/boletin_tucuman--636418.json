@@ -31,5 +31,32 @@
     "bytes": 9041
   },
   "texto_sha256": "550552727a877c404cb8255cc4ea56c03e7d93882169d5c5f7c4f574c0c5a106",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, derechos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 12997 (I.P.S.S.T.): ) AUTORIZAR el incremento de los valores que abona la Obra Social Subsidio de Salud al CENTRO DE LA VISION NOROESTE SRL (DR. JURE) correspondiendo un 5,77 % a…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Actualización de valores de prácticas convenidas con prestador de la obra social provincial",
+    "importancia": 2,
+    "motivo_importancia": "Autoriza un incremento del 5,77% desde el 01/10/2026 en los valores que la Obra Social Subsidio de Salud del IPSST paga a un único prestador, Centro de la Visión Noroeste SRL (Dr. Jure), por prestaciones a sus afiliados y beneficiarios; alcance limitado a un prestador.",
+    "afectados": [
+      "Afiliados y beneficiarios del IPSST",
+      "Centro de la Visión Noroeste SRL (Dr. Jure)"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:13:16+00:00"
+  }
 }

@@ -24,5 +24,19 @@
   "id": "senado--2103-s-2026",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-12T04:19:33+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Repudio de ataque incendiario contra una sede partidaria",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que repudia un ataque incendiario ocurrido el 8 de diciembre contra la sede departamental del Partido Justicialista en Rosario. No tiene efecto normativo general; solo expresa una postura del Senado sobre un hecho puntual. El texto disponible es solo el título y el sumario, sin cuerpo del proyecto.",
+    "afectados": [
+      "Partido Justicialista, sede departamental de Rosario"
+    ],
+    "ambito_territorial": "Rosario, provincia de Santa Fe",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:40:36+00:00"
+  }
 }

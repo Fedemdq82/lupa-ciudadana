@@ -35,5 +35,20 @@
   "id": "hcdn--295220",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:53+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Régimen de indemnización a ex agentes de la Empresa Nacional de Correos y Telégrafos (ENCOTEL - ENCOTESA)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto crearía un régimen de indemnización para ex agentes de ENCOTEL y ENCOTESA, un grupo acotado de destinatarios. Solo se dispone del título y el sumario, sin texto ni cantidad de beneficiarios, por lo que se asigna la importancia más baja compatible con los datos.",
+    "afectados": [
+      "ex agentes de la Empresa Nacional de Correos y Telégrafos (ENCOTEL)",
+      "ex agentes de ENCOTESA"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:24:01+00:00"
+  }
 }

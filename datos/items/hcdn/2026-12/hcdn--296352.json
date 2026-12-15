@@ -36,5 +36,20 @@
   "id": "hcdn--296352",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Fomento al procesamiento industrial de madera de especies implantadas en la Patagonia",
+    "importancia": 2,
+    "motivo_importancia": "El título indica un régimen de fomento para procesar madera de especies implantadas en la Patagonia, en áreas con riesgo de incendios. No hay texto del articulado disponible, así que el alcance se estima solo por el título: alcance regional y sectorial acotado. Se asigna la importancia más baja compatible con los datos.",
+    "afectados": [
+      "Empresas y emprendimientos de procesamiento de madera de especies implantadas en la Patagonia",
+      "Productores forestales de especies implantadas en áreas con riesgo de incendios en la Patagonia"
+    ],
+    "ambito_territorial": "Patagonia (provincias y zonas específicas no determinadas en los datos disponibles)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:36:56+00:00"
+  }
 }

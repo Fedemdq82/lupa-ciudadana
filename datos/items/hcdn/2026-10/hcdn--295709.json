@@ -35,5 +35,20 @@
   "id": "hcdn--295709",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:31+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Pesar y repudio por femicidio de una docente rural",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa pesar y repudio por el femicidio de Nanci Godoy, docente rural de la localidad de Esquina. No tiene efecto normativo general ni modifica derechos u obligaciones.",
+    "afectados": [
+      "familiares de Nanci Godoy",
+      "comunidad educativa rural de la localidad de Esquina"
+    ],
+    "ambito_territorial": "Esquina, provincia de Corrientes",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:51:30+00:00"
+  }
 }

@@ -34,5 +34,20 @@
   "id": "hcdn--296324",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:59+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Pedido de informes sobre la situación del cuerpo de brigadistas de incendios forestales de la Administración de Parques Nacionales",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre el cuerpo de brigadistas de incendios forestales de la Administración de Parques Nacionales; no crea obligaciones ni derechos generales. El alcance se limita a un organismo y a su personal de brigadas. Solo se dispone del título y del sumario, sin texto del articulado.",
+    "afectados": [
+      "brigadistas de incendios forestales de la Administración de Parques Nacionales",
+      "Administración de Parques Nacionales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:34:50+00:00"
+  }
 }

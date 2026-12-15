@@ -35,5 +35,21 @@
   "id": "hcdn--296319",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:59+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Licencias laborales: licencia especial por pérdida gestacional para ambos progenitores (modificación de la Ley 20744, Contrato de Trabajo)",
+    "importancia": 3,
+    "motivo_importancia": "Modifica la Ley de Contrato de Trabajo para incorporar una licencia especial por pérdida gestacional aplicable a ambos progenitores; alcanza a trabajadores en relación de dependencia del ámbito regido por esa ley, con efecto acotado a ese supuesto. El texto completo no fue provisto, por lo que la clasificación se basa en el título y el sumario oficial.",
+    "afectados": [
+      "trabajadores en relación de dependencia regidos por la Ley 20744",
+      "progenitores que atraviesan una pérdida gestacional",
+      "empleadores del sector privado"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:34:28+00:00"
+  }
 }

@@ -34,5 +34,21 @@
   "id": "hcdn--296150",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:28+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Reglamento interno del Senado: tratamiento de peticiones y asuntos particulares de ciudadanos y personas jurídicas",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que propone modificar varios artículos del Reglamento de la Cámara de Senadores sobre el tratamiento de peticiones y asuntos particulares presentados por ciudadanos y personas jurídicas. Alcance limitado al procedimiento interno de un órgano legislativo; el texto completo no fue provisto, por lo que no se describen cambios específicos.",
+    "afectados": [
+      "ciudadanos que presentan peticiones ante el Senado",
+      "personas jurídicas que presentan asuntos particulares ante el Senado",
+      "Honorable Senado de la Nación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:00:21+00:00"
+  }
 }

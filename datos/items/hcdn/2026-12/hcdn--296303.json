@@ -35,5 +35,21 @@
   "id": "hcdn--296303",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:45:00+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Generación distribuida solar fotovoltaica (modificación de la Ley 27424)",
+    "importancia": 3,
+    "motivo_importancia": "El título indica un proyecto que crea un régimen de fomento a la generación distribuida solar y modifica la Ley 27424 sobre aprovechamiento de energía solar fotovoltaica. Alcanza a usuarios residenciales, agropecuarios y pymes que generen energía solar, pero el texto disponible es solo el título, por lo que no se pueden determinar los alcances, beneficios ni obligaciones específicas; se asigna la importancia más baja compatible con lo que dice.",
+    "afectados": [
+      "usuarios residenciales con generación solar fotovoltaica",
+      "productores agropecuarios con generación solar fotovoltaica",
+      "pequeñas y medianas empresas (pymes) con generación solar fotovoltaica"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:33:18+00:00"
+  }
 }

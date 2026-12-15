@@ -36,5 +36,21 @@
   "id": "hcdn--295369",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:49+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Régimen de resguardo de recursos naturales del Atlántico Sur y de actividades en Malvinas, Georgias del Sur, Sandwich del Sur y espacios marítimos e insulares; deja sin efecto el Acuerdo Mondino-Lammy",
+    "importancia": 2,
+    "motivo_importancia": "Según el título, el proyecto establece un régimen de resguardo de recursos naturales y de actividades en una zona marítima e insular específica y deja sin efecto el Acuerdo Mondino-Lammy de 24/09/2024. El texto disponible es solo el título y el sumario, sin contenido normativo; el alcance concreto no puede determinarse, por lo que se asigna la importancia más baja compatible con lo que dice el título.",
+    "afectados": [
+      "actores que desarrollan actividades de explotación de recursos naturales en el Atlántico Sur",
+      "actividades en Islas Malvinas, Georgias del Sur y Sandwich del Sur",
+      "espacios marítimos e insulares alcanzados por el régimen"
+    ],
+    "ambito_territorial": "Atlántico Sur: Islas Malvinas, Georgias del Sur, Sandwich del Sur y espacios marítimos e insulares (nacional en cuanto a su origen legislativo)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:29:49+00:00"
+  }
 }

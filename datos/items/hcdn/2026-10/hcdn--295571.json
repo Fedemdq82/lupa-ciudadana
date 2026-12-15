@@ -34,5 +34,20 @@
   "id": "hcdn--295571",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:40+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Prórroga de jurisdicción de las líneas ferroviarias General Belgrano, General San Martín y General Urquiza",
+    "importancia": 2,
+    "motivo_importancia": "La publicación es solo la comunicación al Senado de un decreto (1216/26) que aprueba una prórroga de jurisdicción para tres líneas ferroviarias. El texto disponible no detalla el contenido de la prórroga ni sus efectos, por lo que se asigna la importancia más baja compatible con los datos, dado que alcanza a tres líneas ferroviarias y a sus operaciones.",
+    "afectados": [
+      "Usuarios de las líneas ferroviarias General Belgrano, General San Martín y General Urquiza",
+      "Entes y empresas operadoras de dichas líneas ferroviarias"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:41:40+00:00"
+  }
 }

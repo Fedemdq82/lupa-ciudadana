@@ -30,5 +30,12 @@
     "bytes": 52748
   },
   "texto_sha256": "97436d263a468cf6e0adf09dce873642a7b7240abf8116487e87cedf6e527490",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO): del Convenio Colectivo de Trabajo Laudo N° 15/91 (T.O. Resolución S.T. N° 925/10), para que dentro de dicho término se contacten a hacer valer sus derechos al…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

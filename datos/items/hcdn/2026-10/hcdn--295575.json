@@ -35,5 +35,20 @@
   "id": "hcdn--295575",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:36+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Emergencia costera y defensa del litoral marítimo",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone declarar la emergencia costera y la defensa del litoral marítimo en el Golfo San Jorge y las costas patagónicas por 365 días. Alcanza a una zona geográfica acotada. Como solo se dispone del título y del sumario, no hay datos sobre las medidas concretas ni sobre el número de destinatarios, por lo que se asigna la importancia más baja compatible con lo informado.",
+    "afectados": [
+      "población del litoral marítimo del Golfo San Jorge y de las costas patagónicas",
+      "actividades económicas costeras de la zona"
+    ],
+    "ambito_territorial": "Golfo San Jorge y costas patagónicas (provincias no especificadas en los datos)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:42:01+00:00"
+  }
 }

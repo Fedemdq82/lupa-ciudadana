@@ -34,5 +34,21 @@
   "id": "hcdn--295758",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:27+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por resultados deportivos de menores en pádel",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa beneplácito por los resultados de dos hermanos en la octava fecha de la fase regular de la Liga Argentina de Menores de Pádel. No tiene efecto normativo general.",
+    "afectados": [
+      "Fiorella Propato San Martín",
+      "Santino Propato San Martín",
+      "jugadores de pádel menores de edad"
+    ],
+    "ambito_territorial": "Pilar, provincia de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:55:05+00:00"
+  }
 }

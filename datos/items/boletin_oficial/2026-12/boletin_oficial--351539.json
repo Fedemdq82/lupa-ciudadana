@@ -30,5 +30,12 @@
     "bytes": 53844
   },
   "texto_sha256": "98d93cdfde91c3d6301838af219a80140085ed880635bb9f784b410efef9a400",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (GENDARMERÍA NACIONAL ARGENTINA): Aprobar las tareas realizadas por el citado organismo de calificación en la reunión mencionada, respecto a las medidas que seguidamente se detallan: ARTÍCULO 2…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

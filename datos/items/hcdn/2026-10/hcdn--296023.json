@@ -34,5 +34,20 @@
   "id": "hcdn--296023",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:31+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Pedido de informes sobre la participación del Hospital El Calafate (SAMIC) en la administración de derechos de acceso y en la prestación de servicios dentro del Parque Nacional",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de comunicación que solicita informes a un organismo sobre el rol del Hospital El Calafate (SAMIC) en el acceso y los servicios dentro de un parque nacional; el alcance parece limitado a una zona y a pocos destinatarios. El título está truncado y no hay texto de fundamentación, por lo que la clasificación se basa solo en el título.",
+    "afectados": [
+      "visitantes del Parque Nacional Los Glaciares",
+      "Hospital de Alta Complejidad El Calafate (SAMIC)"
+    ],
+    "ambito_territorial": "El Calafate, provincia de Santa Cruz (inferido del nombre del hospital; el título dice \\\"PARQUE NACIONAL L\\\" truncado)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:59:20+00:00"
+  }
 }

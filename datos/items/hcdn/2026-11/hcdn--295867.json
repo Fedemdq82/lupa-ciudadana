@@ -35,5 +35,19 @@
   "id": "hcdn--295867",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Emergencias y desastres agropecuarios: cumplimiento de la Ley 26509",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que solicita al Poder Ejecutivo garantizar el cumplimiento de la Ley 26509 de emergencias y desastres agropecuarios. No modifica normas ni crea obligaciones directas; el texto disponible es solo el título y el sumario, por lo que se asigna la importancia más baja compatible con lo que dice.",
+    "afectados": [
+      "productores agropecuarios afectados por emergencias o desastres agropecuarios"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:08:19+00:00"
+  }
 }

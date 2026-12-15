@@ -30,5 +30,12 @@
     "bytes": 52701
   },
   "texto_sha256": "d32066e1b948e07b36d9c42c18661cf965f918acc3834a6931c04bfb5f6940ab",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1471/2026 (MINISTERIO PÚBLICO): Nómbrase FISCAL FEDERAL DE LA SEDE FISCAL DESCENTRALIZADA DE CALETA OLIVIA, PROVINCIA DE SANTA CRUZ, al doctor Lucas Alberto COLLA (D.N.I. N° 29.239.663).",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

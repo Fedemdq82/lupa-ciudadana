@@ -35,5 +35,21 @@
   "id": "hcdn--296003",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:15+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Embargabilidad de remuneraciones y de prestaciones previsionales por multas de tránsito",
+    "importancia": 4,
+    "motivo_importancia": "El título indica que modifica la Ley 20744 (régimen de contrato de trabajo) para fijar un tope de embargabilidad sobre remuneraciones, y la Ley 24241 para declarar inembargables las prestaciones previsionales frente a multas de tránsito; alcanzaría a trabajadores en relación de dependencia y a jubilados y pensionados. No se dispone del texto, por lo que el alcance exacto del tope no puede determinarse.",
+    "afectados": [
+      "trabajadores en relación de dependencia",
+      "jubilados y pensionados",
+      "personas con deudas por multas de tránsito sujetas a embargo"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:15:08+00:00"
+  }
 }

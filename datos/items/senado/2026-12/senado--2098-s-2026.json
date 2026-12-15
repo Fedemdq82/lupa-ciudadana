@@ -24,5 +24,20 @@
   "id": "senado--2098-s-2026",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-12T04:19:33+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Complejos hidroeléctricos del Comahue: dictamen de mayoría de la Comisión Bicameral de Reforma del Estado (Ley 23696)",
+    "importancia": 2,
+    "motivo_importancia": "Remite una copia de un dictamen de mayoría sobre complejos hidroeléctricos de la región del Comahue. Sólo se dispone del título y el sumario; no hay texto del dictamen ni detalle de sus conclusiones, por lo que el alcance y los efectos no pueden determinarse con los datos disponibles. Se asigna la importancia más baja compatible con lo informado.",
+    "afectados": [
+      "concesionarios de complejos hidroeléctricos del Comahue",
+      "población de la región del Comahue con servicio eléctrico de esos complejos"
+    ],
+    "ambito_territorial": "Región del Comahue",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:40:16+00:00"
+  }
 }

@@ -35,5 +35,21 @@
   "id": "hcdn--296104",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:54+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Régimen de Incentivo para Grandes Inversiones (RIGI): calificación de proveedores locales y requisito de capital nacional",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto es un pedido de informes que no modifica normas por sí mismo. Refiere al Decreto 1366/2026, que elimina el requisito de participación mayoritaria de capital nacional para calificar proveedores locales en el RIGI, lo que alcanza a empresas proveedoras de proyectos RIGI. El texto disponible no detalla el alcance sectorial ni la cantidad de destinatarios.",
+    "afectados": [
+      "proveedores locales de proyectos adheridos al RIGI",
+      "empresas de capital nacional",
+      "empresas titulares de proyectos RIGI"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:21:29+00:00"
+  }
 }

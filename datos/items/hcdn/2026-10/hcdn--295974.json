@@ -34,5 +34,19 @@
   "id": "hcdn--295974",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:33+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés por aniversario de localidad",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que declara de interés el 35° aniversario de la localidad de Puerto Eva Perón (Chaco), a conmemorarse el 25 de octubre de 2026. Es un acto ceremonial sin efectos normativos generales.",
+    "afectados": [
+      "habitantes de la localidad de Puerto Eva Perón"
+    ],
+    "ambito_territorial": "Localidad de Puerto Eva Perón, provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:57:02+00:00"
+  }
 }

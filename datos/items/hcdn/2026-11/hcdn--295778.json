@@ -36,5 +36,20 @@
   "id": "hcdn--295778",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:26+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Regulación de inteligencia artificial y sistemas algorítmicos en el sector público",
+    "importancia": 3,
+    "motivo_importancia": "El título indica un régimen para el uso de inteligencia artificial y sistemas algorítmicos en el sector público nacional, alcance acotado al Estado nacional. No hay texto del articulado disponible, así que no se puede determinar el detalle de obligaciones ni los destinatarios concretos; se asigna la importancia más baja compatible con lo que indica el título.",
+    "afectados": [
+      "organismos del sector público nacional",
+      "personas usuarias de servicios públicos nacionales"
+    ],
+    "ambito_territorial": "todo el país (sector público nacional)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:01:33+00:00"
+  }
 }

@@ -32,5 +32,36 @@
     "bytes": 7284
   },
   "texto_sha256": "59cdade2930f65b6ce0748e17e4330056bc3769d403fa1a9dd78c8f2a59ab1f8",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Decreto 2949/1 (FE): Dispónese el cese -sin derecho a indemnización- de los agentes que se detallan en el Anexo Único que forma parte integrante del presente instrumento legal, con…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Cese de agentes de la Administración Pública Provincial por obtención de jubilación ordinaria",
+    "importancia": 2,
+    "motivo_importancia": "Dispone el cese, sin derecho a indemnización, de agentes individualizados en un anexo no incluido en el texto disponible, por haber obtenido jubilación ordinaria según el artículo 9° inciso 4) de la Ley 5.473. Alcance limitado a un grupo nominado de agentes provinciales; el texto disponible no indica cantidad.",
+    "afectados": [
+      "agentes de la Administración Pública Provincial que obtuvieron el beneficio jubilatorio (individualizados en el Anexo Único)"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:20:44+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Dispone el cese, sin derecho a indemnización, de agentes individualizados en un anexo no incluido en el texto disponible, por haber obtenido jubilación ordinaria según el artículo 9° inciso 4) de la Ley 5.473. Alcance limitado a un grupo nominado de agentes provinciales; el texto disponible no indica cantidad.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Decreto 2949/1 (FE): Dispónese el cese -sin derecho a indemnización- de los agentes que se detallan en el Anexo Único que forma parte integrante del presente instrumento legal, con…",
+    "fecha": "2026-12-15T16:20:44+00:00"
+  }
 }

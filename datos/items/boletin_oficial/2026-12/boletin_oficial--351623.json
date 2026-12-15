@@ -30,5 +30,12 @@
     "bytes": 53350
   },
   "texto_sha256": "a13c4b487e5e9de7da035928a315ac3118f86ec6c146f8ea3fb82f4bd0ffad53",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1110/2026 (ENTE NACIONAL DE COMUNICACIONES): OTORGAR a la firma TECHLINK S.A.S. Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sean fijos o móviles, alámbr…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

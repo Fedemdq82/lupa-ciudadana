@@ -30,5 +30,30 @@
     "bytes": 65954
   },
   "texto_sha256": "081a30a4e14ca43b5efe99f2bd9f674936cd83a1725a4a290a5e3b517dac392e",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Resolución 255/2026 (MINISTERIO DE ECONOMÍA - SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA): Concédese el derecho de uso sin exclusividad del Sello “ALIMENTOS ARGENTINOS UNA ELECCIÓN NATURAL” y/o su versión en idioma inglés “ARGENTINE FOOD A NATURAL CH…"
+  },
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Concesión del derecho de uso del Sello \"Alimentos Argentinos Una Elección Natural\" para calamar congelado de exportación",
+    "importancia": 2,
+    "motivo_importancia": "Concede el derecho de uso sin exclusividad del sello a una sola empresa para un producto con marca propia, por dos años. El texto visible también fija que, desde el 1 de enero de 2027, el envase de los productos con el sello debe ser de hasta 20 kg y que el sello debe exhibirse en exportaciones que soliciten el reintegro adicional; estas obligaciones alcanzan a los productos que usen el sello, cuyo universo no se precisa en el fragmento disponible.",
+    "afectados": [
+      "VIEIRA ARGENTINA SOCIEDAD ANÓNIMA (beneficiaria de la concesión)",
+      "exportadores de calamar illex argentinus congelado que soliciten el sello o el reintegro adicional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:10:00+00:00"
+  }
 }

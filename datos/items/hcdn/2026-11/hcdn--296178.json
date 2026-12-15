@@ -34,5 +34,20 @@
   "id": "hcdn--296178",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:25+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de la conmemoración del 115° aniversario de la Escuela Provincial N° 264 \"Batalla de Suipacha\"",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que declara de interés una conmemoración del aniversario de una escuela en la localidad de San José de Chijra; no tiene efectos normativos generales. Alcanza a la comunidad de la escuela y de la localidad.",
+    "afectados": [
+      "comunidad educativa de la Escuela Provincial N° 264 \"Batalla de Suipacha\"",
+      "habitantes de la localidad de San José de Chijra"
+    ],
+    "ambito_territorial": "Provincia de Jujuy (localidad de San José de Chijra, departamento Doctor Manuel Belgrano)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:25:01+00:00"
+  }
 }

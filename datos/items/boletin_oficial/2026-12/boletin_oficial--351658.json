@@ -30,5 +30,12 @@
     "bytes": 52668
   },
   "texto_sha256": "e3634df7d0ccc9cf330606fc9405f161ba8aa0cbaf38bf39766d83de4274e30c",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): del CPPN, constituya domicilio electrónico en los términos de la Comunicación “A” 5818, conforme al procedimiento descripto en el Anexo de la Comunicación “B”…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

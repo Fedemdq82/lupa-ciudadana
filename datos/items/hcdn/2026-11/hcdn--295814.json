@@ -35,5 +35,21 @@
   "id": "hcdn--295814",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:22+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de Fiesta Nacional a festival anual (Festival Nacional de la Chaya)",
+    "importancia": 1,
+    "motivo_importancia": "El proyecto declara Fiesta Nacional al Festival Nacional de la Chaya, que se celebra anualmente en La Rioja. Es una declaración simbólica sin efectos generales sobre derechos u obligaciones, con alcance limitado a un evento provincial.",
+    "afectados": [
+      "organizadores del Festival Nacional de la Chaya",
+      "habitantes de la provincia de La Rioja",
+      "participantes del festival"
+    ],
+    "ambito_territorial": "La Rioja",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:04:11+00:00"
+  }
 }

@@ -30,5 +30,30 @@
     "bytes": 64091
   },
   "texto_sha256": "3926026a64d99229f8d52db7844ffe6ea24c05106bb80be8608d168599022e2d",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Resolución 259/2026 (MINISTERIO DE ECONOMÍA - SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA): Concédese el derecho de uso sin exclusividad del Sello “ALIMENTOS ARGENTINOS UNA ELECCIÓN NATURAL”, y su versión en idioma inglés “ARGENTINE FOOD A NATURAL CHO…"
+  },
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Concesión del derecho de uso del Sello \"Alimentos Argentinos una Elección Natural\" a un producto pesquero (langostinos enteros congelados a bordo)",
+    "importancia": 2,
+    "motivo_importancia": "Concede el derecho de uso sin exclusividad del sello a una sola firma (PESCARGEN S.A.) para un producto, con alcance limitado a esa empresa. Los considerandos mencionan reglas generales (envases de hasta 20 kg desde el 1/1/2027 para productos con el sello y exhibición obligatoria del sello en exportaciones con reintegro), pero el texto visible no incluye el articulado que las establezca, por lo que el alcance general no puede confirmarse con este fragmento.",
+    "afectados": [
+      "PESCARGEN S.A.",
+      "productores y exportadores de langostinos enteros congelados a bordo (en lo que respecta al protocolo de calidad)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:10:07+00:00"
+  }
 }

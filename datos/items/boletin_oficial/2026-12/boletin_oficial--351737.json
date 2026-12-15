@@ -30,5 +30,12 @@
     "bytes": 60526
   },
   "texto_sha256": "6b2d830fbca89eed92805f7d5999aeed53bd9d2a20b5db166ab5efcaa81f1789",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Resolución 295/2026 (MINISTERIO DE ECONOMÍA - SECRETARÍA DE OBRAS PÚBLICAS): Apruébase lo actuado en la Subasta Pública N° 504-0010-SPU26, para la venta del inmueble denominado predio “QUILMES”, ubicado en Av. Triunvirato entre Av. Cent…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

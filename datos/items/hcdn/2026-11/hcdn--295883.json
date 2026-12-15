@@ -35,5 +35,20 @@
   "id": "hcdn--295883",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:19+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Reconocimiento deportivo a una atleta por su desempeño en un campeonato mundial de natación para personas con síndrome de Down",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa reconocimiento a la deportista Faustina Romero por su participación en el 12º Campeonato Mundial de Natación y Natación Artística para atletas con síndrome de Down, disputado en Portugal. No crea obligaciones ni derechos generales.",
+    "afectados": [
+      "deportista Faustina Romero",
+      "atletas con síndrome de Down"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:09:24+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 58799
   },
   "texto_sha256": "bc3f187e772921f0716e85b795b08ec917886442737e7f27fe478daccba16e08",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "dase por designad|danse por designad|dese por designad",
+    "decidio": "reglas",
+    "resumen": "Resolución 1271/2026 (MINISTERIO DE SEGURIDAD NACIONAL): Dase por designado con carácter transitorio, a partir del 24 de junio de 2026 y por el término de CIENTO OCHENTA (180) días hábiles contados a partir de la fec…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

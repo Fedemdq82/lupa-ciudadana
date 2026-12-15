@@ -34,5 +34,20 @@
   "id": "hcdn--295684",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:41+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por la XIV edición de la Oktoberfest de Charata",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito por un evento local realizado el 24 de octubre; no tiene efecto normativo sobre derechos ni obligaciones.",
+    "afectados": [
+      "habitantes de Charata",
+      "organizadores de la Oktoberfest de Charata"
+    ],
+    "ambito_territorial": "Charata, provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:49:45+00:00"
+  }
 }

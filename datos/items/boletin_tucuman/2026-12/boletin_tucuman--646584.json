@@ -32,5 +32,12 @@
     "bytes": 7049
   },
   "texto_sha256": "c3418ff7a421e5ebecc6bddb0ef783b16d36949cf8259ce86a7d00580027ca47",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Trámite de una asociación o fundación",
+    "regla": "otorgase (la )?personeria|apruebase la constitucion|apruebese la constitucion|aprobar la constitucion|apruebanse los estatutos|apruebase el estatuto|apruebase la reforma (del|de) estatuto",
+    "decidio": "reglas",
+    "resumen": "Resolución 539 (DPJ): APRUEBESE la constitución y Estatuto Tipo de la “FUNDACION GASTRONOMICOS DE MONTEROS”, con domicilio declarado en la ciudad de Monteros, Dpto.",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

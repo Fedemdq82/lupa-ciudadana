@@ -35,5 +35,20 @@
   "id": "hcdn--296077",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:56+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Modificación artificial del tiempo atmosférico y siembra de nubes",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre la Resolución ANAC 313/2026, que aprueba actividades de modificación artificial del tiempo y siembra de nubes. El proyecto no tiene efecto normativo general; solo solicita información. Los datos disponibles (solo título y sumario) no permiten determinar el alcance de las actividades autorizadas, por lo que se asigna la importancia más baja compatible.",
+    "afectados": [
+      "población de las zonas donde se realizan actividades de siembra de nubes",
+      "operadores de actividades aeronáuticas de modificación artificial del tiempo"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:19:22+00:00"
+  }
 }

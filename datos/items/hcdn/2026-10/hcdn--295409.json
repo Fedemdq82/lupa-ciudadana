@@ -36,5 +36,21 @@
   "id": "hcdn--295409",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Protección de la propiedad pública estratégica de la Nación y modificación de la Ley 19550 de Sociedades Comerciales",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto modifica la Ley 19550 de Sociedades Comerciales, un régimen general, y establece tutela sobre la propiedad pública estratégica. Solo se dispone del título y sumario, sin el texto articulado, por lo que el alcance concreto sobre sociedades y bienes públicos no puede determinarse; se asigna importancia 3 por efecto sectorial que no puede precisarse.",
+    "afectados": [
+      "sociedades comerciales",
+      "empresas con participación estatal",
+      "organismos del Estado nacional titulares de propiedad pública estratégica"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:32:30+00:00"
+  }
 }

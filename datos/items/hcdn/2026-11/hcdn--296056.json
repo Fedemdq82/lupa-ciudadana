@@ -35,5 +35,21 @@
   "id": "hcdn--296056",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:12+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Desmantelamiento y reducción de personal de la Estación Experimental Agropecuaria (EEA) de Río Grande (INTA)",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución (sin efecto normativo) que expresa preocupación por el desmantelamiento y la reducción de personal de una única estación experimental agropecuaria en Río Grande; alcanza a un organismo y a una zona. El texto disponible no detalla medidas adicionales, por lo que se asigna la importancia más baja compatible con lo declarado.",
+    "afectados": [
+      "personal de la Estación Experimental Agropecuaria de Río Grande",
+      "productores agropecuarios de Tierra del Fuego",
+      "usuarios de los servicios de investigación y extensión de la EEA Río Grande"
+    ],
+    "ambito_territorial": "Río Grande, provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:17:56+00:00"
+  }
 }

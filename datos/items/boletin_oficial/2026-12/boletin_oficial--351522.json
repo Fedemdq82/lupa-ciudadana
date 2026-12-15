@@ -30,5 +30,12 @@
     "bytes": 56045
   },
   "texto_sha256": "4b6c5e8ea18ddc4a04cba8c07a78aac4281252e891c64ff59392901809d743e2",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (BANCO DE LA NACIÓN ARGENTINA): del decreto 13.477/56, hace conocer que los préstamos con caución de certificados de obras se instrumentan por vía de adelantos en cuentas corrientes en los cu…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

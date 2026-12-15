@@ -35,5 +35,21 @@
   "id": "hcdn--295408",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:47+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Emergencia económica, productiva, financiera y social del sector yerbatero",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto propone declarar la emergencia del sector yerbatero en todo el territorio nacional por un año, prorrogable. Solo se dispone del título y no del articulado, por lo que no se conoce qué medidas concretas incluye. Se asigna importancia 3 por tratarse de un efecto sectorial acotado, según los datos disponibles.",
+    "afectados": [
+      "productores de yerba mate",
+      "secaderos y molinos de yerba mate",
+      "trabajadores del sector yerbatero"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:32:25+00:00"
+  }
 }

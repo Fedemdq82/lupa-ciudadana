@@ -36,5 +36,22 @@
   "id": "hcdn--295550",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:38+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Código Civil y Comercial: orden público contractual y deudores de consumo en obligaciones en moneda extranjera",
+    "importancia": 4,
+    "motivo_importancia": "El proyecto modifica el Código Civil y Comercial (Ley 26994) en materia de facultades judiciales de tutela del orden público contractual y de protección del deudor de consumo en obligaciones en moneda extranjera, y deroga parcialmente el Decreto 70/2023. Alcanza a los contratos regidos por ese código y a los deudores de consumo con deudas en moneda extranjera. Solo se dispone del título, por lo que el alcance concreto no puede determinarse con más detalle.",
+    "afectados": [
+      "deudores de consumo con obligaciones en moneda extranjera",
+      "consumidores y usuarios",
+      "partes de contratos regidos por el Código Civil y Comercial",
+      "jueces y tribunales civiles y comerciales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:40:06+00:00"
+  }
 }

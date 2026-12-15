@@ -32,5 +32,12 @@
     "bytes": 6556
   },
   "texto_sha256": "cc8b007da967cecbfdd232ce3aa80a9ac65cbd5adc29f3a36e6ab4aefb214931",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de un empleado",
+    "regla": "otorgase licencia|concedese licencia|licencia sin goce|licencia con goce",
+    "decidio": "reglas",
+    "resumen": "Decreto 2883/3 (MEyP): Concédese licencia -sin goce de haberes- a partir del 1 de diciembre de 2026 y por el término de 3 (tres) meses a la agente Rocío GONZÁLEZ, D.N.I. N° 38.510.52…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

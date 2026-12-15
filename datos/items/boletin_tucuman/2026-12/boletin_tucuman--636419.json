@@ -31,5 +31,30 @@
     "bytes": 6851
   },
   "texto_sha256": "6951af6cf3bbfa838e7735ee2bfc63e0d25ffb6ffa520042106e8b0f8b0ab0e2",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Resolución 22 (JET): JUNTA ELECTORAL TUCUMAN."
+  },
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Cambio de denominación de un partido político provincial inscripto en el registro de la Junta Electoral",
+    "importancia": 2,
+    "motivo_importancia": "Autoriza e inscribe el cambio de nombre del \"Partido Tercera Posición\" (Nº 815) a \"Partido Trabajar\" (sigla Trabaj.AR), manteniendo su número de registro; alcanza a un único partido político de la provincia y no modifica reglas electorales generales.",
+    "afectados": [
+      "Partido Tercera Posición (Nº 815) y sus apoderados",
+      "electores de la provincia que consultan el registro de agrupaciones políticas"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:13:20+00:00"
+  }
 }

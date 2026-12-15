@@ -34,5 +34,20 @@
   "id": "hcdn--296030",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:32+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Transporte aéreo: pedido de informes sobre el funcionamiento del Aeropuerto de San Luis \"Brigadier Mayor César Raúl Ojeda\"",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de comunicación que solicita información sobre diversos puntos del funcionamiento de un único aeropuerto, por lo que alcanza a un organismo y a los usuarios de ese aeropuerto. No tiene efecto normativo directo. Solo se dispone del título y el sumario, sin texto del articulado, por lo que se asigna la importancia más baja compatible con lo que dice.",
+    "afectados": [
+      "Organismos a cargo de la administración y operación del Aeropuerto de San Luis",
+      "Usuarios del Aeropuerto de San Luis"
+    ],
+    "ambito_territorial": "Provincia de San Luis",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:59:49+00:00"
+  }
 }

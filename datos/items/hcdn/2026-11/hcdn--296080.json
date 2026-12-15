@@ -34,5 +34,21 @@
   "id": "hcdn--296080",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:56+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Pedido de informes al Poder Ejecutivo sobre declaraciones del canciller respecto del proceso electoral de Brasil y las relaciones diplomáticas bilaterales",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución que solicita información al Poder Ejecutivo sobre declaraciones del canciller y el deterioro de las relaciones diplomáticas con Brasil. No modifica normas ni derechos; su alcance se limita a un pedido de informes dirigido al Poder Ejecutivo, sin efectos generales directos sobre la población.",
+    "afectados": [
+      "Poder Ejecutivo Nacional",
+      "Ministerio de Relaciones Exteriores, Comercio Internacional y Culto",
+      "Gobierno de la República Federativa del Brasil (relación bilateral)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:19:35+00:00"
+  }
 }

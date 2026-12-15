@@ -35,5 +35,20 @@
   "id": "hcdn--295729",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:29+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Transferencia a título gratuito de inmuebles de origen ferroviario (ex Ferrocarril General Urquiza) a una comuna",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto dispone transferir sin cargo a la Comuna de Estación Sosa, en Entre Ríos, varios inmuebles ferroviarios del Estado Nacional; alcanza a un solo municipio y a un número acotado de inmuebles. Solo se dispone del título y del sumario, sin el texto del articulado, por lo que se asigna la importancia más baja compatible con los datos.",
+    "afectados": [
+      "Comuna de Estación Sosa",
+      "Estado Nacional (titular de los inmuebles)"
+    ],
+    "ambito_territorial": "Comuna de Estación Sosa, departamento Paraná, provincia de Entre Ríos",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:53:03+00:00"
+  }
 }

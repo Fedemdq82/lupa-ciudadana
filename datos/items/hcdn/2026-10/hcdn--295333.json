@@ -35,5 +35,20 @@
   "id": "hcdn--295333",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Pedido de informes al Poder Ejecutivo sobre operaciones con instrumentos financieros derivados cuyo activo subyacente fue el oro de las reservas internacionales del BCRA en 2025",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución que solicita información al Poder Ejecutivo sobre operaciones del BCRA con derivados sobre oro de las reservas durante 2025; no crea obligaciones ni derechos generales. Solo se dispone el texto del título, sin contenido de los considerandos ni de los pedidos específicos, por lo que el alcance se clasifica según lo que surge del título.",
+    "afectados": [
+      "Poder Ejecutivo nacional",
+      "Banco Central de la República Argentina"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:26:50+00:00"
+  }
 }

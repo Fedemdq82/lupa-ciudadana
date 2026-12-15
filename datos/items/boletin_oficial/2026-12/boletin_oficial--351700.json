@@ -30,5 +30,12 @@
     "bytes": 62433
   },
   "texto_sha256": "5296499414419a7f661d81fc349cb793a92382a7e655482c857aa3f03157e269",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Baja de personal",
+    "regla": "dase de baja|danse de baja|dar de baja",
+    "decidio": "reglas",
+    "resumen": "Disposición 7726/2026 (ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA): Dánse de baja las habilitaciones otorgadas a las firmas consignadas en el IF-2026-73596750-APN-INPM#ANMAT, que como Anexo I forma parte de la presente disposic…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

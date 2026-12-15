@@ -30,5 +30,12 @@
     "bytes": 52765
   },
   "texto_sha256": "82c0b302fe755794dd1eb2845857ec94febe0b7bc8798a24d1049e6f8964185d",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1477/2026 (MINISTERIO PÚBLICO): Nómbrase FISCAL ANTE EL JUZGADO FEDERAL DE PRIMERA INSTANCIA EN LO CIVIL, COMERCIAL Y CONTENCIOSO ADMINISTRATIVO DE POSADAS, PROVINCIA DE MISIONES, FISCALÍA N°…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

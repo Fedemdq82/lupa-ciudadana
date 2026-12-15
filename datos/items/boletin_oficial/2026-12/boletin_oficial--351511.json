@@ -30,5 +30,12 @@
     "bytes": 52871
   },
   "texto_sha256": "63c2ebbb64bded22b3d26300f1faa2f03df252e9a3a275153816c4632fcdb93e",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1109/2026 (ENTE NACIONAL DE COMUNICACIONES): Inscribir al señor Tomas Sebastian DA SILVA en el Registro de Servicios TIC aprobado en el Anexo I de la Resolución N° 697 del 28 de diciembre de 2017 dictada…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

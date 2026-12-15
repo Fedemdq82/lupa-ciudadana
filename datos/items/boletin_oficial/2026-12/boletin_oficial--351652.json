@@ -30,5 +30,12 @@
     "bytes": 52454
   },
   "texto_sha256": "a603445b77f58ef00fee7ede39352c7f3c207000c9e3e242b10c65aeb920a06f",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN): Conceder el recurso de apelación interpuesto por AGROSALTA COOPERATIVA DE SEGUROS LIMITADA, respecto de la Resolución RESOL-2026-496-APN-SSN#MEC de fecha 17 de…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

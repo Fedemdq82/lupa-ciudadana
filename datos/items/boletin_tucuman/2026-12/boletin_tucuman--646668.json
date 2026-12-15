@@ -32,5 +32,12 @@
     "bytes": 5634
   },
   "texto_sha256": "d1eaf91a2b5f5166bc5f22e448479c9e91404d58c68a00f88b0fcae964831681",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 3138/3 (MEyP): Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido en el Decreto N° 1697/3 (ME)-2022 y sus modificatorios.",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

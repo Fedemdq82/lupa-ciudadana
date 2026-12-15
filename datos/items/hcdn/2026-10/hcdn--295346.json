@@ -37,5 +37,20 @@
   "id": "hcdn--295346",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Promoción de contenidos culturales",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de ley cuyo título indica la promoción de contenidos culturales \"pro-familia\" (CONCULPROFAM). No hay texto disponible, por lo que no se puede determinar a quién alcanza ni qué obligaciones o beneficios crea; se asigna la importancia más baja compatible con un proyecto de ley de alcance no determinado.",
+    "afectados": [
+      "productores de contenidos culturales",
+      "público destinatario de los contenidos (familias, según el título)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:27:43+00:00"
+  }
 }

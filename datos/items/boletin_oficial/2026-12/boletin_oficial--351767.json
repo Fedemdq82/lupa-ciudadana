@@ -30,5 +30,12 @@
     "bytes": 52195
   },
   "texto_sha256": "4bc72bb0a0f1218fac71606eee60dcb77236a1cbc912856087b0b6fd8b5f8fcb",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Concurso para cubrir un cargo",
+    "regla": "rubro: concursos oficiales",
+    "decidio": "reglas",
+    "resumen": "Concurso Oficial (UNIVERSIDAD NACIONAL DE LA PAMPA - FACULTAD DE CIENCIAS HUMANAS): Concurso Oficial - UNIVERSIDAD NACIONAL DE LA PAMPA - FACULTAD DE CIENCIAS HUMANAS",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

@@ -30,5 +30,28 @@
     "bytes": 60648
   },
   "texto_sha256": "0d388b313d9caffeb9b87f34e5c1412b232a94a274de7983232ace01dc41240c",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Deroga una norma",
+    "regla": "derogase|deroganse|derogar\\b",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 59/2026 (MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO - SECRETARÍA DE TRANSFORMACIÓN DEL ESTADO Y FUNCIÓN PÚBLICA): Derógase la Resolución de la entonces SECRETARÍA DE GESTIÓN Y EMPLEO PÚBLICO de la JEFATURA DE GABINETE DE MINISTROS N° 517 de fecha 17 de noviembre de 2023. A…"
+  },
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Derogación de la Resolución SGYEP 517/23 que creaba los Bancos de Evaluaciones de Políticas Públicas y de Planes Estratégicos de la Administración Pública Nacional",
+    "importancia": 2,
+    "motivo_importancia": "Deroga una resolución de 2023 que creó dos plataformas digitales de documentos sobre evaluación y planificación de políticas públicas, alcanzando a organismos de la Administración Pública Nacional. Según los considerandos visibles, las plataformas funcionaron solo como repositorios sin adhesiones provinciales, municipales ni de CABA; el texto truncado no permite confirmar el articulado operativo.",
+    "afectados": [
+      "organismos de la Administración Pública Nacional alcanzados por el artículo 8° inciso a) de la Ley 24.156",
+      "provincias, municipios y CABA (sin adhesiones registradas)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:04:51+00:00"
+  }
 }

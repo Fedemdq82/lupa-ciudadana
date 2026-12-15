@@ -35,5 +35,20 @@
   "id": "hcdn--296394",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Repudio a la decisión del Gobierno nacional de impedir el ingreso al país de un dirigente político extranjero",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución no vinculante que expresa repudio por la decisión de impedir el ingreso al país de Enrique Santiago Romero; no crea ni modifica derechos u obligaciones generales.",
+    "afectados": [
+      "Enrique Santiago Romero",
+      "Partido Comunista de España"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:39:23+00:00"
+  }
 }

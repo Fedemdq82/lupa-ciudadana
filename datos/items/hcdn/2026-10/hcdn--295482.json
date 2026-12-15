@@ -35,5 +35,20 @@
   "id": "hcdn--295482",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:43+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Protección y uso sustentable del recurso hídrico compartido con Paraguay (proyecto \"Iguazú AI City\")",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre acciones para proteger el recurso hídrico compartido con Paraguay en relación con un proyecto denominado \"Iguazú AI City\"; no modifica normas ni obligaciones generales, y el alcance que surge del título es limitado a un proyecto y su área de influencia. El texto del comienzo no fue provisto, por lo que no se pueden precisar más detalles.",
+    "afectados": [
+      "Poder Ejecutivo Nacional (destinatario del pedido de informes)",
+      "Población y usuarios del recurso hídrico compartido con la República del Paraguay en el área del proyecto"
+    ],
+    "ambito_territorial": "Recurso hídrico compartido con la República del Paraguay; provincia o localidad no especificada en los datos disponibles",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:35:24+00:00"
+  }
 }

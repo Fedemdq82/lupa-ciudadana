@@ -36,5 +36,19 @@
   "id": "hcdn--295478",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:43+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Creación del Programa Intercosecha en el ámbito de la Secretaría de Trabajo, Empleo y Seguridad Social",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone crear un programa dentro de la Secretaría de Trabajo, Empleo y Seguridad Social. Solo se dispone del título, sin texto ni detalle de destinatarios, presupuesto o alcance, por lo que se asigna la importancia más baja compatible con lo que indica el título.",
+    "afectados": [
+      "Destinatarios del programa Intercosecha (no especificados en el título ni en el texto disponible)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:35:09+00:00"
+  }
 }

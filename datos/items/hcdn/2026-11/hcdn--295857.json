@@ -35,5 +35,21 @@
   "id": "hcdn--295857",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Código Civil y Comercial: simplificación de la constitución, funcionamiento y documentación de asociaciones civiles; régimen de promoción de clubes de barrio y de pueblo (Ley 27098)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto propone modificar el Código Civil y Comercial y la Ley 27098 en lo relativo a la constitución, el funcionamiento y la documentación de las asociaciones civiles, y alcanza a los clubes de barrio y de pueblo. Es una regulación técnica con efectos para las entidades alcanzadas, sin datos de impacto general sobre la población. No hay texto disponible más allá del título, por lo que la clasificación se basa solo en el título y el sumario.",
+    "afectados": [
+      "asociaciones civiles",
+      "clubes de barrio",
+      "clubes de pueblo"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:07:33+00:00"
+  }
 }

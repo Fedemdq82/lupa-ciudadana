@@ -35,5 +35,22 @@
   "id": "hcdn--296191",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:20+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Régimen de tarifa sustitutiva unificada para la registración laboral y el pago de aportes y contribuciones en el empleo rural estacional",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto crea un régimen de adhesión optativa que unifica en una tarifa el ingreso de aportes y contribuciones para labores agrícolas estacionales, con pago vinculado a la comercialización de la cosecha. Alcanza a empleadores y trabajadores de labores agrícolas estacionales, con efecto sectorial acotado. El texto disponible es solo el sumario y no incluye el articulado, por lo que el alcance preciso no puede determinarse.",
+    "afectados": [
+      "empleadores que contraten personal para labores agrícolas estacionales",
+      "trabajadores rurales estacionales",
+      "agentes de recaudación designados por el proyecto",
+      "Administración Nacional de la Seguridad Social y organismos de control del sistema de seguridad social"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:26:10+00:00"
+  }
 }

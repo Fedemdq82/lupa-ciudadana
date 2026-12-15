@@ -34,5 +34,20 @@
   "id": "hcdn--296264",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Soberanía sobre las Islas Malvinas: leyenda obligatoria en documentación oficial",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto dispone que toda documentación oficial incluya al pie de página la frase \"Las Islas Malvinas, Georgias, Sandwich del Sur son y serán argentinas\". Alcanza a la documentación de los organismos públicos, no a la población en general, y no modifica derechos ni obligaciones de particulares. Los datos disponibles no incluyen el texto completo del proyecto, por lo que la evaluación se basa en el título y el sumario.",
+    "afectados": [
+      "organismos del Estado nacional",
+      "funcionarios y agentes que emiten documentación oficial"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:30:27+00:00"
+  }
 }

@@ -35,5 +35,23 @@
   "id": "hcdn--295783",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:26+00:00",
-  "estado": "descargado"
+  "estado": "revision_manual",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Incremento extraordinario del 30% en asignaciones familiares, ayudas universales y beneficios previsionales por el fenómeno El Niño",
+    "importancia": 5,
+    "motivo_importancia": "El proyecto dispone un aumento del 30% en asignaciones familiares, ayudas universales y demás beneficios previsionales a nivel nacional, lo que alcanza a una parte amplia de la población beneficiaria del sistema previsional y de asignaciones, con impacto fiscal significativo. Solo se dispone del título y sumario; no hay texto del articulado para precisar mecanismos, plazos ni fuente de financiamiento.",
+    "afectados": [
+      "jubilados y pensionados",
+      "beneficiarios de asignaciones familiares",
+      "beneficiarios de ayudas universales",
+      "beneficiarios de otros beneficios previsionales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:01:59+00:00"
+  },
+  "motivo": "No se pudo obtener el texto oficial"
 }

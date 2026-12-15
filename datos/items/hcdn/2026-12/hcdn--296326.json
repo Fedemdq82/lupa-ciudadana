@@ -35,5 +35,21 @@
   "id": "hcdn--296326",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:59+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Desafectación de inmueble ferroviario (pedido de informes)",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre la Resolución 2015/2026 del Ministerio de Economía, que desafecta del uso ferroviario un inmueble del cuadro de la estación Mercedes (Línea Sarmiento, ramal S.B.). El alcance se limita a un único inmueble en una localidad; el texto del proyecto no se incluyó, por lo que no se pueden describir otros efectos.",
+    "afectados": [
+      "Vecinos de la localidad de Mercedes",
+      "Usuarios de la Línea Sarmiento",
+      "Municipio de Mercedes"
+    ],
+    "ambito_territorial": "Mercedes, provincia de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:34:58+00:00"
+  }
 }

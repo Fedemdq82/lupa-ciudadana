@@ -36,5 +36,22 @@
   "id": "hcdn--295505",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Prórroga de la emergencia sanitaria en salud pediátrica y del sistema de residencias (Ley 27796) hasta el 31/12/2027",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto propone prorrogar hasta el 31/12/2027 la emergencia sanitaria de la Ley 27796 para la atención pediátrica pública y el sistema de residencias en salud, con reasignación de partidas, asignaciones prioritarias, exención impositiva sobre guardias e informe trimestral al Congreso. Solo se dispone del título y del sumario oficial, sin texto articulado, por lo que se asigna importancia 3 como efecto sectorial acotado; el impacto fiscal no se puede determinar con los datos disponibles.",
+    "afectados": [
+      "pacientes pediátricos que se atienden en el sistema público de salud",
+      "médicos residentes y sistema nacional de residencias en salud",
+      "profesionales de la salud que realizan guardias en establecimientos públicos",
+      "establecimientos de salud públicos con atención pediátrica"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:37:08+00:00"
+  }
 }

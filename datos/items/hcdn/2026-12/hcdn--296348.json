@@ -35,5 +35,20 @@
   "id": "hcdn--296348",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:58+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Funcionamiento de la delegación Rosario de la Obra Social de las Fuerzas Armadas (atención al público)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto exhorta al Poder Ejecutivo a mantener abierta al público la sede de la delegación Rosario de la Obra Social de las Fuerzas Armadas. El alcance se limita a una sede de un organismo en una ciudad, según el título; el comienzo del texto no está disponible para detallar más medidas.",
+    "afectados": [
+      "afiliados de la Obra Social de las Fuerzas Armadas en Rosario",
+      "beneficiarios de la delegación Rosario de la Obra Social de las Fuerzas Armadas"
+    ],
+    "ambito_territorial": "Rosario, provincia de Santa Fe",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:36:36+00:00"
+  }
 }

@@ -34,5 +34,19 @@
   "id": "hcdn--295480",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:43+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Disponibilidad y acceso a medicamentos esenciales para el tratamiento del Parkinson",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que exhorta al Poder Ejecutivo a garantizar la disponibilidad y el acceso continuo a medicamentos para personas con Parkinson. No es una norma con efecto obligatorio; el texto disponible es solo el título y el sumario, sin contenido normativo ni cifras, por lo que se asigna la importancia baja compatible con los datos.",
+    "afectados": [
+      "personas con enfermedad de Parkinson"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:35:16+00:00"
+  }
 }

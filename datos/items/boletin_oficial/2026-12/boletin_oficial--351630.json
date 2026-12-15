@@ -30,5 +30,34 @@
     "bytes": 56571
   },
   "texto_sha256": "24b3c348c3abbb22241286aa308f1146f2f9d10e90a9fd54acb3896d9e79d111",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, derechos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución Sintetizada 1058/2026 (ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD): Dejase sin efecto la Resolución del ex ENTE NACIONAL REGULADOR DE LA ELECTRICIDAD (ENRE) N° 648 de fecha 12 de septiembre de 2025 y la Nota N° NO-2025-13046845…"
+  },
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Acceso a la capacidad de transporte existente del SADI para parques solares fotovoltaicos",
+    "importancia": 2,
+    "motivo_importancia": "Dispone dar publicidad a una solicitud de acceso a la capacidad de transporte existente de la firma MSU Green Energy S.A. para dos parques solares de 9 MW y 11 MW en Presidencia Roque Sáenz Peña, y deja sin efecto un acto previo sobre el mismo acceso. Alcanza a un solo solicitante y a una zona acotada, con un plazo de publicidad y oposición de cinco días hábiles.",
+    "afectados": [
+      "MSU Green Energy S.A.",
+      "SECHEEP (Prestador Adicional de la Función Técnica de Transporte)",
+      "CAMMESA",
+      "Usuarios del SADI con potencial oposición en la zona de Presidencia Roque Sáenz Peña"
+    ],
+    "ambito_territorial": "Provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:03:31+00:00"
+  }
 }

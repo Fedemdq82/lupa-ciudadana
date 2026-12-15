@@ -32,5 +32,12 @@
     "bytes": 6251
   },
   "texto_sha256": "73888407c87f5a5891e4c075614b5d96e533057fca85c542b4c8c3464ef0b3df",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 3136/3 (MEyP): Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido por el artículo 1° del Decreto N° 1772/3 (ME)-2020, en los términos y con…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

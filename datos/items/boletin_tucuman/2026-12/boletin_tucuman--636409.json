@@ -31,5 +31,37 @@
     "bytes": 7203
   },
   "texto_sha256": "ee862466867f3bb5392fd295ce019ca58cc65ca28f3a278c8cbe4787ede44107",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2866/14 (MGyJ): Otórgase a las 60 (sesenta) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto, a requerimiento d…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Subsidio individual a personas por intermedio de una organización social",
+    "importancia": 1,
+    "motivo_importancia": "Decreto provincial que otorga un subsidio por un total de $12.000.000 a 60 personas indicadas en un anexo, a requerimiento de la Organización Social \"Bienestar Comunitario\", con imputación presupuestaria y forma de pago. Es un acto administrativo individual sin efecto general sobre derechos u obligaciones de la población.",
+    "afectados": [
+      "60 personas detalladas en el Anexo Único",
+      "Organización Social \"Bienestar Comunitario\""
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:12:58+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Decreto provincial que otorga un subsidio por un total de $12.000.000 a 60 personas indicadas en un anexo, a requerimiento de la Organización Social \"Bienestar Comunitario\", con imputación presupuestaria y forma de pago. Es un acto administrativo individual sin efecto general sobre derechos u obligaciones de la población.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Decreto 2866/14 (MGyJ): Otórgase a las 60 (sesenta) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto, a requerimiento d…",
+    "fecha": "2026-12-15T16:12:58+00:00"
+  }
 }

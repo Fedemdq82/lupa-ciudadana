@@ -30,5 +30,12 @@
     "bytes": 59559
   },
   "texto_sha256": "34b65a8fc323fc4f10c77b3bafb7c760cddfd279dfabd7ebb3ee13e2007045b0",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición 1067/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárense homologados el acuerdo y acta complementaria celebrados entre la empresa CURTIEMBRE ARLEI SOCIEDAD ANÓNIMA, por la parte empleadora, y el SINDICATO…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

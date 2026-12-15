@@ -32,5 +32,32 @@
     "bytes": 5910
   },
   "texto_sha256": "470c9ca961ddbcde0ec4f2bbd4d9c7c74fc7de09165139315cc8f11512efe773",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fideicomiso con fondos públicos",
+    "regla": "fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 100/10 (Comuna Rural Cevil Redondo): FIDEICOMISO FONDO FIDUCIARIO COMUNA DE CEVIL REDONDO."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Fideicomiso de administración de fondos municipales para préstamos y recursos transferidos por la comuna",
+    "importancia": 2,
+    "motivo_importancia": "Aviso de inscripción de un contrato de fideicomiso de administración constituido por la Comuna Rural Cevil Redondo, con plazo de seis años, para aplicar fondos cedidos en propiedad fiduciaria a los fines de la Ley 8.773 y recursos nacionales y provinciales transferidos a la comuna. Alcanza a una sola comuna y a sus fondos; el documento no indica montos ni efectos sobre la población en general.",
+    "afectados": [
+      "Comuna Rural Cevil Redondo",
+      "Caja Popular de Ahorros de la Provincia (fiduciario)",
+      "habitantes de la comuna Cevil Redondo"
+    ],
+    "ambito_territorial": "Comuna Rural Cevil Redondo, Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:17:04+00:00"
+  }
 }

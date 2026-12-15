@@ -36,5 +36,22 @@
   "id": "hcdn--295368",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Transporte escolar gratuito y seguro (sistema nacional TRESCOGRAT)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto propone crear o garantizar un sistema nacional de transporte escolar gratuito y seguro, lo que tiene alcance nacional según su título. No se dispone de texto del articulado, por lo que no se conocen los beneficiarios, el financiamiento ni las obligaciones concretas; se asigna la importancia mínima compatible con alcance nacional.",
+    "afectados": [
+      "estudiantes en edad escolar",
+      "familias de estudiantes",
+      "prestadores de servicios de transporte de pasajeros",
+      "establecimientos educativos"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:29:42+00:00"
+  }
 }

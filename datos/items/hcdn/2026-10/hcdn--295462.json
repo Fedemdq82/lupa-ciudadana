@@ -34,5 +34,22 @@
   "id": "hcdn--295462",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:45+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Listado de medicamentos esenciales: preocupación por la Resolución 1447/2026 del Ministerio de Salud",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto solo expresa preocupación y no tiene efecto normativo propio. La resolución que cuestiona aprueba un listado nacional de medicamentos esenciales limitado a la prevención y tratamiento de enfermedades vasculares, lo que alcanza a pacientes con otras patologías. El texto disponible no detalla cuántas personas ni qué medicamentos quedan incluidos o excluidos, por lo que se asigna el nivel más bajo compatible con los datos.",
+    "afectados": [
+      "pacientes con enfermedades no vasculares que dependen del listado de medicamentos esenciales",
+      "pacientes con enfermedades vasculares alcanzados por el listado",
+      "prescriptores y profesionales de la salud",
+      "obras sociales y prepagas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:34:04+00:00"
+  }
 }

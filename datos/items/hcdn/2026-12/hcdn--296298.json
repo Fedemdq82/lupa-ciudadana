@@ -34,5 +34,20 @@
   "id": "hcdn--296298",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:59+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Modificación del Presupuesto General de la Administración Nacional 2026 por decreto de necesidad y urgencia",
+    "importancia": 3,
+    "motivo_importancia": "El título indica que el DNU 1391/26 modifica el Presupuesto 2026 de la Administración Nacional, lo que afecta la asignación de recursos públicos. El texto no está disponible y no especifica montos ni programas alcanzados, por lo que se asigna la importancia mínima compatible con lo que dice el documento.",
+    "afectados": [
+      "organismos de la Administración Pública Nacional",
+      "programas y partidas presupuestarias alcanzados por la modificación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:32:55+00:00"
+  }
 }

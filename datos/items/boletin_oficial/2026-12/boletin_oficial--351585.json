@@ -30,5 +30,12 @@
     "bytes": 57155
   },
   "texto_sha256": "204a9f13a726c4078f4cab81f82b6327b8f2d9edb1681f9bc25ede1cede27446",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Prórroga de una designación",
+    "regla": "dase por prorrogad.*designaci|danse por prorrogad.*designaci",
+    "decidio": "reglas",
+    "resumen": "Resolución 2132/2026 (MINISTERIO DE ECONOMÍA): Dase por prorrogada, a partir del 9 de marzo de 2026 y por el término de ciento ochenta (180) días hábiles, la designación transitoria de Juan Ignacio Nicolás…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

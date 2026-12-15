@@ -30,5 +30,32 @@
     "bytes": 66797
   },
   "texto_sha256": "6051c0a1fef58abec8b41a38acc53b83827d1d8946060eb97ea410a362c260c3",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, derechos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Resolución 144/2026 (INSTITUTO NACIONAL DE LA YERBA MATE): APROBAR la creación del “PROGRAMA DE ASISTENCIA TECNICA PARA LA PRODUCCION SUSTENTABLE Y OBTENCION DE CERTIFICACION ORGANICA DE LA YERBA MATE”, con la finalida…"
+  },
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Programa de acompañamiento para la producción sustentable y la certificación orgánica de yerba mate",
+    "importancia": 2,
+    "motivo_importancia": "Crea un programa del INYM de implementación gradual (2027-2028) para acompañar a productores de yerba mate interesados en prácticas sustentables y certificación orgánica, con un alcance inicial de hasta 210 productores y un máximo de 35 por técnico, con admisión progresiva y por solicitud voluntaria.",
+    "afectados": [
+      "productores de yerba mate interesados en producción orgánica",
+      "secaderos de yerba mate",
+      "molinos yerbateros"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:04:46+00:00"
+  }
 }

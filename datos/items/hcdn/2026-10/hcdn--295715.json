@@ -35,5 +35,20 @@
   "id": "hcdn--295715",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:31+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Pedido de informes al Poder Ejecutivo sobre declaraciones del embajador de Estados Unidos en Argentina relacionadas con anuncios de inversiones y financiamiento posteriores a las elecciones presidenciales de 2027",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes de la Cámara de Diputados al Poder Ejecutivo sobre declaraciones públicas de un diplomático extranjero; no crea ni modifica derechos u obligaciones. Alcance limitado a la información solicitada, sin texto de fondo disponible para evaluar efectos adicionales.",
+    "afectados": [
+      "Poder Ejecutivo nacional",
+      "Embajada de los Estados Unidos de América en la República Argentina"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:52:00+00:00"
+  }
 }

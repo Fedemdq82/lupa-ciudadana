@@ -30,5 +30,30 @@
     "bytes": 56958
   },
   "texto_sha256": "c75e752488961309db171c02d991de9b75b442c9904f32dec7e2b60c2bb453f5",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Reemplaza el texto de una norma",
+    "regla": "sustituyese|sustituyense|sustituir\\b",
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Resolución 2131/2026 (MINISTERIO DE ECONOMÍA): Sustitúyese el segundo párrafo del artículo 1° de la resolución 814 del 27 de agosto de 2024 del Ministerio de Economía (RESOL-2024-814-APN-MEC), por el siguie…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Régimen de Incentivo para Grandes Inversiones (RIGI): composición del Comité Evaluador de Proyectos",
+    "importancia": 2,
+    "motivo_importancia": "Sustituye el segundo párrafo del artículo 1° de la Resolución 814/2024 y actualiza los integrantes del Comité Evaluador de Proyectos RIGI, que analiza las solicitudes de adhesión de los Vehículos de Proyecto Único. No modifica requisitos, beneficios ni procedimientos del régimen, por lo que su alcance es limitado a la conformación de ese órgano.",
+    "afectados": [
+      "Vehículos de Proyecto Único (VPU) solicitantes de adhesión al RIGI",
+      "Organismos integrantes del Ministerio de Economía y de la Presidencia que forman parte del Comité Evaluador"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:03:01+00:00"
+  }
 }

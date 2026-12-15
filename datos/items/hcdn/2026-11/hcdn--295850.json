@@ -36,5 +36,22 @@
   "id": "hcdn--295850",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Régimen de clubes y su forma asociativa: protección del patrimonio comunitario, derogación del Decreto 730/2024 y modificación de la Ley 20655",
+    "importancia": 3,
+    "motivo_importancia": "El título indica que alcanza a los clubes en su forma asociativa y patrimonio, deroga el Decreto 730/2024 y modifica la Ley 20655. No hay texto disponible para precisar los cambios concretos, por lo que se asigna la importancia más baja compatible con el título: efecto sectorial sobre clubes y sus asociados.",
+    "afectados": [
+      "clubes deportivos y sociales",
+      "asociaciones civiles deportivas",
+      "sociedades anónimas deportivas",
+      "asociados y socios de clubes"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:06:57+00:00"
+  }
 }

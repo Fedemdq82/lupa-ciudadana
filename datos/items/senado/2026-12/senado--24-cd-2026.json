@@ -24,5 +24,20 @@
   "id": "senado--24-cd-2026",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-09T00:36:12+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Designación de autoridades de la Presidencia del Senado (período 10/12/2026 al 9/12/2027)",
+    "importancia": 1,
+    "motivo_importancia": "Comunicación de una resolución de la Cámara de Diputados que designa autoridades para el período 10/12/2026 al 9/12/2027; es un trámite interno del Poder Legislativo sin efecto general sobre la población. No hay texto disponible para evaluar otros alcances.",
+    "afectados": [
+      "Honorable Senado de la Nación",
+      "Honorable Cámara de Diputados"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:40:55+00:00"
+  }
 }

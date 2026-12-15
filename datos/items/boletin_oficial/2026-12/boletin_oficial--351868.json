@@ -30,5 +30,12 @@
     "bytes": 59018
   },
   "texto_sha256": "3a5ede93047bc26028c9dd50bbea0d2b7782a3f9b89875a46771f1b4b9f6e6ad",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición 1094/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárese homologado el acuerdo obrante en el documento Nº RE-2026-51423382-APN-DGDTEYSS#MCH del Expediente Nº EX-2026-51434592- -APN-DGDTEYSS#MCH celebrado en…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

@@ -35,5 +35,23 @@
   "id": "hcdn--295655",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:43+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Emergencia económica, fiscal, productiva y social por inundaciones (fenómeno \"El Niño\") para Entre Ríos y otras provincias afectadas",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto declara emergencia económica, fiscal, productiva y social por las crecidas de los ríos Paraná y Uruguay, con medidas financieras e impositivas y reasignación presupuestaria para comerciantes, prestadores turísticos y pymes afectados. El texto disponible no detalla montos, plazos ni la cantidad de provincias incluidas, por lo que el alcance se estima como sectorial acotado.",
+    "afectados": [
+      "comerciantes de Entre Ríos",
+      "prestadores turísticos de Entre Ríos",
+      "pequeñas y medianas empresas de Entre Ríos",
+      "trabajadores de empresas afectadas por las inundaciones",
+      "habitantes de otras provincias afectadas por las crecidas (no especificadas en el texto disponible)"
+    ],
+    "ambito_territorial": "Entre Ríos y otras provincias afectadas por las crecidas de los ríos Paraná y Uruguay (provincias no identificadas en el texto disponible)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:47:53+00:00"
+  }
 }

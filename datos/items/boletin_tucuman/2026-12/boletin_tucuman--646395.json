@@ -32,5 +32,6 @@
     "bytes": 7304
   },
   "texto_sha256": "e6fe03aa585784d9cd81bb7d9486ea57c986c4b11a630285333f815c9d56356c",
-  "estado": "descargado"
+  "estado": "duplicado",
+  "duplicado_de": "boletin_tucuman--636430"
 }

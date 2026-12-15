@@ -30,5 +30,37 @@
     "bytes": 59132
   },
   "texto_sha256": "ef6805d64dc7f9ea24914e15f7a56e34f4b4c99b985f0749d7f02712b987f5f1",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Resolución 332/2026 (ADMINISTRACIÓN NACIONAL DE ESTABLECIMIENTOS DE SALUD): Autorizase el llamado a Licitación Pública N° 509/1-0029-LPU26, referido a la adquisición de DETERMINACIONES DE MARCADORES CARDÍACOS CON APARATOLOGÍA A PRÉSTAM…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Licitación pública para adquisición de determinaciones de marcadores cardíacos con aparatología a préstamo",
+    "importancia": 1,
+    "motivo_importancia": "Autoriza una licitación pública y aprueba el pliego para la compra de determinaciones de marcadores cardíacos para el Hospital Nacional Profesor Alejandro Posadas; es un trámite de contratación interna sin efecto general.",
+    "afectados": [
+      "Hospital Nacional Profesor Alejandro Posadas",
+      "oferentes interesados en la licitación"
+    ],
+    "ambito_territorial": "Provincia de Buenos Aires (El Palomar, Hospital Nacional Profesor Alejandro Posadas)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:06:46+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Autoriza una licitación pública y aprueba el pliego para la compra de determinaciones de marcadores cardíacos para el Hospital Nacional Profesor Alejandro Posadas; es un trámite de contratación interna sin efecto general.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 332/2026 (ADMINISTRACIÓN NACIONAL DE ESTABLECIMIENTOS DE SALUD): Autorizase el llamado a Licitación Pública N° 509/1-0029-LPU26, referido a la adquisición de DETERMINACIONES DE MARCADORES CARDÍACOS CON APARATOLOGÍA A PRÉSTAM…",
+    "fecha": "2026-12-15T16:06:46+00:00"
+  }
 }

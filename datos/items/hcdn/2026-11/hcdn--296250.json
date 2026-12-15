@@ -34,5 +34,19 @@
   "id": "hcdn--296250",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:11+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito y reconocimiento a una institución",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito y reconoce la labor de la institución \"Abuelos del Corazón\" en el departamento Chilecito; no tiene efectos normativos generales.",
+    "afectados": [
+      "institución Abuelos del Corazón"
+    ],
+    "ambito_territorial": "Departamento Chilecito, provincia de La Rioja",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:29:47+00:00"
+  }
 }

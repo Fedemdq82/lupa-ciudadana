@@ -36,5 +36,20 @@
   "id": "hcdn--295852",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:22+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Derogación del DNU 1286/2026 que dispuso la liquidación del ex IOSFA, restablecimiento del DNU 88/2026 y nulidad de extinciones de contratos de trabajo",
+    "importancia": 3,
+    "motivo_importancia": "Proyecto de ley que propone derogar el DNU 1286/2026, que dispuso la liquidación del ex Instituto de Obra Social de las Fuerzas Armadas (IOSFA), restablecer la vigencia del DNU 88/2026 y dejar sin efecto toda forma de extinción de los contratos de trabajo. El texto disponible es solo el título y el sumario, sin cifras de beneficiarios ni de personal alcanzado, por lo que se asigna la importancia más baja compatible con lo que informa.",
+    "afectados": [
+      "beneficiarios del ex IOSFA (personal de las Fuerzas Armadas en actividad y retirado y su grupo familiar)",
+      "trabajadores con contrato de trabajo del ex IOSFA"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:07:09+00:00"
+  }
 }

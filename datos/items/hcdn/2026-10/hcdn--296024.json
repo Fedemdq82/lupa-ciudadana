@@ -34,5 +34,21 @@
   "id": "hcdn--296024",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:31+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un congreso nacional de geografía y un simposio sobre enseñanza de la geografía",
+    "importancia": 1,
+    "motivo_importancia": "Es una declaración de interés ceremonial de un evento académico realizado en CABA del 27 al 30 de octubre de 2026, sin efectos normativos sobre derechos u obligaciones.",
+    "afectados": [
+      "docentes de geografía",
+      "investigadores en geografía",
+      "participantes del congreso y del simposio"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:59:24+00:00"
+  }
 }

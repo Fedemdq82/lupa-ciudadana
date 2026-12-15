@@ -34,5 +34,19 @@
   "id": "hcdn--295501",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:42+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por subcampeonato mundial de hockey sobre patines",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa beneplácito por el subcampeonato obtenido por el seleccionado masculino de hockey senior sobre patines en los World Skate Games Asunción 2026; no tiene efectos normativos generales.",
+    "afectados": [
+      "Seleccionado masculino de hockey senior sobre patines"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:36:49+00:00"
+  }
 }

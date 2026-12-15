@@ -34,5 +34,22 @@
   "id": "hcdn--296010",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:13+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Seguridad en la red de distribución de gas natural: pedido de informes por escape e ignición",
+    "importancia": 2,
+    "motivo_importancia": "Pedido de informes al Poder Ejecutivo sobre un escape de gas seguido de ignición en Remedios de Escalada durante una obra de la contratista Exgadet S.A. en la red de Metrogas S.A. El alcance es local y no crea ni modifica obligaciones generales; el texto completo no fue provisto, por lo que se clasifica con la importancia más baja compatible con lo informado.",
+    "afectados": [
+      "vecinos de Remedios de Escalada",
+      "usuarios de la red de distribución de gas de Metrogas S.A.",
+      "Exgadet S.A. (contratista de obra)",
+      "Metrogas S.A. (licenciataria de distribución)"
+    ],
+    "ambito_territorial": "Remedios de Escalada, provincia de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:15:39+00:00"
+  }
 }

@@ -35,5 +35,19 @@
   "id": "hcdn--296382",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Gratuidad de trámites de licencia de conducir profesional para transporte automotor de pasajeros",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto establece la gratuidad de los trámites de obtención, renovación o recategorización de la licencia de conducir profesional para trabajadores del transporte automotor de pasajeros. Alcanza a un grupo sectorial acotado; el texto disponible es solo el título y el sumario, sin articulado ni datos de costos o cantidad de destinatarios, por lo que se asigna la importancia más baja compatible con lo informado.",
+    "afectados": [
+      "trabajadores del transporte automotor de pasajeros que tramitan licencia de conducir profesional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:38:35+00:00"
+  }
 }

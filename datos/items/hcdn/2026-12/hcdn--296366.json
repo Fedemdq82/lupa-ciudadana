@@ -35,5 +35,21 @@
   "id": "hcdn--296366",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Pedido de informes sobre la paralización de obras de la Escuela Industrial de Procesos Energéticos (EIPE) y del Centro de Interpretación en la localidad de Los Antiguos",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes de un bloque legislativo al Poder Ejecutivo sobre dos obras paralizadas en una localidad de Santa Cruz; no crea ni modifica normas, y su alcance se limita a esas obras y a sus destinatarios locales. El texto disponible es solo el título y el sumario, sin desarrollo del contenido.",
+    "afectados": [
+      "habitantes de la localidad de Los Antiguos",
+      "estudiantes y futuros usuarios de la Escuela Industrial de Procesos Energéticos (EIPE)",
+      "visitantes y comunidad vinculados al Centro de Interpretación"
+    ],
+    "ambito_territorial": "Los Antiguos, provincia de Santa Cruz",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:38:04+00:00"
+  }
 }

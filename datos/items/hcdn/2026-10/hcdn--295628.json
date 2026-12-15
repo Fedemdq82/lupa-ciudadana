@@ -35,5 +35,20 @@
   "id": "hcdn--295628",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:34+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Finalización de obras viales pendientes en la Ruta Nacional 23 e incorporación de recursos en el Presupuesto 2027",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución no vinculante que pide al Poder Ejecutivo incluir fondos en el Presupuesto 2027 para terminar obras viales pendientes en la Ruta Nacional 23. Alcance acotado a un tramo de una ruta nacional; el texto disponible no detalla tramos, montos ni destinatarios.",
+    "afectados": [
+      "usuarios de la Ruta Nacional 23",
+      "pobladores de las localidades servidas por la Ruta Nacional 23"
+    ],
+    "ambito_territorial": "Ruta Nacional 23 (provincias no especificadas en los datos disponibles)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:46:02+00:00"
+  }
 }

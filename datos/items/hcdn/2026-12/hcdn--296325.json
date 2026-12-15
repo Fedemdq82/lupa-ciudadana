@@ -36,5 +36,19 @@
   "id": "hcdn--296325",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:59+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Pedido de informes verbales sobre política exterior y comercial expuesta en la 69.ª Cumbre del Mercosur",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes verbales dirigido al ministro de Relaciones Exteriores, Comercio Exterior y Culto sobre el giro de la política exterior y comercial expuesto por el Presidente en la 69.ª Cumbre de Jefes de Estado del Mercosur. No crea obligaciones ni derechos para la población; su alcance se limita al organismo requerido.",
+    "afectados": [
+      "Ministerio de Relaciones Exteriores, Comercio Exterior y Culto"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:34:54+00:00"
+  }
 }

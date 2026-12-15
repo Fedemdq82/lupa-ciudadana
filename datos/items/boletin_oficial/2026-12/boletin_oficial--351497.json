@@ -30,5 +30,12 @@
     "bytes": 53175
   },
   "texto_sha256": "fa8c52a1de3093d4edbba5df11c1c79ad9b71550b458d85ec7865e0ca53b11df",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1092/2026 (ENTE NACIONAL DE COMUNICACIONES): INSCRIBIR a la COOPERATIVA DE PROVISION DE ELECTRICIDAD Y OTROS SERVICIOS PUBLICOS DE CREDITO Y VIVIENDA DE CORONEL DORREGO LIMITADA en el Registro de Servicio…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

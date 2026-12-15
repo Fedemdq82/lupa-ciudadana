@@ -35,5 +35,19 @@
   "id": "hcdn--296260",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Programa nacional de acompañamiento y desarrollo comunitario para familias en situación de alta vulnerabilidad",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto propone crear un programa de acompañamiento, acceso a derechos y desarrollo comunitario para familias con niños, niñas y adolescentes en situación de alta vulnerabilidad. Solo se dispone del título y del sumario: no figuran población alcanzada, presupuesto ni mecanismos, por lo que se asigna la importancia intermedia más baja compatible con un programa nacional de alcance sectorial.",
+    "afectados": [
+      "familias con niños, niñas y adolescentes en situación de alta vulnerabilidad"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:30:10+00:00"
+  }
 }

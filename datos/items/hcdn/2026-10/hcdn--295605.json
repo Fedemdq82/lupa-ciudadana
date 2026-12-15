@@ -34,5 +34,20 @@
   "id": "hcdn--295605",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:40+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de la participación de un deportista en los XIII Juegos Suramericanos Santa Fe 2026",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que reconoce la participación del deportista rionegrino Santiago Arroyo en los XIII Juegos Suramericanos Santa Fe 2026, donde obtuvo la medalla de plata con la Selección Argentina de Voleibol Masculino. No establece obligaciones ni derechos generales; es un acto ceremonial.",
+    "afectados": [
+      "Deportista Santiago Arroyo",
+      "Selección Argentina de Voleibol Masculino"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:44:12+00:00"
+  }
 }

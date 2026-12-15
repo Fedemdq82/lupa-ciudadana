@@ -34,5 +34,20 @@
   "id": "hcdn--296395",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Repudio parlamentario a una campaña en redes sociales que, según el título, promueve y banaliza la violencia sexual",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración que expresa repudio y no crea ni modifica obligaciones ni derechos. Solo se conoce el título y el sumario, sin texto del proyecto.",
+    "afectados": [
+      "personas expuestas a la campaña difundida en redes sociales",
+      "víctimas de violencia sexual"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:39:28+00:00"
+  }
 }

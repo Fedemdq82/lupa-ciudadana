@@ -34,5 +34,19 @@
   "id": "hcdn--296195",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:20+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Repudio y preocupación por hechos de violencia",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa repudio y preocupación por hechos de violencia ocurridos el 1 de noviembre de 2026 en los bosques de Palermo, CABA, contra mujeres trans trabajadoras sexuales. No crea obligaciones ni derechos de efecto general; alcance limitado a la expresión de la Cámara.",
+    "afectados": [
+      "mujeres trans trabajadoras sexuales"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:26:29+00:00"
+  }
 }

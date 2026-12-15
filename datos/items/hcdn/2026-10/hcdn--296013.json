@@ -35,5 +35,22 @@
   "id": "hcdn--296013",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:31+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Emergencia hídrica y zona de desastre por inundaciones y crecidas de los ríos Paraná y Paraguay en la provincia del Chaco",
+    "importancia": 3,
+    "motivo_importancia": "Alcanza a comunidades ribereñas de la provincia del Chaco (prioritariamente Barranqueras, Puerto Vilelas, Colonia Benítez e Isla del Cerrito) afectadas por inundaciones, y prevé por 180 días asistencia, un fondo con recursos del Tesoro Nacional, facilidades tributarias y previsionales, y reconstrucción de infraestructura. El alcance es territorial y acotado, aunque incluye un fondo nacional.",
+    "afectados": [
+      "habitantes de comunidades ribereñas de Barranqueras, Puerto Vilelas, Colonia Benítez e Isla del Cerrito",
+      "sectores productivos de las áreas afectadas",
+      "contribuyentes y personas con obligaciones previsionales en las zonas declaradas",
+      "organismos provinciales y municipales encargados de la asistencia y reconstrucción"
+    ],
+    "ambito_territorial": "Provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:58:28+00:00"
+  }
 }

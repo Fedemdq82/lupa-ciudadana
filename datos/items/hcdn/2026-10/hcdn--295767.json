@@ -34,5 +34,20 @@
   "id": "hcdn--295767",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:37+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés cultural de una obra teatral",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración que expresa el interés cultural de la obra teatral \"Telefonistas\" del dramaturgo Martín Ortiz, sin efectos normativos generales sobre derechos u obligaciones.",
+    "afectados": [
+      "dramaturgo Martín Ortiz",
+      "público interesado en teatro"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:55:44+00:00"
+  }
 }

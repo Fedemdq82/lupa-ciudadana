@@ -30,5 +30,32 @@
     "bytes": 62467
   },
   "texto_sha256": "96cca5f8093bf7a7c51c87291e69654a93e88da0aa35a732f6d2ba206384e072",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: derechos, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 292/2026 (MINISTERIO DE ECONOMÍA - SECRETARÍA DE OBRAS PÚBLICAS): Autorízase la convocatoria mediante el procedimiento de Subasta Pública N° 504-0015-SPU26 para la venta del inmueble denominado predio “LA PLATA”, ubicado en c…"
+  },
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Venta mediante subasta pública de un inmueble del ex Fondo Fiduciario Pro.Cre.Ar (predio \"LA PLATA\")",
+    "importancia": 2,
+    "motivo_importancia": "Aprueba el procedimiento de Subasta Pública N° 504-0015-SPU26 para vender un único inmueble de 70.470 m² en La Plata, con valor base de venta fijado por el Tribunal de Tasaciones de la Nación; alcanza a un solo bien y a sus eventuales oferentes, sin efecto general sobre derechos u obligaciones de la población. El texto disponible está truncado y no incluye la parte dispositiva completa.",
+    "afectados": [
+      "oferentes interesados en la subasta pública del inmueble",
+      "beneficiarios y ex beneficiarios del Pro.Cre.Ar (fondo disuelto por decreto 1018/2024)",
+      "Banco Hipotecario S.A. como mandatario para la administración y disposición de inmuebles"
+    ],
+    "ambito_territorial": "Ciudad de La Plata, Provincia de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:05:16+00:00"
+  }
 }

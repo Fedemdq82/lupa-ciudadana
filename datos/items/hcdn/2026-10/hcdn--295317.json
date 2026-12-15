@@ -34,5 +34,20 @@
   "id": "hcdn--295317",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Pedido de informes al Poder Ejecutivo sobre el préstamo BIRF 9252 (Proyecto de Desarrollo Sustentable de la Cuenca Matanza-Riachuelo)",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución que solicita información al Poder Ejecutivo sobre el convenio de préstamo BIRF 9252 vinculado a la cuenca Matanza-Riachuelo; no crea obligaciones ni modifica normas. Su alcance se limita a un proyecto ambiental de una cuenca determinada. El texto disponible solo contiene el título, por lo que no se detallan otras cuestiones consultadas.",
+    "afectados": [
+      "habitantes de la cuenca Matanza-Riachuelo",
+      "organismos ejecutores del Proyecto de Desarrollo Sustentable de la Cuenca Matanza-Riachuelo"
+    ],
+    "ambito_territorial": "Cuenca Matanza-Riachuelo",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:25:41+00:00"
+  }
 }

@@ -34,5 +34,21 @@
   "id": "hcdn--295964",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:34+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Delito de producción y difusión de material de explotación sexual infantil (artículo 128 del Código Penal)",
+    "importancia": 3,
+    "motivo_importancia": "Modifica una figura penal específica del Código Penal: incluye como punible la representación sexual de menores creada artificialmente por medios tecnológicos, agrava la tenencia con fines de comercialización o extorsión y eleva las penas cuando la víctima es menor de trece años. El alcance es acotado a un delito determinado. Solo se dispone del título y el sumario, sin texto completo.",
+    "afectados": [
+      "personas que produzcan, difundan, comercialicen o posean material de explotación sexual infantil",
+      "personas que creen representaciones sexuales de menores por medios tecnológicos",
+      "niñas, niños y adolescentes"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:56:17+00:00"
+  }
 }

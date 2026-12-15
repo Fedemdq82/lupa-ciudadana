@@ -30,5 +30,30 @@
     "bytes": 56315
   },
   "texto_sha256": "3cb7eaa4da06709f5698c495aeff7e4f2bb93dafd9c496722def7cabf84b9613",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Disposición 2551/2026 (MINISTERIO DE SALUD - SUBSECRETARÍA DE INSTITUTOS Y FISCALIZACIÓN): Renuévese el reconocimiento a la SOCIEDAD ARGENTINA DE MEDICINA ASOCIACIÓN CIVIL (SAM - CUIT: 30-67599118-5) como Entidad Científica Certificante de la especia…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Renovación del reconocimiento de una entidad científica certificante de la especialidad Clínica Médica",
+    "importancia": 2,
+    "motivo_importancia": "Renueva por cinco años, desde el 31/10/2026, el reconocimiento de la Sociedad Argentina de Medicina (SAM) como entidad certificante de la especialidad Clínica Médica. Alcanza a una única entidad y a los profesionales que obtengan certificación de esa especialidad a través de ella; también fija que cualquier cambio en sus mecanismos de certificación debe ser notificado y autorizado por el Ministerio.",
+    "afectados": [
+      "Sociedad Argentina de Medicina (SAM), asociación civil",
+      "médicos que se certifiquen en Clínica Médica a través de la SAM"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:11:33+00:00"
+  }
 }

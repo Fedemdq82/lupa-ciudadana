@@ -34,5 +34,20 @@
   "id": "hcdn--295375",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:49+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por el 48° aniversario del Cine Teatro Alfa",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución ceremonial que expresa beneplácito por el aniversario de un cine teatro de la ciudad de San Salvador de Jujuy, sin efecto normativo ni obligaciones para terceros.",
+    "afectados": [
+      "Cine Teatro Alfa",
+      "público y comunidad de la ciudad de San Salvador de Jujuy"
+    ],
+    "ambito_territorial": "Provincia de Jujuy (ciudad capital, San Salvador de Jujuy)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:30:10+00:00"
+  }
 }

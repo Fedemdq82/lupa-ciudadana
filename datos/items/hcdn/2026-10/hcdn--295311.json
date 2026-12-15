@@ -35,5 +35,19 @@
   "id": "hcdn--295311",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Día nacional conmemorativo (Día Nacional de los Cuidados y el Apoyo)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto que propone instituir el 29 de octubre de cada año como \"Día Nacional de los Cuidados y el Apoyo\"; es una fecha conmemorativa sin efectos normativos sobre derechos u obligaciones, según el sumario oficial.",
+    "afectados": [
+      "población en general"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:25:12+00:00"
+  }
 }

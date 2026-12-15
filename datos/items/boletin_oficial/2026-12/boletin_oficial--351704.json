@@ -30,5 +30,12 @@
     "bytes": 54499
   },
   "texto_sha256": "730b531e5e8f5df52b5916f073301469902afda49982f81e913963448f897578",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Concurso para cubrir un cargo",
+    "regla": "rubro: concursos oficiales",
+    "decidio": "reglas",
+    "resumen": "Concurso Oficial (UNIVERSIDAD NACIONAL DE LA PAMPA - FACULTAD DE CIENCIAS DE LA SALUD): Concurso Oficial - UNIVERSIDAD NACIONAL DE LA PAMPA - FACULTAD DE CIENCIAS DE LA SALUD",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

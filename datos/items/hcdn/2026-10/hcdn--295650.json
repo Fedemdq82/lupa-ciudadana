@@ -35,5 +35,19 @@
   "id": "hcdn--295650",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:34+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Libertad de expresión: repudio a declaraciones del Presidente contra trabajadores de prensa",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración sin efecto normativo que expresa repudio por declaraciones del Presidente de la Nación durante una cena de recaudación de la Fundación FARO; no modifica derechos ni obligaciones. El texto proporcionado no incluye el cuerpo del proyecto, por lo que se asigna la importancia mínima compatible con lo informado.",
+    "afectados": [
+      "trabajadores de prensa"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:47:22+00:00"
+  }
 }

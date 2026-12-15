@@ -35,5 +35,21 @@
   "id": "hcdn--295732",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:30+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Régimen de promoción del aprovechamiento productivo y la economía circular de la industria olivícola",
+    "importancia": 2,
+    "motivo_importancia": "El título indica un régimen de promoción dirigido a la industria olivícola, un sector acotado. No hay texto disponible para conocer los instrumentos, beneficios ni obligaciones, por lo que se asigna la importancia más baja compatible con lo que dice el título.",
+    "afectados": [
+      "productores olivícolas",
+      "industria olivícola",
+      "empresas que aprovechan subproductos de la actividad olivícola"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:53:19+00:00"
+  }
 }

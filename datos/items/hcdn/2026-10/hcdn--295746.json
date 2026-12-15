@@ -37,5 +37,19 @@
   "id": "hcdn--295746",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:27+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Fomento de la industria con uso intensivo de ciencia y tecnología (programa nacional)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto crea un programa para fomentar el desarrollo productivo industrial de uso intensivo de ciencia y tecnología. Solo se dispone del título; no hay texto del articulado, por lo que no se puede determinar el alcance, los beneficiarios ni los recursos. Se asigna la importancia mínima compatible con los datos.",
+    "afectados": [
+      "empresas del sector industrial que usen intensivamente ciencia y tecnología"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:54:18+00:00"
+  }
 }

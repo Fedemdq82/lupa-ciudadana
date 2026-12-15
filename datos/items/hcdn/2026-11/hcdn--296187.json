@@ -36,5 +36,24 @@
   "id": "hcdn--296187",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Regímenes de promoción de inversiones productivas, industriales y comerciales (unificación de RIGI y regímenes de medianas y grandes inversiones)",
+    "importancia": 4,
+    "motivo_importancia": "Crea un régimen integrado de beneficios fiscales para inversiones productivas, industriales y comerciales, con tramos según el monto invertido, y deroga los títulos de las leyes 27802 y 27742 que regulan los incentivos a medianas y grandes inversiones. Los beneficios (amortización acelerada, devolución de créditos fiscales, exenciones en ganancias, IVA, débitos y créditos bancarios y derechos de importación y exportación) quedan condicionados a empleo registrado y compra a proveedores nacionales. Solo se evaluó el sumario oficial; el texto completo no fue provisto.",
+    "afectados": [
+      "empresas que realicen inversiones productivas, industriales y comerciales",
+      "medianas y grandes inversiones alcanzadas por el RIGI",
+      "proveedores nacionales",
+      "trabajadores en relación de dependencia registrada",
+      "Ministerio de Economía (autoridad de aplicación)",
+      "ARCA (fiscalización)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:25:48+00:00"
+  }
 }

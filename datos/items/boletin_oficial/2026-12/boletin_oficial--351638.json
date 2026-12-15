@@ -30,5 +30,32 @@
     "bytes": 63843
   },
   "texto_sha256": "86d32ae3eb5f6addd46e1ade994c83fba2f7a99ce9639074f6af01755784965c",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Disposición 4/2026 (SERVICIO NACIONAL DE SANIDAD Y CALIDAD AGROALIMENTARIA - DIRECCIÓN NACIONAL DE INOCUIDAD Y CALIDAD AGROALIMENTARIA): Obligatoriedad del Documento de Transito Sanitario Vegetal Electrónico (DTV-e) para la yerba mate."
+  },
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Documento de Tránsito Sanitario Vegetal electrónico (DTV-e) para el tránsito de productos de origen vegetal",
+    "importancia": 3,
+    "motivo_importancia": "Regula el documento que ampara el tránsito sanitario de productos, subproductos y derivados de origen vegetal, nacionales o importados, y lo establece como único documento válido en sustitución del remito o guía previsto por la RG 1415/03 de AFIP. Alcanza a quienes transportan y comercializan esos productos; el fragmento disponible no permite confirmar el alcance completo.",
+    "afectados": [
+      "productores de productos de origen vegetal",
+      "transportistas de productos de origen vegetal",
+      "comercializadores e industrializadores de productos vegetales",
+      "importadores de productos de origen vegetal"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:04:20+00:00"
+  }
 }

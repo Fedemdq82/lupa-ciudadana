@@ -32,5 +32,12 @@
     "bytes": 5574
   },
   "texto_sha256": "08700c96d35e368c31f9aa11a4d01a7b122d5f94a619f90bd1f33025a3063429",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 3146/3 (MEyP): Prorrógase, hasta el 31 de diciembre de 2027 inclusive, la vigencia de lo establecido en la Ley 9021. ARTICULO 2°.- El presente Decreto será refrendado por el…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

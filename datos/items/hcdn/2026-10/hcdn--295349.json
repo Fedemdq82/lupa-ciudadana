@@ -36,5 +36,22 @@
   "id": "hcdn--295349",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Creación de un sistema nacional de salud materno-infantil integral (SAMINI)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto propone crear un sistema nacional de salud materno-infantil. Solo se dispone del título, sin texto del articulado, por lo que no se conocen obligaciones, financiamiento ni alcance concreto; se asigna importancia 3 por tratarse de un sistema de alcance nacional con consecuencias visibles para quienes alcance.",
+    "afectados": [
+      "personas gestantes",
+      "niños y niñas",
+      "familias con niños pequeños",
+      "efectores del sistema de salud"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:27:58+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 53246
   },
   "texto_sha256": "9b50a6e4c0c78ff3d5e34c344a298e36591c36fb383e0de4feb160fe3e1c7562",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1105/2026 (ENTE NACIONAL DE COMUNICACIONES): CANCELAR la Licencia y la inscripción en el Registro de Servicios de TIC para la prestación del Servicio de Valor Agregado / Proveedor de Acceso a Internet y d…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

@@ -36,5 +36,20 @@
   "id": "hcdn--296071",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:32+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Prórroga del plazo de adhesión al Régimen de Incentivo para Grandes Inversiones (RIGI) hasta el 31/12/2027",
+    "importancia": 3,
+    "motivo_importancia": "Extiende hasta el 31/12/2027 el plazo para adherir al RIGI, régimen de beneficios para grandes inversiones, sin alterar beneficios, requisitos ni garantías según el sumario oficial. Alcanza a quienes presenten proyectos de gran inversión; no se cuenta con el texto completo para medir el impacto fiscal.",
+    "afectados": [
+      "empresas que presenten proyectos de gran inversión para adherir al RIGI",
+      "sectores económicos con proyectos elegibles al RIGI"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:59:54+00:00"
+  }
 }

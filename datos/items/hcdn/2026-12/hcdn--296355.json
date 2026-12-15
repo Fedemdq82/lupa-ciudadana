@@ -36,5 +36,21 @@
   "id": "hcdn--296355",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Emergencia ambiental y sanitaria del litoral marítimo; programa federal de saneamiento costero y recuperación ambiental",
+    "importancia": 2,
+    "motivo_importancia": "El título propone declarar una emergencia ambiental y sanitaria en el litoral marítimo del Golfo San Jorge y crear un programa de saneamiento costero y recuperación ambiental. El alcance declarado es una zona costera específica. No hay texto del articulado disponible para precisar destinatarios, plazos ni fondos, por lo que se asigna la importancia más baja compatible con los datos.",
+    "afectados": [
+      "poblaciones de localidades costeras del Golfo San Jorge",
+      "ecosistemas del litoral marítimo del Golfo San Jorge",
+      "organismos ambientales y sanitarios nacionales y provinciales"
+    ],
+    "ambito_territorial": "Litoral marítimo del Golfo San Jorge (provincias no especificadas en los datos disponibles)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:37:12+00:00"
+  }
 }

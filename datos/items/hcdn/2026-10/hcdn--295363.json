@@ -36,5 +36,20 @@
   "id": "hcdn--295363",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Reforma del régimen migratorio con foco en la unidad familiar (proyecto 5455-D-2026)",
+    "importancia": 3,
+    "motivo_importancia": "Solo se dispone del título y el sumario; no hay texto del articulado, así que no se puede determinar el alcance de los cambios. El título indica una reforma migratoria vinculada a la familia, por lo que se asigna importancia 3 como mínimo compatible con los datos disponibles.",
+    "afectados": [
+      "personas extranjeras migrantes",
+      "familias con integrantes migrantes"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:29:16+00:00"
+  }
 }

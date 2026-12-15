@@ -34,5 +34,20 @@
   "id": "hcdn--295524",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:39+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Capacitación obligatoria en cambio climático y cuidado del ambiente para integrantes de los tres poderes del Estado nacional; modificaciones a la Ley 27592 con perspectiva de derechos animales y protección de la fauna y la biodiversidad",
+    "importancia": 3,
+    "motivo_importancia": "Proyecto de ley en trámite que establece capacitación obligatoria para las personas que integran los tres poderes del Estado nacional y modifica la Ley 27592. El texto completo no está disponible; según el título, incorpora la perspectiva de derechos animales y la protección de la fauna y la biodiversidad. Alcance acotado a funcionarios y agentes estatales nacionales, sin efecto directo declarado sobre la población general.",
+    "afectados": [
+      "personas que integran los tres poderes del Estado nacional",
+      "Ley 27592 (régimen de capacitación en cambio climático)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:38:14+00:00"
+  }
 }

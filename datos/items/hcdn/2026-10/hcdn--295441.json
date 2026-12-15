@@ -34,5 +34,22 @@
   "id": "hcdn--295441",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Privatización de empresas termoeléctricas de ENARSA (segunda etapa)",
+    "importancia": 2,
+    "motivo_importancia": "El título comunica al Senado el Decreto 1107/26 sobre la segunda etapa de privatización de tres sociedades termoeléctricas vinculadas a ENARSA. Alcanza a un número acotado de empresas estatales; el texto recibido no contiene el contenido del decreto, por lo que se asigna la importancia mínima compatible con los datos disponibles.",
+    "afectados": [
+      "ENARSA (Energía Argentina S.A.)",
+      "Termoeléctrica Manuel Belgrano S.A.",
+      "Termoeléctrica José de San Martín S.A.",
+      "Central Termoeléctrica Guillermo Brown S.A."
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:32:41+00:00"
+  }
 }

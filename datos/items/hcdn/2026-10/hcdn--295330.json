@@ -35,5 +35,20 @@
   "id": "hcdn--295330",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Emergencia sanitaria y prestacional del Instituto Nacional de Servicios Sociales para Jubilados y Pensionados (INSSJP-PAMI)",
+    "importancia": 4,
+    "motivo_importancia": "El título propone declarar por 180 días, prorrogables, la emergencia sanitaria y prestacional del INSSJP, que brinda cobertura a jubilados y pensionados de todo el país. Afecta a un grupo de cientos de miles de personas o más. El texto disponible solo incluye el título, por lo que no se conocen las medidas concretas que se dispondrían.",
+    "afectados": [
+      "jubilados y pensionados afiliados al INSSJP (PAMI)",
+      "prestadores de servicios de salud del INSSJP"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:26:35+00:00"
+  }
 }

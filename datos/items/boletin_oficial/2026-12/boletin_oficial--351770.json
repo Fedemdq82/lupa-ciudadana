@@ -30,5 +30,12 @@
     "bytes": 52628
   },
   "texto_sha256": "9e6e0b87271010b4827c14c8a462a2074d9a64465ca95525065920818a54e5cc",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (ADMINISTRACIÓN NACIONAL DE AVIACIÓN CIVIL): Aviso Oficial - ADMINISTRACIÓN NACIONAL DE AVIACIÓN CIVIL",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

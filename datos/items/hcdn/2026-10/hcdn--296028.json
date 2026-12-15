@@ -34,5 +34,21 @@
   "id": "hcdn--296028",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:32+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de la décima Fiesta Provincial del Búfalo",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración de interés de una fiesta local que se realizará los días 6 y 7 de noviembre de 2026 en la localidad de Caá Catí; no tiene efectos normativos generales ni sobre derechos u obligaciones.",
+    "afectados": [
+      "habitantes de la localidad de Caá Catí",
+      "productores bubalinos",
+      "público asistente a la fiesta"
+    ],
+    "ambito_territorial": "Localidad de Caá Catí, provincia de Corrientes",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:59:39+00:00"
+  }
 }

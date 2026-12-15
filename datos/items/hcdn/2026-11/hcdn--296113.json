@@ -34,5 +34,20 @@
   "id": "hcdn--296113",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:54+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Reconocimiento a deportista por medalla de oro en salto en alto (XXXIII Juegos Binacionales de la Araucanía)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa reconocimiento a un deportista individual por su medalla de oro; no genera obligaciones ni efectos generales.",
+    "afectados": [
+      "Jeremías James Peronja",
+      "deportistas participantes de los Juegos Binacionales de la Araucanía"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:22:04+00:00"
+  }
 }

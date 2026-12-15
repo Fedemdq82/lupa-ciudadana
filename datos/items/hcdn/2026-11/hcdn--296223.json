@@ -34,5 +34,20 @@
   "id": "hcdn--296223",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:12+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Paralización de obras del complejo hidroeléctrico Presidente Néstor Kirchner-Gobernador Jorge Cepernic",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de declaración que expresa rechazo a la paralización de las obras del complejo hidroeléctrico de las represas Presidente Néstor Kirchner y Gobernador Jorge Cepernic en Santa Cruz. No tiene efecto normativo general y el alcance se limita a un complejo y a una provincia; el texto recibido no incluye el cuerpo del proyecto.",
+    "afectados": [
+      "trabajadores vinculados a las obras del complejo hidroeléctrico",
+      "población de la provincia de Santa Cruz"
+    ],
+    "ambito_territorial": "Provincia de Santa Cruz",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:28:12+00:00"
+  }
 }

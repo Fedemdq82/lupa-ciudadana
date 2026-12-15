@@ -36,5 +36,20 @@
   "id": "hcdn--296064",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:10+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Campaña nacional de concientización sobre el trastorno del desarrollo del lenguaje y día nacional (30 de septiembre)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto que crea una campaña nacional de visibilización y concientización sobre el trastorno del desarrollo del lenguaje e institucionaliza el 30 de septiembre como día nacional; no establece obligaciones ni derechos, según el título y sumario disponibles.",
+    "afectados": [
+      "personas con trastorno del desarrollo del lenguaje y sus familias",
+      "población general"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:18:32+00:00"
+  }
 }

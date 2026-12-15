@@ -32,5 +32,12 @@
     "bytes": 7861
   },
   "texto_sha256": "b8c22499b35b0978dc181fcc0d8220cdecf0eab5b2dd46802610a5eb93b029ef",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Estructura interna de un organismo",
+    "regla": "apruebase la estructura organizativa|apruebanse las estructuras|modificar el organigrama|modificase el organigrama|suprimense las unidades|suprimase la unidad",
+    "decidio": "reglas",
+    "resumen": "Resolución 1319 (SI.PRO.SA.): Modificar el organigrama estructural y manual descriptivo de puestos con funciones jerárquicas, misiones y funciones del Instituto de Maternidad y Ginecología…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 53088
   },
   "texto_sha256": "14b330696350936b30f64026dd0620e9990e508f39abb0d654df75246e17788a",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1095/2026 (ENTE NACIONAL DE COMUNICACIONES): INSCRIBIR a la firma OPTIAZ SAN NICOLÁS S.A. en el Registro de Servicios TIC, el Servicio de Radiodifusión por Suscripción.",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

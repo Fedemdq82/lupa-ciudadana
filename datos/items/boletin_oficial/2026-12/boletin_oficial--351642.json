@@ -30,5 +30,12 @@
     "bytes": 53061
   },
   "texto_sha256": "7a6524f151ee363bae15f793571047ff7be3634f5132f4f14b527c1094987b9d",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Disposición Sintetizada 12540/2026 (ENTE NACIONAL DE COMUNICACIONES): Inscribir a la firma EXPRESO DIFERENCIAL CÓRDOBA RÍO CUARTO SOCIEDAD DE RESPONSABILIDAD LIMITADA , bajo el número de prestador postal MIL CUATROCIENTOS SETENTA…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

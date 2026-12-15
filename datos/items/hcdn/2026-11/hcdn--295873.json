@@ -35,5 +35,20 @@
   "id": "hcdn--295873",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:20+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un documental sobre tráfico de personas, sustitución de identidad y apropiación de recién nacidos",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución que declara de interés de la Cámara el documental \"Laberintos personales\"; no crea obligaciones ni derechos generales y su efecto es ceremonial.",
+    "afectados": [
+      "público interesado en el documental",
+      "productores del documental"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:08:47+00:00"
+  }
 }

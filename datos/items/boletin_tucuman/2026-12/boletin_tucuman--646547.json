@@ -32,5 +32,39 @@
     "bytes": 6521
   },
   "texto_sha256": "443cabe7b243c377eb4989185c49ec3b232ca184d8f4a0f40aa8f664ab0c45af",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "servicios"
+    ],
+    "resumen": "Decreto 2918/21 (MSP): Autorízase, por los motivos arriba señalados, al MINISTRO DE SALUD PÚBLICA, Dr. Luis Antonio MEDINA RUIZ, a trasladarse en Misión Oficial, -vía aérea- a la ciu…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Autorización de misión oficial del ministro de Salud Pública y encomienda temporal de su despacho",
+    "importancia": 1,
+    "motivo_importancia": "Autoriza un viaje oficial de un día del ministro de Salud Pública a CABA, con gastos de pasajes y viáticos imputados a su unidad presupuestaria, y encomienda la atención del ministerio al ministro de Economía y Producción durante la ausencia. Es un trámite interno sin efecto general sobre la población.",
+    "afectados": [
+      "Ministerio de Salud Pública de Tucumán",
+      "Ministro de Salud Pública",
+      "Ministro de Economía y Producción (encargado del despacho interino)"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:19:50+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Autoriza un viaje oficial de un día del ministro de Salud Pública a CABA, con gastos de pasajes y viáticos imputados a su unidad presupuestaria, y encomienda la atención del ministerio al ministro de Economía y Producción durante la ausencia. Es un trámite interno sin efecto general sobre la población.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Decreto 2918/21 (MSP): Autorízase, por los motivos arriba señalados, al MINISTRO DE SALUD PÚBLICA, Dr. Luis Antonio MEDINA RUIZ, a trasladarse en Misión Oficial, -vía aérea- a la ciu…",
+    "fecha": "2026-12-15T16:19:50+00:00"
+  }
 }

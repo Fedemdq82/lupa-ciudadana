@@ -34,5 +34,19 @@
   "id": "hcdn--295742",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:29+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Pérdida de puestos de trabajo en dependencias de la Administración Pública Nacional en La Rioja",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que expresa repudio y preocupación por la pérdida de puestos de trabajo en dependencias nacionales con asiento en La Rioja. No tiene efecto normativo general y el texto no indica cantidad de puestos afectados; el alcance se limita a una provincia y a trabajadores de esas dependencias.",
+    "afectados": [
+      "trabajadores de dependencias de la Administración Pública Nacional con asiento en La Rioja"
+    ],
+    "ambito_territorial": "La Rioja",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:53:57+00:00"
+  }
 }

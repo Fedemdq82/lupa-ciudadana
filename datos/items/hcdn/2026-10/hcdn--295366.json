@@ -36,5 +36,19 @@
   "id": "hcdn--295366",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Creación del Sistema Nacional de Seguridad Demográfica (SEDENAC)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone crear un sistema nacional, pero solo se dispone del título y no hay texto del articulado, por lo que no se puede determinar a quiénes alcanza ni qué obligaciones o funciones establece. Se asigna importancia 2 por ser un proyecto de creación de un organismo o sistema de alcance nacional, sin más datos sobre su efecto.",
+    "afectados": [
+      "No determinado con los datos disponibles (solo título y sumario)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:29:30+00:00"
+  }
 }

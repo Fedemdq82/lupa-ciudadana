@@ -32,5 +32,32 @@
     "bytes": 5888
   },
   "texto_sha256": "cdba851edbee4ebe75e26500896eb070bb2e490b38f14d995f556d08cd5c7d28",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fideicomiso con fondos públicos",
+    "regla": "fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 100/10 (Comuna Rural Colombres): FIDEICOMISO FONDO FIDUCIARIO COMUNA DE COLOMBRES."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Fideicomiso de administración de fondos de la Comuna Rural de Colombres",
+    "importancia": 2,
+    "motivo_importancia": "Aviso de inscripción de un fideicomiso de administración constituido por la Comuna Rural de Colombres con la Caja Popular de Ahorros de la Provincia como fiduciario, con plazo de seis años, para aplicar fondos cedidos en propiedad fiduciaria a convenios de préstamos y a recursos nacionales y provinciales transferidos a la comuna. Alcanza a un solo municipio comunal y no tiene efecto general sobre la población.",
+    "afectados": [
+      "Comuna Rural de Colombres",
+      "Caja Popular de Ahorros de la Provincia (fiduciario)",
+      "beneficiarios de los convenios de préstamo vinculados al fideicomiso"
+    ],
+    "ambito_territorial": "Comuna Rural de Colombres, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:18:36+00:00"
+  }
 }

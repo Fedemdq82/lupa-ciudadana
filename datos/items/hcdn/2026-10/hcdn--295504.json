@@ -34,5 +34,20 @@
   "id": "hcdn--295504",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de capital nacional de la memoria con reparación simbólica por la masacre de Margarita Belén",
+    "importancia": 1,
+    "motivo_importancia": "El proyecto declara a Resistencia (Chaco) como Capital Nacional de la Memoria como reparación simbólica e institucional por la masacre de Margarita Belén, al cumplirse 50 años, y reconoce a víctimas y organismos. No tiene efectos normativos sobre derechos u obligaciones; el texto disponible es solo el sumario oficial, sin articulado.",
+    "afectados": [
+      "víctimas de la masacre de Margarita Belén y sus familiares",
+      "organismos de derechos humanos"
+    ],
+    "ambito_territorial": "Ciudad de Resistencia, provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:37:01+00:00"
+  }
 }

@@ -30,5 +30,30 @@
     "bytes": 58493
   },
   "texto_sha256": "ec48fd63ff2a16e77e6904c78184cc651cdf9a9da45b46c41222908e79dc3c4a",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Agrega algo a una norma",
+    "regla": "incorporase|incorporanse|incorporar\\b",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Resolución General 1182/2026 (COMISIÓN NACIONAL DE VALORES): Incorporar como Capítulo XX del Título XVIII de las NORMAS (N.T. 2013 y mod.), el siguiente texto: “CAPÍTULO XX “PRODUCTOS DE INVERSIÓN COLECTIVA DE FONDOS DE…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Fondos de Asistencia Laboral (FAL): plazo excepcional para cargar en la AIF la fecha y hora de vínculo contractual con empleadores duplicados por CUIT",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a las entidades habilitadas que informan PIC FAL y a las CUIT informadas más de una vez antes del 10/12/2026 a las 17 horas. Establece, de forma excepcional, que pueden cargar la fecha y hora del vínculo contractual hasta el 21/12/2026 a las 17 horas, sin aplicar el plazo de tres días hábiles. Es un ajuste procedimental de alcance acotado.",
+    "afectados": [
+      "entidades habilitadas (EH) que informan PIC FAL a la CNV",
+      "empleadores cuyas CUIT fueron informadas por más de una EH"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:05:55+00:00"
+  }
 }

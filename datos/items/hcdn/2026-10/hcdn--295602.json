@@ -34,5 +34,21 @@
   "id": "hcdn--295602",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:40+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Fondo Nacional para el Enriquecimiento y la Conservación de los Bosques Nativos (Ley 26331): transferencias de recursos 2024-2026",
+    "importancia": 3,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre transferencias no realizadas del fondo de bosques nativos en los ejercicios 2024, 2025 y 2026. No modifica normas, pero el fondo alcanza a las jurisdicciones provinciales con bosques nativos y a los proyectos de conservación que financia.",
+    "afectados": [
+      "provincias con bosques nativos",
+      "jurisdicciones receptoras de fondos de conservación de bosques nativos",
+      "proyectos de conservación y manejo de bosques nativos"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:44:01+00:00"
+  }
 }

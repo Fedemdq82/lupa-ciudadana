@@ -24,5 +24,6 @@
   "id": "senado--368-pe-2026",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-09T00:36:12+00:00",
-  "estado": "descargado"
+  "estado": "duplicado",
+  "duplicado_de": "hcdn--296296"
 }

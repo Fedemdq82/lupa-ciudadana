@@ -35,5 +35,20 @@
   "id": "hcdn--295543",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:39+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de la participación de la selección argentina de powerchair football en la Copa del Mundo 2026",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución que declara de interés de la Cámara la participación de la selección argentina en un torneo deportivo; es ceremonial y no crea obligaciones ni derechos para la población.",
+    "afectados": [
+      "selección argentina de powerchair football",
+      "deportistas con discapacidad motriz que practican powerchair football"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:39:34+00:00"
+  }
 }

@@ -35,5 +35,20 @@
   "id": "hcdn--295234",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:53+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Obras públicas: puente interprovincial sobre el río Paraná",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución (sin efecto normativo) que solicita al Poder Ejecutivo asignar partidas para las obras del Puente General Manuel Belgrano entre Chaco y Corrientes. Alcance limitado a una obra y una zona; el texto disponible es solo el título y el sumario, por lo que no se detallan montos ni plazos.",
+    "afectados": [
+      "habitantes de las provincias de Chaco y Corrientes",
+      "usuarios del transporte automotor que cruza el río Paraná entre ambas provincias"
+    ],
+    "ambito_territorial": "Provincias de Chaco y Corrientes",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:24:55+00:00"
+  }
 }

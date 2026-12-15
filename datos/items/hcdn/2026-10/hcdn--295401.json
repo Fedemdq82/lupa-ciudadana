@@ -35,5 +35,20 @@
   "id": "hcdn--295401",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:47+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Pedido de informes al Poder Ejecutivo sobre el estado actual de la ciberseguridad",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes dirigido al Poder Ejecutivo nacional y no modifica derechos ni obligaciones. Solo se conoce el título y el sumario, sin texto del cuerpo, por lo que no se puede determinar el alcance de la información solicitada.",
+    "afectados": [
+      "Poder Ejecutivo nacional",
+      "organismos públicos con competencia en ciberseguridad"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:31:49+00:00"
+  }
 }

@@ -32,5 +32,38 @@
     "bytes": 6771
   },
   "texto_sha256": "e2458a3c1696935df080aab2d73d9579fa11bbfcb20121ed5dcb31dcec6b44ce",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "servicios"
+    ],
+    "resumen": "Decreto 2925/7 (MS): Autorízase al señor Ministro de Seguridad, Eugenio Héctor Agüero Gamboa, DNI N° 22.664.495, a trasladarse en misión oficial, vía aérea, a la Ciudad Autónoma de…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Autorización de viaje oficial de un ministro provincial y encargado del despacho",
+    "importancia": 1,
+    "motivo_importancia": "Autoriza al Ministro de Seguridad a viajar en misión oficial a CABA los días 18 y 19 de noviembre de 2026, encarga el despacho del ministerio al Ministro de Economía durante su ausencia y dispone la provisión de fondos para viáticos y pasajes. No tiene efecto general sobre la población.",
+    "afectados": [
+      "Ministerio de Seguridad de Tucumán",
+      "Ministerio de Economía de Tucumán (encargado del despacho)"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:20:52+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Autoriza al Ministro de Seguridad a viajar en misión oficial a CABA los días 18 y 19 de noviembre de 2026, encarga el despacho del ministerio al Ministro de Economía durante su ausencia y dispone la provisión de fondos para viáticos y pasajes. No tiene efecto general sobre la población.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Decreto 2925/7 (MS): Autorízase al señor Ministro de Seguridad, Eugenio Héctor Agüero Gamboa, DNI N° 22.664.495, a trasladarse en misión oficial, vía aérea, a la Ciudad Autónoma de…",
+    "fecha": "2026-12-15T16:20:52+00:00"
+  }
 }

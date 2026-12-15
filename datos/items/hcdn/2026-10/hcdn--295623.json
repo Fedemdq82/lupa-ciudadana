@@ -34,5 +34,21 @@
   "id": "hcdn--295623",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:35+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Código Penal: agravante del delito de hurto cometido con dispositivos electrónicos que inhiben sistemas de cierre o alarmas",
+    "importancia": 3,
+    "motivo_importancia": "Propone modificar el Código Penal de la Nación para agravar el hurto cometido mediante dispositivos electrónicos que inhiben sistemas de cierre o alarmas; alcance acotado a una figura penal específica, sin texto disponible para evaluar más detalles.",
+    "afectados": [
+      "personas imputadas por hurto que utilicen dispositivos inhibidores",
+      "titulares de sistemas de cierre y alarmas",
+      "comercios y viviendas protegidos por sistemas de seguridad"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:45:36+00:00"
+  }
 }

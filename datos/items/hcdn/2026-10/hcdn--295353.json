@@ -36,5 +36,20 @@
   "id": "hcdn--295353",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Creación del Ministerio de Familia y Natalidad y modificación de la Ley de Ministerios (Ley 22520)",
+    "importancia": 3,
+    "motivo_importancia": "El título indica la creación de un nuevo ministerio nacional y la modificación de la Ley 22520 de Ministerios, lo que afecta la organización de la administración pública nacional. No hay texto disponible para determinar competencias, presupuesto ni alcance sobre la población, por lo que se asigna importancia 3.",
+    "afectados": [
+      "Administración pública nacional",
+      "Familias (en el ámbito de las políticas de familia y natalidad)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:28:18+00:00"
+  }
 }

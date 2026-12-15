@@ -30,5 +30,29 @@
     "bytes": 59515
   },
   "texto_sha256": "c451d49083357a34b9bcdcf8bb80407a12023145c3259a9669977d326d65d4e1",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición 1084/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Procédase al registro del acuerdo y escalas salariales obrantes en el documento N° RE-2026-10458615-APN-DGDTEYSS#MCH del Expediente N° EX-2026-10458814- -APN-D…"
+  },
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Registro de acuerdo y escalas salariales de empresa (convenio colectivo de empresa N° 1603/19 \"E\")",
+    "importancia": 2,
+    "motivo_importancia": "Registra un acuerdo salarial entre un sindicato y una sola empresa distribuidora de electricidad, que establece una recomposición salarial para el personal alcanzado por ese convenio de empresa. Alcance limitado a una empresa y su personal jerárquico.",
+    "afectados": [
+      "Personal jerárquico de la EMPRESA DISTRIBUIDORA DE ELECTRICIDAD DEL ESTE S.A. representado por la ASOCIACION DEL PERSONAL JERARQUICO DEL AGUA Y LA ENERGIA (APJAE)"
+    ],
+    "ambito_territorial": "Nacional (jurisdicción nacional; el texto no especifica provincia)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:08:53+00:00"
+  }
 }

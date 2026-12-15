@@ -32,5 +32,12 @@
     "bytes": 5657
   },
   "texto_sha256": "29036648e3c4fa72976f0bdece59f5111ab7655ca8b7f4ae6f5900436edde4d7",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 3134/3 (MEyP): Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido en el Decreto N° 2495/3 (MEyP)-2025.- ARTICULO 2°.- El presente Decreto s…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

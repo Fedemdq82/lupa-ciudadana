@@ -34,5 +34,19 @@
   "id": "hcdn--295982",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:33+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Reconocimiento por aniversario de escuela primaria",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que reconoce el 75° aniversario de la Escuela de Educación Primaria 489 en Colonia Juan Larrea, Chaco, celebrado el 6 de noviembre de 2026. Alcanza solo a esa institución y no modifica normas ni obligaciones.",
+    "afectados": [
+      "alumnado, docentes y comunidad de la Escuela de Educación Primaria 489"
+    ],
+    "ambito_territorial": "Colonia Juan Larrea, provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:57:29+00:00"
+  }
 }

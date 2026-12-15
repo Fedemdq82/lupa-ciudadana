@@ -32,5 +32,12 @@
     "bytes": 5284
   },
   "texto_sha256": "3e1ea0b48de80572d0acb59738feb8036426e252e4c13fcc3424d6b4d3d37cff",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 2938/1: Queda interinamente en ejercicio del Poder Ejecutivo de la Provincia el señor Vice-Gobernador de la Provincia, C.P.N. Miguel Ángel Acevedo ARTICULO 2°.- El pre…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

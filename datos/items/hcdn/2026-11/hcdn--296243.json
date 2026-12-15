@@ -35,5 +35,21 @@
   "id": "hcdn--296243",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:11+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Reparación económica a familiares de víctimas de la represión de diciembre de 2001 mediante pensión mensual no contributiva",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto que instituye una pensión mensual no contributiva para familiares de víctimas de los asesinatos cometidos durante la represión de las protestas de diciembre de 2001, con cobertura del INSSJP; por el alcance acotado a un grupo reducido de beneficiarios definidos por la ley, el efecto es limitado, aunque crea una prestación permanente con costo presupuestario.",
+    "afectados": [
+      "Familiares de víctimas de la represión de las protestas de diciembre de 2001 (19 y 20 de diciembre)",
+      "Personas beneficiarias de la pensión no contributiva que el proyecto crea",
+      "Instituto Nacional de Servicios Sociales para Jubilados y Pensionados (INSSJP)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:29:24+00:00"
+  }
 }

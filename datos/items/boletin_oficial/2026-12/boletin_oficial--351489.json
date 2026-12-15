@@ -30,5 +30,30 @@
     "bytes": 61384
   },
   "texto_sha256": "7ec3ece7a5160e08ce89d009ac8ea3360c6abf64dd82704a8f03b4dc7c8a2ee8",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Crea algo nuevo",
+    "regla": "crease|creanse|crear\\b",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 590/2026 (MINISTERIO DE JUSTICIA): Créase el “PLAN NACIONAL DE FORTALECIMIENTO ESTRATÉGICO DEL SISTEMA REGISTRAL DE ASPIRANTES A GUARDA CON FINES ADOPTIVOS”, como marco institucional para guiar…"
+  },
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Adopción: Plan Nacional de Fortalecimiento del Sistema Registral de Aspirantes a Guarda con Fines Adoptivos",
+    "importancia": 2,
+    "motivo_importancia": "Crea un plan de lineamientos generales que la DNRUA debe cronogramar, para modernizar el registro de aspirantes a guarda con fines adoptivos y fortalecer la coordinación con los registros jurisdiccionales. No modifica requisitos de adopción ni de guarda según el texto disponible, y su alcance concreto depende del cronograma que se encomienda elaborar.",
+    "afectados": [
+      "aspirantes a guarda con fines adoptivos",
+      "niñas, niños y adolescentes institucionalizados",
+      "registros jurisdiccionales de aspirantes a guarda",
+      "jueces y organismos oficiales competentes en materia de adopción"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:01:53+00:00"
+  }
 }

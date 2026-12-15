@@ -30,5 +30,12 @@
     "bytes": 52596
   },
   "texto_sha256": "cf88b67b9421dbf595f42b0631ceefbfff8aa3c5f5c147cca41b7005dc362505",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1454/2026 (JUSTICIA): Nómbrase JUEZ DE CÁMARA DEL TRIBUNAL ORAL EN LO CRIMINAL Y CORRECCIONAL N° 30 DE LA CAPITAL FEDERAL al doctor Ariel Alejandro VILAR (D.N.I. Nº 28.078.034).",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

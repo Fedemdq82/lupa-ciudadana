@@ -30,5 +30,12 @@
     "bytes": 60159
   },
   "texto_sha256": "f3438edd9430cfb237e932d58a043be7ba8f5eaa79d424151d4129bcbfc8d922",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "dase por designad|danse por designad|dese por designad",
+    "decidio": "reglas",
+    "resumen": "Resolución 410/2026 (JEFATURA DE GABINETE DE MINISTROS - SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRATIVA): Dase por designada con carácter transitorio, a partir del 1° de agosto de 2026 y por el plazo de CIENTO OCHENTA (180) días hábiles, a la licenciada Micaela JUA…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

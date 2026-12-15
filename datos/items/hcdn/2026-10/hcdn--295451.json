@@ -36,5 +36,22 @@
   "id": "hcdn--295451",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:45+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Protección del derecho alimentario de niñas, niños y adolescentes (modificaciones al Código Civil y Comercial y al Código Procesal Civil y Comercial)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto propone modificaciones sobre el derecho alimentario de niñas, niños y adolescentes en los códigos Civil y Comercial y Procesal Civil y Comercial de la Nación. Solo se dispone del título y del sumario, sin texto articulado, por lo que el alcance concreto no puede determinarse; se asigna importancia 3 por tratarse de una regulación sectorial sobre cuotas alimentarias.",
+    "afectados": [
+      "niñas, niños y adolescentes",
+      "progenitores o personas obligadas a prestar cuota alimentaria",
+      "personas que tramitan juicios de alimentos",
+      "juzgados de familia y civiles"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:33:21+00:00"
+  }
 }

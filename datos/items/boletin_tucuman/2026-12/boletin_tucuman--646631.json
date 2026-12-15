@@ -32,5 +32,33 @@
     "bytes": 8604
   },
   "texto_sha256": "717f93e91f0be127fb9c95ec8917cf8976a548dc2b701f0fed5a0fad63524653",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, derechos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 12860 (I.P.S.S.T.): ) AUTORIZAR el incremento de los valores que abona la Obra Social Subsidio de Salud al: •INSTITUTO DE CARDIOLOGIA SRL y •HEMODINAMIA Y ELECTROFISIOLOGIA PARQUE…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Incremento de valores de prestaciones a prestadores privados de cardiología (Subsidio de Salud del IPSST)",
+    "importancia": 2,
+    "motivo_importancia": "Autoriza un incremento del 5,77% desde el 01/10/2026 en los valores que la Obra Social Subsidio de Salud paga a dos prestadores (Instituto de Cardiología SRL y Hemodinamia y Electrofisiología Parque SRL) por una práctica (código 17.01.52, ablación compleja sistema Ensite), con cupo de 4 prestaciones por mes por prestador. Alcance acotado a dos prestadores y a los afiliados que usen esa práctica.",
+    "afectados": [
+      "Afiliados y beneficiarios del I.P.S.S.T. que reciben la prestación de ablación compleja",
+      "Instituto de Cardiología SRL",
+      "Hemodinamia y Electrofisiología Parque SRL"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:21:02+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 53351
   },
   "texto_sha256": "5ba7d2bd462d9cdec7832a6478f3ff88ebef616e16d7395ae4745dfed1aa20c8",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1114/2026 (ENTE NACIONAL DE COMUNICACIONES): Otorgar a la firma ONSYS S. A. S. Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sean fijos o móviles, alámbri…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

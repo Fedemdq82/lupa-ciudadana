@@ -30,5 +30,36 @@
     "bytes": 55213
   },
   "texto_sha256": "1be09530c0b1fc32db8b4c1630d45a02c43f44ac1a0b2d331612161b09053673",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Resolución Sintetizada 1070/2026 (ENTE NACIONAL DE COMUNICACIONES): Aprobar la asignación de la Bonificación por Desempeño Destacado, correspondiente a las funciones simples del período evaluativo 2024, a los agentes incorporad…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Asignación de Bonificación por Desempeño Destacado (SINEP, período evaluativo 2024) al personal del ENACOM",
+    "importancia": 1,
+    "motivo_importancia": "Aprueba la asignación de una bonificación por desempeño a agentes del ENACOM incluidos en un listado definitivo, según el art. 89 del CCT del SINEP; es un trámite interno de personal sin efecto general sobre la población.",
+    "afectados": [
+      "agentes del Ente Nacional de Comunicaciones incluidos en el listado definitivo de la Bonificación por Desempeño Destacado"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:11:02+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Aprueba la asignación de una bonificación por desempeño a agentes del ENACOM incluidos en un listado definitivo, según el art. 89 del CCT del SINEP; es un trámite interno de personal sin efecto general sobre la población.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución Sintetizada 1070/2026 (ENTE NACIONAL DE COMUNICACIONES): Aprobar la asignación de la Bonificación por Desempeño Destacado, correspondiente a las funciones simples del período evaluativo 2024, a los agentes incorporad…",
+    "fecha": "2026-12-15T16:11:02+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 52603
   },
   "texto_sha256": "595b6b4bf8e1e6739d3f86f7bcacaad135a0ba500899b29663560e6e690701eb",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1456/2026 (JUSTICIA): Nómbrase VOCAL DE LA CÁMARA NACIONAL DE APELACIONES EN LO COMERCIAL DE LA CAPITAL FEDERAL, SALA E, al doctor Fernando Gabriel D’ALESSANDRO (D.N.I. Nº 17.549.29…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

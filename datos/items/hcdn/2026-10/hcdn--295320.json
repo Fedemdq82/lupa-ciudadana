@@ -34,5 +34,21 @@
   "id": "hcdn--295320",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Juicio político al Presidente de la Nación por la causal de mal desempeño en el ejercicio de sus funciones",
+    "importancia": 4,
+    "motivo_importancia": "Es un proyecto de resolución que propone promover un juicio político contra el Presidente de la Nación por mal desempeño; si prosperara, afectaría al titular del Poder Ejecutivo nacional y al funcionamiento de los poderes del Estado. El texto disponible solo contiene el título y el sumario, por lo que no se describen los hechos fundamentales.",
+    "afectados": [
+      "Presidente de la Nación",
+      "Poder Ejecutivo nacional",
+      "Honorable Cámara de Diputados de la Nación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:25:55+00:00"
+  }
 }

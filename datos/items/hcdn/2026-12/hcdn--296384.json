@@ -34,5 +34,19 @@
   "id": "hcdn--296384",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por el 85º aniversario de la fundación de la localidad de Coronel Du Graty",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa beneplácito por el aniversario de la localidad de Coronel Du Graty (Chaco), a celebrarse el 26 de enero de 2027. Es un acto ceremonial sin efectos normativos sobre derechos u obligaciones.",
+    "afectados": [
+      "habitantes de la localidad de Coronel Du Graty"
+    ],
+    "ambito_territorial": "Coronel Du Graty, provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:38:42+00:00"
+  }
 }

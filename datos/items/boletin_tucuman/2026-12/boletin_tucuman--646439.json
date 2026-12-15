@@ -32,5 +32,30 @@
     "bytes": 7781
   },
   "texto_sha256": "66fa3dc153762166a96c245cf7de3cd4056f23c08861da67da699f366db7733c",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2931/3 (SH): EFECTÚASE la siguiente adecuación de créditos presupuestarios: EXTRÁESE de la Jurisdicción 50: SAF OBLIGACIONES A CARGO DEL TESORO, Programa 93: Erogaciones Va…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Modificación presupuestaria: adecuación de créditos del Presupuesto General 2026",
+    "importancia": 2,
+    "motivo_importancia": "Dispone una adecuación de créditos por $38.000.000 (Partidas Subparciales 299 y 399) del Presupuesto General 2026 de la Jurisdicción 50 hacia el Ministerio de Gobierno y Justicia para gastos de funcionamiento, y exceptúa ese crédito de los artículos 1° y 21° del Decreto 1/3(SH)-2026. Alcance limitado a un ministerio y a partidas específicas.",
+    "afectados": [
+      "Ministerio de Gobierno y Justicia",
+      "Jurisdicción 50: SAF Obligaciones a cargo del Tesoro"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:15:50+00:00"
+  }
 }

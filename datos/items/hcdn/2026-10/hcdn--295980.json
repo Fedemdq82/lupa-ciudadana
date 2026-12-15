@@ -34,5 +34,20 @@
   "id": "hcdn--295980",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:33+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por el 2° Congreso de Cereales y Oleaginosas del Gran Chaco Argentino",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito por un congreso realizado en Las Breñas, Chaco, los días 4 y 5 de noviembre de 2026. No tiene efecto normativo general ni cambia derechos u obligaciones.",
+    "afectados": [
+      "participantes del congreso de cereales y oleaginosas",
+      "sector agrícola del Gran Chaco"
+    ],
+    "ambito_territorial": "Provincia del Chaco (localidad de Las Breñas)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:57:21+00:00"
+  }
 }

@@ -37,5 +37,21 @@
   "id": "hcdn--295361",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Programa nacional de prevención, detección, registro, acompañamiento y tratamiento de la exposición prenatal a sustancias psicoactivas y del síndrome de abstinencia neonatal",
+    "importancia": 3,
+    "motivo_importancia": "Proyecto de ley que crearía un programa nacional sobre exposición prenatal a sustancias psicoactivas y síndrome de abstinencia neonatal. Solo se dispone del título y sumario, sin texto articulado, por lo que no se puede determinar el alcance operativo; se asigna importancia 3 por ser un efecto sectorial en salud, de alcance nacional, con destinatarios identificables.",
+    "afectados": [
+      "personas embarazadas",
+      "recién nacidos",
+      "equipos de salud y establecimientos de atención materno-infantil"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:29:07+00:00"
+  }
 }

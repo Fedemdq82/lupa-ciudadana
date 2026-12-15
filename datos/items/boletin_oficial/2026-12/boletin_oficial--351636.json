@@ -30,5 +30,31 @@
     "bytes": 68009
   },
   "texto_sha256": "87cdb7e195104b6f13d40607437d5eabc10542e0b7e1da9fac5ba62255d205f7",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Disposición 1383/2026 (POLICÍA DE SEGURIDAD AEROPORTUARIA): Apruébese el “Protocolo General de Actuación para el Primer Respondedor ante Incidentes con Materiales Peligrosos y Agentes QBNR - PGA N° 14”, como ANEXO (DI-2…"
+  },
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Doctrina operacional de primera respuesta ante incidentes con materiales peligrosos y agentes QBRN en aeropuertos",
+    "importancia": 2,
+    "motivo_importancia": "Establece criterios internos de actuación inicial para el personal de la Policía de Seguridad Aeroportuaria ante incidentes con mercancías peligrosos o agentes QBRN. Alcanza al personal de la fuerza y al ámbito de los aeropuertos del Sistema Nacional de Aeropuertos, sin modificar derechos u obligaciones generales de la población.",
+    "afectados": [
+      "personal de la Policía de Seguridad Aeroportuaria",
+      "operadores y personal de los aeropuertos del Sistema Nacional de Aeropuertos",
+      "pasajeros y terceros presentes en áreas aeroportuarias"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:04:04+00:00"
+  }
 }

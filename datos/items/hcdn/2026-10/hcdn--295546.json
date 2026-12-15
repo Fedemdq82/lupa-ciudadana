@@ -35,5 +35,20 @@
   "id": "hcdn--295546",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:39+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Expresión de rechazo a declaraciones del presidente de la Nación sobre el presidente del Gobierno de España",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución sin efecto normativo que expresa una posición de la Cámara sobre declaraciones públicas; no crea ni modifica derechos ni obligaciones. Según el título, alcanza a las relaciones entre Argentina y España.",
+    "afectados": [
+      "Presidente de la Nación",
+      "Presidente del Gobierno de España"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:39:46+00:00"
+  }
 }

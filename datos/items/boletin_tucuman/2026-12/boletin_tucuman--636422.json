@@ -31,5 +31,35 @@
     "bytes": 13158
   },
   "texto_sha256": "31b3dc92a275cda69616f5ca52e23039656a2b16f0157b9f7e28dfc08b9a323e",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: ley",
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Ley 10029: La presente Ley tiene por objeto promover acciones de cuidado integral y la protección de los derechos de las personas con Enfermedades Poco Frecuentes (EPOF),…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Enfermedades Poco Frecuentes (EPOF): cuidado integral, registro, notificación obligatoria y consultorios",
+    "importancia": 3,
+    "motivo_importancia": "Crea un registro provincial de personas con EPOF, incorpora las EPOF al sistema de notificación obligatoria, ordena crear consultorios EPOF en todos los hospitales públicos provinciales y establece un carnet con código QR para pacientes. El alcance es sectorial y se limita al sistema público de salud y a las personas con EPOF. El texto disponible llega hasta el artículo 10, por lo que no se evaluaron los artículos restantes.",
+    "afectados": [
+      "personas con enfermedades poco frecuentes (EPOF)",
+      "familias de personas con EPOF",
+      "efectores del Sistema Público Provincial de Salud y hospitales públicos",
+      "asociaciones de pacientes y organizaciones de la sociedad civil",
+      "estudiantes de grado y residentes de carreras de ciencias de la salud",
+      "organismos certificadores de la discapacidad"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:13:30+00:00"
+  }
 }

@@ -34,5 +34,19 @@
   "id": "hcdn--296027",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:32+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Repudio y preocupación por la desvinculación de una investigadora del INTA y del CONICET",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración sin efecto normativo que expresa repudio y preocupación por la desvinculación de una investigadora; según el título, alcanza a una sola persona y no modifica derechos ni obligaciones generales. El texto del cuerpo no fue provisto.",
+    "afectados": [
+      "Virginia Aparicio, investigadora del INTA y del CONICET"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:59:35+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 53174
   },
   "texto_sha256": "737352ca89ecc4767197b48685832c369248a6512d91dd8b84709c96b7adcae7",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1082/2026 (ENTE NACIONAL DE COMUNICACIONES): INSCRIBIR a la firma ARTIFICIAL INTELLIGENCE RANDOM ACCESS LABORATORY S.A.S en el Registro de Servicios TIC, el servicio de Reventa de Servicio de Telecomunica…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

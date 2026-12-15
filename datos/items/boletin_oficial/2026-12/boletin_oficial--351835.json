@@ -30,5 +30,30 @@
     "bytes": 60061
   },
   "texto_sha256": "08e7ed4ca3cf63985cb419225a26de714ce800cfbcd9c36e6d508a002bb313be",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Disposición 7921/2026 (ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA): Cancélese preventivamente el Certificado de Transito interjurisdiccional de la firma PABLO GUSTAVO MARTINAZZO CABELLO (CUIT 20-24836849-8) por no encontrarse e…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Cancelación preventiva del certificado de tránsito interjurisdiccional y prohibición de comercialización de productos médicos de una empresa, con sumario sanitario",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a una única empresa de productos médicos, con domicilio en San Juan, que no fue hallada en su domicilio habilitado; se cancela su certificado de tránsito interjurisdiccional, se prohíbe la distribución interjurisdiccional de sus productos médicos hasta obtener nueva inscripción en su nuevo domicilio y se instruye un sumario sanitario.",
+    "afectados": [
+      "Firma de productos médicos con domicilio habilitado en San Juan (con su titular y director técnico, sujetos al sumario)",
+      "Adquirentes y usuarios de los productos médicos comercializados por la firma"
+    ],
+    "ambito_territorial": "todo el país (la prohibición alcanza la distribución con destino a tránsito interjurisdiccional; el domicilio de la firma está en San Juan)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:11:19+00:00"
+  }
 }

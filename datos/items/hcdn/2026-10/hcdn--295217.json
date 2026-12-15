@@ -35,5 +35,20 @@
   "id": "hcdn--295217",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Régimen de actividades portuarias (modificaciones a la Ley 24093)",
+    "importancia": 3,
+    "motivo_importancia": "El título indica modificaciones a la Ley 24093 de actividades portuarias, que alcanzaría al sector portuario nacional. No hay texto disponible, por lo que no se puede determinar el alcance concreto de los cambios; se asigna importancia 3 por ser una regulación sectorial.",
+    "afectados": [
+      "operadores portuarios",
+      "prestadores de actividades portuarias"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:23:48+00:00"
+  }
 }

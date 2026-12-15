@@ -34,5 +34,20 @@
   "id": "hcdn--296358",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Designación de miembro suplente del Consejo de la Magistratura (revocación de designación en la Cámara de Diputados)",
+    "importancia": 1,
+    "motivo_importancia": "El título indica que el proyecto propone dejar sin efecto el artículo 2 de la Resolución de Presidencia 924/26, que designó a la diputada María Florencia de Sensi como miembro suplente del Consejo de la Magistratura, sin efecto general sobre la población. No se dispone del texto del comienzo, por lo que no se conocen los alcances de las \"otras cuestiones conexas\"; se asigna la importancia más baja compatible con lo informado.",
+    "afectados": [
+      "Diputada María Florencia de Sensi",
+      "Miembros del Consejo de la Magistratura del Poder Judicial de la Nación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:37:30+00:00"
+  }
 }

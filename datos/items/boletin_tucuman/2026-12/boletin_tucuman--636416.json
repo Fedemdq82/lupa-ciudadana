@@ -31,5 +31,35 @@
     "bytes": 9191
   },
   "texto_sha256": "755d8de75fdcb275dc48d588b1970b5f8cff5d792c342fe4e14c700f724ea1c0",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, derechos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 12861 (I.P.S.S.T.): ) AUTORIZAR el incremento de los valores que abona la Obra Social Subsidio de Salud a los prestadores que se indican: Colegio de Psicólogos, Profesionales Psic…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Incremento de valores de prestaciones pagadas por la Obra Social Subsidio de Salud a prestadores (psicología y oftalmología)",
+    "importancia": 2,
+    "motivo_importancia": "Autoriza un incremento del 5,77% desde el 01/10/2026 en los valores que la Obra Social Subsidio de Salud del IPSST paga a cuatro prestadores por sus prestaciones a afiliados y beneficiarios, alcance acotado a un organismo y a pocos prestadores.",
+    "afectados": [
+      "Colegio de Psicólogos",
+      "Profesionales Psicólogos Directos",
+      "VIDT",
+      "Sociedad de Oftalmología de Tucumán (SOT)",
+      "afiliados y beneficiarios del IPSST"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:13:13+00:00"
+  }
 }

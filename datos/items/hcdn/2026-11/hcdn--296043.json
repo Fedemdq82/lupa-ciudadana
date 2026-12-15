@@ -34,5 +34,21 @@
   "id": "hcdn--296043",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:11+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Régimen de la actividad tabacalera y Fondo Especial del Tabaco (plazos y transparencia)",
+    "importancia": 3,
+    "motivo_importancia": "Proyecto que modifica la Ley 19800 (Nacional de Tabaco) y la Ley 25465 (Fondo Especial del Tabaco) en materia de plazos y transparencia; alcanza a un sector productivo acotado. No hay texto disponible para precisar los cambios concretos, por lo que se asigna importancia 3 según el título.",
+    "afectados": [
+      "productores de tabaco",
+      "industria tabacalera",
+      "beneficiarios del Fondo Especial del Tabaco"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:16:54+00:00"
+  }
 }

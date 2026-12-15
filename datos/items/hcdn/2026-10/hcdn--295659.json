@@ -34,5 +34,20 @@
   "id": "hcdn--295659",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:43+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de una semana homenaje al general Justo José de Urquiza",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que declara de interés una semana homenaje a Justo José de Urquiza en Concepción del Uruguay, entre el 17 y el 25 de octubre de 2026. Es un acto ceremonial sin efectos normativos generales.",
+    "afectados": [
+      "habitantes de Concepción del Uruguay",
+      "organizadores de la semana homenaje"
+    ],
+    "ambito_territorial": "Concepción del Uruguay, provincia de Entre Ríos",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:48:08+00:00"
+  }
 }

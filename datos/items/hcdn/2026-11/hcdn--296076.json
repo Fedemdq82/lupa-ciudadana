@@ -34,5 +34,21 @@
   "id": "hcdn--296076",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:56+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Reglamento de la Cámara de Diputados: cambios de bloque y proporción de sectores políticos en comisiones",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone modificar los artículos 57 y 105 del Reglamento de la Cámara de Diputados sobre cambios de bloques y la proporción de sectores políticos en las comisiones. Alcanza al funcionamiento interno de la Cámara, a sus diputados y a los bloques parlamentarios; no surge del título ni del sumario qué cambios concretos introduce, por lo que se asigna la importancia más baja compatible con los datos disponibles.",
+    "afectados": [
+      "diputados nacionales",
+      "bloques parlamentarios de la Cámara de Diputados",
+      "sectores políticos representados en las comisiones"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:19:17+00:00"
+  }
 }

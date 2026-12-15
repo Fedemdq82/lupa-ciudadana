@@ -34,5 +34,22 @@
   "id": "hcdn--295963",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Obras sociales de las Fuerzas Armadas y de las fuerzas federales de seguridad",
+    "importancia": 3,
+    "motivo_importancia": "Comunica al Congreso el DNU 1286/26, que modifica el DNU 88/26 de creación de la Obra Social de las Fuerzas Armadas (OSFA) y de la Obra Social de las Fuerzas Federales de Seguridad (OSFFESEG). Alcanza al personal y beneficiarios de esos dos sectores. Solo se dispone del título y el sumario, no del texto de las modificaciones, por lo que el alcance se asigna en el nivel sectorial acotado.",
+    "afectados": [
+      "personal en actividad de las Fuerzas Armadas",
+      "personal en actividad de las fuerzas federales de seguridad",
+      "personal retirado y jubilado de esas fuerzas",
+      "beneficiarios de las obras sociales OSFA y OSFFESEG"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:14:30+00:00"
+  }
 }

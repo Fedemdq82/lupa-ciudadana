@@ -30,5 +30,12 @@
     "bytes": 52617
   },
   "texto_sha256": "0ced99579575a7b11d711c7cbd730fd2192a60f40120bdd3a5760e4729c3a674",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1447/2026 (JUSTICIA): Nómbrase JUEZ DEL JUZGADO NACIONAL DE PRIMERA INSTANCIA EN LO CONTENCIOSO ADMINISTRATIVO FEDERAL N° 7 DE LA CAPITAL FEDERAL al doctor Leonardo Marco TOIA (D.N.…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

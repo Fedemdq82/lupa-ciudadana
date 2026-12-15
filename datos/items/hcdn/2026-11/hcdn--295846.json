@@ -36,5 +36,22 @@
   "id": "hcdn--295846",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:22+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Regularización institucional y continuidad de clubes de barrio y de pueblo",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto crea un régimen permanente de regularización institucional para clubes de barrio y de pueblo y modifica la Ley 27098 y el Código Civil y Comercial, por lo que alcanza a entidades deportivas de alcance local en todo el país. No se dispone del texto del articulado, así que el alcance concreto no puede determinarse con más precisión.",
+    "afectados": [
+      "clubes de barrio",
+      "clubes de pueblo",
+      "asociaciones civiles deportivas",
+      "socios de clubes de barrio y de pueblo"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:06:31+00:00"
+  }
 }

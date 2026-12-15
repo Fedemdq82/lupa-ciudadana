@@ -35,5 +35,20 @@
   "id": "hcdn--295485",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:43+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Pedido de informes sobre operativo de seguridad en una marcha federal universitaria",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes verbales a la Ministra de Seguridad sobre un único operativo realizado el 15 de octubre de 2026 en las inmediaciones del Congreso; no crea ni modifica normas y su alcance se limita a ese operativo y a un organismo.",
+    "afectados": [
+      "participantes de la Quinta Marcha Federal Universitaria",
+      "Ministerio de Seguridad de la Nación"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires (inmediaciones del Congreso de la Nación)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:35:38+00:00"
+  }
 }

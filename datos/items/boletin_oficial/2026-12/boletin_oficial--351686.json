@@ -30,5 +30,12 @@
     "bytes": 56852
   },
   "texto_sha256": "5248853f4f2f421ebb71c594d938709280a083892d121497e1f85679a5f80659",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Estructura interna de un organismo",
+    "regla": "apruebase la estructura organizativa|apruebanse las estructuras|modificar el organigrama|modificase el organigrama|suprimense las unidades|suprimase la unidad",
+    "decidio": "reglas",
+    "resumen": "Resolución 560/2026 (SECRETARÍA GENERAL): Suprímense las unidades de nivel departamental de la SECRETARÍA GENERAL de la PRESIDENCIA DE LA NACIÓN que se detallan en la Planilla Anexa al presente artícul…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

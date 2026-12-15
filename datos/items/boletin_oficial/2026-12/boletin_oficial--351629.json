@@ -30,5 +30,12 @@
     "bytes": 53357
   },
   "texto_sha256": "290b7ccb5add2d3f23d8e7059bdf57846204c7bf35562472d9b47b35055d5502",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1116/2026 (ENTE NACIONAL DE COMUNICACIONES): Otorgar al señor Luis Cesar RAMIREZ Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sean fijos o móviles, alámb…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

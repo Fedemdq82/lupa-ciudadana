@@ -32,5 +32,12 @@
     "bytes": 14669
   },
   "texto_sha256": "5e6b6283298bce6cc45069d7b04ac0728b5bdcbfc1af226a024fcadec2f5f26f",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Baja de personal",
+    "regla": "dispongase la desafectacion|disponese la desafectacion|desafectase|cese\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 2943/7 (SES): Dispónese la desafectación y cese inmediato del señor Ángel Ramón Páez, DNI N° 43.002.768, Agente Transitorio del Servicio Penitenciario Provincial de Tucumán…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

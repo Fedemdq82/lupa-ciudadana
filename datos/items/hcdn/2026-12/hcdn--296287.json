@@ -34,5 +34,20 @@
   "id": "hcdn--296287",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:56+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Designación de personal en la Honorable Cámara de Diputados",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que designa a una persona como Secretaria de Coordinación Operativa del propio Cuerpo; es un trámite interno sin efecto general sobre la población.",
+    "afectados": [
+      "Personal de la Honorable Cámara de Diputados de la Nación",
+      "Ana Carolina Gaillard (persona propuesta para el cargo)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:32:05+00:00"
+  }
 }

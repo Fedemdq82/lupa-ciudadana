@@ -35,5 +35,21 @@
   "id": "hcdn--296062",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:10+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Derogación del Fondo de Asistencia Laboral (FAL) y modificación de la Ley 27802 de Modernización Laboral",
+    "importancia": 3,
+    "motivo_importancia": "El título propone derogar el Fondo de Asistencia Laboral y modificar la Ley 27802 de Modernización Laboral, pero no hay texto disponible que indique el alcance ni los destinatarios. Se asigna importancia 3 por ser una modificación de un régimen laboral, con alcance no verificable en los datos recibidos.",
+    "afectados": [
+      "trabajadores en relación de dependencia",
+      "empleadores alcanzados por la Ley 27802",
+      "beneficiarios del Fondo de Asistencia Laboral"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:18:24+00:00"
+  }
 }

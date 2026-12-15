@@ -35,5 +35,21 @@
   "id": "hcdn--295331",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Régimen de dominio de tierras rurales por extranjeros (Ley 26737) y pedido de informes sobre su aplicación desde el Decreto 70/2023",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre la aplicación de la Ley 26737 de tierras rurales; no crea ni modifica derechos u obligaciones por sí mismo. El texto disponible solo contiene el título y el sumario, por lo que no se puede determinar el alcance concreto de la información requerida.",
+    "afectados": [
+      "Poder Ejecutivo Nacional (organismo requerido)",
+      "personas extranjeras que poseen o adquieren tierras rurales",
+      "titulares de tierras rurales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:26:41+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 59285
   },
   "texto_sha256": "e8af7f4e2da0e6eb8b07cfceaaddff585e4b82afb65175c3a88ecb749228a15b",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición 1085/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Procédase al registro del acuerdo obrante en el documento Nº RE-2026-54682819-APN-DGDTEYSS#MCH del Expediente Nº EX-2026-54683045- -APN-DGDTEYSS#MCH celebrado…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

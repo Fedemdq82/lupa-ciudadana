@@ -35,5 +35,20 @@
   "id": "hcdn--295342",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Denuncia de tratados y convenios con la República de Chile; derogación de las leyes 24342 y 27274",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto insta al Poder Ejecutivo a denunciar tratados y/o convenios con la República de Chile y propone derogar las leyes 24342 y 27274. No se indican en el texto disponible los tratados concretos ni sus destinatarios, por lo que el alcance no puede determinarse; se asigna la importancia más baja compatible con lo que surge del título, al tratarse de un proyecto en trámite sin efecto vigente.",
+    "afectados": [
+      "Personas y entidades alcanzadas por los tratados y convenios vigentes entre Argentina y la República de Chile",
+      "Poder Ejecutivo Nacional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:27:21+00:00"
+  }
 }

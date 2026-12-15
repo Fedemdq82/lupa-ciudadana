@@ -34,5 +34,19 @@
   "id": "hcdn--296012",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:13+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por la selección de una startup argentina como finalista en los Premios Earthshot 2026",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito por la selección de la startup Satellites on Fire como una de las quince finalistas globales en la categoría \"Limpiar nuestro aire\"; no tiene efectos normativos sobre derechos u obligaciones.",
+    "afectados": [
+      "Startup Satellites on Fire"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:15:49+00:00"
+  }
 }

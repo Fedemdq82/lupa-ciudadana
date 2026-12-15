@@ -35,5 +35,20 @@
   "id": "hcdn--296041",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:13+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Rechazo a la abstención del Gobierno nacional en la votación de una resolución de Naciones Unidas sobre prevención y eliminación de la violencia contra mujeres y niñas",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración de la Cámara de Diputados que expresa una posición sobre una votación internacional; no tiene efectos normativos sobre derechos u obligaciones. Solo se cuenta el título y el sumario, sin texto de los considerandos.",
+    "afectados": [
+      "mujeres y niñas",
+      "Poder Ejecutivo nacional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:16:45+00:00"
+  }
 }

@@ -36,5 +36,21 @@
   "id": "hcdn--295406",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Régimen de extinción de dominio de activos sin causa lícita; modificación del artículo 1907 del Código Civil y Comercial",
+    "importancia": 3,
+    "motivo_importancia": "Solo se dispone del título y el sumario oficial; no hay texto del articulado. Según el título, crea un régimen de extinción de dominio sobre activos sin causa lícita y modifica el artículo 1907 del Código Civil y Comercial, por lo que alcanza a titulares de bienes sujetos al régimen. Se clasifica con importancia 3 por falta de texto para evaluar el alcance.",
+    "afectados": [
+      "titulares de bienes cuya causa lícita de adquisición no se acredite",
+      "personas físicas y jurídicas titulares de activos patrimoniales",
+      "operadores del sistema judicial y de la justicia penal y civil"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:32:14+00:00"
+  }
 }

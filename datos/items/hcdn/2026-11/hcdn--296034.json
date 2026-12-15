@@ -35,5 +35,21 @@
   "id": "hcdn--296034",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:13+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Prevención, detección temprana y acompañamiento integral de la diabetes mellitus",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto crea un régimen nacional de prevención, detección temprana y acompañamiento integral de la diabetes mellitus. Solo se dispone del título, sin texto del articulado, por lo que no se puede confirmar el alcance de las obligaciones ni los recursos previstos; se asigna importancia 3 por esa falta de datos.",
+    "afectados": [
+      "personas con diabetes mellitus",
+      "personas en riesgo de desarrollar diabetes mellitus",
+      "sistema de salud y prestadores de servicios de salud"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:16:08+00:00"
+  }
 }

@@ -36,5 +36,22 @@
   "id": "hcdn--295312",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Protección de niños, niñas y adolescentes en entornos digitales; modificación de la Ley 27275 de acceso a la información pública",
+    "importancia": 3,
+    "motivo_importancia": "El título indica que el proyecto crea un régimen de entornos digitales seguros para niños, niñas y adolescentes y modifica la Ley 27275. No hay texto disponible, por lo que no se conoce el detalle de las obligaciones ni su alcance; se asigna importancia 3 por el criterio de menor nivel compatible con los datos.",
+    "afectados": [
+      "niños, niñas y adolescentes usuarios de entornos digitales",
+      "familias",
+      "plataformas y servicios digitales",
+      "organismos públicos de acceso a la información"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:25:17+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 60852
   },
   "texto_sha256": "6753ab10ad40c17b26c9429a8a0deef503a0d3a29479753a6435d437919c6adf",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Baja de personal",
+    "regla": "dase de baja|danse de baja|dar de baja",
+    "decidio": "reglas",
+    "resumen": "Disposición 7788/2026 (ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA): Dase de baja la habilitación otorgada oportunamente por esta Administración Nacional a la firma P.L. RIVERO y CIA. S.A. (CUIT 30-50088342-8) como Fabricante de…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

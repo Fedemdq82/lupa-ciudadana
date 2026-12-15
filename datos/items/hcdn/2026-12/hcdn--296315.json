@@ -35,5 +35,22 @@
   "id": "hcdn--296315",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:58+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Régimen de acreditación de edad para el acceso a redes sociales",
+    "importancia": 3,
+    "motivo_importancia": "El título indica un régimen de acreditación de edad para acceder a redes sociales, pero no hay texto disponible, por lo que no se puede determinar el alcance de los destinatarios ni las obligaciones previstas. Se asigna importancia 3 por la información disponible.",
+    "afectados": [
+      "usuarios de redes sociales",
+      "personas menores de edad",
+      "madres, padres y tutores",
+      "plataformas de redes sociales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:34:08+00:00"
+  }
 }

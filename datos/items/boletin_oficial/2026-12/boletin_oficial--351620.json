@@ -30,5 +30,12 @@
     "bytes": 54756
   },
   "texto_sha256": "dda29c5dbde417015a4111c41e82e61f0ac540390fe696eb45cc1b7caea3ed7a",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1091/2026 (ENTE NACIONAL DE COMUNICACIONES): INSCRIBIR a la COOP.",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

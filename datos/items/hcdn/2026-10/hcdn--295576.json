@@ -34,5 +34,21 @@
   "id": "hcdn--295576",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:36+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Impuesto al valor agregado: alícuota reducida para cereales y legumbres esenciales (modificación del art. 28 de la Ley 23.349)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto modifica el artículo 28 de la Ley 23.349 de IVA, que regula la alícuota reducida para cereales y legumbres esenciales, y alcanza a la compra de esos productos en todo el país. Solo se dispone del título, sin texto ni detalle de la modificación, por lo que el alcance y el monto del efecto no pueden determinarse; se asigna importancia 3 por defecto.",
+    "afectados": [
+      "consumidores de cereales y legumbres",
+      "productores y comercializadores de cereales y legumbres",
+      "responsables inscriptos del IVA"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:42:07+00:00"
+  }
 }

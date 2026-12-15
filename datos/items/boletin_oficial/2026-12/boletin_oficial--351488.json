@@ -30,5 +30,12 @@
     "bytes": 60370
   },
   "texto_sha256": "f10c7316c30717470a138a6be1ca403a501826c834d4a0cc74ce5aa96d704574",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Resolución 283/2026 (MINISTERIO DE ECONOMÍA - SECRETARÍA DE OBRAS PÚBLICAS): Apruébase lo actuado en la Subasta Pública N° 504-0008-SPU26, para la venta del inmueble denominado predio “ESTACIÓN BUENOS AIRES”, ubicado en Avenida Suárez y…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

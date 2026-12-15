@@ -30,5 +30,12 @@
     "bytes": 53090
   },
   "texto_sha256": "42763e8b339c68df99621f0d3907f9e0eed40861059dc7e62afda34b9345c17d",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1115/2026 (ENTE NACIONAL DE COMUNICACIONES): Inscribir al señor Leandro Omar LUNA en el Registro de Servicios TIC, el Servicio de Radiodifusión por Suscripción.",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

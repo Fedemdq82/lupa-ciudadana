@@ -34,5 +34,21 @@
   "id": "hcdn--296221",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Privatización y disolución del Yacimiento Carbonífero Río Turbio (YCRT)",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de declaración del Senado que expresa rechazo a la privatización y disolución del YCRT, empresa estatal de Santa Cruz. No tiene efecto normativo y el texto no está disponible más allá del título, por lo que no se pueden identificar medidas concretas; el alcance declarado se limita a un organismo y una provincia.",
+    "afectados": [
+      "trabajadores del Yacimiento Carbonífero Río Turbio (YCRT)",
+      "habitantes de la zona de Río Turbio, Santa Cruz",
+      "usuarios del carbón producido por el YCRT"
+    ],
+    "ambito_territorial": "Provincia de Santa Cruz",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:28:03+00:00"
+  }
 }

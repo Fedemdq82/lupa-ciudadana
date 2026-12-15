@@ -35,5 +35,20 @@
   "id": "hcdn--295737",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:30+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Repudio a una agresión ocurrida durante una movilización en General Roca",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa repudio por una agresión contra el jubilado Manuel Hermida durante una movilización del 28 de octubre de 2026 en General Roca. No crea obligaciones ni derechos generales; alcance de una sola situación puntual y de carácter declarativo.",
+    "afectados": [
+      "Manuel Hermida, jubilado",
+      "participantes de la movilización en reclamo por la aparición con vida de la docente Nancy Godoy"
+    ],
+    "ambito_territorial": "General Roca, provincia de Río Negro",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:53:38+00:00"
+  }
 }

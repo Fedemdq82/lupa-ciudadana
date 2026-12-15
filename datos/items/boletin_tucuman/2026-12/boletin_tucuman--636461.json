@@ -31,5 +31,31 @@
     "bytes": 6903
   },
   "texto_sha256": "6195aef4d06cac94b2f53f97ff47e4c648b6e6072fbf639e647d475dad16bb6f",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Reemplaza el texto de una norma",
+    "regla": "sustituyese|sustituyense|sustituir\\b",
+    "puntaje": 2,
+    "senales": [
+      "precios",
+      "servicios"
+    ],
+    "resumen": "Decreto 2975/3 (MEyP): Sustituir los incisos a) y b) del artículo 1° del Decreto N° 1013/3 (MEyP)-2025, por los siguientes: \"a) Las deudas a las cuales se refiere el primer párrafo d…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Régimen de regularización de deudas fiscales: plazos y cuotas para transporte automotor de pasajeros",
+    "importancia": 3,
+    "motivo_importancia": "Sustituye los plazos del Decreto 1013/3 (MEyP)-2025 para el Régimen de Regularización de Deudas Fiscales y establece que el transporte automotor urbano e interurbano de pasajeros en Tucumán puede pagar hasta el máximo de cuotas previsto, incluyendo deudas judicializadas y planes caducos. Alcanza a un sector específico de una sola provincia.",
+    "afectados": [
+      "empresas de transporte automotor urbano de pasajeros en Tucumán",
+      "empresas de transporte automotor interurbano de pasajeros en Tucumán"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:15:06+00:00"
+  }
 }

@@ -34,5 +34,20 @@
   "id": "hcdn--295905",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:18+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Presupuesto nacional 2027: solicitud de incorporar partidas para obras",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución no vinculante que expresa a la Cámara de Diputados que vería con agrado la inclusión de partidas para diversas obras en el Presupuesto 2027. No crea obligaciones ni asigna fondos por sí mismo, y el texto disponible no identifica las obras, sus ubicaciones ni montos.",
+    "afectados": [
+      "Poder Ejecutivo Nacional (destinatario del pedido)",
+      "Beneficiarios potenciales de las obras que se incluyan en el presupuesto (no identificados en el texto)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:10:59+00:00"
+  }
 }

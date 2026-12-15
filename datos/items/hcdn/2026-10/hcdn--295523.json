@@ -34,5 +34,21 @@
   "id": "hcdn--295523",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:39+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Control del sector público nacional: publicación de informes (modificación del art. 107 de la Ley 24156)",
+    "importancia": 2,
+    "motivo_importancia": "El título indica que modifica el artículo 107 de la Ley 24156 sobre la publicación de los informes de control del sector público nacional, un aspecto procedimental acotado. No hay texto disponible para precisar el contenido del cambio ni su alcance.",
+    "afectados": [
+      "Auditoría General de la Nación",
+      "organismos del sector público nacional sujetos a control",
+      "ciudadanía interesada en los informes de control"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:38:08+00:00"
+  }
 }

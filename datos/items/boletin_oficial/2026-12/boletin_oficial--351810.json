@@ -30,5 +30,12 @@
     "bytes": 56154
   },
   "texto_sha256": "7216cd28b2b9a1eb6766d441362ff69de7c291c72c05187ef0ce7e35d63ebd38",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Prórroga de una designación",
+    "regla": "dase por prorrogad.*designaci|danse por prorrogad.*designaci",
+    "decidio": "reglas",
+    "resumen": "Resolución 2171/2026 (MINISTERIO DE ECONOMÍA): Dase por prorrogada, a partir del 26 de noviembre de 2026 y por el término de ciento ochenta (180) días hábiles, la designación transitoria de Lorena Lazzarini…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

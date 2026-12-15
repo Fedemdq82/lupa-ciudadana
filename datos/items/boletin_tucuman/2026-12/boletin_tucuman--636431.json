@@ -31,5 +31,12 @@
     "bytes": 8725
   },
   "texto_sha256": "9cc42cfafeee1f45282884ffe8b93aeb35bfc663c509eb73c20cb9362f28159a",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Destrucción de expedientes archivados",
+    "regla": "((disponer|dispongase|disponese) (el )?)?expurgo|destruccion de (los )?expedientes",
+    "decidio": "reglas",
+    "resumen": "Resolución 529 (SI.PRO.SA.): Disponer el expurgo y destrucción de los expedientes detallados en el anexo del presente acto resolutivo, conforme Decreto N.º 277/3 (MEyP) de fecha 5/2/2024 y…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

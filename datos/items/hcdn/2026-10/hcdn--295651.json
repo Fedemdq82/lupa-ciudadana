@@ -35,5 +35,19 @@
   "id": "hcdn--295651",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:34+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Libertad de expresión y trabajadores de prensa: rechazo a declaraciones del Presidente de la Nación",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración sin efecto normativo que expresa rechazo a declaraciones del Presidente de la Nación contra trabajadores de prensa en una reunión de la Fundación Faro el 23 de octubre de 2026. No modifica derechos ni obligaciones; el texto disponible no contiene más detalle.",
+    "afectados": [
+      "trabajadores de prensa"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:47:29+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 53381
   },
   "texto_sha256": "0a1ddb26222bd6926f598fad099bdf626e8f3864adf01e1788f54e3b573ac8a0",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1112/2026 (ENTE NACIONAL DE COMUNICACIONES): OTORGAR al señor Gonzalo Luis GORBALAN DISTILIO, Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sean fijos o m…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

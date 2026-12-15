@@ -35,5 +35,23 @@
   "id": "hcdn--296183",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:20+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Fondo Nacional para la Educación Técnico Profesional (restablecimiento y financiamiento)",
+    "importancia": 4,
+    "motivo_importancia": "Propone restablecer el Fondo Nacional para la Educación Técnico Profesional (Ley 26058, art. 52 y nuevo art. 52 bis), derogado según el sumario por el Presupuesto 2026, con un piso de financiamiento para escuelas técnicas, formación profesional y tecnicaturas superiores en todo el país, y modifica el art. 19 de la Ley 23966 sobre la distribución del impuesto a los combustibles, lo que alcanza a un sector educativo amplio y a una distribución fiscal relevante. El texto completo no fue provisto; la valoración se basa en el sumario oficial.",
+    "afectados": [
+      "estudiantes de escuelas técnicas",
+      "estudiantes de formación profesional y tecnicaturas superiores",
+      "instituciones de educación técnico profesional",
+      "jurisdicciones provinciales y CABA que administran el sistema educativo",
+      "sector de combustibles alcanzado por la modificación de la distribución del impuesto"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:25:19+00:00"
+  }
 }

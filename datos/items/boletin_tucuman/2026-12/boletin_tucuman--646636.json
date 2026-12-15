@@ -32,5 +32,12 @@
     "bytes": 6614
   },
   "texto_sha256": "a216a79090c09d3baf90199bcf171c9f13375b701f342a24432c7b6cae31b06e",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 3135/3 (MEyP): Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido por los Decretos Nros.",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

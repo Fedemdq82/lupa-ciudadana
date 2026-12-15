@@ -34,5 +34,20 @@
   "id": "hcdn--295773",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:37+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un proyecto documental e interactivo sobre preservación del patrimonio histórico y arquitectónico",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración que expresa interés legislativo en la iniciativa \"Nuestras Raíces\" sobre patrimonio de Mercedes; no crea obligaciones ni derechos generales. Solo se dispone el texto como declaración de interés.",
+    "afectados": [
+      "Ciudadanos de la ciudad de Mercedes",
+      "Responsables de la iniciativa \"Nuestras Raíces\""
+    ],
+    "ambito_territorial": "Mercedes, provincia de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:56:02+00:00"
+  }
 }

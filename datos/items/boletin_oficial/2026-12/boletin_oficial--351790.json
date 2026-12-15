@@ -30,5 +30,30 @@
     "bytes": 60162
   },
   "texto_sha256": "2c28094ece0bd0e02c9caf1324a8d64303970f819f6fe54b3da022e391557b40",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición 1072/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárense homologados el acuerdo y escalas salariales obrantes en las paginas 2/5 del documento Nº RE-2025-125250247-APN-DGDTEYSS#MCH del Expediente Nº EX-202…"
+  },
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Homologación de acuerdo y escalas salariales en el marco del CCT 27/88 (mecánicos y afines del transporte automotor y talleres de reparación automotor)",
+    "importancia": 3,
+    "motivo_importancia": "Homologa un acuerdo salarial entre el sindicato de mecánicos y afines del transporte automotor y la federación de talleres de reparación automotor, que fija nuevas escalas salariales para el sector. El alcance es sectorial y el texto no indica un impacto fiscal ni cambios en regímenes generales.",
+    "afectados": [
+      "trabajadores mecánicos y afines de talleres de reparación automotor",
+      "empleadores de talleres de reparación automotor representados por la federación firmante"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:09:08+00:00"
+  }
 }

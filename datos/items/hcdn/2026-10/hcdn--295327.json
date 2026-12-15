@@ -35,5 +35,19 @@
   "id": "hcdn--295327",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Fomento e incentivos a las buenas prácticas agropecuarias (programa nacional)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone crear un programa nacional de fomento e incentivos a las buenas prácticas agropecuarias. Solo se dispone del título y del sumario, sin texto articulado, por lo que no se conoce el alcance de los incentivos, su presupuesto ni los destinatarios concretos; se asigna el nivel más bajo compatible con esa información.",
+    "afectados": [
+      "productores agropecuarios"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:26:20+00:00"
+  }
 }

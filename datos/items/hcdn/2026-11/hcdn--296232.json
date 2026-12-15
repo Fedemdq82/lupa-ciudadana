@@ -34,5 +34,20 @@
   "id": "hcdn--296232",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:12+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un foro de mujeres rurales",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que declara de interés el primer Foro de Mujeres Rurales Misioneras, a realizarse el 27 de noviembre de 2026 en Posadas. Es un acto ceremonial de alcance local sin efectos normativos generales.",
+    "afectados": [
+      "mujeres rurales de la provincia de Misiones",
+      "participantes del foro"
+    ],
+    "ambito_territorial": "Provincia de Misiones (ciudad de Posadas)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:28:44+00:00"
+  }
 }

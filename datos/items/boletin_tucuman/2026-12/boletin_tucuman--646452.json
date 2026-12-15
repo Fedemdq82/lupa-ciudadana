@@ -32,5 +32,32 @@
     "bytes": 5923
   },
   "texto_sha256": "5ef667a87e98642481871797655b64f0f82c4e26b79c1551cdefb25e164f5230",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fideicomiso con fondos públicos",
+    "regla": "fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "FIDEICOMISO FONDO FIDUCIARIO COMUNA DE EL MOLLAR (Comuna Rural El Mollar): FIDEICOMISO FONDO FIDUCIARIO COMUNA DE EL MOLLAR."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Constitución de fideicomiso de administración de fondos de préstamos y recursos transferidos por una comuna rural",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a una única comuna rural (El Mollar) y a los fondos de sus préstamos y recursos nacionales y provinciales transferidos al fideicomiso, con un plazo de seis años; el alcance es limitado a un organismo municipal.",
+    "afectados": [
+      "Comuna Rural El Mollar",
+      "Caja Popular de Ahorros de la Provincia (fiduciario)",
+      "habitantes de la localidad de El Mollar"
+    ],
+    "ambito_territorial": "Comuna Rural El Mollar, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:16:46+00:00"
+  }
 }

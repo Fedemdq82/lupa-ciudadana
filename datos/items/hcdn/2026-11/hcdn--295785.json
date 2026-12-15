@@ -35,5 +35,20 @@
   "id": "hcdn--295785",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:25+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por logro deportivo: medalla de oro de una judoca en un campeonato mundial para personas con síndrome de Down",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución ceremonial que expresa beneplácito por una medalla de oro obtenida en Suecia; no crea ni modifica obligaciones ni derechos.",
+    "afectados": [
+      "Deportista María de Lourdes Gatti (judoca rosarina)",
+      "Personas con síndrome de Down que practican deporte"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:02:08+00:00"
+  }
 }

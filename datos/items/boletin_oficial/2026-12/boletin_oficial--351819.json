@@ -30,5 +30,38 @@
     "bytes": 58757
   },
   "texto_sha256": "222d74c015980e9a2ab8a9a30bd5180b526a0c0071a7c858012f5982fc4271f5",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, derechos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 1815/2026 (MINISTERIO DE SALUD): del acto administrativo antes mencionado."
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Prórroga de designación transitoria de personal en el INEVH (ANLIS)",
+    "importancia": 1,
+    "motivo_importancia": "Prorroga por 180 días hábiles la designación transitoria de una profesional en la función de Jefa de una división del Instituto Nacional de Enfermedades Virales Humanas \"Dr. Julio I. Maiztegui\" (ANLIS). Es un acto de personal sin efecto general sobre la población.",
+    "afectados": [
+      "personal profesional designado transitoriamente en ANLIS (una agente)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:10:24+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Prorroga por 180 días hábiles la designación transitoria de una profesional en la función de Jefa de una división del Instituto Nacional de Enfermedades Virales Humanas \"Dr. Julio I. Maiztegui\" (ANLIS). Es un acto de personal sin efecto general sobre la población.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 1815/2026 (MINISTERIO DE SALUD): del acto administrativo antes mencionado.",
+    "fecha": "2026-12-15T16:10:24+00:00"
+  }
 }

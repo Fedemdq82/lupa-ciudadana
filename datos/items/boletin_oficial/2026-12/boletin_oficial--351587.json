@@ -30,5 +30,12 @@
     "bytes": 58610
   },
   "texto_sha256": "9e0aa2b444e8b1be2a198124f261a07d37a5de6089f4d2da3f4a9c52f13f3df8",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "dase por designad|danse por designad|dese por designad",
+    "decidio": "reglas",
+    "resumen": "Resolución 2134/2026 (MINISTERIO DE ECONOMÍA): Dase por designada transitoriamente, a partir del 22 de mayo de 2026 y por el término de ciento ochenta (180) días hábiles, a la abogada María Celeste Vera (D.…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

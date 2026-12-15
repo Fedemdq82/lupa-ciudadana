@@ -35,5 +35,21 @@
   "id": "hcdn--295588",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:36+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Financiamiento de hospitales universitarios nacionales (pedido de informes al Poder Ejecutivo)",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes que solicita al Poder Ejecutivo datos sobre el financiamiento de los hospitales universitarios nacionales; no modifica normas ni derechos. Alcanza a un conjunto acotado de establecimientos, y el texto disponible solo contiene el título, por lo que se asigna la importancia más baja compatible con lo que se sabe.",
+    "afectados": [
+      "hospitales universitarios nacionales",
+      "pacientes atendidos en hospitales universitarios nacionales",
+      "personal de los hospitales universitarios nacionales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:43:00+00:00"
+  }
 }

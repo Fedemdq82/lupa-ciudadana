@@ -30,5 +30,32 @@
     "bytes": 61616
   },
   "texto_sha256": "0bc50243d6868f1e9383cef782a0d4022aafb2ab257db74b26b10608f15b5990",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, precios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "precios"
+    ],
+    "resumen": "Resolución Conjunta 72/2026 (MINISTERIO DE ECONOMÍA - SECRETARÍA DE FINANZAS Y SECRETARÍA DE HACIENDA): Dispónese la ampliación de la emisión de “Letra del Tesoro Nacional vinculada al dólar estadounidense cero cupón con vencimiento 15 de enero de 2027”, en adela…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Crédito público: conversión de tenencias del BCRA de BONCER TZXD6 por LELINK D15E7 y ampliación de la emisión de la LELINK D15E7",
+    "importancia": 3,
+    "motivo_importancia": "Alcanza a la emisión de deuda pública del Tesoro y a las tenencias del BCRA: aprueba la conversión de BONCER TZXD6 por LELINK D15E7 y amplía la emisión de esta última hasta VNO USD 500.000.000. Es una operación técnica de deuda con efectos fiscales acotados al ámbito financiero; el texto recibido está truncado y el artículo 2° (condiciones de la conversión) no se incluye, por lo que la evaluación se basa en los considerandos y el artículo 1°.",
+    "afectados": [
+      "Banco Central de la República Argentina (tenedor de BONCER TZXD6)",
+      "tenedores de LELINK D15E7 y de BONCER TZXD6",
+      "mercado de deuda pública en pesos y dólares"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:07:57+00:00"
+  }
 }

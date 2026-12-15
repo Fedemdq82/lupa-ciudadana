@@ -32,5 +32,12 @@
     "bytes": 5397
   },
   "texto_sha256": "8a7ffe566b1170fb8c04270b0edecce4d1554c51dc90dfddc68b4f59cf8662b6",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 2940/1: Queda nuevamente en posesión del Poder Ejecutivo de la Provincia, su Titular, C.P.N. Osvaldo Francisco Jaldo, a partir del 21 de noviembre de 2026. ARTICULO 2°…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

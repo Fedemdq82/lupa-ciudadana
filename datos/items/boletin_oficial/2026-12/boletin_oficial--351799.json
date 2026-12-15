@@ -30,5 +30,12 @@
     "bytes": 54991
   },
   "texto_sha256": "1b76f85a8bb7a8c3221b76ad6ffea9f13c8b35086c49b0177d21d67720a3beb2",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL): inciso 3º de la ley Nº 20.337, modificada por la ley Nº 22.816, consistente en RETIRO DE LA AUTORIZACIÓN PARA FUNCIONAR a las siguientes entidades: COOPERATIVA…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

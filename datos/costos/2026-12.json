@@ -1,0 +1,20 @@
+[
+  {
+    "lote": "claude-code-2026-12-15T17:41:18+00:00",
+    "tarea": "clasificar",
+    "fecha": "2026-12-15T17:41:18+00:00",
+    "solicitudes": 1369,
+    "tokens_entrada": 2820,
+    "tokens_salida": 1043928,
+    "usd_estimado": 0.0
+  },
+  {
+    "lote": "cadena-2026-12-15T17:51:07+00:00",
+    "tarea": "fichas_3_pasos",
+    "fecha": "2026-12-15T17:51:07+00:00",
+    "solicitudes": 9,
+    "tokens_entrada": 18,
+    "tokens_salida": 95533,
+    "usd_estimado": 1.1217
+  }
+]

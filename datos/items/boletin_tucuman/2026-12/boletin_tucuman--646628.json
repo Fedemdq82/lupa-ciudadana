@@ -32,5 +32,12 @@
     "bytes": 6590
   },
   "texto_sha256": "1e6c3031de8a62849647223d723987fc522e6d58d98541e4cb8869141d9afda8",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Corrección de un error",
+    "regla": "rectificase|rectificanse|rectificar\\b|rectificacion",
+    "decidio": "reglas",
+    "resumen": "Decreto 2945/7 (SES): Rectifícanse parcialmente los párrafos primero y onceavo de los Considerandos del Decreto N° 779/7 (SES) de fecha 15 Abril de 2026, en el único sentido de deja…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

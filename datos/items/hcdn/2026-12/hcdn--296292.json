@@ -35,5 +35,21 @@
   "id": "hcdn--296292",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Declaración de patrimonio cultural inmaterial: ritual y prácticas del paraje Difunta Correa",
+    "importancia": 2,
+    "motivo_importancia": "Declara como parte del patrimonio inmaterial argentino al ritual y prácticas anuales del paraje de la Difunta Correa, en la provincia de San Juan. El alcance está limitado a una zona y no surgen obligaciones ni efectos económicos del título; el comienzo del texto no fue provisto.",
+    "afectados": [
+      "comunidad devota de la Difunta Correa",
+      "habitantes del paraje de la Difunta Correa",
+      "visitantes que participan de las celebraciones anuales"
+    ],
+    "ambito_territorial": "Paraje de la Difunta Correa, provincia de San Juan",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:32:32+00:00"
+  }
 }

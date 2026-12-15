@@ -30,5 +30,36 @@
     "bytes": 53009
   },
   "texto_sha256": "3fe99c642a5c861588c63755435d8e59680e2950edf9b44dfe3b81638d252093",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición Sintetizada 12537/2026 (ENTE NACIONAL DE COMUNICACIONES): Registrar que la firma AUTOTRANSPORTES ANDESMAR SOCIEDAD ANÓNIMA, inscripta oportunamente bajo el N° P.P. MIL CIENTO OCHENTA Y SEIS (1.186) en el ex REGISTRO N…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Registro de prestadores postales: extensión de cobertura geográfica para envío courier",
+    "importancia": 1,
+    "motivo_importancia": "Registra una extensión de cobertura internacional parcial (Italia y Perú) para el servicio de envío courier de una sola firma inscripta en el registro de prestadores postales; es un trámite registral individual sin efecto general.",
+    "afectados": [
+      "Autotransportes Andesmar S.A. (prestador postal inscripto con P.P. 1186)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:11:52+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Registra una extensión de cobertura internacional parcial (Italia y Perú) para el servicio de envío courier de una sola firma inscripta en el registro de prestadores postales; es un trámite registral individual sin efecto general.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Disposición Sintetizada 12537/2026 (ENTE NACIONAL DE COMUNICACIONES): Registrar que la firma AUTOTRANSPORTES ANDESMAR SOCIEDAD ANÓNIMA, inscripta oportunamente bajo el N° P.P. MIL CIENTO OCHENTA Y SEIS (1.186) en el ex REGISTRO N…",
+    "fecha": "2026-12-15T16:11:52+00:00"
+  }
 }

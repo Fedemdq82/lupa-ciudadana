@@ -32,5 +32,31 @@
     "bytes": 7876
   },
   "texto_sha256": "deb9d812664ab3fef71945b886dc5da5960f60370889ee21a64a6001b987173c",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 573 (DFFSyS ): Establecer la veda de la pesca deportiva sobre todas las especies de la fauna ictícola en cursos de agua permanente y temporarios de todo el ámbito provincial…"
+  },
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Veda de pesca deportiva de fauna ictícola en cursos de agua",
+    "importancia": 3,
+    "motivo_importancia": "Establece la veda de la pesca deportiva de todas las especies de peces en cursos de agua permanentes y temporarios de la provincia desde el 16/12/2026 hasta que los técnicos indiquen su levantamiento. Alcanza a quienes practican pesca deportiva en la provincia, con efecto sectorial acotado.",
+    "afectados": [
+      "pescadores deportivos",
+      "prestadores de actividades de pesca deportiva"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:20:14+00:00"
+  }
 }

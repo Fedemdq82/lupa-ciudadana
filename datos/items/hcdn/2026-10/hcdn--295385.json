@@ -34,5 +34,19 @@
   "id": "hcdn--295385",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por el V Congreso Nacional del COSSPRA",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa beneplácito por la realización de un congreso nacional, sin efecto normativo general; alcanza a los organizadores y participantes del evento.",
+    "afectados": [
+      "Consejos de obras y servicios sociales provinciales (COSSPRA)"
+    ],
+    "ambito_territorial": "Provincia de Misiones (Puerto Iguazú)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:30:45+00:00"
+  }
 }

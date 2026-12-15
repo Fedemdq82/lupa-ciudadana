@@ -30,5 +30,12 @@
     "bytes": 53304
   },
   "texto_sha256": "2321b252d94571cfdb69bc7f9d564adce7d083222f9f734de24cb06ece170bc6",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1094/2026 (ENTE NACIONAL DE COMUNICACIONES): Otorgar a la firma BOUND TECH S.A.S., Licencia para la prestación de Servicios TIC, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacional…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

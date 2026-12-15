@@ -35,5 +35,22 @@
   "id": "hcdn--295314",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Discapacidad y neurodivergencias: capacitación para administradores y personal de edificios inclusivos",
+    "importancia": 2,
+    "motivo_importancia": "El título indica capacitación en discapacidad y neurodivergencias para administradores y personal de edificios inclusivos, con modificaciones al Código Civil y Comercial de la Nación. No hay texto disponible, así que no se puede determinar el alcance ni las obligaciones concretas; se asigna importancia 2 por alcance no verificable.",
+    "afectados": [
+      "administradores de edificios y consorcios",
+      "personal de edificios",
+      "personas con discapacidad",
+      "personas neurodivergentes"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:25:29+00:00"
+  }
 }

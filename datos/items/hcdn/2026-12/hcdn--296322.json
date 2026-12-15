@@ -35,5 +35,21 @@
   "id": "hcdn--296322",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:58+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Pedido de informes sobre la intervención de organismos nacionales tras un incendio en una planta de productos químicos",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes de la Cámara de Diputados al Poder Ejecutivo sobre la actuación de organismos nacionales ante un incendio en una planta química de Comodoro Rivadavia. No modifica normas ni obligaciones generales; alcance limitado a un hecho puntual y a sus destinatarios locales.",
+    "afectados": [
+      "vecinos de Comodoro Rivadavia",
+      "trabajadores de la planta de productos químicos de PECOM",
+      "organismos nacionales que intervinieron en el incendio"
+    ],
+    "ambito_territorial": "Comodoro Rivadavia, provincia del Chubut",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:34:41+00:00"
+  }
 }

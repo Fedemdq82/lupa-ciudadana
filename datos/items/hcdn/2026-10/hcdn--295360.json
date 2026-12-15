@@ -36,5 +36,20 @@
   "id": "hcdn--295360",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:49+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Delitos penales contra niñas, niños y adolescentes mediante deepfakes sexuales y nudificación con inteligencia artificial",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto modifica el Código Penal de la Nación para crear un régimen de protección frente a deepfakes sexuales y nudificación de niñas, niños y adolescentes mediante inteligencia artificial. Alcanza a todo el territorio nacional, pero solo se dispone del título, por lo que el alcance concreto de las conductas y sanciones no puede determinarse; se asigna importancia 3 por ser una regulación penal con consecuencias visibles para quienes alcanza.",
+    "afectados": [
+      "niñas, niños y adolescentes",
+      "personas que generen o difundan deepfakes sexuales o contenido nudificado con inteligencia artificial"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:29:02+00:00"
+  }
 }

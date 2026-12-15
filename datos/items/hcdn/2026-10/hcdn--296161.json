@@ -34,5 +34,21 @@
   "id": "hcdn--296161",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:29+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por la V Expo Búfalo (General José de San Martín, Chaco)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito por la realización de una exposición en una localidad del Chaco entre el 19 y el 21 de noviembre de 2026. No tiene efecto normativo general ni alcance más allá de la expresión ceremonial.",
+    "afectados": [
+      "organizadores de la V Expo Búfalo",
+      "productores de búfalos y actividad bufalina de la zona",
+      "público asistente a la exposición"
+    ],
+    "ambito_territorial": "Localidad de General José de San Martín, provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:00:59+00:00"
+  }
 }

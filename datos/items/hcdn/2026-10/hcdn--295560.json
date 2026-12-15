@@ -34,5 +34,19 @@
   "id": "hcdn--295560",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:38+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por la elección de CABA como sede del 40° Encuentro Plurinacional de Mujeres, Lesbianas, Trans, Travestis, Bisexuales, Intersex y No Binaries (2027)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución ceremonial que expresa beneplácito por la elección de la Ciudad Autónoma de Buenos Aires como sede de un encuentro previsto para 2027; no modifica derechos ni obligaciones.",
+    "afectados": [
+      "participantes del 40° Encuentro Plurinacional de Mujeres, Lesbianas, Trans, Travestis, Bisexuales, Intersex y No Binaries"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:40:52+00:00"
+  }
 }

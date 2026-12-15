@@ -34,5 +34,19 @@
   "id": "hcdn--295765",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:37+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Pedido de informe sobre la posición argentina en la Cuarta Comisión de la Asamblea General de las Naciones Unidas",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informe al Poder Ejecutivo sobre la posición de la República Argentina en una sesión de la Cuarta Comisión de la Asamblea General de la ONU realizada el 15 de octubre de 2026. No crea ni modifica derechos u obligaciones; alcanza a un organismo del Estado nacional. No hay texto adicional disponible, por lo que se asigna la importancia más baja compatible con el sumario.",
+    "afectados": [
+      "Poder Ejecutivo nacional (Cancillería)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:55:38+00:00"
+  }
 }

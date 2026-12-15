@@ -35,5 +35,20 @@
   "id": "hcdn--295646",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:34+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Financiamiento del CONICET en el proyecto de Presupuesto 2027 (pedido de informes)",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre el financiamiento del CONICET previsto en el proyecto de Presupuesto 2027; no modifica normas ni obligaciones por sí mismo, y el alcance se limita al organismo y a quienes integran el sistema científico. El texto disponible solo incluye el título y el sumario.",
+    "afectados": [
+      "Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)",
+      "investigadores, becarios y personal del sistema científico nacional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:47:07+00:00"
+  }
 }

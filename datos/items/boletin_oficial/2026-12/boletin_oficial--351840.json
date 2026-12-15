@@ -30,5 +30,31 @@
     "bytes": 56794
   },
   "texto_sha256": "ed04a6847f0bacb139bced2c65f35686722aa650718e65e4b91d1a4de906fd4e",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: derechos, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Disposición 2565/2026 (MINISTERIO DE SALUD - SUBSECRETARÍA DE INSTITUTOS Y FISCALIZACIÓN): Renuévese el reconocimiento a la SOCIEDAD CIENTÍFICA DE MEDICINA, SALUD Y SEGURIDAD EN EL TRABAJO DE LA CIUDAD DE BUENOS AIRES ASOCIACIÓN CIVIL (SCMSyST - CUIT…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Renovación del reconocimiento de una entidad científica certificante de la especialidad Medicina del Trabajo",
+    "importancia": 2,
+    "motivo_importancia": "Renueva por cinco años, desde el 31/10/2026, el reconocimiento de una única sociedad científica (SCMSyST) como entidad certificante de la especialidad Medicina del Trabajo, con alcance a los profesionales que busquen certificarse por esa vía; no crea ni modifica obligaciones generales.",
+    "afectados": [
+      "médicos que se certifican o anuncian como especialistas en Medicina del Trabajo",
+      "Sociedad Científica de Medicina, Salud y Seguridad en el Trabajo de la Ciudad de Buenos Aires (SCMSyST)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:11:37+00:00"
+  }
 }

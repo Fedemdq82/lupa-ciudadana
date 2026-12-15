@@ -30,5 +30,12 @@
     "bytes": 52963
   },
   "texto_sha256": "0caabfe3b103c6954631d6a1d885eaa089d6e61409d298e5c31b4e091378e01e",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición Sintetizada 12541/2026 (ENTE NACIONAL DE COMUNICACIONES): Disposición Sintetizada 12541/2026 - ENTE NACIONAL DE COMUNICACIONES",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

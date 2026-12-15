@@ -35,5 +35,20 @@
   "id": "hcdn--295844",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:22+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Régimen de promoción de clubes de barrio y de pueblo (Ley 27098): sistema nacional de información, censo y transparencia",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone modificaciones a la Ley 27098 sobre el sistema nacional de información, censo y transparencia del régimen de clubes de barrio y de pueblo; alcanza a los clubes comprendidos en ese régimen y a los organismos que lo administran. No se dispone del texto del articulado, por lo que se asigna la importancia más baja compatible con el título.",
+    "afectados": [
+      "clubes de barrio y de pueblo",
+      "organismos de aplicación del régimen de promoción de clubes"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:06:21+00:00"
+  }
 }

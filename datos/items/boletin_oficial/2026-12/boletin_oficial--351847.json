@@ -30,5 +30,12 @@
     "bytes": 55253
   },
   "texto_sha256": "e1e10a196b15dc0fb0e207d4ce3b74d91f1364d2fb02ddf878e37a94222e921e",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA JUJUY): inc. h) del C.A. al/los involucrado/s, de la Apertura y Corrido de Vista de los siguientes Sumarios Contenciosos que en planilla anexa se adjunta, en trámite a…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

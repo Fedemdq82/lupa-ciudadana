@@ -34,5 +34,20 @@
   "id": "hcdn--295463",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:44+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Pedido de informes sobre el uso de gases irritantes en una manifestación frente al Congreso",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre el empleo de gases irritantes durante la manifestación del 15 de octubre de 2026 en inmediaciones del Congreso. No modifica normas ni obligaciones; alcance limitado a un hecho puntual y a quienes participaron en esa manifestación.",
+    "afectados": [
+      "personas que participaron de la manifestación del 15 de octubre de 2026 en inmediaciones del Congreso",
+      "fuerzas de seguridad que intervinieron en la manifestación"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:34:09+00:00"
+  }
 }

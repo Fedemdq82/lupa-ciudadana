@@ -35,5 +35,22 @@
   "id": "hcdn--296357",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Código Penal: difusión no consentida de imágenes íntimas y contenidos sexuales sintéticos (violencia digital)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto tipifica como delitos autónomos la difusión no consentida de imágenes y registros íntimos reales y la generación, tenencia, difusión o amenaza de difusión de contenidos sexuales sintéticos de personas reales, y modifica la Ley 26485. Alcanza a quienes produzcan o difundan estos contenidos y a las personas representadas en ellos. Solo se dispone del título y del sumario, sin el texto articulado, por lo que el alcance concreto no puede precisarse.",
+    "afectados": [
+      "personas que generen, tengan, difundan o amenacen con difundir imágenes o registros íntimos de terceros",
+      "personas que generen, tengan, difundan o amenacen con difundir contenidos sexuales sintéticos de personas reales",
+      "personas representadas en imágenes o registros íntimos o en contenidos sexuales sintéticos",
+      "mujeres y personas víctimas de violencia de género comprendidas en la Ley 26485"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:37:24+00:00"
+  }
 }

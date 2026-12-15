@@ -31,5 +31,12 @@
     "bytes": 8762
   },
   "texto_sha256": "ea6635b73fa97576fd6f997492c2522b294f4fba8f1b60f860b79cbda306e203",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Destrucción de expedientes archivados",
+    "regla": "((disponer|dispongase|disponese) (el )?)?expurgo|destruccion de (los )?expedientes",
+    "decidio": "reglas",
+    "resumen": "Resolución 526 (SI.PRO.SA.): Disponer el expurgo y destrucción de los expedientes detallados en el anexo del presente acto resolutivo, conforme Decreto N.º 277/3 (MEyP) de fecha 5/2/2024 y…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

@@ -35,5 +35,20 @@
   "id": "hcdn--295619",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:35+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Día nacional conmemorativo (Día Nacional de la Resiliencia, 3 de agosto)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto que instituye el 3 de agosto de cada año como Día Nacional de la Resiliencia en conmemoración de la hazaña de Jean Maggi, ciclista argentino con discapacidad, al alcanzar el Paso de Khardung. Es un día conmemorativo sin efectos sobre derechos u obligaciones.",
+    "afectados": [
+      "población en general",
+      "personas con discapacidad"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:45:14+00:00"
+  }
 }

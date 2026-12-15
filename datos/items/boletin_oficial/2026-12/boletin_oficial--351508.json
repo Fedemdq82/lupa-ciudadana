@@ -30,5 +30,12 @@
     "bytes": 53087
   },
   "texto_sha256": "3453b7e54f0727745fa42c5ead0e2b019a289d1dab0118ab058ea4059248d662",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1106/2026 (ENTE NACIONAL DE COMUNICACIONES): Inscribir a la firma P&C ON LINE S.R.L. en el Registro de Servicios TIC, el servicio de Radiodifusión por Suscripción.",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

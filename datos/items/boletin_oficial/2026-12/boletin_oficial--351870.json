@@ -30,5 +30,12 @@
     "bytes": 60270
   },
   "texto_sha256": "b619d4ff4f43f3790a2f9eb58a755d19f8ac5a1c14dd5c9795d20785401a8397",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición 1079/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárese homologado el acuerdo obrante en las páginas 2/3 del documento Nº IF-2024-30020143-APN-DGD#MT del Expediente Nº EX-2024-20832224- -APN-DGD#MT, celebr…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

@@ -36,5 +36,21 @@
   "id": "hcdn--296331",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:59+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Acoso escolar (bullying) en niñez y adolescencia: pesar y pedido de informes por el fallecimiento de una adolescente",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto expresa pesar y solicita informes al Poder Ejecutivo sobre un caso puntual de fallecimiento de una adolescente víctima de bullying ocurrido en Resistencia, Chaco. No crea ni modifica normas ni obligaciones generales. El texto disponible es solo el título y el sumario, sin el cuerpo de los pedidos, por lo que se asigna la importancia más baja compatible con lo que informa.",
+    "afectados": [
+      "familia de la adolescente fallecida",
+      "adolescentes en edad escolar de la ciudad de Resistencia",
+      "organismos del Poder Ejecutivo consultados en el pedido de informes"
+    ],
+    "ambito_territorial": "Resistencia, provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:35:21+00:00"
+  }
 }

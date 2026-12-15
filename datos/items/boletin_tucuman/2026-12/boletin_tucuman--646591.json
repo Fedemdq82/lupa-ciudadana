@@ -32,5 +32,12 @@
     "bytes": 6086
   },
   "texto_sha256": "4ffbe8525ccf752bf5cab61bdc813d6de72d6ec55d012d9414363edf682363b1",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 2881/10 (MI): Concédese al señor Secretaria de Estado de Deportes, dependiente del Ministerio de Interior, Diego José Erroz, DNI N° 26.896.061, cinco (05) días hábiles de li…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

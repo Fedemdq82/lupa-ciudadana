@@ -35,5 +35,21 @@
   "id": "hcdn--296293",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Derogación de la Ley 27802 de Modernización Laboral",
+    "importancia": 4,
+    "motivo_importancia": "El título indica que el proyecto propone derogar la Ley 27802 de Modernización Laboral, un marco normativo de alcance nacional en materia de empleo. Como no hay texto disponible, el alcance exacto de la derogación no puede verificarse; la calificación se basa solo en el título.",
+    "afectados": [
+      "trabajadores en relación de dependencia",
+      "empleadores del sector privado",
+      "organizaciones sindicales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:32:37+00:00"
+  }
 }

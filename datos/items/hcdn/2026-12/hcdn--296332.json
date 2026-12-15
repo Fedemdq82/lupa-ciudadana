@@ -35,5 +35,19 @@
   "id": "hcdn--296332",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:59+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Pedido de informes al Poder Ejecutivo sobre medidas anunciadas en la Cumbre del Mercosur (Montevideo, 4 de diciembre de 2026)",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes de la Cámara de Diputados al Poder Ejecutivo sin efecto normativo directo; el título indica que se refiere a medidas anunciadas en la Cumbre del Mercosur, pero el texto disponible no detalla cuáles son ni a quiénes alcanzan, por lo que se asigna la importancia más baja compatible con lo informado.",
+    "afectados": [
+      "Poder Ejecutivo Nacional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:35:27+00:00"
+  }
 }

@@ -35,5 +35,19 @@
   "id": "hcdn--296095",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:54+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Derogación de decreto del Poder Ejecutivo (Decreto 1366/26, que modificó el Decreto 749/24)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone derogar el Decreto 1366/26, que modifica el Decreto 749/24. Los datos disponibles no incluyen el texto ni el contenido de los decretos, por lo que no se puede determinar a quiénes alcanza; se asigna la importancia más baja compatible con una derogación de norma de alcance nacional.",
+    "afectados": [
+      "No determinado con los datos disponibles"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:20:47+00:00"
+  }
 }

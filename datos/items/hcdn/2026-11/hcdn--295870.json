@@ -35,5 +35,20 @@
   "id": "hcdn--295870",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:19+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Régimen de licencias especiales en la Ley de Contrato de Trabajo (art. 158)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto propone incorporar un inciso f) al artículo 158 de la Ley de Contrato de Trabajo 20744 para ampliar el régimen de licencias especiales. Alcanzaría a trabajadores en relación de dependencia regidos por esa ley, pero no hay texto disponible que precise los supuestos ni el alcance, por lo que se asigna la importancia más baja compatible con lo que dice el título.",
+    "afectados": [
+      "trabajadores en relación de dependencia regidos por la Ley de Contrato de Trabajo 20744",
+      "empleadores comprendidos en la Ley de Contrato de Trabajo 20744"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:08:34+00:00"
+  }
 }

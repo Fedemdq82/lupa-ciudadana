@@ -34,5 +34,19 @@
   "id": "hcdn--296114",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:54+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Reconocimiento deportivo a nadadoras medallistas",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa reconocimiento a varias nadadoras de la provincia de Santa Cruz por sus medallas en los XXXIII Juegos Binacionales de La Araucanía. Es un acto ceremonial sin efecto normativo general ni alcance más allá de las deportistas mencionadas.",
+    "afectados": [
+      "nadadoras representantes de la provincia de Santa Cruz medallistas en los XXXIII Juegos Binacionales de La Araucanía"
+    ],
+    "ambito_territorial": "Provincia de Santa Cruz",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:22:08+00:00"
+  }
 }

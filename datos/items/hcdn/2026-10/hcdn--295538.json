@@ -35,5 +35,20 @@
   "id": "hcdn--295538",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:39+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Transporte ferroviario de pasajeros: pedido de informes sobre el ramal Merlo-Lobos de la Línea Sarmiento",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que pide informes al Poder Ejecutivo sobre la prestación del servicio ferroviario de pasajeros en un ramal específico (Merlo-Lobos de la Línea Sarmiento). Alcance limitado a un ramal y a sus usuarios; no crea ni modifica obligaciones generales. Solo se dispone del título, por lo que no se conocen los puntos concretos consultados.",
+    "afectados": [
+      "usuarios del servicio ferroviario de pasajeros del ramal Merlo-Lobos de la Línea Sarmiento",
+      "Poder Ejecutivo Nacional (destinatario del pedido de informes)"
+    ],
+    "ambito_territorial": "Provincia de Buenos Aires (localidades de Merlo y Lobos)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:39:17+00:00"
+  }
 }

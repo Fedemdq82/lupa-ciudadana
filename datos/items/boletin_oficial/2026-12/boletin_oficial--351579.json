@@ -30,5 +30,32 @@
     "bytes": 61249
   },
   "texto_sha256": "72c5fcf32f330e9c481fe712220f2f6d2b3ba14b0e8ff7a913eab336279d6f19",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: impuestos, derechos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "impuestos",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 948/2026 (ADMINISTRACIÓN NACIONAL DE AVIACIÓN CIVIL): Apruébese el “Régimen de otorgamiento de plan de facilidades para el pago de las multas impuestas como sanción ante la comisión de infracciones aeronáuticas” q…"
+  },
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Régimen de plan de facilidades para el pago de multas por infracciones aeronáuticas",
+    "importancia": 2,
+    "motivo_importancia": "Aprueba un procedimiento opcional para que personas humanas o jurídicas sancionadas con multas por infracciones aeronáuticas soliciten planes de pago, con evaluación caso por caso de la DNTA. Alcanza solo a infractores con multas aeronáuticas, un grupo acotado, y el texto no indica cifras de destinatarios.",
+    "afectados": [
+      "personas humanas sancionadas por infracciones aeronáuticas",
+      "personas jurídicas sancionadas por infracciones aeronáuticas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:02:45+00:00"
+  }
 }

@@ -30,5 +30,37 @@
     "bytes": 56990
   },
   "texto_sha256": "9fd244a64fcbbbf84a752794a415b6937d17d2394065142644c8af0ccdb9eabb",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: derechos, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Disposición 420/2026 (AGENCIA NACIONAL DE SEGURIDAD VIAL): Regístrese a la persona física PAINEVIL PABLO HECTOR CUIT: 27-29429739-7, en el Registro Nacional de Antecedentes en Educación y Capacitación Vial, de conformi…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Inscripción de una persona física en el Registro Nacional de Antecedentes en Educación y Capacitación Vial",
+    "importancia": 1,
+    "motivo_importancia": "Acto administrativo individual que inscribe a una persona física en un registro de prestadores de capacitación en tránsito, con vigencia de un año y sujeto a auditorías. No establece obligaciones generales ni alcanza a un grupo amplio, por lo que es rutinario. La categoría sugerida (transporte) se reemplazó porque el acto es un trámite de registro de una persona, no una medida de transporte.",
+    "afectados": [
+      "persona física solicitante de inscripción como prestadora de capacitación en seguridad vial"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:08:19+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Acto administrativo individual que inscribe a una persona física en un registro de prestadores de capacitación en tránsito, con vigencia de un año y sujeto a auditorías. No establece obligaciones generales ni alcanza a un grupo amplio, por lo que es rutinario. La categoría sugerida (transporte) se reemplazó porque el acto es un trámite de registro de una persona, no una medida de transporte.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Disposición 420/2026 (AGENCIA NACIONAL DE SEGURIDAD VIAL): Regístrese a la persona física PAINEVIL PABLO HECTOR CUIT: 27-29429739-7, en el Registro Nacional de Antecedentes en Educación y Capacitación Vial, de conformi…",
+    "fecha": "2026-12-15T16:08:19+00:00"
+  }
 }

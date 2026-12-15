@@ -35,5 +35,21 @@
   "id": "hcdn--295219",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:53+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Ejecución de la pena privativa de la libertad: seguridad en establecimientos penitenciarios, aprovechamiento del tiempo y preparación para la reinserción social",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto propone modificaciones a la Ley 24660 de ejecución de la pena privativa de la libertad y al Código Penal, alcanzando a personas condenadas a pena privativa de la libertad y a los establecimientos penitenciarios federales o nacionales. Solo se dispone del título, sin texto articulado, por lo que el alcance concreto de los cambios no puede determinarse; se asigna la importancia más baja compatible con lo informado.",
+    "afectados": [
+      "personas condenadas a pena privativa de la libertad",
+      "establecimientos penitenciarios",
+      "Servicio Penitenciario"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:23:57+00:00"
+  }
 }

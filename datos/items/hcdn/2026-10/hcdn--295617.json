@@ -35,5 +35,21 @@
   "id": "hcdn--295617",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:35+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Modificaciones al Código Penal para incorporar el delito conocido como \"motochorro\" y a la Ley de Tránsito 24449",
+    "importancia": 3,
+    "motivo_importancia": "Según el título, el proyecto modifica el Código Penal para tipificar la modalidad \"motochorro\" y la Ley 24449 de Tránsito; alcanza a quienes circulan en motocicleta y a quienes podrían ser imputados por esa modalidad. Solo se dispone del título, sin texto del articulado, por lo que el alcance concreto no puede determinarse con más precisión.",
+    "afectados": [
+      "conductores y acompañantes de motocicletas",
+      "personas que podrían ser imputadas por robo o hurto en la modalidad 'motochorro'",
+      "sistema judicial y fuerzas de seguridad"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:45:06+00:00"
+  }
 }

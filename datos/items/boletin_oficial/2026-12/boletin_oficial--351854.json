@@ -30,5 +30,12 @@
     "bytes": 52519
   },
   "texto_sha256": "6b9d30596f738b4b24329aa181cd6f526e08fff0c191fa178c93592c085c70cf",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN): Revocar parcialmente la Resolución RESOL-2026-407-APN-SSN#MEC de fecha 15 de septiembre, únicamente en lo que respecta a la inhabilitación dispuesta respecto d…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

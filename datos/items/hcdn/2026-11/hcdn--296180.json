@@ -34,5 +34,19 @@
   "id": "hcdn--296180",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:25+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de la conmemoración del 60° aniversario de una escuela primaria",
+    "importancia": 1,
+    "motivo_importancia": "Declara de interés la conmemoración del 60° aniversario de la Escuela Primaria N° 107 \"San Martín de Porres\" el 3 de noviembre de 2026; es una declaración ceremonial sin efecto normativo sobre derechos u obligaciones.",
+    "afectados": [
+      "comunidad educativa de la Escuela Primaria N° 107 \"San Martín de Porres\""
+    ],
+    "ambito_territorial": "Libertador General San Martín, departamento Ledesma, provincia de Jujuy",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:25:07+00:00"
+  }
 }

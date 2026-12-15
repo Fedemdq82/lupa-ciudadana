@@ -34,5 +34,20 @@
   "id": "hcdn--296040",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:13+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Pedido de informes sobre la implementación de la Ley 26689 de cuidado integral de la salud de personas con enfermedades poco frecuentes",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre la implementación de la Ley 26689; no modifica derechos ni obligaciones. Su alcance es limitado a la solicitud de información al Ejecutivo. El texto disponible solo contiene el título y el sumario, sin desarrollo de los puntos consultados.",
+    "afectados": [
+      "personas con enfermedades poco frecuentes",
+      "organismos del Poder Ejecutivo nacional a cargo de la implementación de la Ley 26689"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:16:39+00:00"
+  }
 }

@@ -36,5 +36,20 @@
   "id": "hcdn--295359",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Régimen nacional de conciliación familiar y empresarial (CONFAMEM)",
+    "importancia": 2,
+    "motivo_importancia": "Solo se dispone del título del proyecto, que propone crear un régimen nacional de conciliación familiar y empresarial; no hay texto que permita determinar si la conciliación sería obligatoria, qué casos alcanzaría ni con qué destinatarios, por lo que se asigna la importancia más baja compatible con los datos.",
+    "afectados": [
+      "personas involucradas en conflictos familiares",
+      "empresas involucradas en conflictos empresariales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:28:56+00:00"
+  }
 }

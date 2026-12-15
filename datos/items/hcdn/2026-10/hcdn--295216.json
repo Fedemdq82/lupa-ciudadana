@@ -35,5 +35,20 @@
   "id": "hcdn--295216",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Modificaciones a la Ley 26061 de protección integral de derechos de niñas, niños y adolescentes, para quienes padecen discapacidad",
+    "importancia": 2,
+    "motivo_importancia": "El título indica modificaciones a la Ley 26061 para niñas, niños y adolescentes con discapacidad, pero no hay texto disponible para conocer el alcance de los cambios; se asigna la importancia más baja compatible con lo informado.",
+    "afectados": [
+      "niñas, niños y adolescentes con discapacidad",
+      "familias de niñas, niños y adolescentes con discapacidad"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:23:42+00:00"
+  }
 }

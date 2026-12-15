@@ -35,5 +35,20 @@
   "id": "hcdn--295675",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:32+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Pedido de informes al Poder Ejecutivo sobre el eventual ingreso y egreso del territorio argentino de un ciudadano brasileño",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes no vinculante sobre la situación migratoria de una persona en particular; no crea obligaciones generales. Solo se dispone el mismo texto disponible (título y sumario) y no hay comienzo del texto que detalle más medidas.",
+    "afectados": [
+      "Ciudadano brasileño Flavio Bolsonaro",
+      "Organismos del Poder Ejecutivo con competencia migratoria"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:49:11+00:00"
+  }
 }

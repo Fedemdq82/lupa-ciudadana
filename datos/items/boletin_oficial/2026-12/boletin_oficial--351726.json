@@ -30,5 +30,37 @@
     "bytes": 59602
   },
   "texto_sha256": "f5cd1c241a08920b4b90672bae3db568cb3a3701b169fd5df8b0218d13ecd45a",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Resolución 331/2026 (ADMINISTRACIÓN NACIONAL DE ESTABLECIMIENTOS DE SALUD): Autorizase el llamado a Licitación Pública N° 509/1-0030-LPU26, referido a la adquisición de INSUMOS DESCARTABLES DE AFÉRESIS PARA HEMOTERAPIA CON APARATOLOGÍA…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Licitación pública para la adquisición de insumos descartables de aféresis para hemoterapia (Hospital Posadas)",
+    "importancia": 1,
+    "motivo_importancia": "Autoriza una licitación pública y aprueba su pliego para comprar insumos descartables para un solo hospital; es un trámite de contratación interna sin efecto general sobre derechos u obligaciones de la población.",
+    "afectados": [
+      "Hospital Nacional Profesor Alejandro Posadas",
+      "proveedores interesados en la licitación pública 509/1-0030-LPU26"
+    ],
+    "ambito_territorial": "El Palomar, provincia de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:06:43+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Autoriza una licitación pública y aprueba su pliego para comprar insumos descartables para un solo hospital; es un trámite de contratación interna sin efecto general sobre derechos u obligaciones de la población.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 331/2026 (ADMINISTRACIÓN NACIONAL DE ESTABLECIMIENTOS DE SALUD): Autorizase el llamado a Licitación Pública N° 509/1-0030-LPU26, referido a la adquisición de INSUMOS DESCARTABLES DE AFÉRESIS PARA HEMOTERAPIA CON APARATOLOGÍA…",
+    "fecha": "2026-12-15T16:06:43+00:00"
+  }
 }

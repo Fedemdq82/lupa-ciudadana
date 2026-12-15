@@ -35,5 +35,21 @@
   "id": "hcdn--295877",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:19+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Pedido de informes al Poder Ejecutivo sobre la designación de un intendente del Parque Nacional Los Alerces",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución que cita a una funcionaria de la Jefatura de Gabinete a brindar informes sobre una designación puntual (Resolución 299/2026) en un único parque nacional. No crea obligaciones generales y alcanza a pocos destinatarios.",
+    "afectados": [
+      "Secretaria Legal y Administrativa de la Jefatura de Gabinete de Ministros",
+      "Gabriel Alejandro Cortinovis, designado como intendente del Parque Nacional Los Alerces",
+      "Personal y gestión del Parque Nacional Los Alerces"
+    ],
+    "ambito_territorial": "nacional (Parque Nacional Los Alerces; el texto no indica la provincia)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:09:01+00:00"
+  }
 }

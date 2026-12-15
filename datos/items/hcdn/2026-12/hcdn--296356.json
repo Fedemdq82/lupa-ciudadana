@@ -35,5 +35,20 @@
   "id": "hcdn--296356",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Acceso de personas mayores a trámites, prestaciones, procedimientos administrativos y servicios esenciales",
+    "importancia": 3,
+    "motivo_importancia": "El título indica que el proyecto busca garantizar el acceso de las personas mayores a trámites, prestaciones, procedimientos administrativos y servicios esenciales, pero el texto disponible es solo el título, sin detalle de obligaciones, plazos ni sujetos obligados; por eso se asigna importancia 3 como efecto sectorial acotado.",
+    "afectados": [
+      "personas mayores",
+      "organismos públicos que tramitan prestaciones y procedimientos administrativos"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:37:18+00:00"
+  }
 }

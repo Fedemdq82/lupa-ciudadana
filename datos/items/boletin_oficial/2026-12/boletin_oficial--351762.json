@@ -30,5 +30,37 @@
     "bytes": 57457
   },
   "texto_sha256": "0f4be4a102322d9285fefb91a2d49c0915a773f9f9bbf6300359c1d411a7657d",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición 423/2026 (AGENCIA NACIONAL DE SEGURIDAD VIAL): Apruébase y registrase en el Registro Nacional de Antecedentes en Educación y Capacitación Vial el curso denominado “MANEJO DEFENSIVO – FLOTA PESADA CATEGORIA…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Aprobación e inscripción de un curso de manejo defensivo en el Registro Nacional de Antecedentes en Educación y Capacitación Vial",
+    "importancia": 1,
+    "motivo_importancia": "Aprueba e inscribe un único curso presentado por una persona física inscripta en el registro, con vigencia de un año sujeta al cumplimiento de la Disposición ANSV 380/2012; no establece obligaciones generales ni modifica regímenes.",
+    "afectados": [
+      "persona física PEREZ ELIANA BEATRIZ, prestadora de capacitación en seguridad vial inscripta en el registro",
+      "alumnos potenciales del curso de manejo defensivo para flota pesada, categoría E1, modalidad virtual"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:08:25+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Aprueba e inscribe un único curso presentado por una persona física inscripta en el registro, con vigencia de un año sujeta al cumplimiento de la Disposición ANSV 380/2012; no establece obligaciones generales ni modifica regímenes.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Disposición 423/2026 (AGENCIA NACIONAL DE SEGURIDAD VIAL): Apruébase y registrase en el Registro Nacional de Antecedentes en Educación y Capacitación Vial el curso denominado “MANEJO DEFENSIVO – FLOTA PESADA CATEGORIA…",
+    "fecha": "2026-12-15T16:08:25+00:00"
+  }
 }

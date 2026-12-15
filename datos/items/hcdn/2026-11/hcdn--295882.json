@@ -35,5 +35,20 @@
   "id": "hcdn--295882",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:19+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Pensiones no contributivas por invalidez laboral: pedido de informes a la Secretaría Nacional de Discapacidad",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto solo cita al titular de la Secretaría Nacional de Discapacidad a brindar informes sobre la Resolución 3695/2026, que suspende pensiones no contributivas por invalidez laboral restablecidas por la Resolución 13901/2025. No modifica por sí mismo derechos ni obligaciones; el alcance del tema de fondo no se puede determinar con el texto disponible, por lo que se asigna la importancia más baja compatible.",
+    "afectados": [
+      "beneficiarios de pensiones no contributivas por invalidez laboral",
+      "Secretaría Nacional de Discapacidad"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:09:21+00:00"
+  }
 }

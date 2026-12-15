@@ -30,5 +30,12 @@
     "bytes": 52615
   },
   "texto_sha256": "5a4fb600a2661617301ec09fc9176ef6bb4a84d52609a426f17fcac5d71242f8",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1457/2026 (JUSTICIA): Nómbrase VOCAL DE LA CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL DE LA CAPITAL FEDERAL, SALA III, al doctor Camilo Jorge ALMEIDA PONS (D.N.I…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

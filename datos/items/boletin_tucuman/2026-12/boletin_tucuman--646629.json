@@ -32,5 +32,32 @@
     "bytes": 7921
   },
   "texto_sha256": "6e09ed82de76174fc9a30de5967caa03380dbf3448876d4747d745ae699d1484",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2942/14 (MGyJ): Otórgase a las 145 (ciento cuarenta y cinco) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto,…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Subsidio económico a una fundación para asistencia a familias en situación de vulnerabilidad",
+    "importancia": 2,
+    "motivo_importancia": "Otorga un subsidio único por $29.000.000 a 145 personas, a requerimiento de una fundación, para asistencia económica a familias de escasos recursos y desocupados. Alcance acotado a un grupo reducido de destinatarios y a un único acto de pago.",
+    "afectados": [
+      "145 personas beneficiarias listadas en el Anexo Único",
+      "familias de escasos recursos en situación de vulnerabilidad económica",
+      "personas desocupadas",
+      "fundación \"AMOR POR LA VIDA\""
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:20:57+00:00"
+  }
 }

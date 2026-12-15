@@ -36,5 +36,21 @@
   "id": "hcdn--296093",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:54+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Regulación de alquileres de inmuebles con destino habitacional",
+    "importancia": 4,
+    "motivo_importancia": "Según el título, el proyecto establece un régimen de regulación de alquileres con destino habitacional a nivel nacional y deroga parcialmente el Decreto 70/2023. Alcanza a locatarios y locadores de viviendas en todo el país. Solo se dispone del título, sin texto del articulado, por lo que el alcance exacto de cada disposición no puede determinarse.",
+    "afectados": [
+      "inquilinos",
+      "locadores o propietarios de inmuebles destinados a vivienda",
+      "inmobiliarias y administradores de alquileres"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:20:34+00:00"
+  }
 }

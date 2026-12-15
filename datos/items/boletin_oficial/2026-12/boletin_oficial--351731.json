@@ -30,5 +30,12 @@
     "bytes": 61950
   },
   "texto_sha256": "9a54ad7bd85c63a4a05ccfae2931c4899ebf19c0921dd185cfde1f859ebb0a4d",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento (función transitoria)",
+    "regla": "asignase transitoriamente|asignanse transitoriamente|asignar transitoriamente",
+    "decidio": "reglas",
+    "resumen": "Resolución 409/2026 (JEFATURA DE GABINETE DE MINISTROS - SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRATIVA): Asígnase transitoriamente, a partir del 15 de octubre de 2026, la función de Coordinador de Infraestructura de Innovación, Ciencia y Tecnología, dependiente de…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

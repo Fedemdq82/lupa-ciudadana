@@ -32,5 +32,27 @@
     "bytes": 5960
   },
   "texto_sha256": "9fbea9774f5e614a85b1aafae6e20d115dcd1e3d529a9490d717de838847a351",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: ley",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Ley 10039: Modifíquese la Ley N° 8899 de la manera que a continuación se indica: 1. Incorpórese como nuevo Artículo 1º, el siguiente texto: \"Artículo 1°.- Declárese el dí…"
+  },
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Día Provincial de la Lucha contra el Grooming y el Cyberbullying",
+    "importancia": 1,
+    "motivo_importancia": "Declara el 13 de noviembre de cada año como Día Provincial de la Lucha contra el Grooming y el Cyberbullying en Tucumán, con modificación de la numeración de la Ley 8899 como consecuencia formal; no crea obligaciones ni derechos nuevos según el texto disponible.",
+    "afectados": [
+      "población de la provincia de Tucumán"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:21:21+00:00"
+  }
 }

@@ -34,5 +34,20 @@
   "id": "hcdn--295237",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:53+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Expresión de pesar por los ataques de Hamas contra Israel del 7 de octubre de 2023",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa pesar de la Cámara de Diputados por los ataques del 7 de octubre de 2023; no crea derechos ni obligaciones y no tiene efecto normativo general.",
+    "afectados": [
+      "Ciudadanía argentina (destinataria simbólica de la declaración)",
+      "Estado de Israel y víctimas de los ataques del 7 de octubre de 2023"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:25:04+00:00"
+  }
 }

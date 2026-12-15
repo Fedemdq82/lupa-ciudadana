@@ -30,5 +30,12 @@
     "bytes": 51603
   },
   "texto_sha256": "2ba0a895881138a8a96e0894fe89c415467e9f71a371159449c6ad75f43e4859",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1080/2026 (ENTE NACIONAL DE COMUNICACIONES): CANCELAR la Licencia y el Registro para la prestación del Servicio de Valor Agregado, oportunamente otorgados a la firma MARKETING & RESEARCH S.A. mediante Res…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

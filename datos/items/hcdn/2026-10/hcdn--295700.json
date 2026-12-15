@@ -36,5 +36,19 @@
   "id": "hcdn--295700",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:30+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Régimen reparatorio para personas con anomalías congénitas o discapacidades físicas por exposición intrauterina a talidomida",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto crea un régimen reparatorio integral para personas con anomalías congénitas o discapacidades físicas derivadas de la exposición intrauterina a talidomida. El título no indica la cantidad de destinatarios ni el monto o costo fiscal, y no hay texto del articulado disponible, por lo que se asigna la importancia más baja compatible con lo que dice el título.",
+    "afectados": [
+      "personas con anomalías congénitas o discapacidades físicas derivadas de la exposición intrauterina a talidomida"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:50:47+00:00"
+  }
 }

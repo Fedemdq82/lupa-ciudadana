@@ -31,5 +31,33 @@
     "bytes": 9437
   },
   "texto_sha256": "3ede8df1df31ff59a7ca8865fb0b5a652dc32d9e5a734e03bd45c5e912a71409",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: ley",
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Ley 10031: Declárase Monumento Natural Provincial a la Rana Marsupial de la Banderita (Gastrothecagracilis)."
+  },
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Declaración de Monumento Natural Provincial y protección de la Rana Marsupial de la Banderita",
+    "importancia": 2,
+    "motivo_importancia": "Declara Monumento Natural Provincial a una sola especie de anfibio (Gastrothecа gracilis), prohíbe su caza, captura, tenencia, comercialización y la destrucción de sus ambientes de cría, y crea un día provincial y un programa de conservación bajo una Autoridad de Aplicación aún no determinada. El alcance se limita a una especie y a su hábitat en las Yungas Tucumanas.",
+    "afectados": [
+      "investigadores y científicos que trabajen con la especie",
+      "organismos de conservación y áreas naturales protegidas de las Yungas tucumanas",
+      "instituciones académicas y organizaciones no gubernamentales vinculadas a la conservación",
+      "personas que tengan o manejen especímenes de la especie o intervengan en sus ambientes de cría"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:13:34+00:00"
+  }
 }

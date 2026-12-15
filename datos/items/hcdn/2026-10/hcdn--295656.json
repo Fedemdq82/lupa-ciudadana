@@ -34,5 +34,19 @@
   "id": "hcdn--295656",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:43+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un informe sobre canales navegables, inversión y limitantes en recursos hídricos, con impacto en agricultura y desarrollo sustentable",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración que declara de interés un informe; no crea obligaciones ni derechos. Solo tiene efecto ceremonial y no modifica normas.",
+    "afectados": [
+      "no aplica: declaración de interés sin efecto normativo"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:47:57+00:00"
+  }
 }

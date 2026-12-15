@@ -30,5 +30,28 @@
     "bytes": 54621
   },
   "texto_sha256": "5b66a9eb253d1ed17c870b3eeb7916f5c1fad67d797bcf1e0f7848b811f496a2",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 21/2026 (CONSEJO FEDERAL PESQUERO): Establecer para el año 2027 la Captura Máxima Permisible (CMP) de las especies y en las cantidades que se detallan a continuación: a) Abadejo (Genypterus blaco…"
+  },
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Captura Máxima Permisible (CMP) 2027 para abadejo, merluza austral y bacalao austral",
+    "importancia": 3,
+    "motivo_importancia": "Fija para 2027 los topes anuales de captura de tres especies marinas (2.400 t de abadejo, 1.400 t de merluza austral y 5.000 t de bacalao austral), con efecto sobre la actividad extractiva de esas especies en el Atlántico Sudoccidental. Es una regulación técnica de alcance sectorial acotado.",
+    "afectados": [
+      "empresas pesqueras que capturan abadejo, merluza austral o bacalao austral",
+      "embarcaciones pesqueras con permisos de pesca de estas especies"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:01:18+00:00"
+  }
 }

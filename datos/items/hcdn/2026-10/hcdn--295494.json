@@ -35,5 +35,20 @@
   "id": "hcdn--295494",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:42+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Repudio por la profanación de placas conmemorativas y ofrendas en tumbas del cementerio de Darwin, Islas Malvinas",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución que expresa repudio por hechos en el cementerio de Darwin; no crea obligaciones ni derechos generales y su alcance se limita a una declaración de la Cámara sobre un hecho puntual.",
+    "afectados": [
+      "familias de personas sepultadas en el cementerio de Darwin",
+      "residentes de las Islas Malvinas"
+    ],
+    "ambito_territorial": "Islas Malvinas (cementerio de Darwin)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:36:20+00:00"
+  }
 }

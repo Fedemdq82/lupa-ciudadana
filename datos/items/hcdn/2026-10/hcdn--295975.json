@@ -34,5 +34,20 @@
   "id": "hcdn--295975",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:33+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por jornada provincial sobre enfermedades poco frecuentes",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito por una jornada realizada en una localidad del Chaco el 7 de noviembre de 2026; no crea obligaciones ni derechos generales.",
+    "afectados": [
+      "personas con enfermedades poco frecuentes",
+      "comunidad de Presidencia Roque Sáenz Peña"
+    ],
+    "ambito_territorial": "Presidencia Roque Sáenz Peña, provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:57:05+00:00"
+  }
 }

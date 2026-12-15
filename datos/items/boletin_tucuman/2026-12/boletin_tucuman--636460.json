@@ -31,5 +31,27 @@
     "bytes": 5708
   },
   "texto_sha256": "43d15130d8c60c2ec5313e23851adbdb2050c74c9954fd7646df80be19b700f3",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: ley",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Ley 10032: Modificase la Ley N° 9868 (TC), en la forma que se indica a continuación: En el Art. 8°, sustituir la expresión: \"hasta el 31 de Diciembre de 2026\", por la exp…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Prórroga de plazo en el artículo 8 de la Ley 9868 (TC)",
+    "importancia": 2,
+    "motivo_importancia": "La ley modifica un único artículo de la Ley 9868 (TC) y extiende de 31/12/2026 a 31/12/2027 el plazo indicado en ese artículo. El texto no describe la materia de la Ley 9868 ni a quiénes alcanza, por lo que el alcance se clasifica como limitado, con importancia 2.",
+    "afectados": [
+      "personas y entidades alcanzadas por el artículo 8 de la Ley 9868 (TC)"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:15:01+00:00"
+  }
 }

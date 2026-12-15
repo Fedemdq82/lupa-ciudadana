@@ -37,5 +37,20 @@
   "id": "hcdn--295871",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:19+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Financiamiento permanente de la acuicultura con renta hidrocarburífera (modificaciones a la Ley 27231)",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto que modifica la Ley 27231 para crear un régimen de financiamiento permanente del sector acuícola con renta hidrocarburífera. Solo se dispone del título y del sumario, sin texto articulado, por lo que no se puede determinar el monto ni el alcance de los destinatarios; se asigna importancia 2 por ser un régimen sectorial acotado.",
+    "afectados": [
+      "productores acuícolas",
+      "organismos del sector acuícola"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:08:39+00:00"
+  }
 }

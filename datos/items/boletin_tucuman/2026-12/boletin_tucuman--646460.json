@@ -32,5 +32,30 @@
     "bytes": 7351
   },
   "texto_sha256": "183fc25613a1077e1ff7fd6022088cfbdc162da43ef431e7b7aa485c3fbcf784",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "impuestos"
+    ],
+    "resumen": "Resolución 105 (DGR): Establecer el valor de aquellos vehículos automotores y rodados cuyo modelo año no se encuentra fijado por la Asociación de Concesionarios de Automotores de la…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Impuesto automotor: valuación de vehículos sin valor fijado por ACARA o DNRPA para el período fiscal 2027",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza solo a los vehículos cuyo modelo año no tiene valor fijado por ACARA ni por DNRPA, y establece el criterio y una tabla propia de la DGR para calcular su base imponible del impuesto automotor 2027 en Tucumán.",
+    "afectados": [
+      "titulares de vehículos automotores y rodados alcanzados por el impuesto único anual en Tucumán cuyo valor no fijó ACARA ni DNRPA"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:17:20+00:00"
+  }
 }

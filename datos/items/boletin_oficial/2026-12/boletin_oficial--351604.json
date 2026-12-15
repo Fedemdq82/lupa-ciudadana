@@ -30,5 +30,12 @@
     "bytes": 55047
   },
   "texto_sha256": "77f461ea6045b3ef38d54199f6526ac5db176727fe8403b91936066d6ec01507",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución 514/2026 (INSTITUTO NACIONAL DE SEMILLAS): Ordénase la inscripción en el Registro Nacional de la Propiedad de Cultivares, de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita d…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

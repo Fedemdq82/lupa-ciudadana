@@ -30,5 +30,12 @@
     "bytes": 59389
   },
   "texto_sha256": "4cbb9f65b7ea3f9f95a78f2a590057199d61bc7e68eba19c287fd1dc676ded70",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición 1083/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Procédase al registro del acuerdo celebrado entre la UNIÓN TRABAJADORES DE ENTIDADES DEPORTIVAS Y CIVILES (UTEDyC), por la parte sindical, y la FEDERACIÓN ARGE…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

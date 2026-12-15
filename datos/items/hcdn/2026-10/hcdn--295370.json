@@ -34,5 +34,20 @@
   "id": "hcdn--295370",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por centenario de club deportivo",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa beneplácito por el centenario del Club Unión Gimnasia Sokol de Presidencia Roque Sáenz Peña, Chaco. Alcance acotado a una institución local; no modifica normas ni obligaciones.",
+    "afectados": [
+      "Club Unión Gimnasia Sokol y sus socios",
+      "habitantes de Presidencia Roque Sáenz Peña"
+    ],
+    "ambito_territorial": "Presidencia Roque Sáenz Peña, provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:29:53+00:00"
+  }
 }

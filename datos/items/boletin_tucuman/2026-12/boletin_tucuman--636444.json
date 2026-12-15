@@ -31,5 +31,36 @@
     "bytes": 6402
   },
   "texto_sha256": "3146b710ae729bd06ea71077b0e7ddcaa6c8b43b7055e67ee276a005912c9515",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2852/3 (MEyP): Autorízase al señor Secretario de Estado de la Unidad Ejecutora Provincial del Ministerio de Economía y Producción C. P. N. Pedro Pablo Sandilli a trasladarse…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Autorización de traslado en misión oficial de funcionario provincial",
+    "importancia": 1,
+    "motivo_importancia": "Autoriza un viaje oficial a la Ciudad Autónoma de Buenos Aires del 18 al 20/11/2026 de un secretario de estado de la Unidad Ejecutora Provincial del Ministerio de Economía y Producción, para reuniones en la Secretaría de Hacienda de la Nación y el C.F.I.; el gasto se imputa a partidas existentes de la Unidad de Organización N° 420. No tiene efecto general.",
+    "afectados": [
+      "Secretario de Estado de la Unidad Ejecutora Provincial del Ministerio de Economía y Producción"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:14:09+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Autoriza un viaje oficial a la Ciudad Autónoma de Buenos Aires del 18 al 20/11/2026 de un secretario de estado de la Unidad Ejecutora Provincial del Ministerio de Economía y Producción, para reuniones en la Secretaría de Hacienda de la Nación y el C.F.I.; el gasto se imputa a partidas existentes de la Unidad de Organización N° 420. No tiene efecto general.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Decreto 2852/3 (MEyP): Autorízase al señor Secretario de Estado de la Unidad Ejecutora Provincial del Ministerio de Economía y Producción C. P. N. Pedro Pablo Sandilli a trasladarse…",
+    "fecha": "2026-12-15T16:14:09+00:00"
+  }
 }

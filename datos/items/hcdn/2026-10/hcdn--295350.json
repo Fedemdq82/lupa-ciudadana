@@ -36,5 +36,22 @@
   "id": "hcdn--295350",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Alimentación escolar universal (creación de sistema nacional)",
+    "importancia": 4,
+    "motivo_importancia": "El proyecto propone crear un sistema nacional de alimentación escolar de alcance universal, lo que alcanzaría al conjunto de la población estudiantil del país. La clasificación se basa solo en el título, porque no hay texto disponible; el alcance y el impacto fiscal deben verificarse en el articulado.",
+    "afectados": [
+      "estudiantes del sistema educativo",
+      "familias de estudiantes",
+      "establecimientos educativos",
+      "provincias y organismos de educación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:28:03+00:00"
+  }
 }

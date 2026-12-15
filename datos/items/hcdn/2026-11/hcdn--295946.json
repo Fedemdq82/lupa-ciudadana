@@ -35,5 +35,20 @@
   "id": "hcdn--295946",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Red Federal de Concesiones: pedido de informes sobre la ampliación del proyecto con nuevas rutas nacionales incorporadas al régimen de concesión de obra pública por peaje",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo que no modifica por sí mismo normas ni obligaciones. Según el título, alcanza a las nuevas rutas nacionales incorporadas al régimen de concesión por peaje, cuyo detalle no figura en los datos disponibles, por lo que se asigna la importancia más baja compatible con lo que dice el documento.",
+    "afectados": [
+      "usuarios de las rutas nacionales incorporadas al régimen de concesión por peaje",
+      "concesionarios de obra pública vial"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:13:17+00:00"
+  }
 }

@@ -35,5 +35,21 @@
   "id": "hcdn--295747",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:26+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Transporte ferroviario: inversiones en ramales C14 y C15 del Ferrocarril General Belgrano",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución (declarativo, sin efecto normativo) que expresa preocupación por la exclusión de los ramales C14 y C15 del Ferrocarril General Belgrano del conjunto de inversiones obligatorias; alcance acotado a dos ramales ferroviarios. El texto disponible no detalla más información.",
+    "afectados": [
+      "usuarios del servicio ferroviario de los ramales C14 y C15",
+      "Ferrocarril General Belgrano (operación de cargas y pasajeros en esos ramales)",
+      "localidades servidas por los ramales C14 y C15"
+    ],
+    "ambito_territorial": "Nacional (ramales C14 y C15 del Ferrocarril General Belgrano; el texto no especifica provincias)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:54:23+00:00"
+  }
 }

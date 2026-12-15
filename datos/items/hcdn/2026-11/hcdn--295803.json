@@ -37,5 +37,21 @@
   "id": "hcdn--295803",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:24+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Emergencia nacional en consumos problemáticos y salud mental de niñas, niños y adolescentes (proyecto de ley, dos años)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto propone declarar una emergencia nacional por dos años en materia de consumos problemáticos y salud mental de niñas, niños y adolescentes, con alcance en todo el país. El texto disponible es solo el título y el sumario, sin detalle de las medidas, recursos u obligaciones que implicaría, por lo que se asigna la importancia más baja compatible con lo que sí indica.",
+    "afectados": [
+      "niñas, niños y adolescentes",
+      "personas con consumos problemáticos",
+      "servicios de salud mental y de atención de consumos problemáticos"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:03:24+00:00"
+  }
 }

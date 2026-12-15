@@ -36,5 +36,22 @@
   "id": "hcdn--296096",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:55+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Financiamiento de la educación y creación del boleto educativo gratuito",
+    "importancia": 3,
+    "motivo_importancia": "El título indica un régimen de garantía y sostenimiento del financiamiento educativo y la creación de un boleto educativo gratuito, lo que alcanzaría al transporte de estudiantes. No hay texto disponible para medir el alcance de las obligaciones, los montos ni los destinatarios, por lo que se asigna la importancia compatible con lo que surge del título.",
+    "afectados": [
+      "estudiantes",
+      "familias de estudiantes",
+      "establecimientos educativos",
+      "empresas de transporte de pasajeros"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:20:53+00:00"
+  }
 }

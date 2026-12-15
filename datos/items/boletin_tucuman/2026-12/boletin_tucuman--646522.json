@@ -32,5 +32,12 @@
     "bytes": 7012
   },
   "texto_sha256": "b28dbfcfd2646a9524b2f32d0fccb3721099c74d7995a9cfe262d756214116ac",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Trámite de una asociación o fundación",
+    "regla": "otorgase (la )?personeria|apruebase la constitucion|apruebese la constitucion|aprobar la constitucion|apruebanse los estatutos|apruebase el estatuto|apruebase la reforma (del|de) estatuto",
+    "decidio": "reglas",
+    "resumen": "Resolución 537 (DPJ): APRUEBESE la constitución y Estatuto Tipo de la “FUNDACIÓN NODO TUCUMAN”, con domicilio declarado en la localidad de Los Nogales, Dpto Tafi Viejo, Provincia de…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

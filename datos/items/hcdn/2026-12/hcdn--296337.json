@@ -36,5 +36,19 @@
   "id": "hcdn--296337",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:58+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Reconocimiento histórico, moral, jurídico y previsional de excombatientes del conflicto de Malvinas (1982)",
+    "importancia": 3,
+    "motivo_importancia": "El título indica un reconocimiento previsional para los participantes de las operaciones militares del Atlántico Sur en 1982, un grupo acotado. No se dispone del texto del articulado, así que no es posible precisar el alcance de los beneficios; se asigna la importancia mínima compatible con lo que dice el título.",
+    "afectados": [
+      "excombatientes y participantes de las operaciones militares del Teatro de Operaciones del Atlántico Sur (conflicto de Malvinas, 1982)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:35:50+00:00"
+  }
 }

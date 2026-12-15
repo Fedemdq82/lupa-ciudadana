@@ -29,5 +29,20 @@
     "sha256": "59427d771f636ebf54e0054c54cd00de07e61a3c1751a106528621bc4f440375",
     "bytes": 247063
   },
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Nómina de asuntos entrados en sesión especial de la Legislatura",
+    "importancia": 1,
+    "motivo_importancia": "Es un listado de trámites parlamentarios ingresados a una sesión, sin texto disponible; no establece obligaciones ni derechos por sí mismo. Como no se incluyen los asuntos individuales ni su contenido, no se puede determinar un alcance mayor, por lo que se asigna la importancia más baja.",
+    "afectados": [
+      "Legisladores provinciales",
+      "Legislatura de Tucumán"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:39:50+00:00"
+  }
 }

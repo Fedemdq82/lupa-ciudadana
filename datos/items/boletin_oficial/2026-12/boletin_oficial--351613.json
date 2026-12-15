@@ -30,5 +30,12 @@
     "bytes": 53169
   },
   "texto_sha256": "85e657ced975c86efac4c46b2d9aa84187baa222830e9c9c1b6faff0478f79a2",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1083/2026 (ENTE NACIONAL DE COMUNICACIONES): TENER POR CANCELADA la Licencia y Registro para la prestación del Servicio de Valor Agregado otorgado al Sr Marcelo Iván ANGULO conforme Resolución Nº 1398 de…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

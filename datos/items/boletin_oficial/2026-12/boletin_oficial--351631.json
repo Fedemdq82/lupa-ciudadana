@@ -30,5 +30,32 @@
     "bytes": 59453
   },
   "texto_sha256": "8f6aafcc9f0d6d39ce1b18ceaafcafcaf12dedcbb07d97967249d708a19df47f",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Prohíbe algo",
+    "regla": "prohibese|prohibense|prohibir\\b",
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Disposición 7777/2026 (ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA): Prohíbese a la firma DROGUERÍA GALBRO S.A. CUIT N° 30-71708268-7, con domicilio en Dardo Rocha 2035, Villa Lynch, Partido de San Martín, provincia de Buenos Ai…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Prohibición de tránsito interjurisdiccional de productos médicos y sumario sanitario a una droguería sin habilitación para esos productos",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a una firma distribuidora (Droguería Galbro S.A.) y a su director técnico, con prohibición de transportar productos médicos entre jurisdicciones hasta obtener la habilitación y el inicio de un sumario sanitario; el alcance es acotado a un operador.",
+    "afectados": [
+      "Droguería Galbro S.A.",
+      "director técnico de Droguería Galbro S.A.",
+      "distribuidoras de productos médicos con tránsito interjurisdiccional"
+    ],
+    "ambito_territorial": "todo el país (la prohibición se refiere al tránsito interjurisdiccional; la firma tiene domicilio en el Partido de San Martín, provincia de Buenos Aires)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:03:37+00:00"
+  }
 }

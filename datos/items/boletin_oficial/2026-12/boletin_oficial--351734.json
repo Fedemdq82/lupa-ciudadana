@@ -30,5 +30,33 @@
     "bytes": 63871
   },
   "texto_sha256": "1236a7ffd9a2a92aea2073ba609ecc923dfac3af759aa3079b5e39d73068c09d",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, precios, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "precios",
+      "servicios"
+    ],
+    "resumen": "Resolución 2151/2026 (MINISTERIO DE ECONOMÍA): Ratifícase la resolución 37 del 3 de octubre de 2024 de la Secretaría de Transporte del Ministerio de Economía (RESOL-2024-37-APN-ST#MEC)."
+  },
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Concesión y canon de la Estación Terminal de Ómnibus Retiro (ETOR)",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a un único concesionario (TEBA S.A.) y a una sola terminal de ómnibus en CABA; el texto recibido (truncado) trata sobre el canon mensual y los esquemas de redeterminación de una concesión precaria. La parte dispositiva no está incluida en el fragmento, por lo que no se puede confirmar el alcance final.",
+    "afectados": [
+      "TEBA Sociedad Anónima (concesionario de la ETOR)",
+      "Empresas de transporte de pasajeros que operan en la Estación Terminal de Ómnibus Retiro",
+      "Usuarios de la Estación Terminal de Ómnibus Retiro"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:06:52+00:00"
+  }
 }

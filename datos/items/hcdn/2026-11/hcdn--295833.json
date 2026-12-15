@@ -34,5 +34,20 @@
   "id": "hcdn--295833",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:23+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por la 31ª edición de la Fiesta del Talar",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito por una fiesta local realizada en General Madariaga entre el 26 de octubre y el 1º de noviembre de 2026; no tiene efecto normativo general.",
+    "afectados": [
+      "habitantes de General Madariaga",
+      "organizadores de la Fiesta del Talar"
+    ],
+    "ambito_territorial": "General Madariaga, provincia de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:05:35+00:00"
+  }
 }

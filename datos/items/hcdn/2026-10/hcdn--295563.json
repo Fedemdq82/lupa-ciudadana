@@ -34,5 +34,20 @@
   "id": "hcdn--295563",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:38+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de la Cámara de Diputados de un congreso internacional de seguridad vial y formación ciudadana",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución que declara de interés de la Cámara el V Congreso Internacional de Seguridad Vial y Formación Ciudadana; no crea obligaciones ni derechos y su efecto es ceremonial.",
+    "afectados": [
+      "organizadores del V Congreso Internacional de Seguridad Vial y Formación Ciudadana",
+      "participantes del congreso"
+    ],
+    "ambito_territorial": "Ciudad de Santiago del Estero, provincia de Santiago del Estero",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:41:04+00:00"
+  }
 }

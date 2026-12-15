@@ -34,5 +34,19 @@
   "id": "hcdn--296229",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:12+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Pedido de informes al Poder Ejecutivo sobre el Banco de la Nación Argentina",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de comunicación que solicita informes sobre diversas cuestiones del Banco de la Nación Argentina. No crea ni modifica normas ni obligaciones; el alcance se limita a un organismo. El texto del documento no fue provisto, así que no se pueden identificar los temas específicos.",
+    "afectados": [
+      "Banco de la Nación Argentina"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:28:34+00:00"
+  }
 }

@@ -32,5 +32,32 @@
     "bytes": 5888
   },
   "texto_sha256": "5c462c41f109ec2b8cda0c1af03b5265f5894595ae9808826eb70f7ff786ca22",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fideicomiso con fondos públicos",
+    "regla": "fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 100/10 (Comuna Rural El Puestito): FIDEICOMISO FONDO FIDUCIARIO COMUNA DE EL PUESTITO."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Constitución de fideicomiso de administración para fondos de préstamos y transferencias de la Comuna Rural El Puestito",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a una sola comuna rural (El Puestito, Tucumán) y a los fondos de sus préstamos y transferencias de recursos nacionales y provinciales; el aviso informa la inscripción de un contrato de fideicomiso con un plazo de seis años y no indica montos ni efectos sobre la población más allá de la gestión de esos fondos.",
+    "afectados": [
+      "Vecinos de la Comuna Rural El Puestito",
+      "Comuna Rural El Puestito (fiduciante y fideicomisaria)",
+      "Caja Popular de Ahorros de la Provincia (fiduciaria)"
+    ],
+    "ambito_territorial": "Comuna Rural El Puestito, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:16:42+00:00"
+  }
 }

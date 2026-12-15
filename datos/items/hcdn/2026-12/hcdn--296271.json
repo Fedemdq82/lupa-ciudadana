@@ -36,5 +36,20 @@
   "id": "hcdn--296271",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Declaración de interés estratégico nacional de un túnel internacional de vinculación con Chile (Paso Las Leñas y sus accesos)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto declara de interés estratégico nacional un túnel internacional y sus accesos que vincularían el sur de Mendoza con la región del Libertador General Bernardo O'Higgins (Chile). Solo se dispone del título y el sumario, sin detalle de obras, financiamiento ni plazos, por lo que se asigna el nivel de alcance zonal.",
+    "afectados": [
+      "habitantes del sur de la provincia de Mendoza",
+      "usuarios potenciales del corredor vial internacional con Chile"
+    ],
+    "ambito_territorial": "Provincia de Mendoza (sur provincial, con vinculación internacional con Chile)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:31:02+00:00"
+  }
 }

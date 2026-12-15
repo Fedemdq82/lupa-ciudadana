@@ -35,5 +35,20 @@
   "id": "hcdn--296268",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Declaración de patrimonio cultural inmaterial: género musical tonada cuyana",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto declara patrimonio cultural inmaterial de la Nación al género musical tonada cuyana. Solo se dispone de título y sumario; no hay texto de articulado que indique efectos adicionales, por lo que el alcance se limita a un reconocimiento cultural de un género específico, sin obligaciones evidentes para terceros.",
+    "afectados": [
+      "cultores y músicos del género tonada cuyana",
+      "comunidades que practican el género tonada cuyana"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:30:46+00:00"
+  }
 }

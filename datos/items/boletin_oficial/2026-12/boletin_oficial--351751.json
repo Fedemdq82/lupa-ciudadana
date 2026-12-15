@@ -30,5 +30,30 @@
     "bytes": 56120
   },
   "texto_sha256": "f64d3a768420533ba4b7149b1a567cd4312252dd07f8de1e95f2c84973b2b948",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "impuestos"
+    ],
+    "resumen": "Resolución General 18/2026 (COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77): Establécese el calendario de vencimientos para la presentación de declaraciones juradas y pago por parte de los agentes de retención del impuesto sobre los ing…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Impuesto sobre los ingresos brutos: calendario de vencimientos del SIRTAC para el ejercicio fiscal 2027",
+    "importancia": 3,
+    "motivo_importancia": "Fija las fechas de vencimiento de declaraciones juradas y pagos de los agentes de retención de ingresos brutos incluidos en el SIRTAC durante 2027; es una regulación técnica de calendario con consecuencias para los agentes alcanzados, sin cambiar la alícuota ni la base imponible según el texto.",
+    "afectados": [
+      "agentes de retención del impuesto sobre los ingresos brutos incluidos en el SIRTAC (sistema de recaudación sobre tarjetas de crédito y compra)"
+    ],
+    "ambito_territorial": "todo el país (jurisdicciones adheridas al Convenio Multilateral del 18.8.77)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:07:29+00:00"
+  }
 }

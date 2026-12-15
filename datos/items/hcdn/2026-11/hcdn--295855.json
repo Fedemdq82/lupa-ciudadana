@@ -35,5 +35,19 @@
   "id": "hcdn--295855",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Día conmemorativo: instituye el 26 de septiembre como \"Día Nacional del Maestro Rural\"",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto que instituye una fecha conmemorativa anual; no crea obligaciones ni derechos. El sumario indica que el proyecto fue retirado en la sesión TP N° 172.",
+    "afectados": [
+      "docentes rurales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:07:22+00:00"
+  }
 }

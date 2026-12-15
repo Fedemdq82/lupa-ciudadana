@@ -36,5 +36,23 @@
   "id": "hcdn--295443",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:46+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Conectividad satelital de emergencia y restablecimiento de telecomunicaciones ante catástrofes",
+    "importancia": 3,
+    "motivo_importancia": "Proyecto que crearía un sistema nacional de conectividad satelital de emergencia, activable solo ante catástrofes o colapsos de infraestructura, con regulación técnica sobre prestadores de telecomunicaciones y terminales privadas. Según el sumario, alcanza a prestadores de servicios de telecomunicaciones y a la población de zonas afectadas en esas situaciones; no se dispone del texto articulado para determinar obligaciones y montos con mayor detalle.",
+    "afectados": [
+      "prestadores de servicios de telecomunicaciones",
+      "operadores de servicios satelitales",
+      "titulares de terminales privadas de telefonía e internet",
+      "usuarios de telefonía móvil e internet en zonas afectadas por emergencias",
+      "población afectada por catástrofes, sismos o crisis humanitarias"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:32:51+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 53319
   },
   "texto_sha256": "c1220952c6b11af2177a6e03587cb10916361bd02df183a4db5ba19c6d32e14c",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1078/2026 (ENTE NACIONAL DE COMUNICACIONES): Otorgar al señor Cristian David REINHARDT, Licencia para la prestación de Servicios TIC, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internac…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

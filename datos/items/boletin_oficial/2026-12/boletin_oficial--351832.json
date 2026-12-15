@@ -30,5 +30,29 @@
     "bytes": 55106
   },
   "texto_sha256": "fd47a02a70aa0dea3cda0ab437d501ac7e7013299cc9cc8327898d4e44c8f92b",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Resolución Sintetizada 528/2026 (SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN): Establécese que, a partir de los correspondientes al cierre del 31 de diciembre de 2026, los Estados Contables de las entidades aseguradoras deberán presentars…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Régimen de información de entidades aseguradoras (estados contables, siniestros y emisión de pólizas)",
+    "importancia": 3,
+    "motivo_importancia": "Alcanza a las entidades aseguradoras que informan a la SSN: establece el Nuevo Régimen de Información para estados contables desde el cierre del 31/12/2026 (notas estandarizadas optativas en ese cierre), la remisión obligatoria de siniestros por SINIAS desde el 1/5/2027 y la presentación de pólizas de Seguros de Personas, Riesgos Agropecuarios y Forestales y Combinado Familiar por SIEP desde el 1/7/2027. Es regulación técnica con plazos de implementación.",
+    "afectados": [
+      "entidades aseguradoras"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:11:07+00:00"
+  }
 }

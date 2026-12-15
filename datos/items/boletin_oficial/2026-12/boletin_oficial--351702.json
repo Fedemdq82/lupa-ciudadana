@@ -30,5 +30,39 @@
     "bytes": 62492
   },
   "texto_sha256": "22b2e8145780adc7ffd6ab964e06b24472586243c151e388f44f7b9603592100",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Inscripción en un registro, pero menciona \"impuesto\": no se descarta por regla",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "puntaje": 3,
+    "senales": [
+      "impuestos",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Disposición 604/2026 (COMISIÓN NACIONAL DE REGULACIÓN DEL TRANSPORTE): Inscríbase en forma PROVISORIA y bajo el número de identificación Q-0007 a FERRONOR CARGAS SOCIEDAD ANÓNIMA, CUIT: 30-71923501-4, en el REGISTRO NACIONAL DE OP…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Alta provisoria de un operador ferroviario de cargas en el Registro Nacional de Operadores Ferroviarios (ReNOF)",
+    "importancia": 1,
+    "motivo_importancia": "Dispone el alta provisoria de una única empresa (FERRONOR CARGAS S.A.) como operador de servicios de carga en el registro, con efectos sobre esa empresa. Según el texto disponible, la inscripción registral no habilita por sí misma la circulación de trenes ni el acceso a la infraestructura, que queda condicionada a convenios con los responsables de la infraestructura. El texto recibido está truncado, por lo que no se evalúan los artículos dispositivos completos.",
+    "afectados": [
+      "FERRONOR CARGAS SOCIEDAD ANÓNIMA",
+      "operadores ferroviarios de cargas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:06:07+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Dispone el alta provisoria de una única empresa (FERRONOR CARGAS S.A.) como operador de servicios de carga en el registro, con efectos sobre esa empresa. Según el texto disponible, la inscripción registral no habilita por sí misma la circulación de trenes ni el acceso a la infraestructura, que queda condicionada a convenios con los responsables de la infraestructura. El texto recibido está truncado, por lo que no se evalúan los artículos dispositivos completos.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Disposición 604/2026 (COMISIÓN NACIONAL DE REGULACIÓN DEL TRANSPORTE): Inscríbase en forma PROVISORIA y bajo el número de identificación Q-0007 a FERRONOR CARGAS SOCIEDAD ANÓNIMA, CUIT: 30-71923501-4, en el REGISTRO NACIONAL DE OP…",
+    "fecha": "2026-12-15T16:06:07+00:00"
+  }
 }

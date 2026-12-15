@@ -35,5 +35,21 @@
   "id": "hcdn--295498",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:42+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Pedido de informes sobre asignación y ejecución de partidas del sector hídrico y plan de mitigación y contingencia ante el fenómeno El Niño",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes de la Cámara de Diputados al Poder Ejecutivo sobre partidas del sector hídrico y un plan de contingencia por El Niño; no crea ni modifica obligaciones o derechos. Solo se conoce el título, sin texto del cuerpo, por lo que se asigna la importancia más baja compatible con lo que se sabe.",
+    "afectados": [
+      "Poder Ejecutivo nacional",
+      "organismos del sector hídrico",
+      "Honorable Cámara de Diputados de la Nación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:36:39+00:00"
+  }
 }

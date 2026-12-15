@@ -35,5 +35,19 @@
   "id": "hcdn--296107",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:53+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de año conmemorativo por el centenario del nacimiento de Raúl Alfonsín",
+    "importancia": 1,
+    "motivo_importancia": "Propone declarar 2027 como \"Año del Centenario del Nacimiento del Presidente Dr. Raúl Ricardo Alfonsín\" en conmemoración de su nacimiento el 12 de marzo de 1927; es una declaración conmemorativa sin efectos sobre derechos u obligaciones.",
+    "afectados": [
+      "ciudadanía en general"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:21:43+00:00"
+  }
 }

@@ -32,5 +32,38 @@
     "bytes": 6318
   },
   "texto_sha256": "19e56dd0b433338b596e1b00c0e6a37d2144b790224821ee943eb7050fb4e017",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "servicios"
+    ],
+    "resumen": "Decreto 2916/10 (MI): Autorízase al señor Ministro de Interior, Dn. Jorge Darío Monteros, a trasladarse en Misión Oficial, vía aérea, a la Ciudad Autónoma de Buenos Aires, el día 18…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Autorización de viaje oficial del Ministro de Interior y encargo interino del despacho",
+    "importancia": 1,
+    "motivo_importancia": "Autoriza al Ministro de Interior a viajar en misión oficial a la Ciudad Autónoma de Buenos Aires del 18 al 20 de noviembre de 2026 y encarga el despacho del ministerio a otro ministro durante su ausencia. Los gastos de pasajes y viáticos se imputan a partidas presupuestarias existentes, sin monto informado. No tiene efecto general sobre la población.",
+    "afectados": [
+      "Ministerio de Interior de la Provincia de Tucumán",
+      "Ministerio de Obras, Infraestructura y Transporte Público (encargado del despacho interino)"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:16:33+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Autoriza al Ministro de Interior a viajar en misión oficial a la Ciudad Autónoma de Buenos Aires del 18 al 20 de noviembre de 2026 y encarga el despacho del ministerio a otro ministro durante su ausencia. Los gastos de pasajes y viáticos se imputan a partidas presupuestarias existentes, sin monto informado. No tiene efecto general sobre la población.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Decreto 2916/10 (MI): Autorízase al señor Ministro de Interior, Dn. Jorge Darío Monteros, a trasladarse en Misión Oficial, vía aérea, a la Ciudad Autónoma de Buenos Aires, el día 18…",
+    "fecha": "2026-12-15T16:16:33+00:00"
+  }
 }

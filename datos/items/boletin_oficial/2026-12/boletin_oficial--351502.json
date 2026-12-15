@@ -30,5 +30,12 @@
     "bytes": 53063
   },
   "texto_sha256": "0b951645d1c8e697b3e0232b73e61ba2b980023fd56c00403acda80f22153f10",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1099/2026 (ENTE NACIONAL DE COMUNICACIONES): Inscribir a a la firma LINEIP S.R.L. en el Registro de Servicios TIC, el Servicio de Telefonía Local.",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

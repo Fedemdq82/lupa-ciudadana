@@ -1,0 +1,1356 @@
+{
+  "extraccion": {
+    "norma": "Ley 27833",
+    "tipo_documento": "ley",
+    "que_cambia": [
+      {
+        "descripcion": "Se sustituye el artículo 3° de la Carta Orgánica del BCRA: su misión primaria y fundamental pasa a ser preservar el valor de la moneda.",
+        "cita_id": "c1"
+      },
+      {
+        "descripcion": "Se sustituye el inciso g) del artículo 4°: el BCRA regula sistemas de pago, cámaras liquidadoras y compensadoras y puede aplicar el régimen sancionatorio de la Ley de Entidades Financieras.",
+        "cita_id": "c2"
+      },
+      {
+        "descripcion": "Se sustituye el artículo 7°: presidente, vicepresidente y directores son designados por el Poder Ejecutivo con acuerdo del Senado por mayoría absoluta de sus miembros.",
+        "cita_id": "c4"
+      },
+      {
+        "descripcion": "Se establece que el Poder Ejecutivo puede hacer nombramientos en comisión mientras se otorga el acuerdo del Senado.",
+        "cita_id": "c30"
+      },
+      {
+        "descripcion": "Se establece que los miembros del Directorio duran seis años y pueden ser designados nuevamente.",
+        "cita_id": "c3"
+      },
+      {
+        "descripcion": "Se sustituye el artículo 9°: la remoción de directores la decreta el Poder Ejecutivo con previa aprobación del Senado por mayoría absoluta.",
+        "cita_id": "c5"
+      },
+      {
+        "descripcion": "Se fijan como causales de remoción, entre otras, la violación de prohibiciones, incapacidad sobreviniente, encuadramiento en inhabilidades y falta grave y manifiesta en el ejercicio de funciones.",
+        "cita_id": "c6"
+      },
+      {
+        "descripcion": "Se sustituye el inciso r) del artículo 14: el BCRA regula las condiciones del crédito en términos de riesgo, plazos, tasas, comisiones y cargos.",
+        "cita_id": "c7"
+      },
+      {
+        "descripcion": "Se sustituye el inciso d) del artículo 17 sobre obligaciones admitidas, incluyendo préstamos de organismos multilaterales u oficiales extranjeros, bancos centrales y bancos internacionales.",
+        "cita_id": "c8"
+      },
+      {
+        "descripcion": "Se sustituye el inciso a) del artículo 18: las operaciones con títulos públicos, divisas y otros activos se realizan con precios de mercado o mecanismos técnicos de valuación equivalente.",
+        "cita_id": "c9"
+      },
+      {
+        "descripcion": "Se sustituye el inciso a) del artículo 19: el BCRA puede conceder préstamos al Gobierno nacional, provincias, CABA y municipalidades.",
+        "cita_id": "c10"
+      },
+      {
+        "descripcion": "Se sustituye el inciso d) del artículo 19 sobre redescuentos, adelantos y otras operaciones de crédito, con las excepciones indicadas.",
+        "cita_id": "c11"
+      },
+      {
+        "descripcion": "Se incorpora como inciso i) del artículo 19: el BCRA puede comprar títulos públicos del Estado nacional en el mercado primario.",
+        "cita_id": "c12"
+      },
+      {
+        "descripcion": "Se sustituye el primer párrafo del artículo 21: el BCRA realiza remesas y transacciones del Gobierno nacional y recibe en depósito sus fondos y los de reparticiones autárquicas.",
+        "cita_id": "c13"
+      },
+      {
+        "descripcion": "Se sustituye el artículo 24: el BCRA carga a la cuenta del Gobierno nacional el servicio de la deuda pública que atienda por su cuenta y orden y los gastos asociados; el Gobierno pone los fondos a disposición.",
+        "cita_id": "c14"
+      },
+      {
+        "descripcion": "Se sustituye el artículo 28: el BCRA puede exigir encajes sobre depósitos y otros pasivos en moneda nacional o extranjera.",
+        "cita_id": "c36"
+      },
+      {
+        "descripcion": "Se faculta al BCRA a integrar parcialmente los requisitos de reserva con títulos públicos valuados a precios de mercado.",
+        "cita_id": "c15"
+      },
+      {
+        "descripcion": "Se sustituye el artículo 33: el BCRA puede mantener parte de sus activos externos en depósitos, oro, activos financieros líquidos o papeles de reconocida solvencia, pudiendo usarlos como garantía.",
+        "cita_id": "c16"
+      },
+      {
+        "descripcion": "Se sustituye el artículo 34: el ejercicio financiero del BCRA dura un año y cierra el 31 de diciembre.",
+        "cita_id": "c17"
+      },
+      {
+        "descripcion": "Se sustituye el artículo 38: solo son distribuibles las utilidades realizadas y líquidas no originadas por variaciones del tipo de cambio o del valor del oro, calculadas sobre estados contables aprobados por el Directorio y auditados.",
+        "cita_id": "c31"
+      },
+      {
+        "descripcion": "El resultado por variaciones del tipo de cambio sobre activos y pasivos en moneda extranjera, y por valuación del oro, se imputa a una cuenta de capital del BCRA.",
+        "cita_id": "c38"
+      },
+      {
+        "descripcion": "El resultado no realizado no alcanzado por lo anterior se destina a una reserva especial que no puede distribuirse ni transferirse al Gobierno nacional.",
+        "cita_id": "c39"
+      },
+      {
+        "descripcion": "Las utilidades distribuibles se destinan a reservas de resultados hasta alcanzar al menos el 50% del capital del BCRA.",
+        "cita_id": "c18"
+      },
+      {
+        "descripcion": "Las utilidades distribuibles no capitalizadas pueden transferirse al Gobierno nacional, con manifestación de que se destinarán exclusivamente a la cancelación de deuda pública.",
+        "cita_id": "c19"
+      },
+      {
+        "descripcion": "Las pérdidas realizadas se imputan primero a reservas de resultados y, si no alcanzan, al capital; las utilidades siguientes recompondrán ese capital antes de cualquier transferencia al Gobierno.",
+        "cita_id": "c40"
+      },
+      {
+        "descripcion": "Se sustituye el artículo 39: los estados contables del BCRA deben contar con opinión de auditores externos inscriptos en un registro especial a crearse y reglamentarse por el Directorio.",
+        "cita_id": "c33"
+      },
+      {
+        "descripcion": "Las firmas auditoras no pueden prestar el servicio por más de cuatro ejercicios consecutivos y deben esperar otros cuatro ejercicios para reanudarlo.",
+        "cita_id": "c20"
+      },
+      {
+        "descripcion": "Se sustituye el artículo 41: las utilidades del BCRA no están sujetas al impuesto a las ganancias.",
+        "cita_id": "c21"
+      },
+      {
+        "descripcion": "Los bienes y operaciones del BCRA reciben el mismo tratamiento impositivo que los del Gobierno nacional.",
+        "cita_id": "c35"
+      },
+      {
+        "descripcion": "El artículo 5° de la ley 22.016 no se aplica a los contratos financieros internacionales que celebre el BCRA.",
+        "cita_id": "c22"
+      },
+      {
+        "descripcion": "Se derogan el párrafo segundo del artículo 12, los incisos o), q) y w) del artículo 14, el inciso f) del artículo 17 y los artículos 20, 22 y 25 de la Carta Orgánica.",
+        "cita_id": "c23"
+      },
+      {
+        "descripcion": "Mientras existan adelantos transitorios al Estado nacional, las partes del resultado mencionadas quedan a disposición del Gobierno exclusivamente para cancelarlos.",
+        "cita_id": "c24"
+      },
+      {
+        "descripcion": "Los plazos de vencimiento de los adelantos transitorios se prorrogan de pleno derecho hasta su cancelación total.",
+        "cita_id": "c25"
+      },
+      {
+        "descripcion": "Mientras subsistan las letras intransferibles, se rigen por sus condiciones de emisión y por la ley de presupuesto correspondiente.",
+        "cita_id": "c34"
+      },
+      {
+        "descripcion": "Se derogan los artículos 3° y 6° de la ley 23.928 y sus modificaciones.",
+        "cita_id": "c26"
+      },
+      {
+        "descripcion": "Se deroga el artículo 51 de la ley 11.672 (Complementaria Permanente de Presupuesto).",
+        "cita_id": "c37"
+      },
+      {
+        "descripcion": "Se deroga el artículo 61 de la ley 24.156.",
+        "cita_id": "c27"
+      },
+      {
+        "descripcion": "Se sustituye el artículo 62 de la ley 24.156: las empresas y sociedades del Estado pueden realizar operaciones de crédito público dentro de límites de su responsabilidad patrimonial y según indicadores reglamentarios; los avales o garantías de la administración central requieren autorización en la ley de presupuesto o en una ley específica.",
+        "cita_id": "c28"
+      }
+    ],
+    "montos_y_plazos": [
+      {
+        "tipo": "plazo",
+        "valor": "seis (6) años",
+        "descripcion": "Duración en funciones del presidente, vicepresidente y directores del BCRA; pueden ser designados nuevamente",
+        "cita_id": "c3"
+      },
+      {
+        "tipo": "porcentaje",
+        "valor": "cincuenta por ciento (50%)",
+        "descripcion": "Proporción del capital del BCRA hasta la cual las utilidades distribuibles se destinan a reservas de resultados",
+        "cita_id": "c18"
+      },
+      {
+        "tipo": "plazo",
+        "valor": "cuatro (4) ejercicios contables consecutivos",
+        "descripcion": "Máximo de ejercicios en que una firma puede prestar servicios de auditoría externa al BCRA",
+        "cita_id": "c20"
+      },
+      {
+        "tipo": "plazo",
+        "valor": "otros cuatro (4) ejercicios",
+        "descripcion": "Período de espera para que la firma auditora pueda reanudar la prestación",
+        "cita_id": "c20"
+      },
+      {
+        "tipo": "plazo",
+        "valor": "un (1) año",
+        "descripcion": "Duración del ejercicio financiero del BCRA",
+        "cita_id": "c17"
+      },
+      {
+        "tipo": "fecha",
+        "valor": "31 de diciembre",
+        "descripcion": "Fecha de cierre del ejercicio financiero del BCRA",
+        "cita_id": "c17"
+      },
+      {
+        "tipo": "cantidad",
+        "valor": "mayoría absoluta de sus miembros",
+        "descripcion": "Voto del Senado requerido para el acuerdo de designación y para la aprobación previa de la remoción de directores",
+        "cita_id": "c4"
+      },
+      {
+        "tipo": "fecha",
+        "valor": "VEINTISÉIS DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTISÉIS",
+        "descripcion": "Fecha de sanción de la ley, según la cláusula de promulgación del documento",
+        "cita_id": "c29"
+      }
+    ],
+    "grupos_afectados": [
+      {
+        "grupo": "Banco Central de la República Argentina (su Directorio y su presidente, vicepresidente y directores)",
+        "como": "Cambian sus misión, atribuciones, designación y remoción, régimen de utilidades, auditoría y tratamiento impositivo, según los artículos sustituidos",
+        "cita_id": "c4"
+      },
+      {
+        "grupo": "Gobierno nacional",
+        "como": "Recibe utilidades distribuibles en las condiciones previstas, puede obtener préstamos del BCRA, y el BCRA cargará a su cuenta el servicio de la deuda pública que atienda",
+        "cita_id": "c19"
+      },
+      {
+        "grupo": "Entidades financieras",
+        "como": "Pueden ser alcanzadas por los requisitos de reserva que puede exigir el BCRA y por el régimen sancionatorio de la Ley de Entidades Financieras aplicable a sistemas de pago",
+        "cita_id": "c36"
+      },
+      {
+        "grupo": "Provincias, Ciudad Autónoma de Buenos Aires y municipalidades",
+        "como": "Pueden recibir préstamos del BCRA según el inciso a) sustituido del artículo 19",
+        "cita_id": "c10"
+      },
+      {
+        "grupo": "Empresas y sociedades del Estado",
+        "como": "Pueden realizar operaciones de crédito público dentro de los límites de su responsabilidad patrimonial, con las condiciones del artículo 62 sustituido de la ley 24.156",
+        "cita_id": "c28"
+      },
+      {
+        "grupo": "Firmas de auditoría externa",
+        "como": "Limitadas a cuatro ejercicios consecutivos de prestación de servicios al BCRA, con período de espera posterior",
+        "cita_id": "c20"
+      }
+    ],
+    "no_informa": [
+      "Fecha de entrada en vigencia de la ley",
+      "Costo fiscal o impacto presupuestario de las modificaciones",
+      "Monto o cantidad de adelantos transitorios y letras intransferibles pendientes de cancelación",
+      "Contenido del registro especial de auditores externos y su fecha de creación",
+      "Plazos para las reglamentaciones que el BCRA o el Poder Ejecutivo deban dictar",
+      "Montos de las retribuciones de directores, que quedan a lo que fije el presupuesto del Banco"
+    ],
+    "citas": [
+      {
+        "id": "c1",
+        "texto": "Es misión primaria y fundamental del Banco Central de la República Argentina preservar el valor de la moneda."
+      },
+      {
+        "id": "c2",
+        "texto": "pudiendo para ello aplicar el régimen sancionatorio previsto en la Ley de Entidades Financieras."
+      },
+      {
+        "id": "c3",
+        "texto": "Durarán seis (6) años en sus funciones y podrán ser designados nuevamente."
+      },
+      {
+        "id": "c4",
+        "texto": "el presidente, el vicepresidente y los directores serán designados por el Poder Ejecutivo nacional con acuerdo del Honorable Senado de la Nación, otorgado por el voto de la mayoría absoluta de sus miembros."
+      },
+      {
+        "id": "c5",
+        "texto": "la remoción de los miembros del Directorio será decretada por el Poder Ejecutivo nacional, debiéndose contar para ello con la previa aprobación del Honorable Senado de la Nación"
+      },
+      {
+        "id": "c6",
+        "texto": "Falta grave y manifiesta en el ejercicio de sus funciones, derivada de hechos precisos e inequívocos, contrarios a las disposiciones de esta Carta Orgánica."
+      },
+      {
+        "id": "c7",
+        "texto": "Regular las condiciones del crédito en términos de riesgo, plazos, tasas de interés, comisiones y cargos de cualquier naturaleza."
+      },
+      {
+        "id": "c8",
+        "texto": "Las derivadas de convenios internacionales en materia de pagos, y la toma de préstamos de organismos multilaterales u oficiales extranjeros"
+      },
+      {
+        "id": "c9",
+        "texto": "En estas operaciones se deben utilizar precios de mercado"
+      },
+      {
+        "id": "c10",
+        "texto": "Conceder préstamos al Gobierno nacional, a las provincias, a la Ciudad Autónoma de Buenos Aires y a las municipalidades."
+      },
+      {
+        "id": "c11",
+        "texto": "Efectuar redescuentos, adelantos u otras operaciones de crédito, excepto en los casos previstos en los incisos b) y c) del artículo 17"
+      },
+      {
+        "id": "c12",
+        "texto": "Comprar títulos públicos del Estado nacional en el mercado primario."
+      },
+      {
+        "id": "c13",
+        "texto": "recibirá en depósito los fondos del Gobierno nacional y de todas las reparticiones autárquicas"
+      },
+      {
+        "id": "c14",
+        "texto": "El Banco cargará a la cuenta del Gobierno nacional el importe de los servicios de la deuda pública"
+      },
+      {
+        "id": "c15",
+        "texto": "podrá disponer que la integración de los requisitos de reserva se realice parcialmente con títulos públicos valuados a precios de mercado."
+      },
+      {
+        "id": "c16",
+        "texto": "El Banco podrá mantener una parte de sus activos externos en depósitos u otras operaciones a interés"
+      },
+      {
+        "id": "c17",
+        "texto": "El ejercicio financiero del Banco durará un (1) año y se cerrará el 31 de diciembre."
+      },
+      {
+        "id": "c18",
+        "texto": "hasta que alcancen al menos el cincuenta por ciento (50%) del capital del Banco."
+      },
+      {
+        "id": "c19",
+        "texto": "previa manifestación en cuanto a que se destinarán exclusivamente a la cancelación de deuda pública."
+      },
+      {
+        "id": "c20",
+        "texto": "no podrán prestar el servicio por más de cuatro (4) ejercicios contables consecutivos, no pudiendo reanudar su prestación hasta que hayan transcurrido por lo menos otros cuatro (4) ejercicios."
+      },
+      {
+        "id": "c21",
+        "texto": "Las utilidades del Banco Central de la República Argentina no están sujetas al impuesto a las ganancias."
+      },
+      {
+        "id": "c22",
+        "texto": "El artículo 5° de la ley 22.016 no resulta aplicable a los contratos financieros internacionales que celebre el Banco."
+      },
+      {
+        "id": "c23",
+        "texto": "Deróganse el párrafo segundo del artículo 12, los incisos o), q) y w) del artículo 14, el inciso f) del artículo 17 y los artículos 20, 22 y 25"
+      },
+      {
+        "id": "c24",
+        "texto": "se pondrán a disposición del Gobierno nacional exclusivamente para la cancelación de esas obligaciones."
+      },
+      {
+        "id": "c25",
+        "texto": "Los plazos de vencimiento de los adelantos transitorios se prorrogan de pleno derecho hasta su cancelación total."
+      },
+      {
+        "id": "c26",
+        "texto": "Deróganse los artículos 3° y 6° de la ley 23.928 y sus modificaciones"
+      },
+      {
+        "id": "c27",
+        "texto": "Derógase el artículo 61 de la ley 24.156 y sus modificaciones."
+      },
+      {
+        "id": "c28",
+        "texto": "las empresas y sociedades del Estado podrán realizar operaciones de crédito público dentro de los límites que fije su responsabilidad patrimonial"
+      },
+      {
+        "id": "c29",
+        "texto": "A LOS VEINTISÉIS DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTISÉIS."
+      },
+      {
+        "id": "c30",
+        "texto": "El Poder Ejecutivo nacional podrá realizar nombramientos en comisión durante el tiempo que insuma el otorgamiento del acuerdo del Honorable Senado de la Nación."
+      },
+      {
+        "id": "c31",
+        "texto": "Solo se considerarán distribuibles las utilidades realizadas y líquidas, no originadas por variaciones en el tipo de cambio o en el valor del oro"
+      },
+      {
+        "id": "c32",
+        "texto": "Esta reserva no podrá ser distribuida ni transferida al Gobierno nacional"
+      },
+      {
+        "id": "c33",
+        "texto": "Los estados contables del Banco deberán contar con la opinión de auditores externos"
+      },
+      {
+        "id": "c34",
+        "texto": "Mientras subsistan las letras intransferibles se regirán de acuerdo con sus condiciones de emisión y con lo que se disponga en la ley de presupuesto nacional correspondiente."
+      },
+      {
+        "id": "c35",
+        "texto": "Los bienes y las operaciones del Banco reciben el mismo tratamiento impositivo que los bienes y actos del Gobierno nacional."
+      },
+      {
+        "id": "c36",
+        "texto": "El Banco Central de la República Argentina puede exigir que las entidades financieras mantengan disponibles determinadas proporciones de los diferentes depósitos y otros pasivos"
+      },
+      {
+        "id": "c37",
+        "texto": "y el artículo 51 de la ley 11.672 (Complementaria Permanente de Presupuesto) -t.o. 2014- y sus modificaciones."
+      },
+      {
+        "id": "c38",
+        "texto": "se imputará a una cuenta de capital del Banco."
+      },
+      {
+        "id": "c39",
+        "texto": "La parte del resultado del ejercicio no realizada y que no esté alcanzada por el párrafo anterior se destinará a una reserva especial de resultados no realizados."
+      },
+      {
+        "id": "c40",
+        "texto": "si ello no fuera suficiente, afectarán al capital de la institución."
+      }
+    ]
+  },
+  "resultado": {
+    "estado": "revision_manual",
+    "motivo": "Rechazada en 2 intento(s) del Traductor; requiere revisión manual",
+    "extraccion": {
+      "norma": "Ley 27833",
+      "tipo_documento": "ley",
+      "que_cambia": [
+        {
+          "descripcion": "Se sustituye el artículo 3° de la Carta Orgánica del BCRA: su misión primaria y fundamental pasa a ser preservar el valor de la moneda.",
+          "cita_id": "c1"
+        },
+        {
+          "descripcion": "Se sustituye el inciso g) del artículo 4°: el BCRA regula sistemas de pago, cámaras liquidadoras y compensadoras y puede aplicar el régimen sancionatorio de la Ley de Entidades Financieras.",
+          "cita_id": "c2"
+        },
+        {
+          "descripcion": "Se sustituye el artículo 7°: presidente, vicepresidente y directores son designados por el Poder Ejecutivo con acuerdo del Senado por mayoría absoluta de sus miembros.",
+          "cita_id": "c4"
+        },
+        {
+          "descripcion": "Se establece que el Poder Ejecutivo puede hacer nombramientos en comisión mientras se otorga el acuerdo del Senado.",
+          "cita_id": "c30"
+        },
+        {
+          "descripcion": "Se establece que los miembros del Directorio duran seis años y pueden ser designados nuevamente.",
+          "cita_id": "c3"
+        },
+        {
+          "descripcion": "Se sustituye el artículo 9°: la remoción de directores la decreta el Poder Ejecutivo con previa aprobación del Senado por mayoría absoluta.",
+          "cita_id": "c5"
+        },
+        {
+          "descripcion": "Se fijan como causales de remoción, entre otras, la violación de prohibiciones, incapacidad sobreviniente, encuadramiento en inhabilidades y falta grave y manifiesta en el ejercicio de funciones.",
+          "cita_id": "c6"
+        },
+        {
+          "descripcion": "Se sustituye el inciso r) del artículo 14: el BCRA regula las condiciones del crédito en términos de riesgo, plazos, tasas, comisiones y cargos.",
+          "cita_id": "c7"
+        },
+        {
+          "descripcion": "Se sustituye el inciso d) del artículo 17 sobre obligaciones admitidas, incluyendo préstamos de organismos multilaterales u oficiales extranjeros, bancos centrales y bancos internacionales.",
+          "cita_id": "c8"
+        },
+        {
+          "descripcion": "Se sustituye el inciso a) del artículo 18: las operaciones con títulos públicos, divisas y otros activos se realizan con precios de mercado o mecanismos técnicos de valuación equivalente.",
+          "cita_id": "c9"
+        },
+        {
+          "descripcion": "Se sustituye el inciso a) del artículo 19: el BCRA puede conceder préstamos al Gobierno nacional, provincias, CABA y municipalidades.",
+          "cita_id": "c10"
+        },
+        {
+          "descripcion": "Se sustituye el inciso d) del artículo 19 sobre redescuentos, adelantos y otras operaciones de crédito, con las excepciones indicadas.",
+          "cita_id": "c11"
+        },
+        {
+          "descripcion": "Se incorpora como inciso i) del artículo 19: el BCRA puede comprar títulos públicos del Estado nacional en el mercado primario.",
+          "cita_id": "c12"
+        },
+        {
+          "descripcion": "Se sustituye el primer párrafo del artículo 21: el BCRA realiza remesas y transacciones del Gobierno nacional y recibe en depósito sus fondos y los de reparticiones autárquicas.",
+          "cita_id": "c13"
+        },
+        {
+          "descripcion": "Se sustituye el artículo 24: el BCRA carga a la cuenta del Gobierno nacional el servicio de la deuda pública que atienda por su cuenta y orden y los gastos asociados; el Gobierno pone los fondos a disposición.",
+          "cita_id": "c14"
+        },
+        {
+          "descripcion": "Se sustituye el artículo 28: el BCRA puede exigir encajes sobre depósitos y otros pasivos en moneda nacional o extranjera.",
+          "cita_id": "c36"
+        },
+        {
+          "descripcion": "Se faculta al BCRA a integrar parcialmente los requisitos de reserva con títulos públicos valuados a precios de mercado.",
+          "cita_id": "c15"
+        },
+        {
+          "descripcion": "Se sustituye el artículo 33: el BCRA puede mantener parte de sus activos externos en depósitos, oro, activos financieros líquidos o papeles de reconocida solvencia, pudiendo usarlos como garantía.",
+          "cita_id": "c16"
+        },
+        {
+          "descripcion": "Se sustituye el artículo 34: el ejercicio financiero del BCRA dura un año y cierra el 31 de diciembre.",
+          "cita_id": "c17"
+        },
+        {
+          "descripcion": "Se sustituye el artículo 38: solo son distribuibles las utilidades realizadas y líquidas no originadas por variaciones del tipo de cambio o del valor del oro, calculadas sobre estados contables aprobados por el Directorio y auditados.",
+          "cita_id": "c31"
+        },
+        {
+          "descripcion": "El resultado por variaciones del tipo de cambio sobre activos y pasivos en moneda extranjera, y por valuación del oro, se imputa a una cuenta de capital del BCRA.",
+          "cita_id": "c38"
+        },
+        {
+          "descripcion": "El resultado no realizado no alcanzado por lo anterior se destina a una reserva especial que no puede distribuirse ni transferirse al Gobierno nacional.",
+          "cita_id": "c39"
+        },
+        {
+          "descripcion": "Las utilidades distribuibles se destinan a reservas de resultados hasta alcanzar al menos el 50% del capital del BCRA.",
+          "cita_id": "c18"
+        },
+        {
+          "descripcion": "Las utilidades distribuibles no capitalizadas pueden transferirse al Gobierno nacional, con manifestación de que se destinarán exclusivamente a la cancelación de deuda pública.",
+          "cita_id": "c19"
+        },
+        {
+          "descripcion": "Las pérdidas realizadas se imputan primero a reservas de resultados y, si no alcanzan, al capital; las utilidades siguientes recompondrán ese capital antes de cualquier transferencia al Gobierno.",
+          "cita_id": "c40"
+        },
+        {
+          "descripcion": "Se sustituye el artículo 39: los estados contables del BCRA deben contar con opinión de auditores externos inscriptos en un registro especial a crearse y reglamentarse por el Directorio.",
+          "cita_id": "c33"
+        },
+        {
+          "descripcion": "Las firmas auditoras no pueden prestar el servicio por más de cuatro ejercicios consecutivos y deben esperar otros cuatro ejercicios para reanudarlo.",
+          "cita_id": "c20"
+        },
+        {
+          "descripcion": "Se sustituye el artículo 41: las utilidades del BCRA no están sujetas al impuesto a las ganancias.",
+          "cita_id": "c21"
+        },
+        {
+          "descripcion": "Los bienes y operaciones del BCRA reciben el mismo tratamiento impositivo que los del Gobierno nacional.",
+          "cita_id": "c35"
+        },
+        {
+          "descripcion": "El artículo 5° de la ley 22.016 no se aplica a los contratos financieros internacionales que celebre el BCRA.",
+          "cita_id": "c22"
+        },
+        {
+          "descripcion": "Se derogan el párrafo segundo del artículo 12, los incisos o), q) y w) del artículo 14, el inciso f) del artículo 17 y los artículos 20, 22 y 25 de la Carta Orgánica.",
+          "cita_id": "c23"
+        },
+        {
+          "descripcion": "Mientras existan adelantos transitorios al Estado nacional, las partes del resultado mencionadas quedan a disposición del Gobierno exclusivamente para cancelarlos.",
+          "cita_id": "c24"
+        },
+        {
+          "descripcion": "Los plazos de vencimiento de los adelantos transitorios se prorrogan de pleno derecho hasta su cancelación total.",
+          "cita_id": "c25"
+        },
+        {
+          "descripcion": "Mientras subsistan las letras intransferibles, se rigen por sus condiciones de emisión y por la ley de presupuesto correspondiente.",
+          "cita_id": "c34"
+        },
+        {
+          "descripcion": "Se derogan los artículos 3° y 6° de la ley 23.928 y sus modificaciones.",
+          "cita_id": "c26"
+        },
+        {
+          "descripcion": "Se deroga el artículo 51 de la ley 11.672 (Complementaria Permanente de Presupuesto).",
+          "cita_id": "c37"
+        },
+        {
+          "descripcion": "Se deroga el artículo 61 de la ley 24.156.",
+          "cita_id": "c27"
+        },
+        {
+          "descripcion": "Se sustituye el artículo 62 de la ley 24.156: las empresas y sociedades del Estado pueden realizar operaciones de crédito público dentro de límites de su responsabilidad patrimonial y según indicadores reglamentarios; los avales o garantías de la administración central requieren autorización en la ley de presupuesto o en una ley específica.",
+          "cita_id": "c28"
+        }
+      ],
+      "montos_y_plazos": [
+        {
+          "tipo": "plazo",
+          "valor": "seis (6) años",
+          "descripcion": "Duración en funciones del presidente, vicepresidente y directores del BCRA; pueden ser designados nuevamente",
+          "cita_id": "c3"
+        },
+        {
+          "tipo": "porcentaje",
+          "valor": "cincuenta por ciento (50%)",
+          "descripcion": "Proporción del capital del BCRA hasta la cual las utilidades distribuibles se destinan a reservas de resultados",
+          "cita_id": "c18"
+        },
+        {
+          "tipo": "plazo",
+          "valor": "cuatro (4) ejercicios contables consecutivos",
+          "descripcion": "Máximo de ejercicios en que una firma puede prestar servicios de auditoría externa al BCRA",
+          "cita_id": "c20"
+        },
+        {
+          "tipo": "plazo",
+          "valor": "otros cuatro (4) ejercicios",
+          "descripcion": "Período de espera para que la firma auditora pueda reanudar la prestación",
+          "cita_id": "c20"
+        },
+        {
+          "tipo": "plazo",
+          "valor": "un (1) año",
+          "descripcion": "Duración del ejercicio financiero del BCRA",
+          "cita_id": "c17"
+        },
+        {
+          "tipo": "fecha",
+          "valor": "31 de diciembre",
+          "descripcion": "Fecha de cierre del ejercicio financiero del BCRA",
+          "cita_id": "c17"
+        },
+        {
+          "tipo": "cantidad",
+          "valor": "mayoría absoluta de sus miembros",
+          "descripcion": "Voto del Senado requerido para el acuerdo de designación y para la aprobación previa de la remoción de directores",
+          "cita_id": "c4"
+        },
+        {
+          "tipo": "fecha",
+          "valor": "VEINTISÉIS DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTISÉIS",
+          "descripcion": "Fecha de sanción de la ley, según la cláusula de promulgación del documento",
+          "cita_id": "c29"
+        }
+      ],
+      "grupos_afectados": [
+        {
+          "grupo": "Banco Central de la República Argentina (su Directorio y su presidente, vicepresidente y directores)",
+          "como": "Cambian sus misión, atribuciones, designación y remoción, régimen de utilidades, auditoría y tratamiento impositivo, según los artículos sustituidos",
+          "cita_id": "c4"
+        },
+        {
+          "grupo": "Gobierno nacional",
+          "como": "Recibe utilidades distribuibles en las condiciones previstas, puede obtener préstamos del BCRA, y el BCRA cargará a su cuenta el servicio de la deuda pública que atienda",
+          "cita_id": "c19"
+        },
+        {
+          "grupo": "Entidades financieras",
+          "como": "Pueden ser alcanzadas por los requisitos de reserva que puede exigir el BCRA y por el régimen sancionatorio de la Ley de Entidades Financieras aplicable a sistemas de pago",
+          "cita_id": "c36"
+        },
+        {
+          "grupo": "Provincias, Ciudad Autónoma de Buenos Aires y municipalidades",
+          "como": "Pueden recibir préstamos del BCRA según el inciso a) sustituido del artículo 19",
+          "cita_id": "c10"
+        },
+        {
+          "grupo": "Empresas y sociedades del Estado",
+          "como": "Pueden realizar operaciones de crédito público dentro de los límites de su responsabilidad patrimonial, con las condiciones del artículo 62 sustituido de la ley 24.156",
+          "cita_id": "c28"
+        },
+        {
+          "grupo": "Firmas de auditoría externa",
+          "como": "Limitadas a cuatro ejercicios consecutivos de prestación de servicios al BCRA, con período de espera posterior",
+          "cita_id": "c20"
+        }
+      ],
+      "no_informa": [
+        "Fecha de entrada en vigencia de la ley",
+        "Costo fiscal o impacto presupuestario de las modificaciones",
+        "Monto o cantidad de adelantos transitorios y letras intransferibles pendientes de cancelación",
+        "Contenido del registro especial de auditores externos y su fecha de creación",
+        "Plazos para las reglamentaciones que el BCRA o el Poder Ejecutivo deban dictar",
+        "Montos de las retribuciones de directores, que quedan a lo que fije el presupuesto del Banco"
+      ],
+      "citas": [
+        {
+          "id": "c1",
+          "texto": "Es misión primaria y fundamental del Banco Central de la República Argentina preservar el valor de la moneda."
+        },
+        {
+          "id": "c2",
+          "texto": "pudiendo para ello aplicar el régimen sancionatorio previsto en la Ley de Entidades Financieras."
+        },
+        {
+          "id": "c3",
+          "texto": "Durarán seis (6) años en sus funciones y podrán ser designados nuevamente."
+        },
+        {
+          "id": "c4",
+          "texto": "el presidente, el vicepresidente y los directores serán designados por el Poder Ejecutivo nacional con acuerdo del Honorable Senado de la Nación, otorgado por el voto de la mayoría absoluta de sus miembros."
+        },
+        {
+          "id": "c5",
+          "texto": "la remoción de los miembros del Directorio será decretada por el Poder Ejecutivo nacional, debiéndose contar para ello con la previa aprobación del Honorable Senado de la Nación"
+        },
+        {
+          "id": "c6",
+          "texto": "Falta grave y manifiesta en el ejercicio de sus funciones, derivada de hechos precisos e inequívocos, contrarios a las disposiciones de esta Carta Orgánica."
+        },
+        {
+          "id": "c7",
+          "texto": "Regular las condiciones del crédito en términos de riesgo, plazos, tasas de interés, comisiones y cargos de cualquier naturaleza."
+        },
+        {
+          "id": "c8",
+          "texto": "Las derivadas de convenios internacionales en materia de pagos, y la toma de préstamos de organismos multilaterales u oficiales extranjeros"
+        },
+        {
+          "id": "c9",
+          "texto": "En estas operaciones se deben utilizar precios de mercado"
+        },
+        {
+          "id": "c10",
+          "texto": "Conceder préstamos al Gobierno nacional, a las provincias, a la Ciudad Autónoma de Buenos Aires y a las municipalidades."
+        },
+        {
+          "id": "c11",
+          "texto": "Efectuar redescuentos, adelantos u otras operaciones de crédito, excepto en los casos previstos en los incisos b) y c) del artículo 17"
+        },
+        {
+          "id": "c12",
+          "texto": "Comprar títulos públicos del Estado nacional en el mercado primario."
+        },
+        {
+          "id": "c13",
+          "texto": "recibirá en depósito los fondos del Gobierno nacional y de todas las reparticiones autárquicas"
+        },
+        {
+          "id": "c14",
+          "texto": "El Banco cargará a la cuenta del Gobierno nacional el importe de los servicios de la deuda pública"
+        },
+        {
+          "id": "c15",
+          "texto": "podrá disponer que la integración de los requisitos de reserva se realice parcialmente con títulos públicos valuados a precios de mercado."
+        },
+        {
+          "id": "c16",
+          "texto": "El Banco podrá mantener una parte de sus activos externos en depósitos u otras operaciones a interés"
+        },
+        {
+          "id": "c17",
+          "texto": "El ejercicio financiero del Banco durará un (1) año y se cerrará el 31 de diciembre."
+        },
+        {
+          "id": "c18",
+          "texto": "hasta que alcancen al menos el cincuenta por ciento (50%) del capital del Banco."
+        },
+        {
+          "id": "c19",
+          "texto": "previa manifestación en cuanto a que se destinarán exclusivamente a la cancelación de deuda pública."
+        },
+        {
+          "id": "c20",
+          "texto": "no podrán prestar el servicio por más de cuatro (4) ejercicios contables consecutivos, no pudiendo reanudar su prestación hasta que hayan transcurrido por lo menos otros cuatro (4) ejercicios."
+        },
+        {
+          "id": "c21",
+          "texto": "Las utilidades del Banco Central de la República Argentina no están sujetas al impuesto a las ganancias."
+        },
+        {
+          "id": "c22",
+          "texto": "El artículo 5° de la ley 22.016 no resulta aplicable a los contratos financieros internacionales que celebre el Banco."
+        },
+        {
+          "id": "c23",
+          "texto": "Deróganse el párrafo segundo del artículo 12, los incisos o), q) y w) del artículo 14, el inciso f) del artículo 17 y los artículos 20, 22 y 25"
+        },
+        {
+          "id": "c24",
+          "texto": "se pondrán a disposición del Gobierno nacional exclusivamente para la cancelación de esas obligaciones."
+        },
+        {
+          "id": "c25",
+          "texto": "Los plazos de vencimiento de los adelantos transitorios se prorrogan de pleno derecho hasta su cancelación total."
+        },
+        {
+          "id": "c26",
+          "texto": "Deróganse los artículos 3° y 6° de la ley 23.928 y sus modificaciones"
+        },
+        {
+          "id": "c27",
+          "texto": "Derógase el artículo 61 de la ley 24.156 y sus modificaciones."
+        },
+        {
+          "id": "c28",
+          "texto": "las empresas y sociedades del Estado podrán realizar operaciones de crédito público dentro de los límites que fije su responsabilidad patrimonial"
+        },
+        {
+          "id": "c29",
+          "texto": "A LOS VEINTISÉIS DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTISÉIS."
+        },
+        {
+          "id": "c30",
+          "texto": "El Poder Ejecutivo nacional podrá realizar nombramientos en comisión durante el tiempo que insuma el otorgamiento del acuerdo del Honorable Senado de la Nación."
+        },
+        {
+          "id": "c31",
+          "texto": "Solo se considerarán distribuibles las utilidades realizadas y líquidas, no originadas por variaciones en el tipo de cambio o en el valor del oro"
+        },
+        {
+          "id": "c32",
+          "texto": "Esta reserva no podrá ser distribuida ni transferida al Gobierno nacional"
+        },
+        {
+          "id": "c33",
+          "texto": "Los estados contables del Banco deberán contar con la opinión de auditores externos"
+        },
+        {
+          "id": "c34",
+          "texto": "Mientras subsistan las letras intransferibles se regirán de acuerdo con sus condiciones de emisión y con lo que se disponga en la ley de presupuesto nacional correspondiente."
+        },
+        {
+          "id": "c35",
+          "texto": "Los bienes y las operaciones del Banco reciben el mismo tratamiento impositivo que los bienes y actos del Gobierno nacional."
+        },
+        {
+          "id": "c36",
+          "texto": "El Banco Central de la República Argentina puede exigir que las entidades financieras mantengan disponibles determinadas proporciones de los diferentes depósitos y otros pasivos"
+        },
+        {
+          "id": "c37",
+          "texto": "y el artículo 51 de la ley 11.672 (Complementaria Permanente de Presupuesto) -t.o. 2014- y sus modificaciones."
+        },
+        {
+          "id": "c38",
+          "texto": "se imputará a una cuenta de capital del Banco."
+        },
+        {
+          "id": "c39",
+          "texto": "La parte del resultado del ejercicio no realizada y que no esté alcanzada por el párrafo anterior se destinará a una reserva especial de resultados no realizados."
+        },
+        {
+          "id": "c40",
+          "texto": "si ello no fuera suficiente, afectarán al capital de la institución."
+        }
+      ]
+    },
+    "ficha": {
+      "titulo": "Ley 27.833: cambios en la ley de funcionamiento del Banco Central",
+      "resumen": [
+        {
+          "texto": "La Ley 27.833 cambia la carta orgánica del Banco Central (su ley de funcionamiento).",
+          "cita_ids": [
+            "c6",
+            "c23"
+          ]
+        },
+        {
+          "texto": "Fija como misión principal del Banco cuidar el valor de la moneda.",
+          "cita_ids": [
+            "c1"
+          ]
+        },
+        {
+          "texto": "También cambia cómo se nombra a sus autoridades y cómo reparte sus ganancias.",
+          "cita_ids": [
+            "c4",
+            "c31"
+          ]
+        },
+        {
+          "texto": "Además elimina artículos de la carta orgánica y de otras leyes.",
+          "cita_ids": [
+            "c23",
+            "c26",
+            "c27"
+          ]
+        }
+      ],
+      "que_cambia": [
+        {
+          "texto": "El Banco Central tiene como misión principal cuidar el valor de la moneda.",
+          "cita_ids": [
+            "c1"
+          ]
+        },
+        {
+          "texto": "El Banco regula los sistemas de pago y puede sancionar según la Ley de Entidades Financieras.",
+          "cita_ids": [
+            "c2"
+          ]
+        },
+        {
+          "texto": "El Presidente nombra al presidente, al vicepresidente y a los directores del Banco. Necesita el acuerdo de más de la mitad de todos los senadores.",
+          "cita_ids": [
+            "c4"
+          ]
+        },
+        {
+          "texto": "Mientras el Senado decide, el Presidente puede nombrarlos de forma provisoria.",
+          "cita_ids": [
+            "c30"
+          ]
+        },
+        {
+          "texto": "Duran 6 años en el cargo. El Presidente puede volver a nombrarlos.",
+          "cita_ids": [
+            "c3",
+            "c4"
+          ]
+        },
+        {
+          "texto": "Para sacar a un integrante de la conducción del Banco, el Presidente necesita aprobación previa del Senado.",
+          "cita_ids": [
+            "c5"
+          ]
+        },
+        {
+          "texto": "La ley fija causas para sacarlos del cargo. Una es cometer una falta seria y evidente al ejercer el cargo.",
+          "cita_ids": [
+            "c6"
+          ]
+        },
+        {
+          "texto": "El Banco regula las condiciones de los créditos: riesgo, plazos, tasas, comisiones y cargos.",
+          "cita_ids": [
+            "c7"
+          ]
+        },
+        {
+          "texto": "La lista de deudas que el Banco puede asumir incluye préstamos de organismos internacionales y extranjeros.",
+          "cita_ids": [
+            "c8"
+          ]
+        },
+        {
+          "texto": "Cuando opera con bonos del Estado, monedas extranjeras u otros activos, el Banco usa precios de mercado.",
+          "cita_ids": [
+            "c9"
+          ]
+        },
+        {
+          "texto": "La ley reescribe una regla sobre préstamos del Banco a la Nación y las provincias. La regla también nombra a la Ciudad de Buenos Aires y a los municipios.",
+          "cita_ids": [
+            "c10"
+          ]
+        },
+        {
+          "texto": "El texto citado no aclara si esa regla permite o prohíbe esos préstamos.",
+          "cita_ids": [
+            "c10"
+          ]
+        },
+        {
+          "texto": "La ley reescribe otra regla sobre adelantos y otros préstamos del Banco, con algunas excepciones.",
+          "cita_ids": [
+            "c11"
+          ]
+        },
+        {
+          "texto": "La ley agrega una regla sobre compras de bonos nuevos del Estado nacional. El texto citado tampoco aclara si esas compras están permitidas o prohibidas.",
+          "cita_ids": [
+            "c12"
+          ]
+        },
+        {
+          "texto": "El Banco guarda en depósito el dinero del Gobierno nacional y de sus organismos con manejo propio.",
+          "cita_ids": [
+            "c13"
+          ]
+        },
+        {
+          "texto": "El Banco carga a la cuenta del Gobierno los pagos de deuda pública que hace por él.",
+          "cita_ids": [
+            "c14"
+          ]
+        },
+        {
+          "texto": "El Banco puede exigir a los bancos que guarden una parte de sus depósitos como reserva.",
+          "cita_ids": [
+            "c36"
+          ]
+        },
+        {
+          "texto": "El Banco puede decidir que esa reserva incluya en parte bonos del Estado, a precio de mercado.",
+          "cita_ids": [
+            "c15"
+          ]
+        },
+        {
+          "texto": "El Banco puede tener parte de sus fondos en el exterior en depósitos que pagan interés.",
+          "cita_ids": [
+            "c16"
+          ]
+        },
+        {
+          "texto": "El año contable del Banco dura 1 año y cierra el 31 de diciembre.",
+          "cita_ids": [
+            "c17"
+          ]
+        },
+        {
+          "texto": "El Banco solo reparte ganancias cobradas que no vengan de cambios en monedas extranjeras u oro.",
+          "cita_ids": [
+            "c31"
+          ]
+        },
+        {
+          "texto": "La diferencia por cambios en monedas extranjeras u oro va a una cuenta de capital del Banco.",
+          "cita_ids": [
+            "c38"
+          ]
+        },
+        {
+          "texto": "Las otras ganancias todavía no cobradas van a una reserva especial. El Banco no puede repartir esa reserva ni pasarla al Gobierno.",
+          "cita_ids": [
+            "c39",
+            "c32"
+          ]
+        },
+        {
+          "texto": "Las ganancias repartibles van primero a reservas, hasta llegar al 50 % del capital del Banco.",
+          "cita_ids": [
+            "c18"
+          ]
+        },
+        {
+          "texto": "Lo que sobra puede pasar al Gobierno nacional, solo para pagar deuda pública.",
+          "cita_ids": [
+            "c19"
+          ]
+        },
+        {
+          "texto": "Si el Banco pierde dinero, primero usa sus reservas. Si no alcanzan, usa su capital.",
+          "cita_ids": [
+            "c40"
+          ]
+        },
+        {
+          "texto": "Las cuentas del Banco tienen que tener la opinión de auditores externos (revisores independientes).",
+          "cita_ids": [
+            "c33"
+          ]
+        },
+        {
+          "texto": "Una misma firma auditora puede revisar las cuentas del Banco 4 años seguidos como máximo. Después tiene que esperar otros 4 años para volver.",
+          "cita_ids": [
+            "c20"
+          ]
+        },
+        {
+          "texto": "Las ganancias del Banco no pagan impuesto a las ganancias.",
+          "cita_ids": [
+            "c21"
+          ]
+        },
+        {
+          "texto": "Los bienes y operaciones del Banco tienen el mismo trato en impuestos que los del Gobierno nacional.",
+          "cita_ids": [
+            "c35"
+          ]
+        },
+        {
+          "texto": "El artículo 5 de la ley 22.016 no se aplica a los contratos financieros internacionales del Banco. El documento no transcribe qué dice ese artículo.",
+          "cita_ids": [
+            "c22"
+          ]
+        },
+        {
+          "texto": "La ley elimina los artículos 20, 22 y 25 de la carta orgánica y otros puntos. El documento no transcribe qué decían.",
+          "cita_ids": [
+            "c23"
+          ]
+        },
+        {
+          "texto": "También elimina artículos de las leyes 23.928, 11.672 y 24.156. El documento no transcribe qué decían.",
+          "cita_ids": [
+            "c26",
+            "c37",
+            "c27"
+          ]
+        },
+        {
+          "texto": "Mientras existan adelantos transitorios (préstamos cortos del Banco al Gobierno), hay una regla especial. Ciertas partes de las ganancias quedan a disposición del Gobierno solo para pagar esas deudas.",
+          "cita_ids": [
+            "c24"
+          ]
+        },
+        {
+          "texto": "Los plazos de pago de esos adelantos se extienden solos hasta que el Gobierno los pague completos.",
+          "cita_ids": [
+            "c25"
+          ]
+        },
+        {
+          "texto": "Las letras intransferibles (bonos del Gobierno que el Banco no puede vender) siguen sus propias condiciones. También siguen lo que diga la ley de presupuesto que corresponda.",
+          "cita_ids": [
+            "c34"
+          ]
+        },
+        {
+          "texto": "Las empresas del Estado pueden endeudarse dentro de los límites de su patrimonio.",
+          "cita_ids": [
+            "c28"
+          ]
+        }
+      ],
+      "a_quien_afecta": [
+        {
+          "texto": "El Banco Central y su conducción: cambian su misión, sus funciones y las reglas para nombrar autoridades.",
+          "cita_ids": [
+            "c1",
+            "c4"
+          ]
+        },
+        {
+          "texto": "El Gobierno nacional, por las reglas sobre ganancias del Banco y pagos de deuda.",
+          "cita_ids": [
+            "c19",
+            "c14"
+          ]
+        },
+        {
+          "texto": "Los bancos, porque el Banco Central puede exigirles guardar parte de los depósitos como reserva.",
+          "cita_ids": [
+            "c36"
+          ]
+        },
+        {
+          "texto": "Quienes piden créditos, porque el Banco puede regular tasas, comisiones y cargos.",
+          "cita_ids": [
+            "c7"
+          ]
+        },
+        {
+          "texto": "Las provincias, la Ciudad de Buenos Aires y los municipios aparecen en la regla sobre préstamos del Banco.",
+          "cita_ids": [
+            "c10"
+          ]
+        },
+        {
+          "texto": "Las empresas del Estado que quieran endeudarse.",
+          "cita_ids": [
+            "c28"
+          ]
+        },
+        {
+          "texto": "Las firmas que auditan las cuentas del Banco, por el límite de 4 años seguidos.",
+          "cita_ids": [
+            "c20"
+          ]
+        },
+        {
+          "texto": "Desde cuándo: el documento no informa la fecha en que empieza a regir. La ley tiene fecha del 26 de noviembre de 2026.",
+          "cita_ids": [
+            "c29"
+          ]
+        }
+      ],
+      "montos_y_plazos": [
+        {
+          "texto": "Las autoridades del Banco duran 6 años en el cargo.",
+          "cita_ids": [
+            "c3"
+          ]
+        },
+        {
+          "texto": "Para nombrarlas hace falta el voto de más de la mitad de todos los senadores.",
+          "cita_ids": [
+            "c4"
+          ]
+        },
+        {
+          "texto": "Las ganancias repartibles van a reservas hasta llegar al 50 % del capital del Banco.",
+          "cita_ids": [
+            "c18"
+          ]
+        },
+        {
+          "texto": "Una firma auditora puede trabajar 4 años seguidos como máximo. Después espera otros 4 años.",
+          "cita_ids": [
+            "c20"
+          ]
+        },
+        {
+          "texto": "El año contable del Banco dura 1 año y cierra el 31 de diciembre.",
+          "cita_ids": [
+            "c17"
+          ]
+        },
+        {
+          "texto": "La ley tiene fecha del 26 de noviembre de 2026.",
+          "cita_ids": [
+            "c29"
+          ]
+        }
+      ],
+      "ejemplo_concreto": "Caso hipotético, armado solo con las reglas de la ley. Los montos son inventados. Un año, el Banco Central tiene un capital de $100 millones. Sus reservas suman $40 millones. Ese año cobra ganancias por $30 millones que no vienen de monedas extranjeras ni oro. Primero, $10 millones van a reservas, hasta llegar al 50 % del capital. Los otros $20 millones pueden pasar al Gobierno nacional. El Gobierno solo puede usarlos para pagar deuda pública. Ese mismo año sube el dólar y los fondos en dólares del Banco valen más pesos. Esa diferencia no se reparte. Va a una cuenta de capital del Banco. Este caso no incluye la regla especial para los adelantos transitorios.",
+      "no_informa": [
+        "El documento no informa desde qué fecha empieza a regir la ley.",
+        "El documento no informa el costo fiscal ni el efecto en el presupuesto.",
+        "El documento no informa cuánto dinero suman los adelantos transitorios y las letras intransferibles pendientes de pago.",
+        "El documento no informa cómo va a ser el registro especial de auditores ni cuándo se crea.",
+        "El documento no informa plazos para las reglas de detalle que deben dictar el Banco o el Presidente.",
+        "El documento no informa cuánto cobran los directores. Eso queda en el presupuesto del Banco."
+      ],
+      "puntos_revision_experta": [
+        "¿La regla reescrita sobre préstamos a la Nación, provincias y municipios los permite o los prohíbe?",
+        "¿La nueva regla sobre compra de bonos nuevos del Estado la permite o la prohíbe, y con qué efectos?",
+        "¿Qué cambia en la práctica con las nuevas reglas para repartir las ganancias del Banco?",
+        "¿Qué decían los artículos eliminados y qué efecto tiene sacarlos?",
+        "¿Cómo cambia la relación entre el Banco, el Presidente y el Senado?",
+        "¿Qué efecto puede tener usar bonos del Estado como parte de las reservas de los bancos?"
+      ],
+      "preguntas": [
+        {
+          "pregunta": "¿Qué misión principal fija la ley para el Banco Central?",
+          "opciones": [
+            "Cuidar el valor de la moneda",
+            "Bajar el desempleo",
+            "Financiar a las provincias",
+            "Fijar el precio de los alimentos"
+          ],
+          "indice_correcta": 0,
+          "cita_id": "c1",
+          "dificultad": "facil"
+        },
+        {
+          "pregunta": "¿Cuántos años duran en el cargo las autoridades del Banco?",
+          "opciones": [
+            "4 años",
+            "6 años",
+            "8 años",
+            "10 años"
+          ],
+          "indice_correcta": 1,
+          "cita_id": "c3",
+          "dificultad": "facil"
+        },
+        {
+          "pregunta": "¿Cuántos años seguidos puede una misma firma auditar las cuentas del Banco como máximo?",
+          "opciones": [
+            "2 años",
+            "4 años",
+            "6 años",
+            "No hay límite"
+          ],
+          "indice_correcta": 1,
+          "cita_id": "c20",
+          "dificultad": "media"
+        },
+        {
+          "pregunta": "¿Qué necesita el Presidente para sacar del cargo a un integrante de la conducción del Banco?",
+          "opciones": [
+            "Una consulta popular",
+            "Un fallo de la Corte Suprema",
+            "La aprobación previa del Senado",
+            "Nada, puede hacerlo solo"
+          ],
+          "indice_correcta": 2,
+          "cita_id": "c5",
+          "dificultad": "media"
+        },
+        {
+          "pregunta": "¿Adónde va la diferencia por cambios en el valor de monedas extranjeras u oro?",
+          "opciones": [
+            "Al Gobierno nacional, para gastos",
+            "A una cuenta de capital del Banco",
+            "A los bancos privados",
+            "A las provincias"
+          ],
+          "indice_correcta": 1,
+          "cita_id": "c38",
+          "dificultad": "dificil"
+        },
+        {
+          "pregunta": "Si el Banco pasa ganancias repartibles al Gobierno nacional, ¿para qué puede usarlas el Gobierno?",
+          "opciones": [
+            "Para cualquier gasto",
+            "Para pagar sueldos públicos",
+            "Solo para pagar deuda pública",
+            "Para obras en las provincias"
+          ],
+          "indice_correcta": 2,
+          "cita_id": "c19",
+          "dificultad": "dificil"
+        }
+      ]
+    },
+    "auditorias": [
+      {
+        "aprobado": false,
+        "errores": [
+          {
+            "tipo": "lista_negra",
+            "frase": "La ley fija las causas para sacarlos del cargo. Entre ellas: violar prohibiciones, perder la capacidad para el cargo o cometer una falta grave. También quedar alcanzado por una causa que impide ocupar el cargo.",
+            "explicacion": "Usa «grave», que está en la lista negra"
+          }
+        ],
+        "origen": "auditor"
+      },
+      {
+        "aprobado": false,
+        "errores": [
+          {
+            "tipo": "alucinacion",
+            "frase": "El Banco regula los sistemas de pago y puede sancionar según la Ley de Entidades Financieras.",
+            "explicacion": "La cita c2 solo dice que el Banco puede aplicar el régimen sancionatorio de la Ley de Entidades Financieras. Nada en las citas dice que el Banco regule sistemas de pago."
+          },
+          {
+            "tipo": "alucinacion",
+            "frase": "Cuando opera con bonos del Estado, monedas extranjeras u otros activos, el Banco usa precios de mercado.",
+            "explicacion": "La cita c9 dice 'En estas operaciones se deben utilizar precios de mercado', sin precisar cuáles. La ficha amplía el alcance a monedas extranjeras y otros activos, que las citas no mencionan."
+          },
+          {
+            "tipo": "cita_invalida",
+            "frase": "La Ley 27.833 cambia la carta orgánica del Banco Central (su ley de funcionamiento).",
+            "explicacion": "La cita c6 habla de la causal de remoción 'falta grave y manifiesta' y no respalda que la ley cambie la carta orgánica. Solo c23 (derogaciones) apoya en parte la frase."
+          },
+          {
+            "tipo": "alucinacion",
+            "frase": "El documento no informa cómo va a ser el registro especial de auditores ni cuándo se crea.",
+            "explicacion": "Ninguna cita menciona un registro especial de auditores. La frase presupone un registro que el texto no crea según las citas disponibles."
+          },
+          {
+            "tipo": "alucinacion",
+            "frase": "El documento no informa cuánto cobran los directores. Eso queda en el presupuesto del Banco.",
+            "explicacion": "La afirmación 'Eso queda en el presupuesto del Banco' no aparece en ninguna de las citas oficiales. Es una atribución no respaldada."
+          },
+          {
+            "tipo": "alucinacion",
+            "frase": "El documento no informa plazos para las reglas de detalle que deben dictar el Banco o el Presidente.",
+            "explicacion": "Las citas no dicen que el Banco o el Presidente deban dictar reglas de detalle. La frase presupone una obligación reglamentaria que no está en el material citado."
+          },
+          {
+            "tipo": "otro",
+            "frase": "Fundamentos que da el propio documento",
+            "explicacion": "La ficha no tiene las secciones fijas de la guía: falta 'Costo fiscal' y 'Fundamentos que da el propio documento' como secciones con esos títulos, y 'Un ejemplo concreto' aparece como campo sin el formato de sección exigido. La estructura no coincide con la de la guía."
+          }
+        ],
+        "origen": "auditor"
+      }
+    ],
+    "intentos_traductor": 2,
+    "llamadas": [
+      {
+        "paso": "extractor",
+        "modelo": "claude-haiku-5-5",
+        "entrada": 2,
+        "salida": 15095,
+        "usd": 0.007548
+      },
+      {
+        "paso": "traductor",
+        "modelo": "claude-opus-5-5",
+        "entrada": 2,
+        "salida": 18880,
+        "usd": 0.377608
+      },
+      {
+        "paso": "traductor",
+        "modelo": "claude-opus-5-5",
+        "entrada": 2,
+        "salida": 15596,
+        "usd": 0.311928
+      },
+      {
+        "paso": "auditor",
+        "modelo": "claude-haiku-5-5",
+        "entrada": 2,
+        "salida": 8020,
+        "usd": 0.00401
+      }
+    ],
+    "desde_cache": false
+  },
+  "sha256": "63cf0e3d9647231f476202f4af8d9c10c4ac252a9f3b5fee198ac4fe035a2145",
+  "actualizado": "2026-12-15T17:47:18+00:00"
+}

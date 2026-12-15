@@ -35,5 +35,20 @@
   "id": "hcdn--295238",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:53+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Igualdad de género en la integración de órganos judiciales (Corte Suprema de Justicia de la Nación)",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración que expresa preocupación por la ausencia de mujeres en la Corte Suprema; no modifica normas ni derechos u obligaciones. No se dispone del texto del cuerpo, por lo que se asigna la importancia mínima compatible con el título.",
+    "afectados": [
+      "mujeres abogadas y magistradas",
+      "integrantes de la Corte Suprema de Justicia de la Nación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:25:09+00:00"
+  }
 }

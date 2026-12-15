@@ -30,5 +30,12 @@
     "bytes": 52703
   },
   "texto_sha256": "b9f6b5198811815bdb81d44abc52c13434cae538484aa1e0644e170689e34619",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL): incisos c) y d) de la Resolución INAES 1659/16 (T.O. Resol.",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

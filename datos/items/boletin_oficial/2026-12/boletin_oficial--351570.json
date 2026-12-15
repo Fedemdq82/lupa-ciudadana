@@ -30,5 +30,12 @@
     "bytes": 52720
   },
   "texto_sha256": "1bfcbec6d7aedd6029da1507499034604727f616ffe29280b864bf8a6cee1819",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1473/2026 (MINISTERIO PÚBLICO): Nómbrase FISCAL ANTE LOS JUZGADOS NACIONALES EN LO CRIMINAL Y CORRECCIONAL DE LA CAPITAL FEDERAL, FISCALÍA N° 53, al doctor Facundo Jesús SORIANO (D.N.I. N° 30…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

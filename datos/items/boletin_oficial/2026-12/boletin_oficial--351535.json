@@ -30,5 +30,12 @@
     "bytes": 53435
   },
   "texto_sha256": "0fe5a18d56f85026406b141affb13792898ecc946b1357e19d5073a7cc56ad56",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): Aviso Oficial - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

@@ -30,5 +30,32 @@
     "bytes": 73925
   },
   "texto_sha256": "f051b50ead8cd9d27b1338d2d595cc32b60feb55da9353b5ee140b93a5ba9a61",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, precios, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "precios",
+      "servicios"
+    ],
+    "resumen": "Resolución 2164/2026 (MINISTERIO DE ECONOMÍA): Hácese lugar parcialmente al recurso de alzada interpuesto por la Empresa de Transporte de Energía Eléctrica por Distribución Troncal del Noroeste Argentino So…"
+  },
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Revisión tarifaria quinquenal del transporte de energía eléctrica: recurso de alzada sobre la remuneración de TRANSNOA S.A.",
+    "importancia": 3,
+    "motivo_importancia": "Resuelve el recurso de alzada de TRANSNOA S.A. contra la resolución 311/2025 del ex ENRE, que fijó la remuneración de la concesionaria para el período de RQT mayo 2025 – abril 2030. Alcanza a una concesión de transporte eléctrico y a su remuneración tarifaria; el texto recibido (truncado a 6000 caracteres) no indica el resultado final ni el monto de los cargos resultantes, por lo que el alcance sobre usuarios se estima acotado.",
+    "afectados": [
+      "Empresa de Transporte de Energía Eléctrica por Distribución Troncal del Noroeste Argentino S.A. (TRANSNOA S.A.)",
+      "usuarios del servicio de transporte de energía eléctrica en el área de concesión de TRANSNOA S.A. (alcanzados por los cargos tarifarios)"
+    ],
+    "ambito_territorial": "Área de concesión de TRANSNOA S.A. (Noroeste Argentino; provincias no detalladas en el texto recibido)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:09:33+00:00"
+  }
 }

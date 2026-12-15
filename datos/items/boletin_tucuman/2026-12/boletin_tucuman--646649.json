@@ -32,5 +32,39 @@
     "bytes": 7966
   },
   "texto_sha256": "ed76bff82589450e8bccd887da1638b7999a18a17777039bff13ace2e1549db3",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: precios, derechos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "precios",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 4213 (IPVYDU): punto 10), establece lo siguiente: \"...Quedará sin cobertura el adherente que no abona una cuota de amortización hasta el día del último vencimiento previsto."
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Resolución individual que rechaza la cancelación de una vivienda del plan \"250 Viviendas e Infraestructura en Famaillia\" y el beneficio de Fondo de Reserva por Fallecimiento e Incendio",
+    "importancia": 1,
+    "motivo_importancia": "Resolución individual que rechaza un pedido de cancelación de una vivienda de un único plan por fallecimiento de la titular, por cuotas impagas al momento del fallecimiento; no tiene efecto general sobre la población.",
+    "afectados": [
+      "familiar solicitante de la cancelación de la vivienda (heredero de la titular fallecida)",
+      "adjudicatarios del plan 250 Viviendas e Infraestructura en Famaillia"
+    ],
+    "ambito_territorial": "Famaillia, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:21:44+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Resolución individual que rechaza un pedido de cancelación de una vivienda de un único plan por fallecimiento de la titular, por cuotas impagas al momento del fallecimiento; no tiene efecto general sobre la población.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 4213 (IPVYDU): punto 10), establece lo siguiente: \"...Quedará sin cobertura el adherente que no abona una cuota de amortización hasta el día del último vencimiento previsto.",
+    "fecha": "2026-12-15T16:21:44+00:00"
+  }
 }

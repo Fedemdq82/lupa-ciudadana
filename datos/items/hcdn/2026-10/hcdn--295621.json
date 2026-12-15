@@ -35,5 +35,21 @@
   "id": "hcdn--295621",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:34+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Sostenibilidad y financiamiento del sistema de salud (proyecto de ley 5727-D-2026)",
+    "importancia": 3,
+    "motivo_importancia": "El título indica modificaciones a las leyes 25413, 23349 y 27541, que según su número corresponden a impuestos (débitos y créditos bancarios, IVA) y a una ley de emergencia pública. El texto no fue provisto, por lo que no se conoce el monto del impacto fiscal ni el alcance de los cambios; se asigna importancia 3 por esa falta de información.",
+    "afectados": [
+      "beneficiarios del sistema de salud",
+      "agentes del sistema de salud",
+      "contribuyentes alcanzados por los impuestos modificados"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:45:25+00:00"
+  }
 }

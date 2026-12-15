@@ -36,5 +36,22 @@
   "id": "hcdn--295886",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:17+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Derecho a la identidad de origen y Banco Nacional de Datos Genéticos",
+    "importancia": 2,
+    "motivo_importancia": "El título indica que garantiza el derecho a la identidad de origen a personas nacidas en el territorio nacional y modifica la Ley 26548 (Banco Nacional de Datos Genéticos). No hay texto disponible, así que no se puede determinar el alcance de las modificaciones; se asigna importancia 2 por falta de datos.",
+    "afectados": [
+      "personas nacidas en el territorio nacional",
+      "personas que buscan conocer su origen biológico",
+      "familias vinculadas a casos de filiación",
+      "Banco Nacional de Datos Genéticos"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:09:38+00:00"
+  }
 }

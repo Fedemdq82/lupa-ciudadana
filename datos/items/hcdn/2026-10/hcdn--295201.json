@@ -36,5 +36,20 @@
   "id": "hcdn--295201",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:53+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Pensión no contributiva por discapacidad: compatibilidad con actividad laboral o productiva",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto propone que la pensión no contributiva por discapacidad sea compatible con el ejercicio de una actividad laboral o productiva y modifica las leyes 13478 y 27793. No hay texto disponible, así que no se puede determinar el alcance ni los requisitos; se asigna importancia 3 por ser una modificación de un beneficio nacional de alcance sectorial.",
+    "afectados": [
+      "personas con discapacidad que perciben pensión no contributiva por discapacidad",
+      "personas con discapacidad que realizan o podrían realizar actividades laborales o productivas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:22:48+00:00"
+  }
 }

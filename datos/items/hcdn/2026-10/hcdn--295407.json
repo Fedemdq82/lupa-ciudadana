@@ -36,5 +36,20 @@
   "id": "hcdn--295407",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:47+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Economías regionales: programa de sostenimiento del sector yerbatero",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto propone crear un programa extraordinario destinado al sector yerbatero, lo que alcanza a una cadena productiva específica. No hay texto disponible con medidas, montos ni plazos, por lo que el alcance concreto no puede determinarse más allá del título.",
+    "afectados": [
+      "productores de yerba mate",
+      "industria yerbatera"
+    ],
+    "ambito_territorial": "todo el país (proyecto nacional; el texto no está disponible para precisar las provincias alcanzadas)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:32:20+00:00"
+  }
 }

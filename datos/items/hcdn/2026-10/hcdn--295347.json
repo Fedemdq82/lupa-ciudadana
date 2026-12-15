@@ -35,5 +35,20 @@
   "id": "hcdn--295347",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Evaluación de impacto demográfico de medidas del Estado nacional (IMDEPOL)",
+    "importancia": 2,
+    "motivo_importancia": "El título indica que establece la obligatoriedad de un informe de impacto demográfico (IMDEPOL) para el Estado Nacional, pero no hay texto disponible que detalle qué medidas alcanza, qué contenido exige ni qué organismos intervienen; por eso se asigna la importancia más baja compatible con lo que dice el título.",
+    "afectados": [
+      "organismos del Estado Nacional",
+      "población alcanzada por medidas del Estado nacional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:27:48+00:00"
+  }
 }

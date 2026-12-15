@@ -30,5 +30,31 @@
     "bytes": 60225
   },
   "texto_sha256": "e1f3d3524f2053c6b73af5fcfbeac499443a642f354bd7b98151267cbb41f004",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición 1100/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Procédase al registro del acuerdo y anexo obrantes en los documentos Nros."
+  },
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Registro de acuerdo salarial de negociación colectiva (modificaciones salariales en el marco del CCT 714/15)",
+    "importancia": 3,
+    "motivo_importancia": "Registra un acuerdo salarial entre UPJET y dos empresas de telecomunicaciones (Telefónica Móviles Argentina y Telecom Argentina) que modifica salarios del personal jerárquico alcanzado por el CCT 714/15; el alcance se limita a las empresas signatarias y al ámbito de la personería gremial del sindicato.",
+    "afectados": [
+      "Personal jerárquico de empresas de telecomunicaciones representado por UPJET",
+      "Telefónica Móviles Argentina S.A.",
+      "Telecom Argentina S.A."
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:12:33+00:00"
+  }
 }

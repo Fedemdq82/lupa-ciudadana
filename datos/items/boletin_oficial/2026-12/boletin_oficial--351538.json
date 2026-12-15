@@ -30,5 +30,12 @@
     "bytes": 53425
   },
   "texto_sha256": "6f0f21f893851663424c04d7429a577c81162dab6ec1b76c8ed4ee2d99c48026",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sanción a un particular",
+    "regla": "aplicase (al|a la) |aplicar (al|a la) (senor|senora|firma|empresa)",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (ENTE NACIONAL DE COMUNICACIONES): Aplicar al señor Norberto Miguel YONAR, titular de la licencia del servicio de comunicación audiovisual de radiodifusión sonora por modulación de frecuencia qu…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

@@ -32,5 +32,31 @@
     "bytes": 5900
   },
   "texto_sha256": "ae30edeeef45b0c16625039bbd18d0e737046236ea9a6d0548bc2ee368ff23b6",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fideicomiso con fondos públicos",
+    "regla": "fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 100/10 (Comuna Rural El Sacrificio): FIDEICOMISO FONDO FIDUCIARIO COMUNA DE EL SACRIFICIO."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Constitución de fideicomiso de administración de fondos de la Comuna Rural El Sacrificio",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a la Comuna Rural El Sacrificio y a la Caja Popular de Ahorros de la Provincia como fiduciario; crea un fideicomiso para administrar fondos cedidos por la comuna, destinados a préstamos según la Ley 8.773 y a recursos nacionales y provinciales transferidos a la comuna. Es un alcance de un solo organismo local.",
+    "afectados": [
+      "Comuna Rural El Sacrificio",
+      "Caja Popular de Ahorros de la Provincia (fiduciario)"
+    ],
+    "ambito_territorial": "Comuna Rural El Sacrificio, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:16:37+00:00"
+  }
 }

@@ -35,5 +35,22 @@
   "id": "hcdn--295779",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:26+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Control sanitario y trazabilidad de carne porcina importada; prohibición de ingreso de productos obtenidos con ractopamina",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto, según su título, establece un régimen de control sanitario y trazabilidad para la carne porcina importada y prohíbe el ingreso de productos obtenidos con ractopamina, lo que alcanza al sector porcino y a los importadores de esos productos. No se dispone del texto articulado, por lo que el alcance concreto es incierto; se asigna importancia 3 por efecto sectorial acotado.",
+    "afectados": [
+      "importadores de carne porcina y productos derivados",
+      "productores porcinos nacionales",
+      "establecimientos frigoríficos y de procesamiento de carne porcina",
+      "consumidores de carne porcina"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:01:39+00:00"
+  }
 }

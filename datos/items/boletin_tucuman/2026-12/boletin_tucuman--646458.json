@@ -32,5 +32,32 @@
     "bytes": 5925
   },
   "texto_sha256": "2a59994f20ccbeb6fcc68674b80f76468cc02d3246848911c51a658f9df65830",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fideicomiso con fondos públicos",
+    "regla": "fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 100/10 (Comuna Rural Alpachiri y El Molino): FIDEICOMISO FONDO FIDUCIARIO COMUNA DE ALPACHIRI Y EL MOLINO."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Fideicomiso de administración de fondos de préstamos y transferencias de una comuna rural",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a una comuna rural de Tucumán, que constituye un fideicomiso de administración con la Caja Popular de Ahorros de la Provincia como fiduciario, para aplicar fondos cedidos a los fines de la Ley 8.773 y recursos nacionales y provinciales transferidos a la comuna, por un plazo de seis años. Es de alcance local y limitado a un organismo.",
+    "afectados": [
+      "Comuna Rural Alpachiri y El Molino",
+      "Caja Popular de Ahorros de la Provincia (fiduciario)",
+      "Habitantes de la comuna Alpachiri y El Molino"
+    ],
+    "ambito_territorial": "Comuna Rural Alpachiri y El Molino, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:17:15+00:00"
+  }
 }

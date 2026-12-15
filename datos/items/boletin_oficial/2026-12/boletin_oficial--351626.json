@@ -30,5 +30,12 @@
     "bytes": 53144
   },
   "texto_sha256": "2b6277cbdbf0697b2601e09c2cac78052253e5fbebd1bc55c91b02b9f3d82d11",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1113/2026 (ENTE NACIONAL DE COMUNICACIONES): CANCELAR la Licencia y el Registro para la prestación del Servicio de Valor Agregado - Acceso a Internet, oportunamente otorgados a la firma MACRO INTELL S.A.…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

@@ -36,5 +36,22 @@
   "id": "hcdn--296166",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:25+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Acceso a la justicia previsional y procedimiento administrativo de reclamos ante la ANSES",
+    "importancia": 4,
+    "motivo_importancia": "El proyecto, según su sumario oficial, establece un procedimiento administrativo y judicial para reclamos previsionales ante la ANSES, con sujeción automática a la doctrina de la Corte Suprema y a plenarios de la Cámara Federal de la Seguridad Social, y busca acelerar el cobro de reajustes de jubilados y pensionados. Alcanzaría a quienes litigan o reclaman ante la ANSES y a un grupo amplio de jubilados y pensionados. Se clasifica solo con el título y el sumario, sin texto del articulado.",
+    "afectados": [
+      "jubilados y pensionados del sistema nacional de seguridad social",
+      "personas que litigan o reclaman beneficios previsionales ante la ANSES",
+      "ANSES",
+      "abogados y litigantes del fuero previsional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:24:17+00:00"
+  }
 }

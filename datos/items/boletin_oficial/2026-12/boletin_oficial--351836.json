@@ -30,5 +30,36 @@
     "bytes": 54651
   },
   "texto_sha256": "6ed341fab4e3138354294c214af9cf975575841569f7ebe6ce26f5848ceffd08",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición 169/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO): Dar por finalizadas las funciones que le fueran asignadas oportunamente al señor Orlando Germán MEDINA (CUIL N° 20-14959154-1) en el cargo de Coordinador y Sup…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Personal de ARCA: finalización de funciones y traslado de un agente",
+    "importancia": 1,
+    "motivo_importancia": "Acto interno que da por finalizadas las funciones de un agente de ARCA en un cargo de la Dirección de Tecnología y dispone su traslado a la sede de la Subdirección General de Sistemas y Telecomunicaciones. No tiene efecto general sobre la población.",
+    "afectados": [
+      "Un agente de la Agencia de Recaudación y Control Aduanero"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:11:24+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Acto interno que da por finalizadas las funciones de un agente de ARCA en un cargo de la Dirección de Tecnología y dispone su traslado a la sede de la Subdirección General de Sistemas y Telecomunicaciones. No tiene efecto general sobre la población.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Disposición 169/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO): Dar por finalizadas las funciones que le fueran asignadas oportunamente al señor Orlando Germán MEDINA (CUIL N° 20-14959154-1) en el cargo de Coordinador y Sup…",
+    "fecha": "2026-12-15T16:11:24+00:00"
+  }
 }

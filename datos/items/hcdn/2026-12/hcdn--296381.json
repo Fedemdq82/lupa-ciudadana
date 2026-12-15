@@ -36,5 +36,19 @@
   "id": "hcdn--296381",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:45:01+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Sinceramiento de intereses (proyecto de ley; contenido no disponible)",
+    "importancia": 2,
+    "motivo_importancia": "Los datos disponibles solo incluyen el título \"Sinceramiento de intereses\" y no hay texto ni detalle de alcance, destinatarios ni efectos. Se asigna importancia 2 por falta de información, sin poder determinar si el alcance es general o limitado.",
+    "afectados": [
+      "No especificados en los datos disponibles"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:38:30+00:00"
+  }
 }

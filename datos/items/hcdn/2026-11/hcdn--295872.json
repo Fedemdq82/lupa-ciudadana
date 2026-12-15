@@ -36,5 +36,21 @@
   "id": "hcdn--295872",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:19+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Programa nacional de concientización, detección temprana y abordaje integral del síndrome de Tourette",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone crear un programa nacional sobre concientización, detección temprana y abordaje integral del síndrome de Tourette. Solo se dispone del título, sin texto articulado, por lo que no se conocen las obligaciones ni los recursos previstos; se asigna la importancia más baja compatible con lo que dice.",
+    "afectados": [
+      "personas con síndrome de Tourette",
+      "familias de personas con síndrome de Tourette",
+      "equipos de salud"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:08:44+00:00"
+  }
 }

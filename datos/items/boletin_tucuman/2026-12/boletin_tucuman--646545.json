@@ -32,5 +32,34 @@
     "bytes": 4657
   },
   "texto_sha256": "6a0c5682162ecf4e8e6ca04016518eb9d95619998994867fa8a03f95f0a05aad",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 4793 (DGC): DGC"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Resolución de la DGC sin texto disponible para determinar el asunto",
+    "importancia": 1,
+    "motivo_importancia": "Solo se dispone del título y el organismo (DGC); el texto no muestra a quién alcanza ni qué cambia. Se asigna la importancia mínima compatible con los datos disponibles.",
+    "afectados": [
+      "No determinable con los datos disponibles"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:19:42+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Solo se dispone del título y el organismo (DGC); el texto no muestra a quién alcanza ni qué cambia. Se asigna la importancia mínima compatible con los datos disponibles.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 4793 (DGC): DGC",
+    "fecha": "2026-12-15T16:19:42+00:00"
+  }
 }

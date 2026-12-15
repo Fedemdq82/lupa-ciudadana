@@ -34,5 +34,20 @@
   "id": "hcdn--296136",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por aniversario de diario en Entre Ríos",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa beneplácito por el 125º aniversario del diario \"El Debate Pregón\", conmemorado el 12 de noviembre de 2026; no crea obligaciones ni derechos generales.",
+    "afectados": [
+      "lectores y comunidad de la provincia de Entre Ríos",
+      "personal del diario El Debate Pregón"
+    ],
+    "ambito_territorial": "Entre Ríos",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:23:26+00:00"
+  }
 }

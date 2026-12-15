@@ -34,5 +34,19 @@
   "id": "hcdn--296281",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Repudio a una condena judicial impuesta en la República Islámica de Irán a una cantante por actuar sin hiyab",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa repudio a una condena contra una cantante iraní; no tiene efectos normativos para la población argentina y no crea derechos ni obligaciones.",
+    "afectados": [
+      "Parastoo Ahmadi (cantante condenada en Irán)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:31:43+00:00"
+  }
 }

@@ -30,5 +30,29 @@
     "bytes": 56841
   },
   "texto_sha256": "cf4bc3db478bf57ceda357bba76d870f2d0c98ddba51a615cc08f42ee9353a65",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 1,
+    "senales": [
+      "impuestos"
+    ],
+    "resumen": "Resolución General 14/2026 (COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77): Establécese para el período fiscal 2027, las fechas de vencimiento para la presentación mensual de la declaración jurada –Formularios CM03 y CM04– y pago del i…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Vencimientos de declaraciones juradas y pago mensual y anual del impuesto sobre los ingresos brutos (Convenio Multilateral), período fiscal 2027",
+    "importancia": 3,
+    "motivo_importancia": "Fija el calendario 2027 de vencimientos mensuales (según el dígito verificador de la CUIT) y el vencimiento de la DDJJ anual 2026 (30/6/2027) para contribuyentes del impuesto sobre los ingresos brutos bajo el Convenio Multilateral; es regulación técnica con consecuencias visibles para quienes alcanza, sin cambiar alcuotas ni bases.",
+    "afectados": [
+      "contribuyentes del impuesto sobre los ingresos brutos comprendidos en el Convenio Multilateral"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:07:10+00:00"
+  }
 }

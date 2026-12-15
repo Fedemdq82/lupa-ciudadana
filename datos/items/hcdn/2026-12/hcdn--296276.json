@@ -34,5 +34,20 @@
   "id": "hcdn--296276",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Repudio a la prohibición de incluir nombres propios de mujeres en documentos oficiales en Afganistán",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa repudio de la Cámara de Diputados por una decisión de las autoridades talibanas de Afganistán. No tiene efectos normativos sobre la población argentina; el texto disponible es solo el título y el sumario, sin articulado, por lo que se asigna la importancia mínima compatible con lo que informa.",
+    "afectados": [
+      "mujeres afganas",
+      "Cámara de Diputados de la Nación (emisora de la declaración)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:31:27+00:00"
+  }
 }

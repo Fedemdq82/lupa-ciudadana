@@ -34,5 +34,19 @@
   "id": "hcdn--295864",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:22+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Repudio a un ataque transfóbico contra mujeres travestis y trans en Palermo (diversidad de género)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa repudio a un hecho de violencia; no crea obligaciones ni derechos generales. Solo se dispone de título y sumario, sin texto del articulado, por lo que se asigna la importancia más baja compatible con lo que dice.",
+    "afectados": [
+      "mujeres travestis y trans víctimas del ataque en Palermo"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:08:07+00:00"
+  }
 }

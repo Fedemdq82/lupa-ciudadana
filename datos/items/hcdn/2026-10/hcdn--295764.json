@@ -34,5 +34,21 @@
   "id": "hcdn--295764",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:37+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Listado de medicamentos esenciales para enfermedades vasculares en el primer nivel de atención (pedido de informes sobre la Resolución 1447/2026)",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de comunicación que solicita al Poder Ejecutivo información sobre la modificación del listado de medicamentos esenciales para enfermedades vasculares en el primer nivel de atención. No modifica por sí mismo derechos ni obligaciones; el alcance depende de la resolución 1447/2026, cuyo texto no se incluye, por lo que se asigna la importancia mínima compatible con los datos disponibles.",
+    "afectados": [
+      "pacientes con enfermedades vasculares",
+      "efectores del primer nivel de atención",
+      "Poder Ejecutivo nacional (destinatario del pedido de informes)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:55:33+00:00"
+  }
 }

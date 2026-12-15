@@ -36,5 +36,21 @@
   "id": "hcdn--295553",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:38+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Creación de un Observatorio de Precios y Disponibilidad de Insumos, Bienes y Servicios en el ámbito del INDEC, y derogación parcial del Decreto 70/2023",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto crea un observatorio dentro del INDEC para seguir precios y disponibilidad de insumos, bienes y servicios, y deroga parcialmente el Decreto 70/2023. El alcance de la derogación parcial no surge del título ni del sumario, y no hay texto disponible para precisar a qué normas o sectores alcanza, por lo que se asigna la importancia acotada compatible con los datos.",
+    "afectados": [
+      "consumidores",
+      "proveedores de bienes, insumos y servicios",
+      "INDEC"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:40:23+00:00"
+  }
 }

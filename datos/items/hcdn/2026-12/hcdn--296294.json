@@ -35,5 +35,20 @@
   "id": "hcdn--296294",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Pedido de informes sobre el alcance económico y fiscal de la adhesión al RIGI del proyecto Argentina LNG",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre el alcance económico y fiscal de la adhesión del proyecto Argentina LNG al RIGI; no crea ni modifica obligaciones y alcanza a un proyecto puntual. No hay texto de comienzo disponible, así que la clasificación se basa solo en el título y el sumario.",
+    "afectados": [
+      "Poder Ejecutivo nacional",
+      "proyecto Argentina LNG"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:32:42+00:00"
+  }
 }

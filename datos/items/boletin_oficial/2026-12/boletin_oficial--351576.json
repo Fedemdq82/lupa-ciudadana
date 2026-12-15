@@ -30,5 +30,12 @@
     "bytes": 52724
   },
   "texto_sha256": "d0d46d90cb0f4939dbf7c4caebf2722f7fa30ba91a74188871bc6ff00528a511",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1478/2026 (MINISTERIO PÚBLICO): Nómbrase FISCAL ANTE LOS JUZGADOS NACIONALES EN LO CRIMINAL Y CORRECCIONAL DE LA CAPITAL FEDERAL, FISCALÍA N° 55, a la doctora Alejandra Leonor PÉREZ (D.N.I. N…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

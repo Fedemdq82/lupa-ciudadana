@@ -36,5 +36,22 @@
   "id": "hcdn--295233",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:53+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Control de DNU: proyecto de resolución que pide rechazar y declarar la nulidad absoluta del DNU 366/2025, que modifica las leyes 346, 25871, 24521 y 26206",
+    "importancia": 3,
+    "motivo_importancia": "Es un proyecto de resolución en trámite que no modifica normas por sí mismo. Su objeto es el DNU 366/2025, que según su título modifica las leyes 346, 25871 (migraciones), 24521 (educación superior) y 26206 (educación nacional), por lo que el alcance potencial recae sobre regímenes migratorios y educativos. El texto disponible no permite determinar el número de personas alcanzadas, por lo que se asigna importancia 3.",
+    "afectados": [
+      "personas extranjeras migrantes",
+      "estudiantes y instituciones de educación superior",
+      "universidades nacionales",
+      "Congreso de la Nación (control de DNU)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:24:51+00:00"
+  }
 }

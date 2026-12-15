@@ -32,5 +32,12 @@
     "bytes": 6628
   },
   "texto_sha256": "bbb73aae3255ee67eb0e7f4ce5d65454f6e4ab22473ec591132c0f836f9e1d92",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Recurso de un particular",
+    "regla": "rechazase|rechazanse|rechazar\\b|recurso\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución 4312 (IPVYDU): RECHAZAR el Recurso de Reconsideración interpuesto por la Señora Medina, Berta Guillermina DNI N° 10.016.588, en contra de la Resolución N° 02557/2013 correspo…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

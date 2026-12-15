@@ -30,5 +30,12 @@
     "bytes": 53714
   },
   "texto_sha256": "030cbc5f0f94b640e59cd03173ae8c95fcd6b8a4a458484ad7cb0e6197c9be06",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Comunicación \"A\" 8519/2026 (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): “- No formular observaciones, en el marco de la restricción contenida en el punto 2.1. del texto ordenado sobre Financiamiento al Sector Público no Financiero,…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

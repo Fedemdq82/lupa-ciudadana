@@ -30,5 +30,29 @@
     "bytes": 52224
   },
   "texto_sha256": "953e673c768eac8effff00e9e6349e1eaf6e0204421a07ebd156d0e9aa1db174",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: leyes",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Decreto 1495/2026: Promúlgase la Ley N° 27.831."
+  },
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Promulgación de la Ley N° 27.831 (contenido no informado en el texto)",
+    "importancia": 1,
+    "motivo_importancia": "El decreto solo promulga la Ley N° 27.831, sancionada por el Congreso el 19/11/2026, y no describe su contenido ni a quiénes alcanza. Por falta de datos, se asigna importancia 1; el alcance real depende del texto de la ley, que no está incluido.",
+    "afectados": [
+      "No surge del texto (depende del contenido de la Ley 27.831)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:06:33+00:00"
+  }
 }

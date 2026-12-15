@@ -37,5 +37,20 @@
   "id": "hcdn--295551",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:38+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Régimen de agencias de viajes y garantía del turista; derogación parcial del Decreto 70/2023",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto propone un régimen para agencias de viajes y una garantía para turistas, y deroga parcialmente el Decreto 70/2023. Alcanza al sector turístico de agencias de viajes y a quienes contratan sus servicios. No hay texto disponible para precisar obligaciones concretas, por lo que se asigna importancia 3 por alcance sectorial.",
+    "afectados": [
+      "agencias de viajes",
+      "turistas usuarios de servicios de agencias de viajes"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:40:11+00:00"
+  }
 }

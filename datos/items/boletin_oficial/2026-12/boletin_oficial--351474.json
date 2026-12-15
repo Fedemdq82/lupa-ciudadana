@@ -30,5 +30,30 @@
     "bytes": 62622
   },
   "texto_sha256": "d5f13934585e5b0168d37bc8e18ef6c4eae39db5ea2e0ed438c84557a7b32d1d",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Resolución 1072/2026 (ENTE NACIONAL DE COMUNICACIONES): Apruébase la segunda adecuación del CUATROCIENTOS DIECISIETE COMA DIECISEIS POR CIENTO (417,16%) de los presupuestos asignados a los ítems del Plan de Inversió…"
+  },
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Adecuación de Aportes No Reembolsables (ANR) de un proyecto de internet en barrios populares (RENABAP), financiado con fondos del Servicio Universal",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a una beneficiaria identificada (NOR NET S.R.L.) y al monto de ANR de su proyecto de despliegue de internet en barrios populares; ajusta presupuestos de ítems no ejecutados. Solo se recibieron los primeros 6000 caracteres, por lo que no se conocen los considerandos finales ni la parte resolutiva completa.",
+    "afectados": [
+      "NOR NET S.R.L. (beneficiaria del ANR)",
+      "habitantes de villas y asentamientos inscriptos en el RENABAP"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:01:24+00:00"
+  }
 }

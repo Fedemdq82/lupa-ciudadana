@@ -34,5 +34,19 @@
   "id": "hcdn--295996",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:28+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Designación de Defensor Público Oficial federal (solicitud de acuerdo al Senado)",
+    "importancia": 1,
+    "motivo_importancia": "Solicita al Senado el acuerdo para designar a Brian Ezequiel Gallo como Defensor Público Oficial federal con jurisdicción en el distrito federal de Rosario y asiento en San Lorenzo, Santa Fe. Es una designación individual de un funcionario, sin efecto general sobre derechos u obligaciones.",
+    "afectados": [
+      "Personas con causas en el fuero federal del distrito de Rosario que sean asistidas por la Defensoría Pública Oficial"
+    ],
+    "ambito_territorial": "Provincia de Santa Fe (distrito federal de Rosario, asiento en San Lorenzo)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:58:14+00:00"
+  }
 }

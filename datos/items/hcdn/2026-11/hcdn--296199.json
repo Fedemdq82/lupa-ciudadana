@@ -34,5 +34,20 @@
   "id": "hcdn--296199",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:20+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de festival internacional",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que declara de interés el VIII Festival Internacional \"Mujeres Tierra Roja\" a realizarse el 7 de noviembre de 2026 en Posadas; es un acto ceremonial sin efecto normativo general.",
+    "afectados": [
+      "organizadores del festival",
+      "público asistente"
+    ],
+    "ambito_territorial": "Ciudad de Posadas, provincia de Misiones",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:26:39+00:00"
+  }
 }

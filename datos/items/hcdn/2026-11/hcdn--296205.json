@@ -36,5 +36,23 @@
   "id": "hcdn--296205",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Régimen de protección y desarrollo estratégico del sistema nuclear argentino",
+    "importancia": 4,
+    "motivo_importancia": "El proyecto crea un marco legal permanente para el sistema nuclear, con declaración de interés público, inenajenabilidad de activos, control estatal de empresas y mayorías agravadas para decisiones irreversibles, y menciona proyectos concretos (cuarta central nuclear, planta de agua pesada, minería de uranio, reactores RA-10 y CAREM). Alcanza a un sector completo, aunque la clasificación se basa solo en el sumario oficial, sin texto articulado.",
+    "afectados": [
+      "entidades del sistema nuclear argentino",
+      "empresas estatales del sector nuclear",
+      "trabajadores del sector nuclear",
+      "empresas de minería de uranio",
+      "proveedores de la cadena de la industria nuclear"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:27:05+00:00"
+  }
 }

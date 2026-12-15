@@ -32,5 +32,32 @@
     "bytes": 5895
   },
   "texto_sha256": "fde4bf1c7f7a43cf71ffd9958302932cc8ed26116edfc85b51f7f76ee20ee765",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fideicomiso con fondos públicos",
+    "regla": "fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 100/10 (Comuna Rural El Manantial): FIDEICOMISO FONDO FIDUCIARIO COMUNA DE EL MANANTIAL."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Fideicomiso de administración de fondos de la Comuna Rural El Manantial",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a una única comuna rural de Tucumán y a los fondos que esa comuna cede a un fideicomiso administrado por la Caja Popular de Ahorros de la Provincia, destinados a préstamos regidos por la Ley 8.773 y a recursos nacionales y provinciales transferidos por la comuna. Es un aviso de trámite de inscripción, con plazo de seis años.",
+    "afectados": [
+      "Comuna Rural El Manantial",
+      "Caja Popular de Ahorros de la Provincia (fiduciario)",
+      "habitantes de la comuna de El Manantial"
+    ],
+    "ambito_territorial": "Comuna Rural El Manantial, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:16:55+00:00"
+  }
 }

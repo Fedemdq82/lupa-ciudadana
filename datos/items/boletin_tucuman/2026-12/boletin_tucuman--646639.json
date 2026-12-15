@@ -32,5 +32,30 @@
     "bytes": 7476
   },
   "texto_sha256": "8873a102d68758372f24bad13e65881ee78a897a9ec734692c63713fc70afd60",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, impuestos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "impuestos"
+    ],
+    "resumen": "Decreto 3141/3 (MEyP): Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido en el Decreto N° 1525/3 (ME)-2023 y su modificatorio."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Prórroga de alícuota reducida del Impuesto sobre los Ingresos Brutos para ventas a consumidores finales de determinadas actividades",
+    "importancia": 3,
+    "motivo_importancia": "Prorroga hasta el 31/12/2027 una alícuota reducida de Ingresos Brutos (2,5%) para ventas a consumidores finales de actividades de los códigos 154110, 154120, 154191 y 154199, para contribuyentes con ingresos atribuibles a Tucumán por debajo de un monto fijado en el decreto, y actualiza ese monto de referencia. Efecto sectorial acotado en el ámbito provincial.",
+    "afectados": [
+      "contribuyentes del Impuesto sobre los Ingresos Brutos de Tucumán en las actividades 154110, 154120, 154191 y 154199 del Nomenclador de Actividades que realizan ventas a consumidores finales y cuyos ingresos atribuibles a la provincia no superan los montos fijados"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:21:31+00:00"
+  }
 }

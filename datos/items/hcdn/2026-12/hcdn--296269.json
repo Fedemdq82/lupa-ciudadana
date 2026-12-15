@@ -35,5 +35,21 @@
   "id": "hcdn--296269",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Tránsito: exámenes para licencias nacionales de conducir adaptados a personas con TDAH y dislexia (modificación del art. 14 de la Ley 24449)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto modifica el artículo 14 de la Ley de Tránsito 24449 para establecer exámenes adaptados a personas con TDAH y dislexia al obtener licencias nacionales de conducir. Alcanza a un grupo específico de solicitantes. No se dispone del texto del articulado, por lo que el alcance concreto de las adaptaciones no puede precisarse; se asigna importancia 2 por ser un cambio acotado a un grupo determinado.",
+    "afectados": [
+      "personas con TDAH que solicitan o renuevan licencia nacional de conducir",
+      "personas con dislexia que solicitan o renuevan licencia nacional de conducir",
+      "organismos expedidores de licencias de conducir"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:30:52+00:00"
+  }
 }

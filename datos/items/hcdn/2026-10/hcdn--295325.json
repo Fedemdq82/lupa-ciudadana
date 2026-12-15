@@ -34,5 +34,19 @@
   "id": "hcdn--295325",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Despidos de trabajadores del Grupo Mirgor (proyecto de declaración de repudio)",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de declaración que expresa repudio por despidos de trabajadores de un grupo empresarial. No tiene efecto normativo general y el texto disponible no indica la cantidad de trabajadores alcanzados, por lo que se asigna la importancia más baja compatible con los datos.",
+    "afectados": [
+      "trabajadores despedidos del Grupo Mirgor"
+    ],
+    "ambito_territorial": "nacional; el título y el comienzo del texto no especifican provincia ni municipio",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:26:11+00:00"
+  }
 }

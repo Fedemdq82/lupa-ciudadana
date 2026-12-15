@@ -35,5 +35,20 @@
   "id": "hcdn--295786",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:25+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Pedido de informes sobre el cierre de la farmacia propia de la Base Naval Puerto Belgrano y del policonsultorio de Punta Alta",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que pide informes al Poder Ejecutivo sobre el cierre de una farmacia y un policonsultorio de un organismo naval, con alcance acotado a un establecimiento y su área local. No modifica normas ni derechos generales. El texto completo no fue provisto, por lo que la clasificación se basa en el título y el sumario.",
+    "afectados": [
+      "personal y familias con cobertura en la farmacia y el policonsultorio de la Base Naval Puerto Belgrano",
+      "habitantes de Punta Alta que utilizan el policonsultorio"
+    ],
+    "ambito_territorial": "Partido de Coronel de Marina Leonardo Rosales, provincia de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:02:13+00:00"
+  }
 }

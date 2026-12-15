@@ -34,5 +34,20 @@
   "id": "hcdn--295686",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:41+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por evento deportivo-recreativo (13.ª edición de \"Charata Marcha y Pedalea\")",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración que expresa beneplácito por una actividad recreativa local en la localidad de Charata, Chaco, el 25 de octubre; no crea ni modifica obligaciones ni derechos.",
+    "afectados": [
+      "vecinos de la localidad de Charata",
+      "participantes de la actividad de marcha y ciclismo"
+    ],
+    "ambito_territorial": "Charata, provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:49:51+00:00"
+  }
 }

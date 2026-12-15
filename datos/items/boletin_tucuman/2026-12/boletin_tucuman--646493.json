@@ -32,5 +32,32 @@
     "bytes": 5893
   },
   "texto_sha256": "6380380aac04290a81b7db46d543f50d6e9f14d2ea9638c6a062d0564dc9d0cc",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fideicomiso con fondos públicos",
+    "regla": "fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 100/10 (Comuna Rural El Naranjito): FIDEICOMISO FONDO FIDUCIARIO COMUNA DE EL NARANJITO."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Fideicomiso de administración de fondos de préstamos y asignación de recursos de una comuna rural",
+    "importancia": 2,
+    "motivo_importancia": "Aviso de inscripción de un contrato de fideicomiso de administración constituido por la Comuna Rural El Naranjito con la Caja Popular de Ahorros de la Provincia como fiduciario, por seis años, para aplicar fondos a convenios de préstamos (Ley 8.773) y recursos nacionales y provinciales transferidos a la comuna. Alcance limitado a un organismo municipal; el texto no informa montos.",
+    "afectados": [
+      "Comuna Rural El Naranjito",
+      "Vecinos de la localidad de El Naranjito",
+      "Caja Popular de Ahorros de la Provincia (fiduciario)"
+    ],
+    "ambito_territorial": "Comuna Rural El Naranjito, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:18:27+00:00"
+  }
 }

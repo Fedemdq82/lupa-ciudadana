@@ -35,5 +35,21 @@
   "id": "hcdn--296053",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:11+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Continuidad operativa del Complejo Hidroeléctrico Futaleufú",
+    "importancia": 2,
+    "motivo_importancia": "Pedido de informes de la Cámara de Diputados al Poder Ejecutivo sobre la continuidad operativa de un único complejo hidroeléctrico en la provincia del Chubut. No modifica normas ni derechos; alcance limitado a un complejo y su zona.",
+    "afectados": [
+      "Complejo Hidroeléctrico Futaleufú",
+      "Poder Ejecutivo nacional",
+      "Población de la zona de influencia del complejo"
+    ],
+    "ambito_territorial": "Provincia del Chubut",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:17:45+00:00"
+  }
 }

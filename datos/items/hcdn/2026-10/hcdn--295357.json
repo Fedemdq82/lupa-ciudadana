@@ -36,5 +36,20 @@
   "id": "hcdn--295357",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:49+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Garantía de acceso a la energía para salud y habitabilidad",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto tiene como objeto garantizar el acceso a la energía en la región patagónica para la salud y la habitabilidad. Solo se dispone del título, sin texto articulado, por lo que no se puede determinar el alcance ni los mecanismos; se asigna la importancia más baja compatible con un alcance regional acotado.",
+    "afectados": [
+      "habitantes de la región patagónica",
+      "establecimientos de salud de la región patagónica"
+    ],
+    "ambito_territorial": "Región Patagónica",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:28:46+00:00"
+  }
 }

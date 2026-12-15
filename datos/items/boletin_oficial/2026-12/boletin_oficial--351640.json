@@ -30,5 +30,12 @@
     "bytes": 52985
   },
   "texto_sha256": "29660152887263a66fa875fef232061ec716d0195f4b320c80f6e5e321c4e419",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Disposición Sintetizada 12354/2026 (ENTE NACIONAL DE COMUNICACIONES): Inscribir a la firma TAURO SOLUTIONS AR SOCIEDAD POR ACCIONES SIMPLIFICADA, como prestador de servicios postales bajo el número de Prestador Postal MIL CUATROC…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

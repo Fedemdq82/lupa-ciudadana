@@ -35,5 +35,19 @@
   "id": "hcdn--295490",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:42+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Obras sociales de las Fuerzas Armadas (OSFA, ex IOSFA): situación de afiliados",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto expresa preocupación por la situación de los afiliados de OSFA (ex IOSFA) de la ciudad de Rosario, sin disponer medidas normativas concretas en el título ni en el texto disponible. El alcance declarado es local, con destinatarios acotados a esa ciudad.",
+    "afectados": [
+      "Afiliados de OSFA (ex IOSFA) en la ciudad de Rosario"
+    ],
+    "ambito_territorial": "Ciudad de Rosario, provincia de Santa Fe",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:36:04+00:00"
+  }
 }

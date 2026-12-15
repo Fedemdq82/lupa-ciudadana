@@ -30,5 +30,12 @@
     "bytes": 52679
   },
   "texto_sha256": "9d666b74f70c9c42d8bdcec3730c14b65586d9fb1b49c91e93ccc9f548fc2ea5",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1453/2026 (MINISTERIO PÚBLICO): Nómbrase DEFENSORA PÚBLICA DE VÍCTIMA CON ASIENTO EN LA PROVINCIA DE CÓRDOBA a la doctora Berenice OLMEDO (D.N.I. N° 30.692.731).",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

@@ -37,5 +37,22 @@
   "id": "hcdn--295344",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Promoción de la natalidad (creación del SIPRODEN) y modificaciones a la Ley de Contrato de Trabajo 20744",
+    "importancia": 3,
+    "motivo_importancia": "Solo se dispone del título y el sumario, que no detallan el contenido. Según el título, crea un sistema nacional de promoción de la natalidad y modifica la Ley 20744 de Contrato de Trabajo, por lo que alcanzaría a personas trabajadoras en relación de dependencia y a empleadores. Sin el texto no puede determinarse el alcance de los cambios, por lo que se asigna la importancia mínima compatible con la información disponible.",
+    "afectados": [
+      "personas trabajadoras en relación de dependencia",
+      "empleadores",
+      "familias",
+      "población en edad reproductiva"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:27:33+00:00"
+  }
 }

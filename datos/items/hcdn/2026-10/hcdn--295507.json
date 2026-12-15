@@ -34,5 +34,19 @@
   "id": "hcdn--295507",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:50+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por aniversario de localidad",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito por el 109° aniversario de la localidad de La Verde, Chaco, a conmemorarse el 12 de octubre de 2026. No tiene efecto normativo general.",
+    "afectados": [
+      "habitantes de La Verde, Chaco"
+    ],
+    "ambito_territorial": "Localidad de La Verde, provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:37:13+00:00"
+  }
 }

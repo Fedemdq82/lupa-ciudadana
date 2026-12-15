@@ -30,5 +30,38 @@
     "bytes": 59994
   },
   "texto_sha256": "00697416eb5d54e11f81f3854158afff1033987e916b6637bf937bf3ec524e65",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, derechos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 1811/2026 (MINISTERIO DE SALUD): Asígnese transitoriamente, a partir del 1º de agosto del 2026, las funciones correspondientes al cargo de Coordinación de Administración de Personal, de la Sub…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Asignación transitoria de funciones de un cargo vacante en la Superintendencia de Servicios de Salud",
+    "importancia": 1,
+    "motivo_importancia": "Resolución interna que asigna transitoriamente las funciones de un cargo vacante de Coordinación de Administración de Personal a un agente de planta permanente de la Superintendencia de Servicios de Salud, sin efecto general sobre la población.",
+    "afectados": [
+      "agente de planta permanente de la Superintendencia de Servicios de Salud asignado al cargo"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:07:01+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Resolución interna que asigna transitoriamente las funciones de un cargo vacante de Coordinación de Administración de Personal a un agente de planta permanente de la Superintendencia de Servicios de Salud, sin efecto general sobre la población.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 1811/2026 (MINISTERIO DE SALUD): Asígnese transitoriamente, a partir del 1º de agosto del 2026, las funciones correspondientes al cargo de Coordinación de Administración de Personal, de la Sub…",
+    "fecha": "2026-12-15T16:07:01+00:00"
+  }
 }

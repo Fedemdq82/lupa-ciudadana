@@ -34,5 +34,22 @@
   "id": "hcdn--295653",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:44+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Derecho penal: modificación de la Ley 14346 de maltrato y actos de crueldad contra animales (penas, multas, nuevas conductas punibles, decomiso e inhabilitación)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto modifica la Ley 14346 en vigencia desde 1954, incrementa penas, establece multas ajustables por el Salario Mínimo Vital y Móvil, incorpora nuevas conductas punibles y destina lo recaudado a refugios; alcanza a las personas que tienen animales a su cargo, a quienes puedan incurrir en las conductas tipificadas y a los refugios de animales. Solo se dispone de título y sumario, por lo que el alcance detallado no pudo verificarse.",
+    "afectados": [
+      "personas que tienen animales a su cargo",
+      "personas alcanzadas por las conductas de maltrato o crueldad animal tipificadas en la ley",
+      "refugios de animales",
+      "Poder Judicial en la aplicación de sanciones penales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:47:40+00:00"
+  }
 }

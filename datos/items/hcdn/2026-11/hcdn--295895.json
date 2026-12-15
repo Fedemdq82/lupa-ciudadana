@@ -35,5 +35,19 @@
   "id": "hcdn--295895",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Pedido de informes sobre gasto de recursos públicos en la misa presidida por el Papa León XIV el 9 de noviembre de 2026",
+    "importancia": 1,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre el uso de recursos públicos en un evento puntual; no modifica derechos ni obligaciones. Solo se dispone del título y sumario, sin texto del cuerpo, por lo que se asigna la importancia mínima compatible con lo que dice.",
+    "afectados": [
+      "Poder Ejecutivo nacional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:10:18+00:00"
+  }
 }

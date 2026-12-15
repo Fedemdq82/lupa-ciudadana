@@ -34,5 +34,21 @@
   "id": "hcdn--295960",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:15+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Obras viales: demora en la convalidación de un proyecto de nudo vial en la intersección de la Ruta Nacional N° 9 y la Ruta Provincial N° 8",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de declaración que expresa preocupación por la demora de Vialidad Nacional en convalidar el proyecto de un nudo vial en un cruce específico de Los Alisos, Jujuy. Alcanza a un organismo y a una intersección puntual; no crea ni modifica obligaciones de alcance general. El texto recibido solo incluye el título y el sumario, sin cuerpo.",
+    "afectados": [
+      "usuarios de la Ruta Nacional N° 9 y de la Ruta Provincial N° 8 en el cruce de Los Alisos",
+      "vecinos de Los Alisos",
+      "Dirección Nacional de Vialidad"
+    ],
+    "ambito_territorial": "Los Alisos, provincia de Jujuy",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:14:17+00:00"
+  }
 }

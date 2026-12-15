@@ -35,5 +35,21 @@
   "id": "hcdn--295526",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:39+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Protección y derechos de animales de compañía (régimen jurídico básico)",
+    "importancia": 3,
+    "motivo_importancia": "Proyecto que propone un régimen jurídico básico e integral sobre protección y garantías de los animales de compañía, por lo que alcanzaría a quienes tienen animales de compañía y a las entidades que los cuidan. El texto no fue incluido más allá del título, así que no se pueden determinar obligaciones concretas; se asigna importancia 3 por falta de datos sobre el contenido.",
+    "afectados": [
+      "dueños o tenedores de animales de compañía",
+      "asociaciones y refugios de protección animal",
+      "veterinarias y prestadores de servicios veterinarios"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:38:24+00:00"
+  }
 }

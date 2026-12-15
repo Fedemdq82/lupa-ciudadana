@@ -30,5 +30,12 @@
     "bytes": 61492
   },
   "texto_sha256": "3770c8c9bc70509a02e4d6d0d63b31263221615954b9c4481e82ee0c2bd2ce69",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Resolución 57/2026 (MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO - SECRETARÍA DE TRANSFORMACIÓN DEL ESTADO Y FUNCIÓN PÚBLICA): Déjase sin efecto la conformación del Comité Jurisdiccional de Acreditación para la Promoción de Tramo Escalafonario para funciones o puestos comprendidos en l…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

@@ -34,5 +34,19 @@
   "id": "hcdn--295517",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Adhesión a conmemoración de aniversario de la fundación de la ciudad de Ushuaia",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que adhiere a la conmemoración del 142° aniversario de la fundación de Ushuaia, el 12 de octubre de 2026; no crea obligaciones ni derechos.",
+    "afectados": [
+      "habitantes de la ciudad de Ushuaia"
+    ],
+    "ambito_territorial": "Ushuaia, provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:37:46+00:00"
+  }
 }

@@ -35,5 +35,22 @@
   "id": "hcdn--296304",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:45:00+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Accesibilidad comunicacional en guardias de establecimientos de salud para personas sordas (intérpretes de LSA)",
+    "importancia": 3,
+    "motivo_importancia": "El título indica que el proyecto garantizaría intérpretes de Lengua de Señas Argentina en los servicios de guardia de establecimientos de salud públicos y privados, lo que alcanza a personas sordas que consultan esos servicios y a los establecimientos. No hay texto adicional para precisar obligaciones, plazos ni costos; el alcance se limita a un tipo de servicio.",
+    "afectados": [
+      "personas sordas",
+      "establecimientos de salud públicos",
+      "establecimientos de salud privados",
+      "intérpretes de Lengua de Señas Argentina (LSA)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:33:23+00:00"
+  }
 }

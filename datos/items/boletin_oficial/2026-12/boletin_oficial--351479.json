@@ -30,5 +30,12 @@
     "bytes": 62116
   },
   "texto_sha256": "79b15640e52b2abbb826b4171d735c062bf618359153fd73d86791aa9367ef2d",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Fin de una designación",
+    "regla": "limitase|limitanse|limitar,?\\b|dase por concluid|danse por concluid|dar por concluid",
+    "decidio": "reglas",
+    "resumen": "Resolución 451/2026 (MINISTERIO DE CAPITAL HUMANO): Limitar, a partir del 11 de noviembre de 2026, la designación transitoria efectuada oportunamente mediante la Resolución N° 1103/25 (RESOL-2025-1103-APN-MCH),…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

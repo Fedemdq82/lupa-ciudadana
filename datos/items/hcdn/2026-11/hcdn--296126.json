@@ -34,5 +34,19 @@
   "id": "hcdn--296126",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:56+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Cuenta de Inversión 2024: comunicación de la comisión sobre el plazo de control parlamentario",
+    "importancia": 1,
+    "motivo_importancia": "Es una comunicación de la comisión a ambas cámaras informando que no pudo expedirse en el plazo legal sobre la Cuenta de Inversión 2024. No tiene efecto normativo general sobre la población y no modifica obligaciones ni derechos.",
+    "afectados": [
+      "Honorable Congreso de la Nación (Cámaras de Senadores y Diputados)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:22:52+00:00"
+  }
 }

@@ -35,5 +35,21 @@
   "id": "hcdn--295730",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:29+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Gestión integrada del riesgo hídrico (creación de sistema nacional)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto propone crear un Sistema Nacional de Gestión Integrada del Riesgo Hídrico (SINGRIH). El título no incluye el articulado, por lo que no se conocen sus obligaciones, organismos ni instrumentos. Se asigna importancia 3 porque la creación de un sistema nacional tiene alcance general, pero sin el texto no hay datos sobre efectos concretos.",
+    "afectados": [
+      "provincias",
+      "organismos públicos de gestión hídrica y de emergencias",
+      "población de zonas expuestas a riesgo hídrico (inundaciones y sequías)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:53:08+00:00"
+  }
 }

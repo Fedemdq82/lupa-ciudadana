@@ -30,5 +30,12 @@
     "bytes": 51034
   },
   "texto_sha256": "1db92865b873d632d13108ac796f1e33b00d091231ed4f1ea79812aefa1e7343",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1462/2026 (JUSTICIA): Nómbrase JUEZ DE CÁMARA DEL TRIBUNAL ORAL EN LO CRIMINAL Y CORRECCIONAL N° 5 DE LA CAPITAL FEDERAL al doctor Juan Carlos BERNIAL (D.N.I. Nº 28.642.816).",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

@@ -34,5 +34,20 @@
   "id": "hcdn--296272",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Pedido de informes al Poder Ejecutivo sobre los fundamentos del proyecto de reordenamiento normativo del Instituto Nacional de la Yerba Mate",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes que solicita al Poder Ejecutivo explicaciones sobre el proyecto de reordenamiento normativo del Instituto Nacional de la Yerba Mate. No modifica normas por sí mismo y su alcance se limita a un organismo sectorial; el comienzo del texto no fue provisto, por lo que no se detallan los puntos consultados.",
+    "afectados": [
+      "sector yerbatero",
+      "Instituto Nacional de la Yerba Mate"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:31:08+00:00"
+  }
 }

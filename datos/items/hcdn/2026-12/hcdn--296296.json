@@ -34,5 +34,20 @@
   "id": "hcdn--296296",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Ampliación del temario de sesiones extraordinarias del Senado de la Nación",
+    "importancia": 2,
+    "motivo_importancia": "La comunicación informa que el Poder Ejecutivo dictó el Decreto 1442/26 para ampliar el temario de sesiones extraordinarias del Senado, pero el texto disponible no detalla los proyectos incluidos, por lo que el alcance concreto no puede determinarse; se asigna la importancia más baja compatible con lo que sí dice, con efecto acotado al funcionamiento legislativo.",
+    "afectados": [
+      "Senadores nacionales",
+      "Honorable Senado de la Nación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:32:51+00:00"
+  }
 }

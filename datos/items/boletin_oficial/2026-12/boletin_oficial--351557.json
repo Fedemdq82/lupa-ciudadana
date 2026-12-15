@@ -30,5 +30,12 @@
     "bytes": 51038
   },
   "texto_sha256": "2a8109001a254d1f6fb8bec4ba97fea0024065e2e0c4361dd10d8b31512cbad6",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1452/2026 (JUSTICIA): Nómbrase JUEZ DE CÁMARA DEL TRIBUNAL ORAL EN LO CRIMINAL Y CORRECCIONAL N° 26 DE LA CAPITAL FEDERAL al doctor Eduardo Aníbal AGUAYO (D.N.I. Nº 28.986.774).",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

@@ -31,5 +31,29 @@
     "bytes": 6833
   },
   "texto_sha256": "20556dee5a45e1c556ab8ac059ad23580931a428e9b6e30604d992b74403567b",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2899/3 (SH): EFECTÚASE la siguiente adecuación de créditos presupuestarios: EXTRÁESE de la Jurisdicción 50: SAF OBLIGACIONES A CARGO DEL TESORO, Programa 93: Erogaciones Va…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Modificación del Presupuesto 2026: reasignación de créditos para gastos en personal (retribución del cargo) del Poder Legislativo",
+    "importancia": 2,
+    "motivo_importancia": "Reasigna $16.100 millones dentro del Presupuesto General 2026 desde Obligaciones a cargo del Tesoro hacia la Honorable Legislatura para pagar haberes; no modifica el total presupuestario ni alcanza a la población en general.",
+    "afectados": [
+      "personal de la Honorable Legislatura de Tucumán"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:13:02+00:00"
+  }
 }

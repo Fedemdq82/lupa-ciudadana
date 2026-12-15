@@ -34,5 +34,19 @@
   "id": "hcdn--295679",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:33+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Proyecto de resolución que expresa repudio por la persecución judicial contra el ex Inspector General de Justicia, Ricardo Augusto Nissen, por el ejercicio de sus funciones de fiscalización y contralor societario",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución de carácter declarativo que expresa una postura de la Cámara sobre un caso individual; no crea obligaciones ni derechos generales. No hay texto adicional disponible, así que se clasifica con el título y el sumario oficial.",
+    "afectados": [
+      "Ricardo Augusto Nissen (ex Inspector General de Justicia)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:49:29+00:00"
+  }
 }

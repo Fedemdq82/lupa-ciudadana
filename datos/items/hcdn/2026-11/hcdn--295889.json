@@ -35,5 +35,20 @@
   "id": "hcdn--295889",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:17+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Día nacional del Maestro Rural (conmemoración del natalicio de la docente Nancy Estela Godoy)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto que instituye el 26 de septiembre de cada año como Día Nacional del Maestro Rural, en conmemoración del natalicio de una docente. Es un día conmemorativo sin efectos normativos sustantivos sobre derechos u obligaciones.",
+    "afectados": [
+      "docentes rurales",
+      "comunidades educativas rurales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:09:51+00:00"
+  }
 }

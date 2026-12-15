@@ -35,5 +35,23 @@
   "id": "hcdn--295530",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:40+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Cobertura obligatoria de endometriosis y adenomiosis en el Plan Médico Obligatorio",
+    "importancia": 4,
+    "motivo_importancia": "Según el título, incorporaría al Plan Médico Obligatorio la cobertura integral de endometriosis y adenomiosis, lo que alcanzaría a las personas con estas patologías afiliadas a los agentes del seguro de salud. Modifica un régimen de cobertura relevante, aunque no se dispone del texto del articulado para precisar alcance ni costos.",
+    "afectados": [
+      "personas con endometriosis",
+      "personas con adenomiosis",
+      "afiliados a obras sociales",
+      "afiliados a empresas de medicina prepaga",
+      "agentes del seguro de salud"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:38:46+00:00"
+  }
 }

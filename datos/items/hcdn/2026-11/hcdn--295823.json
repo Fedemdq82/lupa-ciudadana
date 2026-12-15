@@ -34,5 +34,20 @@
   "id": "hcdn--295823",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:23+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Defensa nacional: Aviación Naval, pedido de informes sobre el \"Plan Dedalo\"",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución que pide informes al Poder Ejecutivo sobre el \"Plan Dedalo\" para la reestructuración integral de la Aviación Naval. No crea ni modifica normas. Alcanza a un organismo específico (Aviación Naval) y el texto disponible es solo el título y el sumario, por lo que no se pueden determinar más efectos.",
+    "afectados": [
+      "Aviación Naval (Armada Argentina)",
+      "Poder Ejecutivo nacional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:04:51+00:00"
+  }
 }

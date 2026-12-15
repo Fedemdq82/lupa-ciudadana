@@ -35,5 +35,21 @@
   "id": "hcdn--296005",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:15+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Concesión del Centro de Fronteras Paso de los Libres (complejo terminal de cargas y área de control integrado)",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre el proceso de concesión de un único complejo fronterizo en Paso de los Libres; no crea ni modifica normas generales. Alcanza a un punto de cruce específico y a quienes operan allí. El texto disponible solo contiene el título, por lo que no se conocen las preguntas concretas.",
+    "afectados": [
+      "operadores de transporte de cargas que usan el paso fronterizo",
+      "concesionarios y oferentes del proceso de concesión",
+      "habitantes de Paso de los Libres"
+    ],
+    "ambito_territorial": "Paso de los Libres, provincia de Corrientes",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:15:18+00:00"
+  }
 }

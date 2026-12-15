@@ -35,5 +35,21 @@
   "id": "hcdn--296004",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:15+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Derechos humanos: difusión de las \"Reglas Papa Francisco\" para el trato humano de personas excluidas en el sistema judicial",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución no vinculante que encomienda al Poder Ejecutivo la difusión e institucionalización de un documento de trato humano en el sistema judicial y dispone su impresión por la Imprenta del Congreso; no crea obligaciones ni derechos para la población y no tiene impacto fiscal descripto. El texto disponible solo contiene el título y el sumario oficial.",
+    "afectados": [
+      "Poder Ejecutivo nacional",
+      "Imprenta del Congreso de la Nación",
+      "personas alcanzadas por el sistema judicial"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:15:14+00:00"
+  }
 }

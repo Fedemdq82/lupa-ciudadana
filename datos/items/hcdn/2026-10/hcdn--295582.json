@@ -34,5 +34,20 @@
   "id": "hcdn--295582",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:36+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Transporte ferroviario: cierre de estación del Ferrocarril General Roca",
+    "importancia": 2,
+    "motivo_importancia": "Pedido de informes al Poder Ejecutivo sobre el cierre de una única estación (Hipólito Yrigoyen, línea General Roca) en diciembre de 2023. Alcance limitado a una estación y a sus usuarios. El texto disponible solo incluye el título y el sumario, sin el cuerpo de las preguntas, por lo que se asigna la importancia más baja compatible con los datos.",
+    "afectados": [
+      "pasajeros de la estación Hipólito Yrigoyen del Ferrocarril General Roca",
+      "vecinos del entorno de la estación"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:42:33+00:00"
+  }
 }

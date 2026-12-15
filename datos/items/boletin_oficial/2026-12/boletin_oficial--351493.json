@@ -30,5 +30,32 @@
     "bytes": 56065
   },
   "texto_sha256": "92bbc06f25b4c268b7dc90c15333bed2af5a019879775bdc86ba1ebe388c3bdc",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Reemplaza el texto de una norma",
+    "regla": "sustituyese|sustituyense|sustituir\\b",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Resolución 747/2026 (INSTITUTO NACIONAL DE SEMILLAS): Sustitúyese el artículo 11 de la Resolución N° 669 de fecha 19 de septiembre de 2017 de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la ór…"
+  },
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Denominación de variedades de semillas en rótulos, envases y publicidad",
+    "importancia": 3,
+    "motivo_importancia": "Sustituye el artículo 11 de la Resolución 669/2017 del INASE y regula cómo debe consignarse la denominación inscripta de una variedad de semilla, y su asociación con marcas o nombres comerciales, en rótulos y envases. Alcanza a quienes comercializan semillas; es una regulación técnica con consecuencias visibles para ese sector, sin alcance masivo a la población.",
+    "afectados": [
+      "productores y comercializadores de semillas",
+      "obtentores de variedades vegetales",
+      "usuarios de semillas",
+      "titulares de marcas o nombres comerciales asociados a semillas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:02:03+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 52496
   },
   "texto_sha256": "5dc1c21686a894a9ad525801e50ac124db6a9355a268bcfaa6fc95e5790b87a3",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN): Levantar la INHIBICIÓN GENERAL DE BIENES dispuesta por el artículo 1° de la Resolución RESOL-2026-494-APN-SSN#MEC, de fecha 17 de noviembre, respecto de COMPAG…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

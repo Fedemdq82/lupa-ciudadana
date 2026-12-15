@@ -35,5 +35,20 @@
   "id": "hcdn--296349",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:58+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Sindicatos: intervención de la UATRE (proyecto de declaración)",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de declaración que expresa preocupación por un intento de intervención de la UATRE; no tiene efecto normativo y alcanza a una organización sindical y a sus afiliados. El texto disponible es solo el título, por lo que no se conocen detalles de la intervención.",
+    "afectados": [
+      "Trabajadores rurales y estibadores afiliados a la UATRE",
+      "Unión Argentina de Trabajadores Rurales y Estibadores (UATRE)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:36:41+00:00"
+  }
 }

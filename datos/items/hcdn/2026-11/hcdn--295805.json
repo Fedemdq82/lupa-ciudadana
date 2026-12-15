@@ -35,5 +35,21 @@
   "id": "hcdn--295805",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:24+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Turismo: medidas para mitigar el impacto del fenómeno de El Niño en la temporada estival",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre medidas previstas para el sector turístico ante El Niño; no crea ni modifica derechos ni obligaciones, y el alcance se limita a información solicitada sobre un sector. Los datos disponibles no incluyen el texto del articulado, por lo que se asigna la importancia más baja compatible con lo que dice el título.",
+    "afectados": [
+      "sector turístico",
+      "prestadores turísticos",
+      "turistas de la temporada estival"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:03:34+00:00"
+  }
 }

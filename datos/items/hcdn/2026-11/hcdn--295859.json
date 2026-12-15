@@ -35,5 +35,19 @@
   "id": "hcdn--295859",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:22+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Régimen de diferimiento fiscal para reequipamiento tecnológico y modernización productiva de MIPYMES",
+    "importancia": 2,
+    "motivo_importancia": "Solo se dispone del título y el sumario; no hay texto del articulado. Según el título, crea un régimen de diferimiento fiscal dirigido a MIPYMES para reequipamiento tecnológico, sin datos sobre montos, plazos ni cantidad de beneficiarios, por lo que se asigna la importancia mínima compatible con la información disponible.",
+    "afectados": [
+      "MIPYMES (micro, pequeñas y medianas empresas)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:07:44+00:00"
+  }
 }

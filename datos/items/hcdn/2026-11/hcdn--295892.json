@@ -35,5 +35,21 @@
   "id": "hcdn--295892",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Sistema de información pública sobre la actividad minera (SIACAM)",
+    "importancia": 2,
+    "motivo_importancia": "El título indica la creación de un sistema de información abierta sobre la actividad minera en Argentina. Solo se dispone del título, sin texto del articulado, así que no se puede determinar si impone obligaciones a empresas mineras ni qué organismos lo administrarán; se asigna la importancia mínima compatible con lo que informa el título.",
+    "afectados": [
+      "ciudadanía en general",
+      "empresas que desarrollan actividad minera",
+      "organismos públicos con competencia en minería"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:10:06+00:00"
+  }
 }

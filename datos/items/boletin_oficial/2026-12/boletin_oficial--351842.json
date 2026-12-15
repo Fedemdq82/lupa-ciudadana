@@ -30,5 +30,30 @@
     "bytes": 57003
   },
   "texto_sha256": "1d89ea6419c6a9ef2dfc4d646c38481be7f648f84e25059558281e222ee5bbd1",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Disposición 2567/2026 (MINISTERIO DE SALUD - SUBSECRETARÍA DE INSTITUTOS Y FISCALIZACIÓN): Renuévese el reconocimiento a la FEDERACIÓN ARGENTINA DE SOCIEDADES DE GINECOLOGÍA Y OBSTETRICIA (F A S G O) CUIT: 30-59987404-2, como Entidad Científica Certi…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Reconocimiento de entidad científica certificante de especialidades médicas (renovación)",
+    "importancia": 2,
+    "motivo_importancia": "Renueva por cinco años el reconocimiento de una sola entidad (FASGO) como certificante de las especialidades de Ginecología, Obstetricia y Tocoginecología, con las mismas condiciones; alcanza a esa entidad y a los profesionales que obtengan certificación por ella para anunciarse como especialistas.",
+    "afectados": [
+      "Federación Argentina de Sociedades de Ginecología y Obstetricia (F.A.S.G.O.)",
+      "médicos que se certifican o se anuncian como especialistas en ginecología, obstetricia y tocoginecología"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:11:46+00:00"
+  }
 }

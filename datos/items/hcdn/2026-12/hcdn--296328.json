@@ -35,5 +35,20 @@
   "id": "hcdn--296328",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:58+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de una guía sobre cuidados con perspectiva de género",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución que declara de interés de la Cámara la guía \"Cuidados en red\", elaborada por DATAGENERO - Observatorio de Datos con Perspectiva de Género. Es una declaración de interés sin efecto normativo general.",
+    "afectados": [
+      "personas interesadas en cuidados con perspectiva de género",
+      "DATAGENERO - Observatorio de Datos con Perspectiva de Género"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:35:05+00:00"
+  }
 }

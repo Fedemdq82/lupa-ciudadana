@@ -34,5 +34,20 @@
   "id": "hcdn--296054",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:11+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés cultural de una expresión folklórica",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que declara de interés de la Cámara el \"Canto con caja y la copla\" como expresión cultural representativa de Jujuy; es una declaración ceremonial sin efecto normativo general.",
+    "afectados": [
+      "habitantes de la provincia de Jujuy",
+      "cultores del canto con caja y la copla"
+    ],
+    "ambito_territorial": "Provincia de Jujuy",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:17:47+00:00"
+  }
 }

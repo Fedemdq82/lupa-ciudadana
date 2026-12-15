@@ -35,5 +35,20 @@
   "id": "hcdn--295343",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Emergencia económica, fiscal, productiva y social por el fenómeno climático \"El Niño\" en departamentos de Entre Ríos",
+    "importancia": 2,
+    "motivo_importancia": "Declara la emergencia por 180 días, prorrogables por igual plazo, en diversos departamentos de la provincia de Entre Ríos afectados por el fenómeno \"El Niño\". El alcance es provincial y acotado a esos departamentos; el texto disponible es solo el título y el sumario, sin el articulado, por lo que no se pueden precisar medidas ni destinatarios específicos.",
+    "afectados": [
+      "habitantes de departamentos de Entre Ríos afectados por el fenómeno El Niño",
+      "productores y actividades productivas de los departamentos alcanzados"
+    ],
+    "ambito_territorial": "Provincia de Entre Ríos (departamentos específicos no identificados en los datos)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:27:28+00:00"
+  }
 }

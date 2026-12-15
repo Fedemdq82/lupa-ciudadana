@@ -30,5 +30,12 @@
     "bytes": 59769
   },
   "texto_sha256": "a610032f7bf9d3da8fcfd3378f57b792006b0df1b2f03a46c501a28ffd4b037c",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición 1075/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Procédase al registro del acuerdo y escalas salariales obrantes en el documento Nº RE-2024-39826846-APN-DGD#MT del Expediente Nº EX-2024-39826899- -APN-DGD#MT…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

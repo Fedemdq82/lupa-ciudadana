@@ -30,5 +30,30 @@
     "bytes": 63196
   },
   "texto_sha256": "ae25749d9b55c6b51b46ac47538caee09fcd442ac4841dbf0298285cf2666062",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 601/2026 (MINISTERIO DE JUSTICIA): Establecer la entrada en vigencia del CÓDIGO PROCESAL PENAL FEDERAL (T.O. 2019) en la jurisdicción correspondiente a la CÁMARA FEDERAL DE APELACIONES DE TUCUMÁ…"
+  },
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Implementación progresiva del Código Procesal Penal Federal (T.O. 2019) en el Distrito Federal de Tucumán",
+    "importancia": 3,
+    "motivo_importancia": "Dispone avanzar con la implementación del sistema acusatorio del CPPF en la jurisdicción de la Cámara Federal de Apelaciones de Tucumán, que abarca las provincias de Tucumán, Santiago del Estero y Catamarca. Alcanza al proceso penal federal de esa jurisdicción y a sus operadores; el texto analizado (primeros 6000 caracteres) no indica la fecha de entrada en vigencia.",
+    "afectados": [
+      "personas sometidas a procesos penales federales en Tucumán, Santiago del Estero y Catamarca",
+      "jueces, fiscales y defensores federales de la jurisdicción",
+      "abogados litigantes en materia penal federal",
+      "organismos de seguridad y fuerzas federales que intervienen en investigaciones federales en la jurisdicción"
+    ],
+    "ambito_territorial": "Provincias de Tucumán, Santiago del Estero y Catamarca (Distrito Federal de Tucumán)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:05:27+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 62022
   },
   "texto_sha256": "333baa5ac890d6d215253922b22ce24adabf1dafa13441832938620a7a8359a4",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Resolución 74/2026 (AGENCIA NACIONAL DE PUERTOS Y NAVEGACIÓN): Sustitúyase el Anexo I (IF-2026-102169028-APN-ANPYN#MEC) de la Resolución Nº 59 del 5 de octubre de 2026 de esta Agencia Nacional de Puertos y Navegación, por…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

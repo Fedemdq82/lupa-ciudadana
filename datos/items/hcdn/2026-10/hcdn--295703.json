@@ -36,5 +36,22 @@
   "id": "hcdn--295703",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:30+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Inhibición y bloqueo de señal de telefonía móvil en establecimientos penitenciarios federales",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone un régimen de inhibición y bloqueo de señal de telefonía móvil en establecimientos penitenciarios federales, alcanzando a esos establecimientos. El texto del articulado no está disponible, por lo que no se puede determinar su alcance operativo; se asigna la importancia más baja compatible con el título.",
+    "afectados": [
+      "personas privadas de la libertad en establecimientos penitenciarios federales",
+      "personal del Servicio Penitenciario Federal",
+      "prestadoras de servicios de telefonía móvil",
+      "visitantes de establecimientos penitenciarios federales"
+    ],
+    "ambito_territorial": "todo el país (establecimientos penitenciarios federales)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:51:04+00:00"
+  }
 }

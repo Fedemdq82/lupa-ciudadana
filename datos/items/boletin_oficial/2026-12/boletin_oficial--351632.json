@@ -30,5 +30,32 @@
     "bytes": 60843
   },
   "texto_sha256": "59c6be39c014b5cf3d19330f49c5ac50e205ced22aa2dd683d02f32705ec6665",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Prohíbe algo",
+    "regla": "prohibese|prohibense|prohibir\\b",
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Disposición 7778/2026 (ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA): Prohíbese el uso, la comercialización y la distribución en todo el territorio nacional de los productos identificados como “QUEMADOR NATURAL”, “QUEMADOR DE GRA…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Prohibición de uso, comercialización y distribución de productos \"quemadores de grasa\" sin autorización sanitaria",
+    "importancia": 3,
+    "motivo_importancia": "Prohíbe en todo el territorio nacional los productos rotulados como \"quemadores de grasa\" o similares que carezcan de número de lote, fecha de vencimiento, datos de registro o de elaborador, alcanzando a quienes los venden en redes sociales y comercio en línea. El texto disponible es parcial (se corta en el artículo 2°), por lo que no se conocen los plazos ni las medidas de comunicación completas; el alcance es acotado a una categoría de productos.",
+    "afectados": [
+      "personas y comercios que venden productos 'quemadores de grasa' en redes sociales y plataformas de venta en línea",
+      "consumidores y usuarios de productos para bajar de peso",
+      "autoridades sanitarias jurisdiccionales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:03:43+00:00"
+  }
 }

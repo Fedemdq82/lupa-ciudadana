@@ -35,5 +35,20 @@
   "id": "hcdn--296009",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:15+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Rechazo a actividades de exploración y explotación hidrocarburífera en el yacimiento Sea Lion (cuenca Malvinas Norte) por considerarlas ilegítimas; cuestión de soberanía sobre la plataforma continental",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución que expresa un rechazo político, sin efecto normativo directo. Alcanza a un yacimiento específico en la cuenca Malvinas Norte y a quienes desarrollan allí actividades hidrocarburíferas. El texto disponible es solo el sumario, sin cuerpo dispositivo, por lo que no se puede determinar más alcance.",
+    "afectados": [
+      "Empresas que realizan o proyectan actividades de exploración y explotación hidrocarburífera en el yacimiento Sea Lion",
+      "Estado nacional"
+    ],
+    "ambito_territorial": "Plataforma continental argentina, cuenca Malvinas Norte",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:15:35+00:00"
+  }
 }

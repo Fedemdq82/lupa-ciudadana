@@ -36,5 +36,20 @@
   "id": "hcdn--295387",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Repudio por la denegación de ingreso al país y posterior deportación de una periodista extranjera que iba a cubrir un encuentro de mujeres y diversidades",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración que expresa repudio por un hecho puntual; no crea ni modifica derechos u obligaciones generales. Alcanza a una persona concreta y al evento que iba a cubrir.",
+    "afectados": [
+      "periodista Nekane Txapartegui",
+      "participantes del 39º Encuentro Plurinacional de Mujeres, Lesbianas, Travestis, Trans, Bisexuales, Intersexuales y No Binaries"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:30:55+00:00"
+  }
 }

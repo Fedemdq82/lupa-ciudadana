@@ -30,5 +30,6 @@
     "bytes": 63948
   },
   "texto_sha256": "96d129327ca5aa7bf2822b4e7a548d8ca17e1cae45df40b5a05de6381074ebeb",
-  "estado": "descargado"
+  "estado": "duplicado",
+  "duplicado_de": "boletin_oficial--351693"
 }

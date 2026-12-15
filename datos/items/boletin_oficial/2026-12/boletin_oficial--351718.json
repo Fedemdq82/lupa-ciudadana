@@ -30,5 +30,12 @@
     "bytes": 54762
   },
   "texto_sha256": "37d3a5af7928f62e90cdbbf7d98f63de1fa6b880c127258fdf0a5e8a67261c93",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL): ); Reconsideración, veinte (20) días hábiles administrativos (artículo 84); Aclaratoria, cinco (5) días hábiles administrativos (artículo 102); o a opción de l…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

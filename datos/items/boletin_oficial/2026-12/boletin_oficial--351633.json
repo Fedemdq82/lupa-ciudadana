@@ -30,5 +30,32 @@
     "bytes": 58441
   },
   "texto_sha256": "47aa8e3a31e4dded68513ef5faa0eb9f8069afd2f705212e19aa44d0ceaf7ea8",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición 7779/2026 (ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA): Ordénase a LABORATORIO TRIFARMA S.R.L., (CUIT N° 30-71586480-7), con domicilio en la calle Bolivia 586 Bis (ex 581 bis), Rosario, Provincia de Santa Fe, el rec…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Retiro del mercado de productos farmacéuticos y de higiene elaborados por LABORATORIO TRIFARMA S.R.L. (10 productos sin registro vigente)",
+    "importancia": 3,
+    "motivo_importancia": "Ordena a una firma el recupero de todos los lotes de 10 productos cuyo registro caducó, y prohíbe su uso, comercialización y distribución en todo el país. Alcanza a la empresa y a quienes adquirieron esos productos, sin afectar regulación general del sector.",
+    "afectados": [
+      "LABORATORIO TRIFARMA S.R.L.",
+      "consumidores que adquirieron los productos involucrados",
+      "establecimientos de venta de los productos involucrados",
+      "autoridades sanitarias provinciales y de la Ciudad de Buenos Aires"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:03:48+00:00"
+  }
 }

@@ -32,5 +32,30 @@
     "bytes": 7269
   },
   "texto_sha256": "844c5d22cf68ca4d42e33dbdc65400481a4fe4555b2baef13f483e6dfa25e246",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2875/14 (MGyJ): Otórgase a las 120 (ciento veinte) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto, a requerim…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Subsidio económico a 120 personas, solicitado por la organización social \"EL MALON\"",
+    "importancia": 2,
+    "motivo_importancia": "Otorga un subsidio por un total de $18.000.000 a 120 personas listadas en un anexo, a requerimiento de una organización social, con imputación al Ministerio de Gobierno y Justicia. Alcance limitado a un grupo acotado de beneficiarios y a un único acto de asistencia económica.",
+    "afectados": [
+      "120 personas detalladas en el Anexo Único",
+      "organización social \"EL MALON\""
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:19:24+00:00"
+  }
 }

@@ -35,5 +35,20 @@
   "id": "hcdn--295705",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:31+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Declaración de zona de desastre y emergencia hídrica, social, sanitaria, alimentaria y productiva en localidades de seis provincias por 365 días",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto declara zona de desastre y emergencia por 365 días en \"diversas localidades\" de Chaco, Corrientes, Formosa, Misiones, Santa Fe y Entre Ríos, sin listar cuáles ni cuántas. El texto disponible es solo el título, por lo que no se puede determinar el alcance poblacional; se asigna importancia 2 por el alcance acotado a localidades específicas.",
+    "afectados": [
+      "habitantes de localidades de Chaco, Corrientes, Formosa, Misiones, Santa Fe y Entre Ríos alcanzadas por la emergencia",
+      "productores y actividades productivas de las localidades alcanzadas"
+    ],
+    "ambito_territorial": "Localidades de las provincias de Chaco, Corrientes, Formosa, Misiones, Santa Fe y Entre Ríos (no especificadas en los datos)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:51:15+00:00"
+  }
 }

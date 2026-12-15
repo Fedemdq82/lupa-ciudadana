@@ -30,5 +30,33 @@
     "bytes": 63934
   },
   "texto_sha256": "e926385a1fbaf057c1db3ce72be6fdda4f6d5658cedb60f52269ce4266d7e4be",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Aprueba reglas o tarifas",
+    "regla": "apruebase el (presupuesto|cuadro tarifario|regimen|reglamento|procedimiento|protocolo)|apruebanse las tarifas|apruebase la reglamentacion|reglamentase",
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 1804/2026 (MINISTERIO DE SALUD): Apruébase el régimen para la actuación de los Técnicos Universitarios en Emergencias de Salud (T.U.E.S.), en su carácter de colaboradores de la medicina y la o…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Regulación de la actividad de Técnicos Universitarios en Emergencias de Salud (T.U.E.S.) en unidades móviles sanitarias: funciones, supervisión médica, registro y matriculación",
+    "importancia": 3,
+    "motivo_importancia": "Establece pautas complementarias para la actuación de los T.U.E.S. en unidades móviles sanitarias y exige su matriculación nacional. Los servicios que no incorporen T.U.E.S. siguen rigiéndose por la Resolución 906-E/2017 sin nuevas exigencias, por lo que el alcance efectivo recae en quienes adopten esa modalidad.",
+    "afectados": [
+      "Técnicos Universitarios en Emergencias de Salud (T.U.E.S.)",
+      "prestadores públicos y privados de servicios de traslado sanitario y unidades móviles sanitarias que incorporen T.U.E.S.",
+      "médicos supervisores de la atención prehospitalaria",
+      "efectores que integran la red de atención prehospitalaria"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:05:32+00:00"
+  }
 }

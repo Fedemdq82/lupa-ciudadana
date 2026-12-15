@@ -30,5 +30,32 @@
     "bytes": 69077
   },
   "texto_sha256": "9b90951022df508ae87b572ba7e824bfee9b1c7d50fd5d8ae06b3e1a6d8e0b46",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, derechos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Resolución 596/2026 (MINISTERIO DE JUSTICIA): Apruébase el “PROGRAMA DE INTEGRACIÓN DE DATOS Y DESARROLLO DE PRODUCTOS DE ANÁLISIS CRIMINAL” que como ANEXO I (IF-2026-114557102-APN-DNPCMJYLP#MJ) forma part…"
+  },
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Política criminal: estadística criminal y programa de integración de datos sobre justicia penal",
+    "importancia": 2,
+    "motivo_importancia": "Aprueba en la Dirección Nacional de Política Criminal en Materia de Justicia y Legislación Penal del Ministerio de Justicia un programa para integrar datos y producir análisis criminal, que crea o fortalece los componentes Portal Justicia Abierta, Sistema Nacional de Datos de Justicia Penal, Mapa Nacional de Riesgo Criminal y Observatorio Nacional de Circuitos y Mercados Ilícitos. Alcanza principalmente a organismos de gestión y producción de datos y a los poderes judiciales y ministerios públicos que pudieran participar por convenio. El texto visible no establece obligaciones para particulares ni asignación presupuestaria; el texto está truncado, por lo que se clasifica con la importancia más baja compatible con lo visible.",
+    "afectados": [
+      "organismos del Ministerio de Justicia que producen o administran datos estadísticos y criminales",
+      "poderes judiciales y ministerios públicos que puedan integrarse mediante convenios de interoperabilidad",
+      "público en general como destinatario de la difusión de indicadores y datos abiertos"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:03:11+00:00"
+  }
 }

@@ -35,5 +35,21 @@
   "id": "hcdn--295642",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:34+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Cobertura de salud de la población y criterios de relevamiento de la Encuesta Permanente de Hogares",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre la evolución de la cobertura de salud y el criterio de relevamiento de la EPH; no modifica derechos ni obligaciones. Por el texto disponible (solo el título y el sumario, sin cuerpo del proyecto) no se pueden precisar los alcances de la información solicitada, por lo que se asigna la importancia más baja compatible con lo que dice.",
+    "afectados": [
+      "Población en general",
+      "Personas con cobertura de salud",
+      "Organismos del Poder Ejecutivo nacional responsables de la EPH y de la información sobre cobertura de salud"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:46:48+00:00"
+  }
 }

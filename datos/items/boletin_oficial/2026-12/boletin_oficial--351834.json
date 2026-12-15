@@ -30,5 +30,31 @@
     "bytes": 64961
   },
   "texto_sha256": "c362ed3c2d4ad7e3415da79f186bf2105af69e482650cf6dfdfaaba0e94cf1de",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Prohíbe algo",
+    "regla": "prohibese|prohibense|prohibir\\b",
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Disposición 7873/2026 (ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA): Prohíbese el uso, comercialización, publicación y distribución, en todo el territorio nacional y en plataformas de venta electrónica, de todos los productos id…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Prohibición de oferta y venta de productos peptídicos no registrados (retatrutide, tirzepatida y similares)",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a seis sitios web y cuentas de redes sociales identificados en los considerandos que ofrecían productos peptídicos rotulados en inglés y no registrados en el país. El texto disponible es parcial (6000 caracteres) y no muestra la parte dispositiva completa; por eso se asigna el nivel más bajo compatible con lo que se ve.",
+    "afectados": [
+      "Titulares de los sitios web y cuentas de redes sociales que comercializan péptidos (retatrutide, tirzepatida, tesamorelin, TB500, GHK-Cu)",
+      "Consumidores que adquieren productos peptídicos por canales fuera del circuito sanitario"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:11:12+00:00"
+  }
 }

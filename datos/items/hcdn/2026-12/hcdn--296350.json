@@ -35,5 +35,20 @@
   "id": "hcdn--296350",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:58+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Preocupación por obras de dragado, apertura de canal, cierres de cauce y rellenos ejecutados por Paraguay en el brazo Liguria, frente a la desembocadura del río Bermejo",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de declaración no vinculante que expresa preocupación por obras que la República del Paraguay ejecuta desde el 12/11/2026 en el brazo o canal Liguria, frente a la desembocadura del río Bermejo. No crea obligaciones ni derechos generales; el alcance se limita a una zona y a la relación con un Estado vecino. Los datos no incluyen el texto del proyecto, por lo que no se pueden precisar otros efectos.",
+    "afectados": [
+      "Población y actividades productivas de la zona de la desembocadura del río Bermejo",
+      "Gobierno nacional (destinatario de la expresión de preocupación)"
+    ],
+    "ambito_territorial": "Zona de la desembocadura del río Bermejo (brazo o canal Liguria), frontera con Paraguay; provincia no indicada en los datos",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:36:46+00:00"
+  }
 }

@@ -34,5 +34,19 @@
   "id": "hcdn--296002",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:15+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Código Penal: modificación del artículo 222 (delitos que comprometen la paz y la dignidad de la Nación)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone modificar un único artículo del Código Penal, pero no hay texto disponible que indique el contenido del cambio ni a quiénes alcanzaría; se asigna la importancia más baja compatible con los datos disponibles.",
+    "afectados": [
+      "personas sujetas a la ley penal nacional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:15:03+00:00"
+  }
 }

@@ -35,5 +35,20 @@
   "id": "hcdn--295578",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:35+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Patrimonio cultural: declaración de bien de interés histórico nacional",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone declarar bien de interés histórico nacional a un único establecimiento, la librería y disquería Zivals en CABA. El alcance es muy limitado. No hay texto del articulado disponible, así que no se puede verificar qué efectos concretos tendría la declaración.",
+    "afectados": [
+      "librería y disquería Zivals",
+      "público que frecuenta el establecimiento"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:42:16+00:00"
+  }
 }

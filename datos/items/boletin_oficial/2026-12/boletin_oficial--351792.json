@@ -30,5 +30,33 @@
     "bytes": 60870
   },
   "texto_sha256": "e4e9956d9f2022f42fb2be781548bbfd7bcd2e76b7320af3ee7d8fdea73b51dd",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición 1088/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárese homologado el acuerdo celebrado entre el SINDICATO DE PERSONAL JERÁRQUICO Y PROFESIONAL DEL PETRÓLEO, GAS PRIVADO, QUÍMICO Y ENERGÍAS RENOVABLES DE C…"
+  },
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Homologación de acuerdos salariales de negociación colectiva para personal jerárquico y profesional del sector petrolero",
+    "importancia": 3,
+    "motivo_importancia": "Homologa dos acuerdos colectivos del 22/07/2026 que fijan condiciones salariales y una contribución empresaria a favor del sindicato, aplicables al personal jerárquico y profesional de empresas de exploración y producción de hidrocarburos y de servicios petroleros representadas por CEPH y CASEPE. Alcance sectorial acotado a una actividad y a una representación sindical.",
+    "afectados": [
+      "personal jerárquico y profesional de empresas de exploración y producción de hidrocarburos",
+      "personal jerárquico y profesional de empresas de servicios petroleros",
+      "Sindicato de Personal Jerárquico y Profesional del Petróleo, Gas Privado, Químico y Energías Renovables de Cuyo y La Rioja",
+      "Cámara de Exploración y Producción de Hidrocarburos (CEPH)",
+      "Cámara de Servicios Petroleros (CASEPE)"
+    ],
+    "ambito_territorial": "Cuyo y La Rioja (ámbito de representatividad del sindicato signatario)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:09:14+00:00"
+  }
 }

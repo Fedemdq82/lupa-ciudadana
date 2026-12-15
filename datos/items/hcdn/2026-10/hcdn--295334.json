@@ -35,5 +35,20 @@
   "id": "hcdn--295334",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Administración de reservas internacionales del Banco Central: pedido de informes al Ministerio de Economía",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes verbal dirigido al ministro de Economía sobre actuaciones del ministerio vinculadas con las reservas internacionales del BCRA; no modifica normas ni derechos u obligaciones, y su alcance se limita al ministerio y al organismo consultados.",
+    "afectados": [
+      "Ministerio de Economía",
+      "Banco Central de la República Argentina"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:26:54+00:00"
+  }
 }

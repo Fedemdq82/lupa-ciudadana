@@ -29,5 +29,19 @@
     "sha256": "76a2cb3deb26fda12592503114990a1d49be27c1be5e87d665f7e37fd67cc2ab",
     "bytes": 115371
   },
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Orden del día de sesión ordinaria de la Legislatura",
+    "importancia": 1,
+    "motivo_importancia": "Es el orden del día de una sesión ordinaria de la Legislatura de Tucumán (2026-12-10), un trámite interno del cuerpo sin texto normativo disponible; no tiene efecto general sobre la población y no hay contenido suficiente para evaluar un alcance mayor.",
+    "afectados": [
+      "legisladores provinciales de Tucumán"
+    ],
+    "ambito_territorial": "Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:39:57+00:00"
+  }
 }

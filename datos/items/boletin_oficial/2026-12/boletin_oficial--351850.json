@@ -30,5 +30,12 @@
     "bytes": 53062
   },
   "texto_sha256": "2476ef6a983238f7aa7db8de80587240e5c6daee3dcf771727badc8ea43f8e45",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL): incisos c) y d) de la Resolución Nº 1659/16 (T.O. Res. Nº 3916/18).Asimismo, se dispuso la instrucción de sumario, en los términos contemplados en la Resolució…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

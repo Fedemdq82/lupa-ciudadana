@@ -31,5 +31,12 @@
     "bytes": 15384
   },
   "texto_sha256": "0e2f9545d80d9d8f010440b484dccbeec6a9770599f22e5b78551791f2e02b52",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Cierre de un sumario o expediente",
+    "regla": "declarase clausurada|archivense las actuaciones|archivese|sobreseese|sobreseer",
+    "decidio": "reglas",
+    "resumen": "Decreto 2896/7 (MS): Declárase clausurada la investigación Administrativa llevada adelante a la Cabo Primera del Departamento General de Policía, señora Sabrina Beatriz Perato, DNI…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

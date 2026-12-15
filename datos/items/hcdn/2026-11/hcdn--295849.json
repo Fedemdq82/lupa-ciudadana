@@ -35,5 +35,21 @@
   "id": "hcdn--295849",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:22+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Control, identificación y trazabilidad de dispositivos de visión nocturna y térmica para armas de fuego",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone un régimen de control, identificación y trazabilidad para dispositivos de visión nocturna y térmica usados con armas de fuego, con el fin de prevenir delitos en el ámbito rural. Alcanza a quienes poseen o usan esos dispositivos y a quienes los comercializan. Solo figura el título y el sumario, sin texto del articulado, por lo que el alcance concreto no puede determinarse y se asigna importancia baja.",
+    "afectados": [
+      "personas que poseen o adquieren dispositivos de visión nocturna o térmica para armas de fuego",
+      "usuarios de armas de fuego en el ámbito rural",
+      "comercios que venden dispositivos de visión nocturna o térmica"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:06:52+00:00"
+  }
 }

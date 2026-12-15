@@ -34,5 +34,19 @@
   "id": "hcdn--295541",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:39+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por premio Lía Encalada en la categoría Agricultura",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución ceremonial que expresa beneplácito por un premio otorgado a una persona. No crea ni modifica derechos ni obligaciones.",
+    "afectados": [
+      "Mónica Isabel Ruiz (premiada en la categoría Agricultura)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:39:28+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 55531
   },
   "texto_sha256": "4373f32b2468017b8cd234ef30a5f7caad6dd54fe07e43d2a70c63aad07bdace",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "designase|designanse|designese|designar\\b",
+    "decidio": "reglas",
+    "resumen": "Disposición 46/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL SAN JUAN): Desígnese a los agentes Ricardo Daniel AVILA CUIL N.° 20-28896236-8 Legajo N.º 046316/14 y Lucas David CASTRO PASSERI, CUIL N.° 20-31903236-4 Legajo N.º 046779…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

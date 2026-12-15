@@ -30,5 +30,30 @@
     "bytes": 62038
   },
   "texto_sha256": "232150d985c698f0031882c67041edab8af524c5303e400339e734f6c7612499",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Resolución 82/2026 (REGISTRO NACIONAL DE ARMAS): Autorizar la destrucción de los Materiales de Usos Especiales (M.U.Es.) consistentes en MIL CIENTO CUARENTA Y DOS (1142) chalecos antibalas y BAJA REGISTRAL, r…"
+  },
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Autorización de destrucción de chalecos antibalas vencidos (Policía de la Provincia de Santa Fe) según Ley 27.192 y RESOL-2024-145-ANMAC",
+    "importancia": 2,
+    "motivo_importancia": "Autoriza la destrucción de 1142 chalecos antibalas vencidos de la Policía de la Provincia de Santa Fe a través de una empresa habilitada; alcance limitado a un pedido puntual de un organismo provincial. El texto recibido está truncado a 6000 caracteres y no incluye la parte resolutiva completa.",
+    "afectados": [
+      "Policía de la Provincia de Santa Fe",
+      "TECNOLOGIA ANTIBALAS SA (planta de destrucción habilitada)"
+    ],
+    "ambito_territorial": "Provincia de Santa Fe",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:03:22+00:00"
+  }
 }

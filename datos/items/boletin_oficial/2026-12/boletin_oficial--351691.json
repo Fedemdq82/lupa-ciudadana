@@ -30,5 +30,35 @@
     "bytes": 57564
   },
   "texto_sha256": "4929c3f296fdeccf5ecdab31f33b69b4a136aa7dba0bedccca23e6b7839d7ba2",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 3,
+    "senales": [
+      "impuestos",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución General 5934/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO): Establecer, con carácter de excepción, el día 23 de diciembre de 2026 como fecha de vencimiento para la presentación de las declaraciones juradas y/o el ingres…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Fecha de vencimiento excepcional para declaraciones juradas e ingresos de IVA, impuestos internos a cigarrillos e impuesto sobre combustibles (diciembre 2026)",
+    "importancia": 2,
+    "motivo_importancia": "Establece con carácter de excepción el 23/12/2026 como vencimiento, en lugar del 24 y 29/12/2026, para determinadas declaraciones juradas e ingresos tributarios. Alcanza a contribuyentes de IVA con CUIT terminada en 8 y 9 en tres regímenes, a fabricantes e importadores de cigarrillos y al régimen de anticipos de combustibles; no crea ni modifica obligaciones de fondo.",
+    "afectados": [
+      "Contribuyentes de IVA con CUIT terminada en 8 y 9 (régimen general)",
+      "Micro y pequeñas empresas con CUIT terminada en 8 y 9 (ingreso diferido de IVA)",
+      "Contribuyentes de actividad agropecuaria con CUIT terminada en 8 y 9",
+      "Empresas manufactureras e importadores de cigarrillos",
+      "Contribuyentes del régimen de anticipos de impuestos sobre combustibles líquidos y dióxido de carbono"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:05:39+00:00"
+  }
 }

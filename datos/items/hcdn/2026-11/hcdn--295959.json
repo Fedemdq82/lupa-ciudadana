@@ -34,5 +34,19 @@
   "id": "hcdn--295959",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:15+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un cortometraje argentino sobre las consecuencias humanas de la guerra de Malvinas",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración de interés parlamentario sin efecto normativo sobre derechos u obligaciones; alcanza a la producción del cortometraje \"El juego de la guerra\" y no modifica ningún régimen.",
+    "afectados": [
+      "realizadores del cortometraje \"El juego de la guerra\""
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:14:11+00:00"
+  }
 }

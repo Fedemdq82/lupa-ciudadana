@@ -35,5 +35,20 @@
   "id": "hcdn--296288",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Patrimonio cultural inmaterial: declaración de la cueca cuyana como expresión musical, poética y coreográfica representativa de la región de Cuyo",
+    "importancia": 1,
+    "motivo_importancia": "El proyecto declara patrimonio cultural inmaterial de la Nación a la cueca cuyana, con efecto simbólico y de reconocimiento; no establece obligaciones ni derechos nuevos. Solo se dispone con el título y el sumario oficial, sin texto del articulado, por lo que se asigna la importancia mínima compatible con lo que dice.",
+    "afectados": [
+      "cultores y bailarines de cueca cuyana",
+      "comunidades culturales de la región de Cuyo"
+    ],
+    "ambito_territorial": "todo el país (expresión representativa de la región de Cuyo)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:32:10+00:00"
+  }
 }

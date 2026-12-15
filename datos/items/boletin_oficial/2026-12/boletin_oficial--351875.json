@@ -30,5 +30,12 @@
     "bytes": 60496
   },
   "texto_sha256": "67f8b8bb964a68f27bca2f06fdfc183efee13956e3500b9cb361994eaaf51fb1",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición 1080/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárense homologados el acuerdo y escalas salariales obrantes en las paginas 3/4 del documento Nº IF-2024-21396417-APN-DGD#MT del Expediente N° EX-2024-02546…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

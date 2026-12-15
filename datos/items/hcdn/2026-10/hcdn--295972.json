@@ -34,5 +34,20 @@
   "id": "hcdn--295972",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:33+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Suspensión de visitas turísticas a bases e instalaciones antárticas argentinas, temporada 2026-2027",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de comunicación que pide informes sobre una nota de la Dirección Nacional del Antártico que comunica la suspensión de visitas turísticas a bases antárticas argentinas en una temporada. No dicta norma con efecto general; alcance limitado a visitas turísticas a instalaciones antárticas.",
+    "afectados": [
+      "operadores de turismo antártico",
+      "turistas que visitan la Antártida Argentina"
+    ],
+    "ambito_territorial": "Antártida Argentina (territorio nacional)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:56:56+00:00"
+  }
 }

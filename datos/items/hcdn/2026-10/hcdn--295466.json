@@ -34,5 +34,19 @@
   "id": "hcdn--295466",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:44+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por la publicación de un cuento infantil",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa beneplácito por la publicación del cuento infantil \"Sammy y sus amigos\" de la autora Lis Malter Terrada; es un acto ceremonial sin efectos normativos sobre derechos u obligaciones.",
+    "afectados": [
+      "autora del cuento infantil Lis Malter Terrada"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:34:19+00:00"
+  }
 }

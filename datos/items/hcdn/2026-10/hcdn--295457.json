@@ -34,5 +34,19 @@
   "id": "hcdn--295457",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:45+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por la publicación de un libro",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa beneplácito por la publicación del libro \"El campo de la dictadura\" de Pedro Peretti. Es una declaración sin efecto normativo ni obligaciones para terceros.",
+    "afectados": [
+      "autor del libro (Pedro Peretti)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:33:43+00:00"
+  }
 }

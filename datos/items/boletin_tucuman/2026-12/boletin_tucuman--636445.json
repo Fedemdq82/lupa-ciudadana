@@ -31,5 +31,31 @@
     "bytes": 7736
   },
   "texto_sha256": "38a7add27f0c9dc626ab8d074591219fec0a386f51bcd216a37cec83d16f291e",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2832/14 (MGyJ): Otórgase a las 31 (treinta y un) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto, a requerimie…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Subsidio económico a fundación para asistencia a familias en situación de vulnerabilidad",
+    "importancia": 2,
+    "motivo_importancia": "Otorga un subsidio por $6.200.000 a una fundación para beneficiar a 31 personas indicadas en un anexo, con la finalidad de ayudar a familias en situación de vulnerabilidad. Alcance limitado a un beneficiario y un grupo reducido de personas.",
+    "afectados": [
+      "31 personas incluidas en el anexo del decreto",
+      "Fundación \"Contención Sociocultural Virgen del Rosario\"",
+      "familias en situación de vulnerabilidad"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:14:13+00:00"
+  }
 }

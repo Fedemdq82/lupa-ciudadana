@@ -30,5 +30,30 @@
     "bytes": 66106
   },
   "texto_sha256": "c21981e96d3778f385d2dc0595033575a4bf88c812252281b74bd832989968b0",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: impuestos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "impuestos"
+    ],
+    "resumen": "Resolución 2124/2026 (MINISTERIO DE ECONOMÍA): Declárase procedente la apertura de examen por expiración del plazo y cambio de circunstancias de la medida antidumping dispuesta por la resolución 1303 del 2…"
+  },
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Medidas antidumping: examen por expiración de plazo sobre aparatos de funciones múltiples (licuadoras, batidoras y procesadoras) de origen chino",
+    "importancia": 3,
+    "motivo_importancia": "Alcanza a las importaciones de licuadoras, batidoras y procesadoras de origen chino y a la rama de producción nacional de estos aparatos. El texto recibido (solo los primeros 6000 caracteres) describe el examen y la determinación de probabilidad de recurrencia del dumping, pero no incluye la parte dispositiva, por lo que no se puede confirmar el alcance final de la medida.",
+    "afectados": [
+      "importadores de licuadoras, batidoras y procesadoras de origen chino",
+      "productores nacionales de aparatos de funciones múltiples (incluida la empresa peticionante Liliana SRL)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:01:42+00:00"
+  }
 }

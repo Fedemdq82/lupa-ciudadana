@@ -30,5 +30,35 @@
     "bytes": 61079
   },
   "texto_sha256": "cf05784c598c0937f96759771aa039eb2497e3e85ec45a1be49c665fe69ff080",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Reemplaza el texto de una norma",
+    "regla": "sustituyese|sustituyense|sustituir\\b",
+    "puntaje": 4,
+    "senales": [
+      "impuestos",
+      "precios",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 87/2026 (ORGANISMO REGULADOR DEL SISTEMA NACIONAL DE AEROPUERTOS): Sustituir el artículo 2° de la Resolución ORSNA N° 69/2026, el cual quedará redactado de la siguiente manera: “ARTÍCULO 2°.- Establecer que los valores de las…"
+  },
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Tarifas aeroportuarias del Grupo A: exigibilidad, régimen de transición para billetes emitidos y tratamiento de la TUA y bonificación del 30% en tasas internacionales",
+    "importancia": 3,
+    "motivo_importancia": "Alcanza a las aerolíneas y a los pasajeros que vuelen desde aeropuertos del Grupo A a partir del 9/12/2026; fija desde qué fecha son exigibles los nuevos valores, establece un régimen transitorio para billetes emitidos antes, aclara que las tarifas de Aviación General incluyen la TUA y corrige la omisión de la Tasa de Estacionamiento Internacional en la bonificación del 30%. Es una regulación tarifaria sectorial. El texto recibido está truncado, por lo que el artículo final no fue leído completo.",
+    "afectados": [
+      "empresas de transporte aerocomercial (regular y no regular)",
+      "pasajeros de vuelos en aeropuertos del Grupo A",
+      "operadores de Aviación General",
+      "AEROPUERTOS ARGENTINA 2000 SOCIEDAD ANÓNIMA"
+    ],
+    "ambito_territorial": "todo el país (aeropuertos del Grupo A del Sistema Nacional de Aeropuertos)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:01:59+00:00"
+  }
 }

@@ -35,5 +35,21 @@
   "id": "hcdn--295572",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:36+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Régimen del Instituto Nacional de la Yerba Mate (derogación del Decreto 812/2025)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone derogar el Decreto 812/2025, que modificó el régimen del Instituto Nacional de la Yerba Mate. Según el título y sumario, alcanza a un organismo y al sector yerbatero. No hay texto del articulado disponible, por lo que se asigna la importancia más baja compatible con los datos.",
+    "afectados": [
+      "productores de yerba mate",
+      "industria yerbatera (secaderos y molinos)",
+      "Instituto Nacional de la Yerba Mate"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:41:45+00:00"
+  }
 }

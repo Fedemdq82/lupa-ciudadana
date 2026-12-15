@@ -32,5 +32,12 @@
     "bytes": 7683
   },
   "texto_sha256": "69e8ad876ebbdafcc8ef5bbc67b0c802cda9b96428b56dd66f88688bc7e99171",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 2829/7 (SES): Autorízase a los empleados del Departamento General de Policía, Oficial Ayudante Banegas Harold Facundo, DNI N° 40.216.884, y Cabo 1° Sosa Ángel Álvaro, DNI N°…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

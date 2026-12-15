@@ -34,5 +34,19 @@
   "id": "hcdn--295922",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:18+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por aniversario de la fundación de una ciudad",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito por el 135.º aniversario de la fundación de la ciudad de San Genaro (Santa Fe). No tiene efecto normativo sobre derechos ni obligaciones; es un acto ceremonial.",
+    "afectados": [
+      "habitantes de la ciudad de San Genaro"
+    ],
+    "ambito_territorial": "Provincia de Santa Fe (ciudad de San Genaro)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:11:57+00:00"
+  }
 }

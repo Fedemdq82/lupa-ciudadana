@@ -35,5 +35,21 @@
   "id": "hcdn--295967",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:33+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Derogación del DNU 274/2026 sobre el servicio meteorológico para la navegación aérea (MET) y financiamiento del Servicio Meteorológico Nacional",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto busca derogar el DNU 274/2026, que regula el servicio meteorológico para la navegación aérea, y restituir el financiamiento automático del Servicio Meteorológico Nacional. Alcanza al sector de navegación aérea y al organismo meteorológico nacional. No se proveyó el texto completo, así que la importancia se asigna con el sumario oficial y el alcance sectorial que surge de él.",
+    "afectados": [
+      "operadores de navegación aérea",
+      "empresas de transporte aéreo",
+      "Servicio Meteorológico Nacional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:56:33+00:00"
+  }
 }

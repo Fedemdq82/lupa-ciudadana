@@ -34,5 +34,21 @@
   "id": "hcdn--295574",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:36+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Impuesto al Valor Agregado (Ley 23349): modificación del artículo 28 sobre alimentos lácteos esenciales",
+    "importancia": 3,
+    "motivo_importancia": "El título indica que el proyecto modifica el artículo 28 de la Ley 23349 de IVA en lo referido a alimentos lácteos esenciales, lo que alcanzaría a los consumidores de esos productos y a su cadena comercial. No hay texto disponible, así que no se puede determinar el sentido ni la magnitud del cambio; se asigna importancia 3 por ser una modificación tributaria de alcance sectorial.",
+    "afectados": [
+      "consumidores de alimentos lácteos",
+      "productores y comercializadores de lácteos",
+      "responsables inscriptos del Impuesto al Valor Agregado"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:41:55+00:00"
+  }
 }

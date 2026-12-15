@@ -30,5 +30,30 @@
     "bytes": 58230
   },
   "texto_sha256": "0b802c3bdca3b5fb0a03a50f2b2bcf7931d3cf81becf166ea926a6972402697f",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Deroga una norma",
+    "regla": "derogase|deroganse|derogar\\b",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Disposición 1519/2026 (PREFECTURA NAVAL ARGENTINA): DERÓGASE la Ordenanza N° 5-14 (DPSN) del Tomo 1 “Régimen Técnico del Buque”, titulada “Normas para construcciones flotantes no destinadas a la Navegación”. ART…"
+  },
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Derogación de la Ordenanza 5-14 (DPSN) sobre normas para construcciones flotantes no destinadas a la navegación",
+    "importancia": 2,
+    "motivo_importancia": "Deroga una ordenanza técnica de la Prefectura Naval que regulaba construcciones flotantes no destinadas a la navegación; alcanza a un grupo acotado de titulares de esas construcciones y al Registro Nacional de Buques, que debe adoptar medidas en su ámbito. El texto no detalla qué reemplaza a la ordenanza derogada.",
+    "afectados": [
+      "titulares de construcciones flotantes no destinadas a la navegación",
+      "Registro Nacional de Buques"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:04:09+00:00"
+  }
 }

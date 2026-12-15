@@ -35,5 +35,20 @@
   "id": "hcdn--295790",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:26+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Transporte público de pasajeros: rechazo a la Resolución 80/2026 de la Secretaría de Transporte (actualización de costos y subsidios a líneas nacionales del AMBA)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto expresa rechazo a una resolución que actualiza costos y otorga subsidios con recursos nacionales a líneas de colectivos de jurisdicción nacional del AMBA; el proyecto en sí no tiene efecto normativo, y el alcance de la resolución cuestionada es sectorial y regional. No hay texto adicional que permita precisar montos ni cantidad de destinatarios.",
+    "afectados": [
+      "usuarios del transporte público de pasajeros del AMBA",
+      "empresas operadoras de líneas de transporte de pasajeros de jurisdicción nacional en el AMBA"
+    ],
+    "ambito_territorial": "Área Metropolitana de Buenos Aires (AMBA)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:02:30+00:00"
+  }
 }

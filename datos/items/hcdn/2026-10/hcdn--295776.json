@@ -34,5 +34,20 @@
   "id": "hcdn--295776",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:37+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un museo de carruajes y vestigios de la tradición nacional",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que declara de interés un museo privado creado por Héctor Clemente Gambarini en Quemú Quemú. No tiene efecto normativo general; alcanza a un único museo local.",
+    "afectados": [
+      "Museo de Carruajes y Vestigios de la Tradición Nacional",
+      "Público interesado en patrimonio histórico y tradiciones rurales"
+    ],
+    "ambito_territorial": "Localidad de Quemú Quemú, provincia de La Pampa",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:56:12+00:00"
+  }
 }

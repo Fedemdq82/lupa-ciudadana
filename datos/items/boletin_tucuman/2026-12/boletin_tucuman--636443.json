@@ -31,5 +31,12 @@
     "bytes": 10341
   },
   "texto_sha256": "843aef5950c744a138d74037761f53cb70597b7dc3ed1c6f9ab77278ebf8eba4",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Cierre de un sumario o expediente",
+    "regla": "declarase clausurada|archivense las actuaciones|archivese|sobreseese|sobreseer",
+    "decidio": "reglas",
+    "resumen": "Decreto 2895/7 (SES): Declárase clausurada la investigación administrativa llevada adelante al Cabo Mariano René Relañez, DNI N° 41.959.914, por las causales señaladas en los consid…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

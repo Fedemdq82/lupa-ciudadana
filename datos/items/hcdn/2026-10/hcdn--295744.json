@@ -34,5 +34,20 @@
   "id": "hcdn--295744",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:27+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Modificación del artículo 67 de la Ley de Contrato de Trabajo (poder disciplinario del empleador)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto modifica un único artículo (67) de la Ley 20744 de Contrato de Trabajo, que regula el poder disciplinario del empleador. No se dispone del texto del proyecto, así que no se puede determinar el alcance de la modificación; se asigna importancia 3 por ser un cambio acotado a una facultad disciplinaria, aunque la ley alcanza a las relaciones de trabajo privadas en general.",
+    "afectados": [
+      "trabajadores en relación de dependencia regidos por la Ley 20744",
+      "empleadores del sector privado"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:54:07+00:00"
+  }
 }

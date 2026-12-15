@@ -35,5 +35,21 @@
   "id": "hcdn--295860",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:22+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Transporte aéreo: cierre del aeropuerto de San Luis y suspensión de vuelos regulares de Aerolíneas Argentinas",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto de resolución expresa preocupación por el cierre del aeropuerto de San Luis y la suspensión de vuelos regulares de Aerolíneas Argentinas entre el 27 y el 29 de octubre de 2026. No tiene efecto normativo general; alcanza a la provincia de San Luis y a pasajeros con vuelos en ese aeropuerto en esas fechas. El texto disponible no incluye el cuerpo completo, por lo que se asigna importancia 2.",
+    "afectados": [
+      "pasajeros con vuelos regulares desde o hacia el aeropuerto de San Luis",
+      "Aerolíneas Argentinas",
+      "provincia de San Luis"
+    ],
+    "ambito_territorial": "San Luis",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:07:48+00:00"
+  }
 }

@@ -35,5 +35,20 @@
   "id": "hcdn--296314",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:59+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Proyecto de declaración que expresa rechazo a un video difundido por el presidente de la Nación en el que se lo representa agrediendo físicamente a periodistas (libertad de prensa)",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración no normativo que expresa una postura de la Cámara sobre un video; no crea ni modifica derechos u obligaciones. Los datos disponibles no incluyen texto completo, por lo que se asigna la importancia más baja compatible con lo informado.",
+    "afectados": [
+      "periodistas",
+      "trabajadores de medios de comunicación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:34:03+00:00"
+  }
 }

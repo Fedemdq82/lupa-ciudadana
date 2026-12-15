@@ -35,5 +35,24 @@
   "id": "hcdn--295595",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:41+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Gestión de envases y embalajes post consumo mediante responsabilidad extendida del productor",
+    "importancia": 4,
+    "motivo_importancia": "Establece presupuestos mínimos para la gestión de envases y embalajes post consumo y obligaciones de sistemas de gestión a cargo de los productores, lo que alcanza a todo el sector productor y comercializador de envases en el país y crea un sistema único de trazabilidad. El texto disponible es solo el sumario oficial, sin articulado.",
+    "afectados": [
+      "productores de envases y embalajes",
+      "importadores de productos envasados",
+      "comercializadores y puntos de venta",
+      "consumidores y usuarios",
+      "trabajadores recicladores",
+      "autoridades ambientales provinciales y de la Ciudad de Buenos Aires"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:43:31+00:00"
+  }
 }

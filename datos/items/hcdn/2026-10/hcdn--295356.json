@@ -36,5 +36,20 @@
   "id": "hcdn--295356",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Modificaciones a la Ley de Contrato de Trabajo (Ley 20744) para compatibilizar la actividad laboral con la responsabilidad familiar",
+    "importancia": 3,
+    "motivo_importancia": "Es un proyecto de ley en trámite que propone modificar la Ley de Contrato de Trabajo, un régimen general, en materia de compatibilidad con la responsabilidad familiar. Solo se dispone del título y el sumario; no hay texto disponible para determinar el alcance de los cambios, por lo que se asigna la importancia más baja compatible con los datos.",
+    "afectados": [
+      "personas trabajadoras en relación de dependencia con responsabilidades familiares",
+      "empleadores alcanzados por la Ley de Contrato de Trabajo"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:28:37+00:00"
+  }
 }

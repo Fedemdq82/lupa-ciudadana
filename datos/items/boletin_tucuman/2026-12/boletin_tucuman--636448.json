@@ -31,5 +31,31 @@
     "bytes": 7270
   },
   "texto_sha256": "fb5f58feb2b9dc13046db64738774b242c70cef84d1cc8a8da4fdc5924219f31",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2817/14 (MGyJ): Otórgase a las 61 (sesenta y un) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto, a requerimie…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Subsidio económico a 61 personas otorgado a requerimiento de una organización social",
+    "importancia": 2,
+    "motivo_importancia": "Otorga un subsidio por un total de $5.500.000 a 61 personas indicadas en un anexo, a pedido de la organización social \"PAN, TRABAJO Y JUSTICIA\". Alcance limitado a un grupo pequeño de destinatarios, sin efecto general.",
+    "afectados": [
+      "61 personas beneficiarias del subsidio detalladas en el Anexo Único",
+      "organización social \"PAN, TRABAJO Y JUSTICIA\"",
+      "Dirección de Administración del Ministerio de Gobierno y Justicia"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:14:26+00:00"
+  }
 }

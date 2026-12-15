@@ -34,5 +34,20 @@
   "id": "hcdn--295652",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:43+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Día nacional de conmemoración (masacre de Napalpí)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto que institucionaliza el 19 de julio como día nacional de conmemoración de la masacre de Napalpí de 1924, con objeto declarado de dar cumplimiento a una exhortación de la sentencia del Juicio por la Verdad de 2022 y de contribuir a la reparación de los pueblos Qom y Moqoit; incluye menciones a calendarios escolares y difusión. Es un día conmemorativo, sin cambios en derechos u obligaciones generales.",
+    "afectados": [
+      "pueblos Qom y Moqoit",
+      "comunidades educativas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:47:33+00:00"
+  }
 }

@@ -36,5 +36,20 @@
   "id": "hcdn--295365",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Responsabilidad parental compartida",
+    "importancia": 2,
+    "motivo_importancia": "El título indica un proyecto de ley sobre responsabilidad parental compartida, pero no hay texto disponible, por lo que no se puede determinar su alcance ni qué obligaciones cambiaría; se asigna la importancia mínima compatible con el dato disponible.",
+    "afectados": [
+      "progenitores",
+      "niños, niñas y adolescentes"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:29:25+00:00"
+  }
 }

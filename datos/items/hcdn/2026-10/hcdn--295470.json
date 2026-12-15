@@ -35,5 +35,21 @@
   "id": "hcdn--295470",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:45+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Repudio a la decisión de no autorizar la ceremonia de los Premios Carlos Jáuregui en la Manzana de las Luces",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que expresa repudio por la decisión del Secretario de Cultura de la Nación de no autorizar la VII edición de los Premios Carlos Jáuregui, prevista para el 6 de noviembre de 2026 en la Manzana de las Luces en el marco de la Semana del Orgullo. No crea ni modifica normas; alcanza a un evento puntual y a sus organizadores y participantes.",
+    "afectados": [
+      "organizadores de los Premios Carlos Jáuregui",
+      "participantes y público de la VII edición de los Premios Carlos Jáuregui",
+      "personas LGBTIQ+ y participantes de la Semana del Orgullo"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:34:37+00:00"
+  }
 }

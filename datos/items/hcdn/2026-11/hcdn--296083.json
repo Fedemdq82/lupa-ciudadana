@@ -34,5 +34,21 @@
   "id": "hcdn--296083",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:55+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Habilitación de la exportación de ganado vacuno",
+    "importancia": 3,
+    "motivo_importancia": "Proyecto de resolución no vinculante que solicita al Poder Ejecutivo adoptar medidas para habilitar la exportación de ganado vacuno en todo el territorio nacional. Alcanza al sector ganadero bovino y a la cadena de exportación, sin modificar por sí mismo normas vigentes; el texto no detalla medidas concretas ni plazos.",
+    "afectados": [
+      "productores ganaderos bovinos",
+      "exportadores de ganado vacuno",
+      "frigoríficos y establecimientos de faena"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:19:44+00:00"
+  }
 }

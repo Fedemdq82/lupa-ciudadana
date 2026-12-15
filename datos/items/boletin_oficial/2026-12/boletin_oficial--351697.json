@@ -30,5 +30,12 @@
     "bytes": 52980
   },
   "texto_sha256": "60aefdae7c9d7f8c83b30d39d5e77cf1ac402e1d39ab1eee02dd6f02ad197b29",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1097/2026 (ENTE NACIONAL DE COMUNICACIONES): CANCELAR la Licencia para Servicios TIC, otorgada a el señor Luis Gabriel Alejandro VIDELA VARGAS, mediante Resolución N° 2112, de fecha 23 de mayo de 2019, di…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

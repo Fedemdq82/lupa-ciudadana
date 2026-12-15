@@ -30,5 +30,12 @@
     "bytes": 53180
   },
   "texto_sha256": "3ee8dd47d1ced517ca971a536225701cffc4a93a30d8e171198822adee588a05",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1093/2026 (ENTE NACIONAL DE COMUNICACIONES): Cancelar la Licencia y el registro del Servicio de Radiodifusión por Suscripción que le fueran otorgados al licenciatario Carlos Norberto GONZALEZ.",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

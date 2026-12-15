@@ -30,5 +30,12 @@
     "bytes": 59287
   },
   "texto_sha256": "7f04ccfb7d614433c63cd17737258e0652a3233c91868f02230e529bdf4c52b2",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Recurso de un particular",
+    "regla": "rechazase|rechazanse|rechazar\\b|recurso\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución 2073/2026 (SUPERINTENDENCIA DE SERVICIOS DE SALUD): Recházase la solicitud de inscripción definitiva de la entidad SU MEDICINA ASISTENCIAL S.A. (RNEMP Provisorio Nº 1-1167-4) en el Registro Nacional de Entidades…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

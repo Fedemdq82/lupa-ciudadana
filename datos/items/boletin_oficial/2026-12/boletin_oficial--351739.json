@@ -30,5 +30,39 @@
     "bytes": 59823
   },
   "texto_sha256": "8be9d497d082603d53fd2d2e43200a75fe006d46b54c1b079778dbba19e01dd1",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, derechos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 1810/2026 (MINISTERIO DE SALUD): Asígnese transitoriamente, a partir del 16 de junio del 2026, las funciones correspondientes al cargo de Coordinación Ejecutiva de la SUPERINTENDENCIA DE SERVI…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Asignación transitoria de funciones de Coordinación Ejecutiva en la Superintendencia de Servicios de Salud",
+    "importancia": 1,
+    "motivo_importancia": "Asigna transitoriamente, desde el 16/06/2026, las funciones de un cargo vacante de Coordinación Ejecutiva de la Superintendencia de Servicios de Salud a una agente de planta permanente del SINEP; es un trámite interno de personal sin efecto general sobre la población.",
+    "afectados": [
+      "agente de planta permanente del SINEP designada en la Superintendencia de Servicios de Salud",
+      "personal de la Superintendencia de Servicios de Salud"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:06:56+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Asigna transitoriamente, desde el 16/06/2026, las funciones de un cargo vacante de Coordinación Ejecutiva de la Superintendencia de Servicios de Salud a una agente de planta permanente del SINEP; es un trámite interno de personal sin efecto general sobre la población.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 1810/2026 (MINISTERIO DE SALUD): Asígnese transitoriamente, a partir del 16 de junio del 2026, las funciones correspondientes al cargo de Coordinación Ejecutiva de la SUPERINTENDENCIA DE SERVI…",
+    "fecha": "2026-12-15T16:06:56+00:00"
+  }
 }

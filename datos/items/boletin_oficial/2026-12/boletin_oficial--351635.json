@@ -30,5 +30,30 @@
     "bytes": 57927
   },
   "texto_sha256": "ceb4375c01c62392475354ab68970199de0578b18fda51273d7101ac00d571de",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición 31/2026 (MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE TRANSPORTE AÉREO): Autorizar a la empresa AAXOD Sociedad Anónima (S.A.) (CUIT 30-70834761-9) a explotar servicios no regulares, internos e internacionales, de transporte aéreo de…"
+  },
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Autorización aerocomercial para servicios aéreos no regulares de pasajeros y carga",
+    "importancia": 2,
+    "motivo_importancia": "Otorga autorización a una única empresa (AAXOD S.A.) para explotar servicios aéreos no regulares internos e internacionales de pasajeros y carga; el alcance se limita a ese prestador y a la normativa aeronáutica vigente.",
+    "afectados": [
+      "empresa AAXOD Sociedad Anónima (S.A.)",
+      "Administración Nacional de Aviación Civil (ANAC)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:03:59+00:00"
+  }
 }

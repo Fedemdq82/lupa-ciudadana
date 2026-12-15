@@ -35,5 +35,23 @@
   "id": "hcdn--296164",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:25+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Promoción de deportes urbanos: registros, campañas de concientización y adaptación de espacios públicos",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de ley del Senado que propone reconocer y promover los deportes urbanos, con registros de practicantes y entrenadores, campañas de concientización y adaptación de espacios públicos. El texto completo no fue provisto; por el sumario, el alcance parece sectorial y depende en gran medida de la autoridad de aplicación y del financiamiento a definir, por lo que se asigna la importancia más baja compatible con lo informado.",
+    "afectados": [
+      "practicantes de deportes urbanos",
+      "entrenadores de deportes urbanos",
+      "provincias",
+      "municipios",
+      "organismos públicos a cargo de espacios de uso deportivo"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:24:06+00:00"
+  }
 }

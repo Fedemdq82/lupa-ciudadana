@@ -37,5 +37,21 @@
   "id": "hcdn--296033",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:13+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Prevención del embarazo infantil y adolescente",
+    "importancia": 2,
+    "motivo_importancia": "El título indica un proyecto de ley de régimen de prevención del embarazo infantil y adolescente, pero no hay texto disponible para conocer sus destinatarios, obligaciones ni alcance concreto; se asigna la importancia mínima compatible con los datos disponibles.",
+    "afectados": [
+      "niñas, niños y adolescentes",
+      "familias",
+      "organismos de salud y educación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:16:03+00:00"
+  }
 }

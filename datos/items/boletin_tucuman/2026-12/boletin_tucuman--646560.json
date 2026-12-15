@@ -32,5 +32,34 @@
     "bytes": 14618
   },
   "texto_sha256": "6f8dedbea9972601157feb37948c7a5fb8feb9d326e7d976fde72f9a6431d216",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, precios, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "precios",
+      "servicios"
+    ],
+    "resumen": "Resolución 1077 (ERSEPT): LLÁMESE a Licitación Pública Nacional e Internacional para la venta del total de las acciones Clase A de EDET S.A., cuya titularidad asegura los votos necesari…"
+  },
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Licitación de venta del paquete accionario mayoritario de la concesionaria de distribución eléctrica EDET S.A.",
+    "importancia": 4,
+    "motivo_importancia": "Resuelve llamar a licitación pública nacional e internacional para vender las acciones Clase A (paquete mayoritario) de EDET S.A., concesionaria del servicio público de distribución eléctrica en Tucumán, al vencimiento del primer período de gestión; alcanza al servicio eléctrico provincial y a la titularidad del control de la concesionaria.",
+    "afectados": [
+      "usuarios del servicio público de distribución de electricidad en Tucumán",
+      "EDET S.A.",
+      "NORELEC S.A. / titular del paquete accionario Clase A",
+      "oferentes interesados en la licitación"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:20:09+00:00"
+  }
 }

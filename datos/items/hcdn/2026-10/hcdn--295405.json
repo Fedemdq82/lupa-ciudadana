@@ -36,5 +36,20 @@
   "id": "hcdn--295405",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:46+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Subsidios al gas natural por red en Patagonia, Malargüe y Puna (régimen de gas patagónico)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto propone restablecer un subsidio al gas en las zonas de Patagonia, Malargüe y Puna y modificar las leyes 27828 y 25565. Solo consta el título, sin texto ni detalle de montos o beneficiarios, por lo que se asigna la importancia más baja compatible con los datos: alcance regional y efecto sectorial acotado.",
+    "afectados": [
+      "usuarios residenciales de gas por red en Patagonia, Malargüe y Puna",
+      "distribuidoras de gas natural de las zonas alcanzadas"
+    ],
+    "ambito_territorial": "Patagonia, Malargüe (Mendoza) y Puna",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:32:09+00:00"
+  }
 }

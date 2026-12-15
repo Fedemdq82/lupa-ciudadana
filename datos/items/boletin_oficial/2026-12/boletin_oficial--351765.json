@@ -30,5 +30,31 @@
     "bytes": 59457
   },
   "texto_sha256": "cecc1a8512b9eaeb8dc0c50431b5ad1a36e50773c284a122a2eb2f6aab0912ae",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Crea algo nuevo",
+    "regla": "crease|creanse|crear\\b",
+    "puntaje": 1,
+    "senales": [
+      "impuestos"
+    ],
+    "resumen": "Disposición 835/2026 (DIRECCIÓN NACIONAL DEL REGISTRO NACIONAL DE LAS PERSONAS): Créase en el ámbito de la DIRECCIÓN DE ASUNTOS JUDICIALES perteneciente a la DIRECCIÓN GENERAL TÉCNICA JURÍDICA dependiente de esta DIRECCIÓN NACIONAL DEL REGI…"
+  },
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Creación de un gabinete pericial (documentológico, caligráfico y dactiloscópico) en el RENAPER para pericias y requerimientos judiciales",
+    "importancia": 2,
+    "motivo_importancia": "Crea, dentro de una dirección del RENAPER, un gabinete que realiza pericias sobre DNI y pasaportes y responde requerimientos del Poder Judicial y otros organismos; designa una coordinadora sin erogación adicional ni funciones ejecutivas. El alcance se limita a la organización interna del organismo y a sus pericias.",
+    "afectados": [
+      "agentes y áreas del RENAPER",
+      "Poder Judicial y peritos judiciales que requieren pericias documentales",
+      "otros organismos públicos que solicitan pericias al RENAPER"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:08:42+00:00"
+  }
 }

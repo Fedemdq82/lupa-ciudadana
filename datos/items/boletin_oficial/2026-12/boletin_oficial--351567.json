@@ -30,5 +30,12 @@
     "bytes": 52675
   },
   "texto_sha256": "68a7779afcc93879e279f2218ec7ccab65e1d1f0fc547cdbcea27fd0ca477d85",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1464/2026 (MINISTERIO PÚBLICO): Nómbrase DEFENSORA AUXILIAR DE LA DEFENSORÍA GENERAL DE LA NACIÓN a la doctora Romina Soledad PARABONI (D.N.I. N° 31.735.393).",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

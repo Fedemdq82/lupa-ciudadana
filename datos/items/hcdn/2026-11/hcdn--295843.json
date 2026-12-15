@@ -35,5 +35,21 @@
   "id": "hcdn--295843",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Régimen de mecenazgo pyme y padrinazgo local para clubes de barrio y de pueblo",
+    "importancia": 2,
+    "motivo_importancia": "El título indica un régimen de aportes de pymes a clubes de barrio y de pueblo, con modificación de la Ley de Impuesto a las Ganancias. No se dispone del texto del articulado, por lo que no se puede determinar el monto, los requisitos ni el alcance fiscal; se asigna la importancia más baja compatible con los datos disponibles.",
+    "afectados": [
+      "clubes de barrio y de pueblo",
+      "pequeñas y medianas empresas que realizarían aportes",
+      "contribuyentes del impuesto a las ganancias"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:06:17+00:00"
+  }
 }

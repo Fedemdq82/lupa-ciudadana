@@ -35,5 +35,19 @@
   "id": "hcdn--295358",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:49+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Continuidad laboral y derechos adquiridos del personal ante una eventual transferencia de competencias judiciales",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza al personal de la Justicia Nacional en lo Criminal y Correccional de Menores, un grupo acotado de trabajadores de un organismo, en el caso de una eventual transferencia de competencias a la Ciudad Autónoma de Buenos Aires. El título indica que busca garantizar su continuidad laboral, estabilidad y derechos adquiridos; no hay texto disponible para detallar el articulado.",
+    "afectados": [
+      "Personal de la Justicia Nacional en lo Criminal y Correccional de Menores"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:28:51+00:00"
+  }
 }

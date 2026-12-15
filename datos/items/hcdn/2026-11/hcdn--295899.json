@@ -36,5 +36,20 @@
   "id": "hcdn--295899",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:17+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Monitoreo y control de buques pesqueros extranjeros en la Zona Económica Exclusiva Argentina",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre el monitoreo y control de buques pesqueros extranjeros cerca de la ZEEA; no modifica derechos ni obligaciones. Los datos disponibles no incluyen el texto del pedido, por lo que se asigna la importancia más baja compatible con el título.",
+    "afectados": [
+      "buques pesqueros extranjeros que operan en las inmediaciones de la ZEEA",
+      "organismos de control pesquero y monitoreo marítimo"
+    ],
+    "ambito_territorial": "todo el país (Zona Económica Exclusiva Argentina)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:10:36+00:00"
+  }
 }

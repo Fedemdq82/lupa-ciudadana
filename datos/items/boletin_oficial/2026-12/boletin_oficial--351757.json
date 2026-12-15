@@ -30,5 +30,31 @@
     "bytes": 65172
   },
   "texto_sha256": "880a64ff3189920a8aa9bd326e9fa06c71e6e8af7fdb1c07ba52cd789c526d59",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, derechos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Resolución Conjunta 6/2026 (MINISTERIO DE SEGURIDAD NACIONAL Y MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO): Declarar reunidos los requisitos establecidos en el artículo 25 inciso d) apartado i) del Decreto N° 918 del 12 de junio de 2012 y sus modificatorios, para la…"
+  },
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Prevención y lucha contra el terrorismo y su financiamiento; procedimiento de inclusión y exclusión en el RePET",
+    "importancia": 2,
+    "motivo_importancia": "Los considerandos, que son el único texto disponible (truncado), muestran una resolución conjunta de los ministerios de Seguridad Nacional y de Relaciones Exteriores sobre cooperación y procedimientos vinculados al RePET y a la financiación del terrorismo, con referencias a la Convención contra la Delincuencia Organizada, a convenciones interamericanas y a resoluciones del Consejo de Seguridad de la ONU. El alcance concreto (qué personas o entidades alcanza y qué obligaciones fija) no surge del texto recibido, por lo que se asigna la importancia más baja compatible con lo visible.",
+    "afectados": [
+      "personas humanas y jurídicas y entidades vinculadas a actos de terrorismo o su financiamiento, incluidas o susceptibles de inclusión en el RePET",
+      "organismos nacionales de seguridad, inteligencia y control financiero"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:08:04+00:00"
+  }
 }

@@ -36,5 +36,21 @@
   "id": "hcdn--295845",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Requisitos para la formalización de clubes de barrio y de pueblo como asociaciones civiles con personería jurídica",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto modifica el Código Civil y Comercial sobre requisitos de formalización de clubes de barrio y de pueblo como asociaciones civiles con personería jurídica, y modifica las leyes 11683 y 25855. Solo se dispone del título y no del texto, por lo que el alcance concreto y los destinatarios no pueden determinarse; se asigna la importancia mínima compatible con los datos disponibles.",
+    "afectados": [
+      "clubes de barrio",
+      "clubes de pueblo",
+      "asociaciones civiles con personería jurídica"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:06:26+00:00"
+  }
 }

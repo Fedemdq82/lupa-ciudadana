@@ -34,5 +34,19 @@
   "id": "hcdn--296369",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por dictamen del Comité de Derechos Humanos de la ONU sobre el proceso judicial \"Sobornos 2012-2016\" en Ecuador",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración que expresa beneplácito por un dictamen del Comité de Derechos Humanos de la ONU sobre Ecuador; no crea ni modifica obligaciones ni derechos en Argentina.",
+    "afectados": [
+      "Expresidente de Ecuador Rafael Vicente Correa Delgado (referido en el dictamen)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:38:14+00:00"
+  }
 }

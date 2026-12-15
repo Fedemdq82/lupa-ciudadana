@@ -35,5 +35,20 @@
   "id": "hcdn--296151",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:28+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Reglamento interno del Senado: incorporación del régimen de firma digital en su procedimiento",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone modificar varios artículos del reglamento interno de la Cámara de Senadores para incorporar el régimen de firma digital. Alcanza al funcionamiento interno del Senado. No hay texto disponible para precisar qué procedimientos cambian, por lo que se asigna la importancia más baja compatible con el título.",
+    "afectados": [
+      "senadores nacionales",
+      "personal administrativo de la Cámara de Senadores"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:00:26+00:00"
+  }
 }

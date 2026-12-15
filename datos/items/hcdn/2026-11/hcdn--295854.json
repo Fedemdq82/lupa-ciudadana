@@ -35,5 +35,21 @@
   "id": "hcdn--295854",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Declaración de zona de desastre y emergencia hídrica, climática, económica, social y productiva",
+    "importancia": 3,
+    "motivo_importancia": "Proyecto que declara zona de desastre y emergencia en todo el territorio de la provincia de Misiones por 180 días prorrogables. Alcanza a la población y a las actividades productivas de la provincia, pero el texto disponible no detalla medidas específicas ni efectos concretos, por lo que se asigna importancia 3.",
+    "afectados": [
+      "habitantes de la provincia de Misiones",
+      "productores agropecuarios de la provincia de Misiones",
+      "actividades económicas y productivas de la provincia de Misiones"
+    ],
+    "ambito_territorial": "Provincia de Misiones",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:07:19+00:00"
+  }
 }

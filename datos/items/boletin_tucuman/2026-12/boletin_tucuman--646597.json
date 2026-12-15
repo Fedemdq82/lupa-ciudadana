@@ -32,5 +32,12 @@
     "bytes": 7904
   },
   "texto_sha256": "764b2dd785d3513d7f751f902442490265c8a3bc0ffc8db7505fa85a96150529",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de un empleado",
+    "regla": "otorgase licencia|concedese licencia|licencia sin goce|licencia con goce",
+    "decidio": "reglas",
+    "resumen": "Decreto 2941/1 (FE): Concédese licencia sin goce de haberes por razones particulares al letrado Marcelo Iván Eduardo Pautassi, D.N.I. N° 21.633.546, empleado de planta permanente,…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

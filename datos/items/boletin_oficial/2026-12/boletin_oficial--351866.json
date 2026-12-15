@@ -30,5 +30,31 @@
     "bytes": 60590
   },
   "texto_sha256": "c30b4ed92aec010d0f34d545b7d106ce2b9fe9affac875a962e832a30707bbe8",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición 1091/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárese homologado el acuerdo y escalas salariales obrantes en páginas 3/7 del documento Nº RE-2026-61821563-APN-CGDTEYS#MCH del Expediente Nº EX-2026-618218…"
+  },
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Homologación de acuerdo salarial y escalas de sueldos en el marco del Convenio Colectivo de Trabajo N° 103/75 (sanidad)",
+    "importancia": 3,
+    "motivo_importancia": "Homologa un acuerdo salarial entre FATSA y la Asociación de Hospitales de Colectividades Particulares sin Fines de Lucro, que fija nuevas escalas salariales para el personal del sector alcanzado por ese convenio. Es un efecto sectorial acotado a una rama de la sanidad, con fijación de condiciones salariales visibles para sus trabajadores y empleadores.",
+    "afectados": [
+      "trabajadores de hospitales de colectividades particulares sin fines de lucro representados por FATSA",
+      "Asociación de Hospitales de Colectividades Particulares sin Fines de Lucro (empleadores)",
+      "FATSA (entidad sindical signataria)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:12:15+00:00"
+  }
 }

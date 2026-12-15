@@ -34,5 +34,19 @@
   "id": "hcdn--295382",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de la obra de teatro musical \"Romeo x Julieta\"",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que declara de interés de la Cámara una obra de teatro musical presentada en la ciudad de Resistencia; es una declaración ceremonial sin efectos normativos generales. Los datos no incluyen texto adicional.",
+    "afectados": [
+      "productores y elenco de la obra Romeo x Julieta"
+    ],
+    "ambito_territorial": "Ciudad de Resistencia, provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:30:35+00:00"
+  }
 }

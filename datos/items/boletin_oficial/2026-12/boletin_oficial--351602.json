@@ -30,5 +30,12 @@
     "bytes": 57886
   },
   "texto_sha256": "3fdc90fbb807eef4506f889af60a562982d58e434b70d446373f602fbc9cf459",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución 2043/2026 (SUPERINTENDENCIA DE SERVICIOS DE SALUD): Inscríbase a la ASOCIACIÓN MUTUAL DEL PERSONAL JERÁRQUICO DE BANCOS OFICIALES NACIONALES (R.N.A.S. Nº 9-0720-2) en el Registro de Agentes del Sistema Nacional…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

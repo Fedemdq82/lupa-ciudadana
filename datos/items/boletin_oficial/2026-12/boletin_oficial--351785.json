@@ -30,5 +30,12 @@
     "bytes": 59718
   },
   "texto_sha256": "58d23966854b8f0d3e31ef1714b4560fc1174f0d8ba4436446c1da53624256bd",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición 1063/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Procédase al registro del acuerdo y escalas salariales obrantes en el documento Nº RE-2025-130659402-APN-DGDTEYSS#MCH y en la página 2 del documento Nº RE-2026…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

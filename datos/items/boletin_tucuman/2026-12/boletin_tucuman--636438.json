@@ -31,5 +31,33 @@
     "bytes": 6486
   },
   "texto_sha256": "c39f7c944eeebaa98e46f609b8dbafea27fe836a255e1a5b6403c63b3934cd07",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, impuestos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "impuestos",
+      "servicios"
+    ],
+    "resumen": "Decreto 2900/3 (SH): Autorízase, a TESORERIA GENERAL DE LA PROVINCIA a transferir fondos, por la suma de PESOS TRES MIL MILLONES ($3.000.000.000.-), correspondiente al mes de Novie…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Transferencia de fondos del Presupuesto 2026 para pensiones no contributivas (mes de noviembre de 2026)",
+    "importancia": 2,
+    "motivo_importancia": "Autoriza a Tesorería General a transferir $3.000.000.000 al programa Pensiones No Contributivas del Ministerio de Salud Pública, correspondiente al mes de noviembre de 2026; alcance acotado a un programa y a una transferencia mensual dentro del presupuesto ya aprobado.",
+    "afectados": [
+      "beneficiarios de pensiones no contributivas",
+      "Ministerio de Salud Pública de Tucumán",
+      "Tesorería General de la Provincia"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:13:55+00:00"
+  }
 }

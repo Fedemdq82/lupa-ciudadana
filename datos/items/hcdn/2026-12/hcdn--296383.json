@@ -34,5 +34,20 @@
   "id": "hcdn--296383",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Funcionamiento de oficinas provinciales de la Secretaría Nacional de Discapacidad",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto pide al Poder Ejecutivo restablecer el funcionamiento de las oficinas de la Secretaría Nacional de Discapacidad en la provincia de San Luis. Alcanza a un organismo en una sola provincia; el texto no describe otros destinatarios ni efectos generales.",
+    "afectados": [
+      "personas con discapacidad de la provincia de San Luis",
+      "usuarios de las oficinas de la Secretaría Nacional de Discapacidad en San Luis"
+    ],
+    "ambito_territorial": "San Luis",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:38:39+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 59045
   },
   "texto_sha256": "075b43362bf5e2792ec0e3a75f9ad91e8579fd780d12d133563734e562be20f7",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Prórroga de una designación",
+    "regla": "dase por prorrogad.*designaci|danse por prorrogad.*designaci",
+    "decidio": "reglas",
+    "resumen": "Resolución 2157/2026 (MINISTERIO DE ECONOMÍA): Danse por prorrogadas, a partir de la fecha indicada en cada caso y por el término de ciento ochenta (180) días hábiles, las designaciones transitorias de los…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

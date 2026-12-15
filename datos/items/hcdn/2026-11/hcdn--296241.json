@@ -34,5 +34,19 @@
   "id": "hcdn--296241",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:13+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Adhesión a conmemoración de aniversario de fundación de localidad",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que adhiere a la conmemoración anual del aniversario de la fundación de la localidad de Las Heras (Santa Cruz) el 6 de octubre; es un acto ceremonial sin efecto normativo sobre derechos u obligaciones.",
+    "afectados": [
+      "habitantes de la localidad de Las Heras, Santa Cruz"
+    ],
+    "ambito_territorial": "Localidad de Las Heras, provincia de Santa Cruz",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:29:13+00:00"
+  }
 }

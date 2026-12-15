@@ -36,5 +36,21 @@
   "id": "hcdn--295699",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:30+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Transporte internacional de cargas por pasos fronterizos andinos",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto declara de interés estratégico nacional la habilitación del Paso Pehuenche como corredor alternativo al Paso Cristo Redentor para el transporte internacional de cargas. Alcanza a operadores del transporte de cargas internacional y a la logística vinculada al corredor andino; el texto completo no fue provisto, por lo que no se describen medidas concretas.",
+    "afectados": [
+      "empresas de transporte internacional de cargas",
+      "operadores logísticos vinculados al corredor andino",
+      "transportistas que utilizan el Paso Cristo Redentor"
+    ],
+    "ambito_territorial": "Mendoza (paso fronterizo con Chile), según surge del nombre del paso; el texto no fue provisto",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:50:42+00:00"
+  }
 }

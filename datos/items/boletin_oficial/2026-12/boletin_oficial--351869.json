@@ -30,5 +30,12 @@
     "bytes": 60026
   },
   "texto_sha256": "a6b9412ec289850e1b0f9a80b3f67e207b70f21059a5e4d53a2991802fe3fe3a",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición 1095/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárese homologado el acuerdo celebrado entre la empresa SOCIEDAD ARGENTINA PARA NUEVOS EMPRENDIMIENTOS SOCIEDAD ANONIMA por la parte empleadora, y el SINDIC…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

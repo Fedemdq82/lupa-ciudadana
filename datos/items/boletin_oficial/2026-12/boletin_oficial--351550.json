@@ -30,5 +30,12 @@
     "bytes": 52570
   },
   "texto_sha256": "9fc4beab0aa6b374aece9010731dcfca0beb648043deb90ffba9a42841239261",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1460/2026 (JUSTICIA): Nómbrase JUEZ DEL TRIBUNAL FEDERAL DE JUICIO DE NEUQUÉN, PROVINCIA DEL NEUQUÉN, al doctor Juan Manuel KEES (D.N.I. Nº 24.078.245).",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

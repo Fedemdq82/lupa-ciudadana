@@ -34,5 +34,20 @@
   "id": "hcdn--296397",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de una fiesta anual (La Peña Balderrama)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que pide declarar de interés de la Cámara la fiesta anual \"La Peña Balderrama\" de la localidad de Margarita; no tiene efecto normativo sobre derechos u obligaciones.",
+    "afectados": [
+      "habitantes de la localidad de Margarita",
+      "organizadores de La Peña Balderrama"
+    ],
+    "ambito_territorial": "Margarita, provincia de Santa Fe",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:39:35+00:00"
+  }
 }

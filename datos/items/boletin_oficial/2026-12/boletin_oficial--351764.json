@@ -30,5 +30,37 @@
     "bytes": 57741
   },
   "texto_sha256": "80f469e8808075347433d3693e7033ec1f7f559b269521482118136ab735c757",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición 425/2026 (AGENCIA NACIONAL DE SEGURIDAD VIAL): Apruébase y registrase en el Registro Nacional de Antecedentes en Educación y Capacitación Vial el curso denominado “CONDUCTOR PROFESIONAL TRANSPORTE DE CARGAS…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Inscripción de un curso de capacitación vial en el Registro Nacional de Antecedentes en Educación y Capacitación Vial",
+    "importancia": 1,
+    "motivo_importancia": "Aprueba y registra un único curso (\"Conductor profesional transporte de cargas gral.\") presentado por una entidad privada, con vigencia de un año. Es un acto administrativo individual y no establece obligaciones generales.",
+    "afectados": [
+      "ESCUELA DE CONDUCTORES IMEC SRL",
+      "personas que realicen el curso de conductor profesional de transporte de cargas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:08:35+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Aprueba y registra un único curso (\"Conductor profesional transporte de cargas gral.\") presentado por una entidad privada, con vigencia de un año. Es un acto administrativo individual y no establece obligaciones generales.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Disposición 425/2026 (AGENCIA NACIONAL DE SEGURIDAD VIAL): Apruébase y registrase en el Registro Nacional de Antecedentes en Educación y Capacitación Vial el curso denominado “CONDUCTOR PROFESIONAL TRANSPORTE DE CARGAS…",
+    "fecha": "2026-12-15T16:08:35+00:00"
+  }
 }

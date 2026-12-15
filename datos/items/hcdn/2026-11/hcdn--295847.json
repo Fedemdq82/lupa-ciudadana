@@ -35,5 +35,21 @@
   "id": "hcdn--295847",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Régimen fiscal simplificado y ventanilla única para clubes de barrio y de pueblo (modificación de la Ley 27098)",
+    "importancia": 3,
+    "motivo_importancia": "Proyecto de ley que, según su título, crea un régimen fiscal simplificado y una ventanilla única para clubes de barrio y de pueblo y modifica la Ley 27098; alcanza a un sector específico de entidades. No se dispone del texto articulado, por lo que el alcance exacto de las obligaciones y beneficios no puede determinarse.",
+    "afectados": [
+      "clubes de barrio",
+      "clubes de pueblo",
+      "entidades deportivas y sociales de base comunitaria"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:06:38+00:00"
+  }
 }

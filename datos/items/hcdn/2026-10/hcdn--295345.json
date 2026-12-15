@@ -35,5 +35,19 @@
   "id": "hcdn--295345",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Régimen de promoción de emprendimientos familiares (proyecto de ley)",
+    "importancia": 2,
+    "motivo_importancia": "Solo se dispone del título y del sumario; no hay texto del articulado. El título indica un régimen de promoción dirigido a emprendimientos familiares, pero no se puede determinar su alcance ni sus efectos, por lo que se asigna la importancia más baja compatible con los datos disponibles. Es un proyecto en trámite sin efecto normativo vigente.",
+    "afectados": [
+      "emprendimientos familiares"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:27:38+00:00"
+  }
 }

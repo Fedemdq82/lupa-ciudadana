@@ -35,5 +35,20 @@
   "id": "hcdn--295461",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:45+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un conversatorio sobre el legado del brigadier Estanislao López, Malvinas y la Argentina bicontinental",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que declara de interés de la Cámara un conversatorio a realizarse el 28 de octubre de 2026 en la Universidad Nacional del Litoral; no tiene efecto normativo general ni alcance más allá del evento.",
+    "afectados": [
+      "participantes del conversatorio",
+      "comunidad universitaria de la Universidad Nacional del Litoral"
+    ],
+    "ambito_territorial": "Provincia de Santa Fe",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:33:58+00:00"
+  }
 }

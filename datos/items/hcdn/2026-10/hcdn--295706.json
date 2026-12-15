@@ -36,5 +36,20 @@
   "id": "hcdn--295706",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:31+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Régimen de garantía federal de la defensa técnica de niñas, niños y adolescentes (abogadas y abogados de niñas, niños y adolescentes)",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto en trámite que crea un régimen federal de defensa técnica para niñas, niños y adolescentes; según el título, alcanza a los procesos en que participan menores y a quienes ejercen su defensa. No hay texto disponible para determinar la cantidad de destinatarios ni el impacto fiscal, por lo que se asigna la importancia mínima compatible con los datos.",
+    "afectados": [
+      "niñas, niños y adolescentes que requieren defensa técnica en procesos judiciales",
+      "abogadas y abogados que ejercen la defensa técnica de niñas, niños y adolescentes"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:51:20+00:00"
+  }
 }

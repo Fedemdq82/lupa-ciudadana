@@ -34,5 +34,19 @@
   "id": "hcdn--296171",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:24+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito y reconocimiento deportivo por título en campeonato mundial de pelota vasca",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración que expresa beneplácito y reconocimiento a una persona, sin efectos normativos generales sobre derechos u obligaciones.",
+    "afectados": [
+      "Federico Fernández, de la ciudad de Nogoyá, campeón del XX Campeonato Mundial Absoluto de Pelota Vasca"
+    ],
+    "ambito_territorial": "Nogoyá, provincia de Entre Ríos",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:24:36+00:00"
+  }
 }

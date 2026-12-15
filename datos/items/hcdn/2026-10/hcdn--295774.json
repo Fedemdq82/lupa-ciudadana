@@ -34,5 +34,20 @@
   "id": "hcdn--295774",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:37+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito y declaración de interés de un festival de cortos",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración ceremonial que expresa beneplácito y declara de interés la 20.ª edición del Festival de Cortos \"El Héroe\" en San Fernando del Valle de Catamarca, del 3 al 5 de diciembre. No crea obligaciones ni derechos.",
+    "afectados": [
+      "organizadores del Festival de Cortos El Héroe",
+      "participantes y público del festival"
+    ],
+    "ambito_territorial": "Provincia de Catamarca (ciudad de San Fernando del Valle de Catamarca)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:56:05+00:00"
+  }
 }

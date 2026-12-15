@@ -34,5 +34,20 @@
   "id": "hcdn--295958",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:15+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito y declaración de interés de la Escuela Internacional de Verano 2027 (Diploma Superior de Posgrado en Estudios Antárticos)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución ceremonial que expresa beneplácito y declara de interés la realización de un curso de verano del 1 al 26 de febrero de 2027 en Ushuaia; no modifica derechos ni obligaciones.",
+    "afectados": [
+      "participantes de la Escuela Internacional de Verano 2027",
+      "organizadores del curso"
+    ],
+    "ambito_territorial": "Provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur (Ushuaia)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:14:08+00:00"
+  }
 }

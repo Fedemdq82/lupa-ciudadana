@@ -34,5 +34,20 @@
   "id": "hcdn--295634",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:34+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de campaña de difusión \"Revelar\" sobre búsqueda de hijos de desaparecidos",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que declara de interés de la Cámara una campaña de difusión de Abuelas de Plaza de Mayo en ciudades europeas; es una declaración ceremonial sin efectos normativos sobre derechos u obligaciones.",
+    "afectados": [
+      "Abuelas de Plaza de Mayo",
+      "personas buscadoras de hijos de desaparecidos"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:46:20+00:00"
+  }
 }

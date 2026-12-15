@@ -35,5 +35,20 @@
   "id": "hcdn--295815",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:23+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Expropiaciones: plazo de ocupación temporánea de bienes afectados a infraestructuras críticas y objetivos de valor estratégico",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto modifica el artículo 64 de la Ley 21499 de Expropiaciones para ampliar el plazo de ocupación temporánea de bienes afectados a infraestructuras críticas y objetivos de valor estratégico. Solo se dispone del título, por lo que no se conoce el plazo nuevo ni el alcance de los bienes; se asigna importancia 2 por el alcance acotado que sugiere el título.",
+    "afectados": [
+      "propietarios de bienes ocupados temporariamente por infraestructuras críticas",
+      "titulares de bienes afectados a objetivos de valor estratégico"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:04:16+00:00"
+  }
 }

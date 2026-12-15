@@ -32,5 +32,32 @@
     "bytes": 5957
   },
   "texto_sha256": "49329d809844f2aaffa69dbb0318609034100dc135599e8191469016cad30c8d",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fideicomiso con fondos públicos",
+    "regla": "fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 100/10 (Comuna Rural San Felipe y Santa Barbara): FIDEICOMISO FONDO FIDUCIARIO COMUNA DE SAN FELIPE Y SANTA BARBARA."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Fideicomiso de administración de fondos de la Comuna Rural San Felipe y Santa Barbara",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a una sola comuna rural de Tucumán: constituye un fideicomiso de administración para aplicar fondos cedidos en propiedad fiduciaria a los fines de la Ley 8.773 (convenios de préstamos) y a recursos nacionales y provinciales que la comuna transfiera, por un plazo de seis años. El aviso informa sobre la inscripción en trámite y no fija obligaciones para la población en general.",
+    "afectados": [
+      "vecinos de la Comuna Rural San Felipe y Santa Barbara",
+      "Comuna Rural San Felipe y Santa Barbara (fiduciante y beneficiaria)",
+      "Caja Popular de Ahorros de la Provincia (fiduciario)"
+    ],
+    "ambito_territorial": "Comuna Rural San Felipe y Santa Barbara, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:17:44+00:00"
+  }
 }

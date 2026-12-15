@@ -35,5 +35,19 @@
   "id": "hcdn--296261",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Régimen nacional de casas de recibimiento (proyecto de ley)",
+    "importancia": 2,
+    "motivo_importancia": "Solo se dispone del título, sin texto ni artículos, por lo que no se puede determinar a quién alcanza ni qué obligaciones crea. Se asigna la importancia más baja compatible con los datos: es un proyecto de ley en trámite cuyo alcance concreto no surge del material disponible.",
+    "afectados": [
+      "No determinable con los datos disponibles (sin texto del proyecto)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:30:14+00:00"
+  }
 }

@@ -35,5 +35,21 @@
   "id": "hcdn--296006",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:13+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Pedido de informes sobre conexión marítima comercial entre Punta Arenas (Chile) y Puerto Argentino (Islas Malvinas)",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes de la Cámara de Diputados al Poder Ejecutivo sobre la conexión marítima comercial entre Punta Arenas y Puerto Argentino; no crea ni modifica normas ni obligaciones, y el alcance se limita a un servicio de transporte específico y a los organismos consultados. No hay texto del cuerpo disponible, por lo que se asigna la importancia más baja compatible con el título.",
+    "afectados": [
+      "empresas navieras y operadores de transporte marítimo de carga y pasajeros",
+      "promotores del proyecto: Easter Island Naviera y Falkland Islands Development Corporation (FIDC)",
+      "habitantes de Puerto Argentino, Islas Malvinas"
+    ],
+    "ambito_territorial": "Conexión entre Punta Arenas (Chile) y Puerto Argentino, Islas Malvinas, provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:15:23+00:00"
+  }
 }

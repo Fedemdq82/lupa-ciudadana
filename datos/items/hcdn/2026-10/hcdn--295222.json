@@ -34,5 +34,20 @@
   "id": "hcdn--295222",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Protocolo ceremonial de sesiones: entonación de la Marcha de Malvinas",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que dispone entonar la Marcha de Malvinas en todas las sesiones de la Cámara de Diputados, después del izamiento de la bandera y del Himno Nacional. Alcanza al protocolo interno de la Cámara y no tiene efectos sobre la población en general.",
+    "afectados": [
+      "diputados nacionales",
+      "personal de la Honorable Cámara de Diputados"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:24:11+00:00"
+  }
 }

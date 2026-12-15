@@ -30,5 +30,36 @@
     "bytes": 57049
   },
   "texto_sha256": "d1975f7c3888ed6546fc43733209288089e55571658e819fce31d6ee14f7de69",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Resolución 905/2026 (MINISTERIO DE DEFENSA): Apruébase la Bonificación por Desempeño Destacado, correspondiente a las Funciones Simples del Período 2025 de la SECRETARÍA DE ASUNTOS INTERNACIONALES PARA LA…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Asignación de bonificación por desempeño destacado (SINEP) a una agente de planta permanente",
+    "importancia": 1,
+    "motivo_importancia": "Aprueba el pago de la bonificación por desempeño destacado del Período 2025 a una sola agente del Ministerio de Defensa, con imputación a partidas presupuestarias del ministerio. Es un acto de gestión de personal sin efecto general, por lo que la importancia es mínima.",
+    "afectados": [
+      "agente de planta permanente del Ministerio de Defensa (Nivel A, Grado 10, Tramo Avanzado) de la Secretaría de Asuntos Internacionales para la Defensa"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:09:23+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Aprueba el pago de la bonificación por desempeño destacado del Período 2025 a una sola agente del Ministerio de Defensa, con imputación a partidas presupuestarias del ministerio. Es un acto de gestión de personal sin efecto general, por lo que la importancia es mínima.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 905/2026 (MINISTERIO DE DEFENSA): Apruébase la Bonificación por Desempeño Destacado, correspondiente a las Funciones Simples del Período 2025 de la SECRETARÍA DE ASUNTOS INTERNACIONALES PARA LA…",
+    "fecha": "2026-12-15T16:09:23+00:00"
+  }
 }

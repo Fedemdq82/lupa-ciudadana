@@ -35,5 +35,20 @@
   "id": "hcdn--295953",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:15+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Provisión de medicamentos esenciales en el primer nivel de atención",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre la Resolución 1447/2026 del Ministerio de Salud y la provisión de medicamentos esenciales en el primer nivel de atención en Misiones; no modifica normas ni obligaciones por sí mismo, y su alcance se limita a esa provincia. El texto completo no fue provisto, por lo que la clasificación se basa en el título y el sumario oficial.",
+    "afectados": [
+      "pacientes del primer nivel de atención en la provincia de Misiones",
+      "efectores de salud pública de Misiones"
+    ],
+    "ambito_territorial": "Misiones",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:13:51+00:00"
+  }
 }

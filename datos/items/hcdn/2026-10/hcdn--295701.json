@@ -35,5 +35,22 @@
   "id": "hcdn--295701",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:30+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Pesquisa neonatal: incorporación de la adrenoleucodistrofia ligada al cromosoma X al régimen nacional (modificación de la Ley 26279)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto modifica la Ley 26279 para incluir la adrenoleucodistrofia ligada al cromosoma X en el régimen nacional de pesquisa neonatal, lo que alcanzaría a los recién nacidos y a los servicios de salud que realizan la pesquisa. No hay texto disponible más allá del título y del sumario, por lo que el alcance concreto (obligaciones, financiamiento y plazos) no puede determinarse; se asigna importancia 3 por tratarse de una regulación técnica sectorial.",
+    "afectados": [
+      "recién nacidos",
+      "familias con recién nacidos",
+      "efectores del sistema de salud que realizan pesquisa neonatal",
+      "laboratorios de diagnóstico neonatal"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:50:53+00:00"
+  }
 }

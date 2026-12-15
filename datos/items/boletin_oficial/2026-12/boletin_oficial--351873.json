@@ -30,5 +30,31 @@
     "bytes": 60009
   },
   "texto_sha256": "f681ec3e5bef8a32482e07c183571787c2eb2f5abdf21e784b6ce1b0f8c7da63",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición 1098/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárese homologado el acuerdo celebrado entre la empresa REFI PAMPA SOCIEDAD ANÓNIMA, por la parte empleadora, y el SINDICATO DEL PETRÓLEO, GAS Y BIOCOMBUSTI…"
+  },
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Homologación de acuerdo colectivo de empresa en crisis: concepto no remunerativo del 70% de haberes (marzo a mayo de 2026) con 30% remunerativo, en el marco del artículo 4° del Decreto 633/2018",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a los trabajadores de una sola empresa (REFI PAMPA S.A.) incluidos en el listado de personal afectado, cuyo número no figura en el texto disponible; el acuerdo rige por tres meses y se aplica a un grupo limitado de destinatarios.",
+    "afectados": [
+      "trabajadores de REFI PAMPA SOCIEDAD ANÓNIMA alcanzados por el listado de personal afectado",
+      "Sindicato del Petróleo, Gas y Biocombustibles de Bahía Blanca, La Pampa y Patagonia Argentina",
+      "Sindicato de Petróleo y Gas Privado de Río Negro, Neuquén y La Pampa"
+    ],
+    "ambito_territorial": "Nacional (acuerdo de una empresa; el texto no indica la provincia de los establecimientos, aunque los sindicatos firmantes representan Bahía Blanca, La Pampa, Río Negro y Neuquén)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:12:28+00:00"
+  }
 }

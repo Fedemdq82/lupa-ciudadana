@@ -30,5 +30,12 @@
     "bytes": 52570
   },
   "texto_sha256": "69194bae0286301ac2ff62f5f92764701abd2014a4e97abfd87f8ab08082dd3a",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1450/2026 (JUSTICIA): Nómbrase JUEZ DEL TRIBUNAL FEDERAL DE JUICIO DE RESISTENCIA, PROVINCIA DEL CHACO, al doctor Juan Mateo DIJOU (D.N.I. Nº 25.876.790).",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

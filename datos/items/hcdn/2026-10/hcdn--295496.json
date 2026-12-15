@@ -35,5 +35,19 @@
   "id": "hcdn--295496",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:42+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por la realización y producción del documental \"Aurora, el amanecer de la memoria\" sobre el crimen de Daniel Banfi Baranzano (1974)",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución que expresa beneplácito por un documental; no crea obligaciones ni derechos. Alcanza a quienes realizaron y produjeron la obra.",
+    "afectados": [
+      "realizadores y productores del documental"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:36:27+00:00"
+  }
 }

@@ -35,5 +35,20 @@
   "id": "hcdn--296388",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de proyecto artístico y homenaje a trabajadores rurales fusilados en las huelgas patagónicas de 1920-1921",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución que declara de interés de la Cámara el proyecto artístico colectivo \"1500 camisas, una por cada peón fusilado\" de la artista santacruceña Dora López, en homenaje a los trabajadores rurales fusilados en las huelgas patagónicas de 1920 y 1921. No tiene efectos normativos sobre derechos u obligaciones; es un acto ceremonial.",
+    "afectados": [
+      "trabajadores rurales patagónicos (homenajeados)",
+      "artistas y participantes del proyecto artístico colectivo"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:38:57+00:00"
+  }
 }

@@ -32,5 +32,12 @@
     "bytes": 5961
   },
   "texto_sha256": "c10532ff9a46d19a8829a30e0a8f85834f1f0f979eec3a8ff164c83e799ace0c",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 3139/3 (MEyP): Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido en el Decreto N° 1228/3 (MEyP)-2024.- ARTICULO 2°.- El presente Decreto s…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

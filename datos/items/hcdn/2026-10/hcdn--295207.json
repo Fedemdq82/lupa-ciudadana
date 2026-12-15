@@ -35,5 +35,21 @@
   "id": "hcdn--295207",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:54+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por el vigésimo aniversario de la Ley 26150 de Educación Sexual Integral",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa beneplácito por el aniversario de la sanción de la Ley 26150 y exhorta al Poder Ejecutivo a garantizar su cumplimiento. Es un proyecto de resolución ceremonial sin efecto normativo general; no modifica derechos ni obligaciones por sí mismo.",
+    "afectados": [
+      "estudiantes del sistema educativo",
+      "docentes",
+      "familias"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:23:11+00:00"
+  }
 }

@@ -32,5 +32,37 @@
     "bytes": 6404
   },
   "texto_sha256": "df0d6c33ca9c0716fe23041139f8c08e9f131ca95a9a9f92cdcdef5326ba797b",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, impuestos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "impuestos"
+    ],
+    "resumen": "Decreto 2851/3 (MEyP): Autorízase al Director de Programación Económica del Ministerio de Economía y Producción, Lic. Felipe Fernández, categoría 24, a trasladarse en misión oficial…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Autorización de viaje en misión oficial de un funcionario provincial",
+    "importancia": 1,
+    "motivo_importancia": "Autoriza el traslado terrestre de un director del Ministerio de Economía y Producción a San Juan del 18 al 21/11/2026 para participar en reuniones del Consejo Federal de Responsabilidad Fiscal y de la Comisión Federal de Impuestos; no tiene efecto general y el gasto se imputa a partidas presupuestarias existentes.",
+    "afectados": [
+      "Director de Programación Económica del Ministerio de Economía y Producción de Tucumán (funcionario autorizado a viajar)"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:15:25+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Autoriza el traslado terrestre de un director del Ministerio de Economía y Producción a San Juan del 18 al 21/11/2026 para participar en reuniones del Consejo Federal de Responsabilidad Fiscal y de la Comisión Federal de Impuestos; no tiene efecto general y el gasto se imputa a partidas presupuestarias existentes.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Decreto 2851/3 (MEyP): Autorízase al Director de Programación Económica del Ministerio de Economía y Producción, Lic. Felipe Fernández, categoría 24, a trasladarse en misión oficial…",
+    "fecha": "2026-12-15T16:15:25+00:00"
+  }
 }

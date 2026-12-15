@@ -30,5 +30,34 @@
     "bytes": 78725
   },
   "texto_sha256": "127b92a5f1d77cfea8595a654fb155757f933d35f88c60fab90565a048d4cdec",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 4,
+    "senales": [
+      "plata",
+      "impuestos",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 515/2026 (MINISTERIO DE ECONOMÍA - SECRETARÍA DE INDUSTRIA, COMERCIO Y DE LA PEQUEÑA Y MEDIANA EMPRESA): Establécese que, a efectos de acreditar el cumplimiento de los requisitos de seguridad activa y pasiva conforme las previsiones dispuestas en la Ley de Tránsit…"
+  },
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Homologación de vehículos 0 km: validación de la Blue Ribbon Letter de NHTSA para vehículos bajo normativa FMVSS y creación de la Constancia de Validación de Certificación Extranjera (CVCE)",
+    "importancia": 3,
+    "motivo_importancia": "Establece un procedimiento técnico de validación para homologar vehículos de producción seriada 0 km fabricados bajo normativa FMVSS en las categorías M1, N1, M2 y N2 que no sean armados por etapas. Alcanza a fabricantes e importadores de esas categorías y tiene efectos visibles para compradores de esos vehículos. El texto recibido está truncado en los considerandos, por lo que no incluye la parte resolutiva completa.",
+    "afectados": [
+      "fabricantes e importadores de vehículos 0 km de categorías M1, N1, M2 y N2 fabricados bajo normativa FMVSS",
+      "compradores de vehículos 0 km homologados bajo normativa FMVSS",
+      "organismos técnicos públicos, privados o mixtos que realizan certificaciones de vehículos"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:05:03+00:00"
+  }
 }

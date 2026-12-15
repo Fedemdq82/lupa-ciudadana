@@ -35,5 +35,21 @@
   "id": "hcdn--295645",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:35+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Pedido de informes al Poder Ejecutivo sobre vuelos de aeronaves civiles entre el territorio continental argentino y las Islas Malvinas desde el 1° de enero de 2024",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes sin efecto normativo directo: solicita datos al Poder Ejecutivo sobre vuelos civiles hacia Malvinas desde 2024. Alcanza a una ruta aérea específica, a las aerolíneas que la operan y a sus pasajeros, por lo que el alcance es limitado. El texto recibido es solo el título y el sumario, así que no se puede determinar el detalle de las preguntas.",
+    "afectados": [
+      "Poder Ejecutivo nacional",
+      "empresas aéreas que operan vuelos entre el territorio continental y las Islas Malvinas",
+      "pasajeros de vuelos hacia las Islas Malvinas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:47:03+00:00"
+  }
 }

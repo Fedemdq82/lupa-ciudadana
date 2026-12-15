@@ -37,5 +37,21 @@
   "id": "hcdn--295674",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:32+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Declaración de ciudad histórica nacional y creación de centro de interpretación audiovisual y circuito turístico histórico (Gesta de Malvinas)",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a la ciudad de Comodoro Rivadavia: la declara ciudad histórica nacional de la Gesta de Malvinas y crea un centro de interpretación audiovisual y un circuito turístico histórico. No hay texto disponible para detallar obligaciones, financiamiento ni organismo responsable, por lo que se asigna el nivel más bajo compatible con el alcance territorial indicado.",
+    "afectados": [
+      "habitantes de Comodoro Rivadavia",
+      "prestadores turísticos de Comodoro Rivadavia",
+      "visitantes y turistas"
+    ],
+    "ambito_territorial": "Comodoro Rivadavia, provincia del Chubut",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:49:07+00:00"
+  }
 }

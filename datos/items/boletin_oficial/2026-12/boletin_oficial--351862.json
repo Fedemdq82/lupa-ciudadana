@@ -30,5 +30,12 @@
     "bytes": 59705
   },
   "texto_sha256": "bd759ddf9a743698a95deda2e332b88f739f9759b06901832ac73476b3992d07",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición 1073/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárense homologados el acuerdo y acta aclaratoria celebrados entre la empresa PAPELERA SANTA ANGELA SOCIEDAD ANÓNIMA, INDUSTRIAL, COMERCIAL, INMOBILIARIA, F…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

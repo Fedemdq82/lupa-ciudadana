@@ -32,5 +32,12 @@
     "bytes": 7016
   },
   "texto_sha256": "fccffe259b7ae439069911332976a8bcf410008f3178f2d9318181ffbcd87932",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Trámite de una asociación o fundación",
+    "regla": "otorgase (la )?personeria|apruebase la constitucion|apruebese la constitucion|aprobar la constitucion|apruebanse los estatutos|apruebase el estatuto|apruebase la reforma (del|de) estatuto",
+    "decidio": "reglas",
+    "resumen": "Resolución 553 (DPJ): APRUEBESE la constitución y Estatuto Tipo de la “FUNDACION CRECER EN COMUNIDAD”, con domicilio declarado en la ciudad de Concepción, Dpto.",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

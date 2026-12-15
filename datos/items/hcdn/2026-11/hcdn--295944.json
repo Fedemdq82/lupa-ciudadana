@@ -34,5 +34,20 @@
   "id": "hcdn--295944",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Homenaje al comodoro (R) VGM Carlos Alfredo Rinke, piloto de A-4B Skyhawk del Grupo 5 de Caza de la Fuerza Aérea Argentina",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que rinde homenaje a un ex piloto de la Fuerza Aérea Argentina fallecido el 28 de octubre de 2026. Es un acto ceremonial sin efectos normativos sobre derechos u obligaciones.",
+    "afectados": [
+      "familia del homenajeado",
+      "personal de la Fuerza Aérea Argentina"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:13:08+00:00"
+  }
 }

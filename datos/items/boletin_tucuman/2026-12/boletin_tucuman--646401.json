@@ -32,5 +32,30 @@
     "bytes": 7300
   },
   "texto_sha256": "aa653601a0ee5d691212644432197a4b6a071bae5f4c3702548bee7d4d7bc7ff",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2816/14 (MGyJ): Otórgase a las 62 (sesenta y dos) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto, a requerimi…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Subsidio económico a 62 personas por intermedio de la organización social \"Coordinadora del Limón\"",
+    "importancia": 2,
+    "motivo_importancia": "Otorga un subsidio único de $5.000.000 a 62 personas listadas, a requerimiento de una organización social, con imputación al Ministerio de Gobierno y Justicia. Alcance limitado a un grupo pequeño de destinatarios, sin efecto general.",
+    "afectados": [
+      "62 personas incluidas en el listado anexo",
+      "organización social \"Coordinadora del Limón\""
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:15:21+00:00"
+  }
 }

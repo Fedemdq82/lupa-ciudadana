@@ -36,5 +36,24 @@
   "id": "hcdn--296203",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Régimen de fomento a inversiones y competitividad de las mipymes",
+    "importancia": 4,
+    "motivo_importancia": "Según el sumario oficial, el proyecto crea un régimen de incentivos fiscales, exportadores, laborales, tecnológicos y financieros para micro, pequeñas y medianas empresas, y modifica la definición de mipymes (Ley 24467), la Ley de Impuesto a las Ganancias, la Ley 27430, el régimen de IVA, el impuesto al cheque y los derechos de exportación e importación. Alcanza a un sector empresarial amplio. El texto completo no fue provisto, así que la evaluación se basa solo en el sumario.",
+    "afectados": [
+      "micro, pequeñas y medianas empresas (mipymes)",
+      "empresas exportadoras",
+      "empleadores de mipymes",
+      "beneficiarios de planes sociales (contratación)",
+      "aseguradoras",
+      "contribuyentes alcanzados por impuesto al cheque e IVA"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:26:56+00:00"
+  }
 }

@@ -36,5 +36,22 @@
   "id": "hcdn--296144",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:53+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Financiamiento del fomento cinematográfico (INCAA) y de la comunicación audiovisual pública (RTA)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto busca preservar las asignaciones específicas al INCAA y al financiamiento audiovisual público, que según el sumario fueron derogadas por la Ley 27802 (arts. 214 y 215) con efectos desde el 1 de enero de 2028, y establece restablecimiento de asignaciones, partidas complementarias y cambios en el artículo 25 de la Ley 17741. Alcanza a un sector acotado (cine y audiovisual público). No se dispone del texto completo, por lo que la evaluación se basa solo en el sumario oficial.",
+    "afectados": [
+      "Instituto Nacional de Cine y Artes Audiovisuales (INCAA)",
+      "Radio y Televisión Argentina (RTA)",
+      "productoras y trabajadores del sector cinematográfico y audiovisual",
+      "medios de comunicación audiovisual pública"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:23:54+00:00"
+  }
 }

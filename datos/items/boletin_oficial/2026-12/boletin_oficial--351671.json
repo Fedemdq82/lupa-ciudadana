@@ -30,5 +30,12 @@
     "bytes": 60791
   },
   "texto_sha256": "f71aedf4af2db733c476316fbd0e4ba31ebc01e6371318a425c2c1d847c9c276",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Estructura interna de un organismo",
+    "regla": "apruebase la estructura organizativa|apruebanse las estructuras|modificar el organigrama|modificase el organigrama|suprimense las unidades|suprimase la unidad",
+    "decidio": "reglas",
+    "resumen": "Resolución 288/2026 (COMISIÓN NACIONAL DE ENERGÍA ATÓMICA): Apruébase la estructura organizativa de segundo nivel operativo de la COMISIÓN NACIONAL DE ENERGÍA ATÓMICA, organismo descentralizado actuante en la órbita de…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

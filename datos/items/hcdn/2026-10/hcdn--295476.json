@@ -35,5 +35,22 @@
   "id": "hcdn--295476",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:43+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Emergencia del sector editorial y librero por dos años y modificación de la ley de Impuesto al Valor Agregado",
+    "importancia": 3,
+    "motivo_importancia": "El título propone declarar la emergencia del sector editorial y librero en todo el país por dos años y modificar la ley de IVA, lo que alcanzaría a ese sector. No hay texto del articulado disponible para precisar el alcance de la modificación del IVA ni las medidas concretas, por lo que se asigna el nivel más bajo compatible con lo que dice el título.",
+    "afectados": [
+      "empresas editoriales",
+      "librerías",
+      "autores y trabajadores del sector editorial y librero",
+      "lectores (consumidores de libros)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:34:58+00:00"
+  }
 }

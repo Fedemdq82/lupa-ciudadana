@@ -34,5 +34,20 @@
   "id": "hcdn--296363",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Repudio a manifestaciones que incitan a agresiones sexuales como método de intimidación política",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución que expresa repudio de la Cámara de Diputados; no crea obligaciones ni derechos generales. Alcanza a integrantes de la agrupación mencionada y se refiere a hechos ocurridos en la previa de un acto en la sede del Banco Central. Los datos disponibles no incluyen texto del cuerpo, así que se asigna la importancia mínima compatible con lo que dice el título.",
+    "afectados": [
+      "integrantes de la agrupación \"Las Fuerzas del Cielo\"",
+      "mujeres expuestas a manifestaciones de incitación a agresiones sexuales en el marco de actividad política"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:37:51+00:00"
+  }
 }

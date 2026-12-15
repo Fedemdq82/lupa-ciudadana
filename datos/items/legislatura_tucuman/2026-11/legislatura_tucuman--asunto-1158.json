@@ -29,5 +29,28 @@
     "bytes": 44841
   },
   "texto_sha256": "1e3dd02f2b687306d984a2bb3f7d794130ba84cba41e86f3f85978ece92bc9c6",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Orden del día de sesión especial con múltiples proyectos de ley provinciales (consumidores, búsqueda de personas, grooming, entre otros)",
+    "importancia": 3,
+    "motivo_importancia": "Es un listado de asuntos de una sesión especial de la Legislatura de Tucumán que incluye varios proyectos sancionados de alcance provincial y sectorial (búsqueda de personas desaparecidas, adhesión al Día Nacional contra el Grooming, promoción digital de vinos, registro de profesiones de salud, donaciones de inmuebles, entre otros). El Código de Implementación de Derechos de los Consumidores figura como vuelto a comisión. El texto recibido es solo el comienzo (6000 caracteres) y no detalla el contenido de cada proyecto, por lo que se asigna la importancia 3 con alcance provincial acotado por cada tema.",
+    "afectados": [
+      "personas desaparecidas y sus familias",
+      "niñas, niños y adolescentes",
+      "consumidores y usuarios",
+      "profesionales de psicomotricidad",
+      "licenciados en producción de bioimágenes y técnicos en radiología y terapia radiante",
+      "bodegas y productores vitivinícolas",
+      "asociaciones civiles sin fines de lucro",
+      "Municipalidad de Las Talitas",
+      "Defensoría del Pueblo de Tucumán",
+      "productores de energía solar en Valles Calchaquíes"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:39:46+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 52600
   },
   "texto_sha256": "35914f06c47df308a9446f5a543ad723a9f6c0c04f15590ceb4192c691ccd5fb",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1448/2026 (JUSTICIA): Nómbrase JUEZ DEL JUZGADO FEDERAL DE PRIMERA INSTANCIA N° 1 DE SAN NICOLÁS, PROVINCIA DE BUENOS AIRES, al doctor Luciano Cruz SAVIGNANO (D.N.I. N° 26.341.381).",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

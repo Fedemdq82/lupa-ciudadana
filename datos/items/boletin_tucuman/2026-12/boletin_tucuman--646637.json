@@ -32,5 +32,32 @@
     "bytes": 5958
   },
   "texto_sha256": "47221a52e913039709437d37afdf07cd8a8616d90b5a63e174994006ac646621",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: impuestos, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "impuestos",
+      "servicios"
+    ],
+    "resumen": "Decreto 3137/3 (MEyP): Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la alícuota diferencial del cero por ciento (0%) en el Impuesto para la Salud Pública, para las activid…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Prórroga de alícuotas diferenciales del Impuesto para la Salud Pública (0%) e Ingresos Brutos (1%) para call center, contact center y web hosting",
+    "importancia": 3,
+    "motivo_importancia": "Prorroga hasta el 31/12/2027 alícuotas reducidas de impuestos provinciales para empresas de call center, contact center y web hosting. Es una medida sectorial acotada, sin categoría_sugerida ni cambios en el régimen general.",
+    "afectados": [
+      "empresas de call center",
+      "empresas de contact center",
+      "empresas de web hosting"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:21:25+00:00"
+  }
 }

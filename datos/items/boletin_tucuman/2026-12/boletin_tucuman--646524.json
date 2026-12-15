@@ -32,5 +32,32 @@
     "bytes": 4657
   },
   "texto_sha256": "71487f0d6a1f43ed2a154d363ff6c062c22b84d3222a16cae20f121efe7ba740",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 4789 (DGC): DGC"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Resolución de la DGC sin texto disponible para determinar el tema",
+    "importancia": 1,
+    "motivo_importancia": "Solo se dispone del título y el sumario (\"DGC\"), sin contenido normativo. No se identifica a quién alcanza ni qué cambia; se asigna la importancia mínima compatible con los datos disponibles.",
+    "afectados": [],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:18:54+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Solo se dispone del título y el sumario (\"DGC\"), sin contenido normativo. No se identifica a quién alcanza ni qué cambia; se asigna la importancia mínima compatible con los datos disponibles.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 4789 (DGC): DGC",
+    "fecha": "2026-12-15T16:18:54+00:00"
+  }
 }

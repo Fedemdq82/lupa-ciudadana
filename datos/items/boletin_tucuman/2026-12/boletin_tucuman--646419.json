@@ -32,5 +32,36 @@
     "bytes": 7504
   },
   "texto_sha256": "d9eeaed1b460565c9485e8e95360b9f779fc1dc65d329a10918c8e46bc4e1a54",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Resolución 764 (FE): Disponer la publicación por tres días en el Boletín Oficial de la Provincia y en la Página web de Fiscalía de Estado, del listado provisorio de documentación y…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Expurgo y destrucción de expedientes archivados en Fiscalía de Estado (listado provisorio de documentación con más de 10 años)",
+    "importancia": 1,
+    "motivo_importancia": "Trámite interno de Fiscalía de Estado que dispone la publicación de un listado provisorio de expedientes archivados con más de 10 años para su expurgo, destrucción o digitalización; no crea obligaciones generales y solo permite a interesados presentar oposiciones o pedir copias durante un plazo determinado.",
+    "afectados": [
+      "interesados con derecho o interés legítimo en expedientes archivados de Fiscalía de Estado"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:15:35+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Trámite interno de Fiscalía de Estado que dispone la publicación de un listado provisorio de expedientes archivados con más de 10 años para su expurgo, destrucción o digitalización; no crea obligaciones generales y solo permite a interesados presentar oposiciones o pedir copias durante un plazo determinado.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 764 (FE): Disponer la publicación por tres días en el Boletín Oficial de la Provincia y en la Página web de Fiscalía de Estado, del listado provisorio de documentación y…",
+    "fecha": "2026-12-15T16:15:35+00:00"
+  }
 }

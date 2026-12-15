@@ -34,5 +34,21 @@
   "id": "hcdn--295962",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:22+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Designación de representantes parlamentarios e integrante del Estado en el Comité Nacional para la Prevención de la Tortura",
+    "importancia": 1,
+    "motivo_importancia": "Es una designación de personas para integrar el Comité Nacional para la Prevención de la Tortura, sin cambios de normas generales; alcanza a los seis representantes parlamentarios y al representante de la Subsecretaría de Derechos Humanos del Ministerio de Justicia que se nombran.",
+    "afectados": [
+      "Representantes parlamentarios designados (Mariano Ariel Przybylski, Gabriela Silvana Bencina, Humberto Schiavoni, Fernando Gabriel Zarabozo, Diego Hernán Armesto y Eduardo Toniolli)",
+      "Representante de la Subsecretaría de Derechos Humanos del Ministerio de Justicia (Leonardo Fabián Szuchet)",
+      "Comité Nacional para la Prevención de la Tortura"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:14:25+00:00"
+  }
 }

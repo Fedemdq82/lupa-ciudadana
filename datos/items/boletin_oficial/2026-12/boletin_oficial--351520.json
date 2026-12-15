@@ -30,5 +30,12 @@
     "bytes": 55456
   },
   "texto_sha256": "6031d189916f8e60c4dcace840ef24c992df318aa8c7937fc5a390f4a7887874",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Concurso para cubrir un cargo",
+    "regla": "rubro: concursos oficiales",
+    "decidio": "reglas",
+    "resumen": "Concurso Oficial (UNIVERSIDAD NACIONAL DE LA PAMPA - FACULTAD DE CIENCIAS EXACTAS Y NATURALES): Concurso Oficial - UNIVERSIDAD NACIONAL DE LA PAMPA - FACULTAD DE CIENCIAS EXACTAS Y NATURALES",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

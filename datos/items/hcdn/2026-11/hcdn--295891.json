@@ -35,5 +35,21 @@
   "id": "hcdn--295891",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:17+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Organización y funcionamiento del Consejo de la Magistratura (creación)",
+    "importancia": 3,
+    "motivo_importancia": "El título indica la creación de la organización y el funcionamiento del Consejo de la Magistratura, órgano que interviene en la selección y disciplina de magistrados del Poder Judicial de la Nación. No hay texto disponible para precisar competencias, plazos ni efectos, por lo que se asigna la importancia más baja compatible con lo que dice el título.",
+    "afectados": [
+      "magistrados del Poder Judicial de la Nación",
+      "postulantes a cargos judiciales",
+      "Poder Judicial de la Nación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:10:02+00:00"
+  }
 }

@@ -34,5 +34,20 @@
   "id": "hcdn--295667",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:44+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por el II Congreso Internacional de Prevención de Incendios de Interfase",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito por un congreso académico a realizarse el 1 y 2 de octubre de 2026 en San Luis. No crea obligaciones ni derechos y no tiene efecto normativo general.",
+    "afectados": [
+      "participantes del congreso",
+      "Universidad Nacional de los Comechingones"
+    ],
+    "ambito_territorial": "San Luis",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:48:36+00:00"
+  }
 }

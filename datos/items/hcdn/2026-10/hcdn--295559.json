@@ -34,5 +34,20 @@
   "id": "hcdn--295559",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:38+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de la 2ª Jornada Internacional de Medicina Hiperbárica 2026",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración de interés parlamentario de un evento académico realizado el 20 y 21 de noviembre en Salta; no tiene efectos normativos sobre derechos u obligaciones.",
+    "afectados": [
+      "profesionales y especialistas en medicina hiperbárica",
+      "participantes de la jornada"
+    ],
+    "ambito_territorial": "Provincia de Salta",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:40:49+00:00"
+  }
 }

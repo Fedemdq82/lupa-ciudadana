@@ -34,5 +34,20 @@
   "id": "hcdn--295825",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:22+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Intervención de la Administración de Parques Nacionales en emprendimientos turísticos e inmobiliarios (Cauma Patagonia)",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución (pedido no vinculante) que solicita al Poder Ejecutivo una intervención técnica, ambiental y administrativa de Parques Nacionales sobre dos emprendimientos turísticos e inmobiliarios denominados Cauma Patagonia; alcance acotado a esos emprendimientos. El texto disponible solo incluye el título y el sumario, sin desarrollo del contenido.",
+    "afectados": [
+      "Administración de Parques Nacionales",
+      "emprendimientos turísticos e inmobiliarios Cauma Patagonia"
+    ],
+    "ambito_territorial": "No especificado en los datos disponibles (el nombre del emprendimiento refiere a la Patagonia)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:05:01+00:00"
+  }
 }

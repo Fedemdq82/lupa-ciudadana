@@ -30,5 +30,12 @@
     "bytes": 59462
   },
   "texto_sha256": "46d5b0c24ea762a9c9d6ae84e15636b7df96b28e2765aa07df46e1feacf529e6",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Bonificación a empleados",
+    "regla": "asignase la bonificacion|asignanse las bonificaciones|bonificacion por desempeno",
+    "decidio": "reglas",
+    "resumen": "Resolución 136/2026 (SECRETARÍA LEGAL Y TÉCNICA): Asígnase la Bonificación por Desempeño Destacado a los agentes de la planta permanente de la SECRETARÍA LEGAL Y TÉCNICA de la PRESIDENCIA DE LA NACIÓN que dese…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

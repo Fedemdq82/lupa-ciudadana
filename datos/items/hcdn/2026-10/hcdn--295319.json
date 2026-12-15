@@ -34,5 +34,20 @@
   "id": "hcdn--295319",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Pedido de informes sobre la Planta Industrial de Agua Pesada (PIAP) en Neuquén",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre una única planta industrial; no crea ni modifica normas ni obligaciones generales. El texto disponible solo contiene el título y el sumario, por lo que se asigna la importancia baja compatible con esa información.",
+    "afectados": [
+      "Poder Ejecutivo nacional",
+      "Planta Industrial de Agua Pesada (PIAP) de Neuquén"
+    ],
+    "ambito_territorial": "Provincia de Neuquén",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:25:51+00:00"
+  }
 }

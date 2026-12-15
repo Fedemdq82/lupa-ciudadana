@@ -34,5 +34,20 @@
   "id": "hcdn--296066",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:10+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de concurso literario",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que declara de interés de la Cámara de Diputados el \"IV Concurso Biprovincial de Cuentos Salta-Jujuy 2026\". Es una declaración ceremonial sin efectos normativos generales; no crea obligaciones ni derechos.",
+    "afectados": [
+      "participantes del concurso de cuentos",
+      "público lector de Salta y Jujuy"
+    ],
+    "ambito_territorial": "Salta y Jujuy",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:18:38+00:00"
+  }
 }

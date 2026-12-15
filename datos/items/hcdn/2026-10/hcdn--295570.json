@@ -36,5 +36,21 @@
   "id": "hcdn--295570",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:38+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Libertad de expresión: repudio legislativo a expresiones dirigidas a periodistas",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración sin efecto normativo que expresa repudio por expresiones del Presidente de la Nación contra un jefe de gobierno extranjero y periodistas locales y argentinos; no modifica derechos ni obligaciones.",
+    "afectados": [
+      "periodistas locales y argentinos",
+      "Presidente de la Nación (destinatario del repudio)",
+      "Presidente del Gobierno de España (mencionado en las expresiones)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:41:35+00:00"
+  }
 }

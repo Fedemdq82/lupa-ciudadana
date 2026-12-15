@@ -34,5 +34,19 @@
   "id": "hcdn--296206",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés por el 95° aniversario de la localidad de Villa Berthet",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que declara de interés el 95° aniversario de Villa Berthet (Chaco), celebrado el 13 de noviembre de 2026. Es un acto ceremonial sin efecto normativo sobre derechos u obligaciones.",
+    "afectados": [
+      "habitantes de Villa Berthet"
+    ],
+    "ambito_territorial": "Villa Berthet, provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:27:08+00:00"
+  }
 }

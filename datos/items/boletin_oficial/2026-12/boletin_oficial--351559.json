@@ -30,5 +30,12 @@
     "bytes": 53389
   },
   "texto_sha256": "5478ce7bb34f537b09f53211515d03f7c8113720863f291bcbce3a2c06ca91a0",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1467/2026 (JUSTICIA): Nómbranse CONJUECES DE LOS JUZGADOS NACIONALES DE PRIMERA INSTANCIA DEL TRABAJO DE LA JURISDICCIÓN DE LA CÁMARA NACIONAL DE APELACIONES DEL TRABAJO DE LA CAPIT…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

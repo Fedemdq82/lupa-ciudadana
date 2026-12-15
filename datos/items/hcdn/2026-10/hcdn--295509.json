@@ -34,5 +34,20 @@
   "id": "hcdn--295509",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:50+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un congreso nacional",
+    "importancia": 1,
+    "motivo_importancia": "Declara de interés el V Congreso Nacional del COSSPRA, a realizarse en Puerto Iguazú (Misiones) los días 28 y 29 de octubre de 2026. Es una declaración ceremonial sin efectos normativos sobre derechos u obligaciones.",
+    "afectados": [
+      "miembros del Consejo de Obras y Servicios Sociales Provinciales de la República Argentina (COSSPRA)",
+      "organismos provinciales de obras y servicios sociales"
+    ],
+    "ambito_territorial": "Misiones (Puerto Iguazú)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:37:19+00:00"
+  }
 }

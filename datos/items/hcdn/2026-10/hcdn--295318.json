@@ -34,5 +34,21 @@
   "id": "hcdn--295318",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de torneo de softbol femenino para la concientización y prevención del cáncer de mama",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que declara de interés una competencia deportiva de softbol femenino, realizada en Gualeguay, Entre Ríos, los días 10 y 11 de octubre de 2026. No tiene efecto normativo general sobre derechos u obligaciones.",
+    "afectados": [
+      "participantes del torneo de softbol femenino",
+      "público asistente al torneo",
+      "población de Gualeguay interesada en la prevención del cáncer de mama"
+    ],
+    "ambito_territorial": "Gualeguay, provincia de Entre Ríos",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:25:45+00:00"
+  }
 }

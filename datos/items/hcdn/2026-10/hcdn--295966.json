@@ -34,5 +34,21 @@
   "id": "hcdn--295966",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:33+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Delitos contra la integridad sexual de personas menores de edad: material de abuso sexual infantil y grooming (arts. 128 y 131 del Código Penal)",
+    "importancia": 3,
+    "motivo_importancia": "Eleva las escalas penales de la producción, difusión y tenencia de material de abuso sexual infantil (art. 128) y del grooming con su agravante (art. 131), alcanzando a quienes cometan estos delitos en todo el país. Es una modificación acotada a dos artículos del Código Penal; el texto disponible no incluye datos de impacto fiscal ni cantidad de casos.",
+    "afectados": [
+      "personas imputadas o condenadas por producción, difusión o tenencia de material de abuso sexual infantil",
+      "personas imputadas o condenadas por grooming",
+      "personas menores de edad"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:56:27+00:00"
+  }
 }

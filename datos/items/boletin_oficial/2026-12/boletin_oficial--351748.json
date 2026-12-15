@@ -30,5 +30,29 @@
     "bytes": 56193
   },
   "texto_sha256": "61e7b66de685e8ec51d30edfc7b2147b5aa05e1aa5742e6fc3cc9521e849cd2a",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 1,
+    "senales": [
+      "impuestos"
+    ],
+    "resumen": "Resolución General 15/2026 (COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77): Establécese el calendario de vencimientos que se detalla en el anexo que se aprueba como parte integrante de la presente Resolución, para la presentación de de…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Calendario de vencimientos 2027 de declaraciones juradas y pagos de agentes de retención y percepción de Ingresos Brutos (SIRCAR)",
+    "importancia": 3,
+    "motivo_importancia": "Fija las fechas de presentación y pago de declaraciones juradas de retenciones y percepciones de Ingresos Brutos para los agentes incluidos en el SIRCAR durante el ejercicio fiscal 2027, y establece que un feriado nuevo que coincida con un vencimiento lo corre al día hábil siguiente. Alcance sectorial acotado a los agentes de retención y percepción.",
+    "afectados": [
+      "agentes de retención y percepción del impuesto sobre los ingresos brutos incluidos en el SIRCAR"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:07:15+00:00"
+  }
 }

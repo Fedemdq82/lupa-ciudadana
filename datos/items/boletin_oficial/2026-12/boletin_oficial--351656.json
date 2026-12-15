@@ -30,5 +30,12 @@
     "bytes": 51199
   },
   "texto_sha256": "0139caf28534bf9c41c82ad8579fe55c367a39cde933e9f176b76f1dcf2971de",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO): del Convenio Colectivo de Trabajo Nº 56/92 Laudo N° 16/92 (T.O. Resolución S.T. N° 924/10), para que dentro de dicho término se contacten a hacer valer sus der…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

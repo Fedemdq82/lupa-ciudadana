@@ -34,5 +34,21 @@
   "id": "hcdn--296329",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:58+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Pedido de informes sobre la desafectación de tres inmuebles de la Base Naval Puerto Belgrano (Resolución 151/2026 de la AABE)",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo que no crea ni modifica normas; se refiere a la desafectación de tres inmuebles de una base naval, por lo que su alcance es limitado a un organismo militar y a esos bienes.",
+    "afectados": [
+      "Armada Argentina",
+      "Base Naval Puerto Belgrano",
+      "Agencia de Administración de Bienes del Estado (AABE)"
+    ],
+    "ambito_territorial": "Nacional; alcanza tres inmuebles de la Base Naval Puerto Belgrano (el texto no indica provincia ni localidad)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:35:10+00:00"
+  }
 }

@@ -34,5 +34,20 @@
   "id": "hcdn--295502",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:42+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por el cortometraje \"El Libertador\", producido por Infobae",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración que expresa beneplácito por la realización y estreno de un cortometraje; no modifica derechos ni obligaciones.",
+    "afectados": [
+      "productores audiovisuales",
+      "Infobae (productora del cortometraje)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:36:51+00:00"
+  }
 }

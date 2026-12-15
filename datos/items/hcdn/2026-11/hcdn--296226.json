@@ -34,5 +34,19 @@
   "id": "hcdn--296226",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:12+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Adhesión a conmemoración de aniversario de localidad",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que propone adherir a la conmemoración anual del aniversario de la localidad de Puerto San Julián el 17 de septiembre; es un acto ceremonial sin efectos normativos sobre derechos u obligaciones.",
+    "afectados": [
+      "habitantes de Puerto San Julián"
+    ],
+    "ambito_territorial": "Puerto San Julián, provincia de Santa Cruz",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:28:23+00:00"
+  }
 }

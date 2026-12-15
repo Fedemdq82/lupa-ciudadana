@@ -34,5 +34,20 @@
   "id": "hcdn--295685",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:41+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por la realización de Chacu Cosecha 2026",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito por un evento local en Presidencia Roque Sáenz Peña (Chaco) el 31 de octubre; no tiene efecto normativo general ni cambia derechos u obligaciones.",
+    "afectados": [
+      "organizadores de Chacu Cosecha 2026",
+      "habitantes de Presidencia Roque Sáenz Peña"
+    ],
+    "ambito_territorial": "Presidencia Roque Sáenz Peña, provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:49:48+00:00"
+  }
 }

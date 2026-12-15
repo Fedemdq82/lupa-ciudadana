@@ -35,5 +35,20 @@
   "id": "hcdn--296262",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Patrimonio cultural inmaterial: declaración de la Fiesta Nacional del Sol (San Juan)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto que declara parte integrante del patrimonio cultural inmaterial de la República Argentina a una fiesta anual de la provincia de San Juan. Alcance acotado a un evento de una provincia, sin cambios en derechos u obligaciones generales ni impacto fiscal descripto en el texto disponible; el texto de comienzo no fue provisto, por lo que se asigna la importancia mínima compatible con los datos.",
+    "afectados": [
+      "organizadores y participantes de la Fiesta Nacional del Sol",
+      "comunidad cultural de la provincia de San Juan"
+    ],
+    "ambito_territorial": "San Juan",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:30:19+00:00"
+  }
 }

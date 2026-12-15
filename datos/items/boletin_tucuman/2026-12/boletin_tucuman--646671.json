@@ -32,5 +32,12 @@
     "bytes": 5679
   },
   "texto_sha256": "4803405901d536021a7db219056e3a13b93ef4dcb9e041cda43ef0111a38be9b",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 3144/3 (MEyP): Prorrógase, hasta el 31 de diciembre de 2027 inclusive, la vigencia de lo establecido en el Decreto N° 138/3 (MEyP)-2026.- ARTICULO 2°.- El presente Decreto se…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

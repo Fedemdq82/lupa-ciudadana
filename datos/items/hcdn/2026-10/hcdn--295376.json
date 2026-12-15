@@ -35,5 +35,21 @@
   "id": "hcdn--295376",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:49+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Concesiones viales: pedido de informes sobre la adjudicación del Tramo Centro, Etapa III, de la Red Federal de Concesiones",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre la adjudicación del Tramo Centro (Etapa III) de la Red Federal de Concesiones, dispuesta por la Resolución 1379/2026 del Ministerio de Economía. No modifica normas ni obligaciones; alcanza a un tramo vial concesionado y a quienes usan esas rutas, con alcance limitado. El texto recibido no incluye detalles sobre los tramos ni las provincias.",
+    "afectados": [
+      "usuarios de las rutas nacionales incluidas en el Tramo Centro",
+      "concesionarios adjudicatarios del Tramo Centro",
+      "Poder Ejecutivo Nacional (Ministerio de Economía)"
+    ],
+    "ambito_territorial": "nacional (Tramo Centro de la Etapa III de la Red Federal de Concesiones; provincias no especificadas en los datos)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:30:15+00:00"
+  }
 }

@@ -32,5 +32,12 @@
     "bytes": 7026
   },
   "texto_sha256": "2eca8add637dbc14086a22fd2aef9ae39372565ec2d73a42fa8788e347ce5726",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Trámite de una asociación o fundación",
+    "regla": "otorgase (la )?personeria|apruebase la constitucion|apruebese la constitucion|aprobar la constitucion|apruebanse los estatutos|apruebase el estatuto|apruebase la reforma (del|de) estatuto",
+    "decidio": "reglas",
+    "resumen": "Resolución 542 (DPJ): APRUEBESE la constitución y Estatuto Tipo de la “FUNDACION HORIZONTE FAMAILLA”, con domicilio declarado en la localidad de San Andrés, Dpto.",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

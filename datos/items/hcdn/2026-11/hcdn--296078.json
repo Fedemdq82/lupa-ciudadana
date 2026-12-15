@@ -34,5 +34,20 @@
   "id": "hcdn--296078",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:55+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Pedido de informes sobre medidas para mitigar el impacto del fenómeno hidrometeorológico \"El Niño\" en Santa Fe",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre medidas de mitigación en una provincia; no crea ni modifica normas. El texto disponible es solo el título y el sumario, sin contenido de las preguntas, por lo que el alcance concreto no puede determinarse con más detalle.",
+    "afectados": [
+      "Población de la provincia de Santa Fe expuesta a los efectos del fenómeno El Niño",
+      "Organismos del Poder Ejecutivo nacional responsables de las medidas de mitigación"
+    ],
+    "ambito_territorial": "Santa Fe",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:19:27+00:00"
+  }
 }

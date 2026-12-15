@@ -32,5 +32,12 @@
     "bytes": 7013
   },
   "texto_sha256": "3614c679f331f70c25424b83daa12ddff22d4750bca4baa503ac498ee6a09e42",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Trámite de una asociación o fundación",
+    "regla": "otorgase (la )?personeria|apruebase la constitucion|apruebese la constitucion|aprobar la constitucion|apruebanse los estatutos|apruebase el estatuto|apruebase la reforma (del|de) estatuto",
+    "decidio": "reglas",
+    "resumen": "Resolución 543 (DPJ): APRUEBESE la constitución y Estatuto Tipo de la “FUNDACIÓN DE TALLERES Y CAPACITACIÓN FUNTAYCA”, con domicilio declarado en LAPRIDA Nº 435, localidad de AGUILA…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

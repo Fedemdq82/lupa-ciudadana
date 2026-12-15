@@ -35,5 +35,21 @@
   "id": "hcdn--295452",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:45+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Acceso a medicamentos esenciales e insumos sanitarios en la atención primaria de la salud",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto declara de interés público y prioridad sanitaria el acceso gratuito a medicamentos esenciales e insumos en la atención primaria, y deroga la Resolución 1447/2026 del Ministerio de Salud. No hay texto disponible para conocer el articulado ni el contenido de la resolución derogada, por lo que se asigna la importancia más baja compatible con el título.",
+    "afectados": [
+      "personas usuarias de la atención primaria de la salud",
+      "efectores de atención primaria de la salud",
+      "Ministerio de Salud de la Nación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:33:26+00:00"
+  }
 }

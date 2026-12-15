@@ -30,5 +30,12 @@
     "bytes": 54365
   },
   "texto_sha256": "d9ccf96bb7b3ed55cecb9cf99afb3b58187de6a14a9a8a08e11af84cddb70013",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Comunicación \"A\" 8514/2026 (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): Comunicación \"A\" 8514/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

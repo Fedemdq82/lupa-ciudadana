@@ -35,5 +35,19 @@
   "id": "hcdn--296353",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Suplemento salarial para combatientes de incendios forestales",
+    "importancia": 3,
+    "motivo_importancia": "Crea un suplemento salarial para quienes combaten incendios forestales en el Sistema Federal de Manejo del Fuego de la Administración Pública Nacional. El alcance es sectorial y acotado, y no hay texto disponible que permita estimar el monto ni la cantidad de destinatarios.",
+    "afectados": [
+      "Combatientes de incendios forestales del Sistema Federal de Manejo del Fuego de la Administración Pública Nacional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:37:00+00:00"
+  }
 }

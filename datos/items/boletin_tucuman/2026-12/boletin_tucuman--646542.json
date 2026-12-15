@@ -32,5 +32,34 @@
     "bytes": 31361
   },
   "texto_sha256": "ee331b161d52174163f235cb2457f5acd994fa4fb83383b0b1507361ac71f945",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: ley",
+    "puntaje": 3,
+    "senales": [
+      "impuestos",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Ley 10035: Créase el Colegio de Licenciados en Producción de Bioimágenes, Técnicos en Radiología y en Terapia Radiante, en adelante \"El Colegio\" como persona jurídica de…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Creación del Colegio de Licenciados en Producción de Bioimágenes, Técnicos en Radiología y en Terapia Radiante y regulación del ejercicio profesional",
+    "importancia": 3,
+    "motivo_importancia": "Crea un colegio profesional de derecho público no estatal y regula el ejercicio de las profesiones de bioimágenes, radiología y terapia radiante en la provincia, con obligaciones de matrícula, aranceles, ética y domicilio para quienes se asocien. El alcance es sectorial y provincial, sin efectos sobre la población general más allá de quienes ejercen esas profesiones.",
+    "afectados": [
+      "licenciados en producción de bioimágenes",
+      "técnicos en radiología",
+      "técnicos en terapia radiante",
+      "Ministerio de Salud Pública (autoridad de aplicación)"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:19:28+00:00"
+  }
 }

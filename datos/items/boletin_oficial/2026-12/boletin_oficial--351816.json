@@ -30,5 +30,37 @@
     "bytes": 59321
   },
   "texto_sha256": "fe25be09acbc99100fe8fba9011cdbbd0db12e48ba8854d3dcee10a3bdb4ad4e",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: derechos, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 344/2026 (MINISTERIO DE ECONOMÍA - SECRETARÍA DE ENERGÍA): Apruébase la incorporación de la Circular N° 8 Modificatoria (PLIEG-2026-119069513-APN-SSEE#MEC), que forma parte integrante de la presente medida, al Pliego d…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Circular Modificatoria N° 8 a los pliegos de la Licitación Pública Nacional e Internacional N° 34-0003-LPU26 (obra AMBA I, ampliación del sistema de transporte de energía eléctrica en alta tensión)",
+    "importancia": 2,
+    "motivo_importancia": "Incorpora una circular modificatoria a pliegos de una única licitación de concesión de obra pública para construir, operar y mantener una obra de ampliación de transporte eléctrico en alta tensión (AMBA I); alcanza a los interesados y oferentes de ese procedimiento, sin cambiar reglas generales.",
+    "afectados": [
+      "oferentes e interesados en la Licitación Pública Nacional e Internacional N° 34-0003-LPU26 (AMBA I)"
+    ],
+    "ambito_territorial": "AMBA (obra AMBA I)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:10:13+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Incorpora una circular modificatoria a pliegos de una única licitación de concesión de obra pública para construir, operar y mantener una obra de ampliación de transporte eléctrico en alta tensión (AMBA I); alcanza a los interesados y oferentes de ese procedimiento, sin cambiar reglas generales.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 344/2026 (MINISTERIO DE ECONOMÍA - SECRETARÍA DE ENERGÍA): Apruébase la incorporación de la Circular N° 8 Modificatoria (PLIEG-2026-119069513-APN-SSEE#MEC), que forma parte integrante de la presente medida, al Pliego d…",
+    "fecha": "2026-12-15T16:10:13+00:00"
+  }
 }

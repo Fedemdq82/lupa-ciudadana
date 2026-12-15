@@ -35,5 +35,21 @@
   "id": "hcdn--296074",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:55+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Derogación de resoluciones de intervención administrativa del Puerto de Ushuaia y modificación de la Ley 24093",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone derogar las Resoluciones 04/26 y 69/26 de la Agencia Nacional de Puertos y Navegación, que disponen la intervención administrativa del Puerto de Ushuaia, y modificar la Ley 24093. Alcanza a un único puerto. No hay texto del articulado disponible, por lo que no se puede detallar el alcance de la modificación a la Ley 24093; se asigna importancia 2 por alcance limitado a un organismo portuario.",
+    "afectados": [
+      "Operadores y prestadores del Puerto de Ushuaia",
+      "Trabajadores del Puerto de Ushuaia",
+      "Agencia Nacional de Puertos y Navegación"
+    ],
+    "ambito_territorial": "Ushuaia, provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:19:07+00:00"
+  }
 }

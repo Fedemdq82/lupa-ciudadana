@@ -30,5 +30,12 @@
     "bytes": 60101
   },
   "texto_sha256": "500f8dbf1a100dbb04059bade7ffdf642ce2697bed556da0e0dd91d1aac7ffb9",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición 1061/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Procédase al registro del acuerdo y escalas salariales obrantes en los documentos Nros.",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

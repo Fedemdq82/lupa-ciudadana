@@ -34,5 +34,19 @@
   "id": "hcdn--296120",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:54+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Reconocimiento a deportistas por medallas en los Juegos Binacionales de la Araucanía",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa reconocimiento a judocas de Santa Cruz por medallas obtenidas en los Juegos Binacionales de la Araucanía; es una declaración ceremonial sin efectos normativos ni alcance general.",
+    "afectados": [
+      "judocas de la provincia de Santa Cruz"
+    ],
+    "ambito_territorial": "Santa Cruz",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:22:28+00:00"
+  }
 }

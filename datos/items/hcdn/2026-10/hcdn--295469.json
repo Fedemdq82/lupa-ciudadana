@@ -34,5 +34,20 @@
   "id": "hcdn--295469",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:45+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Pesar por el fallecimiento de Jorge Fernando \"Locomotora\" Castro, ex campeón mundial de boxeo",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa pesar por el fallecimiento de un ex campeón mundial de boxeo ocurrido el 14/10/2026 en la provincia de Buenos Aires. Es un acto ceremonial sin efectos normativos sobre derechos u obligaciones.",
+    "afectados": [
+      "familiares y allegados de Jorge Fernando Castro",
+      "comunidad boxística"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:34:31+00:00"
+  }
 }

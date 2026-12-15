@@ -32,5 +32,31 @@
     "bytes": 8303
   },
   "texto_sha256": "14bf8aefde8950eedfe7814a756f2d2d1ad3639598b6dfb41ebb5ca701b35170",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, derechos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Resolución 13146 (I.P.S.S.T.): ) AUTORIZAR el incremento del 5.77% a partir del 01/10/2026, de los valores que abona la Obra Social por las practicas que se realizan a los afiliados/benefici…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Incremento de valores de prestaciones médicas de la Obra Social Subsidio de Salud con el Colegio Médico de Tucumán",
+    "importancia": 2,
+    "motivo_importancia": "Autoriza un incremento del 5.77% desde el 01/10/2026 en valores que abona la Obra Social Subsidio de Salud al Colegio Médico de Tucumán por prácticas, cápita/techo prestacional, nomenclador de consulta, prácticas de II nivel y bisturí armónico, según convenio vigente. Alcance limitado a una obra social y un convenio con un colegio profesional.",
+    "afectados": [
+      "Afiliados y beneficiarios de la Obra Social Subsidio de Salud",
+      "Colegio Médico de Tucumán y profesionales prestadores vinculados al convenio"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:22:16+00:00"
+  }
 }

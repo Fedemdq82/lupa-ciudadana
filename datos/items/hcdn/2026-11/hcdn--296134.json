@@ -35,5 +35,21 @@
   "id": "hcdn--296134",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Pedido de informes verbales al Ministerio de Relaciones Exteriores sobre el caso ante el Tribunal Internacional del Derecho del Mar por actividades hidrocarburíferas del Reino Unido en áreas marítimas circundantes a Malvinas",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes dirigido al ministro de Relaciones Exteriores sobre un caso internacional vinculado a la explotación hidrocarburífera en áreas marítimas circundantes a Malvinas; no crea ni modifica normas ni obligaciones para la población.",
+    "afectados": [
+      "Ministerio de Relaciones Exteriores, Comercio Internacional y Culto",
+      "Estado argentino en el procedimiento ante el Tribunal Internacional del Derecho del Mar",
+      "Población de las Islas Malvinas y áreas marítimas circundantes, según el objeto del pedido"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:23:21+00:00"
+  }
 }

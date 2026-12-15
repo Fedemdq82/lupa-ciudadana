@@ -1,0 +1,819 @@
+{
+  "item_id": "boletin_oficial--351812",
+  "titulo": "Resolución 2175/2026 - MINISTERIO DE ECONOMÍA",
+  "norma": "Resolución 2175/2026",
+  "tipo": "norma_vigente",
+  "jurisdiccion": "nacional",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Privatización de Belgrano Cargas y Logística S.A.: venta de material rodante y licitación de concesión de vías ferroviarias",
+    "importancia": 4,
+    "motivo_importancia": "Alcanza al transporte ferroviario de cargas de las líneas General Belgrano, General San Martín y General Urquiza, y dispone la privatización de Belgrano Cargas y Logística S.A. con venta de material rodante y concesión de vías e inmuebles aledaños, con posterior disolución de la empresa.",
+    "afectados": [
+      "Belgrano Cargas y Logística S.A.",
+      "trabajadores de Belgrano Cargas y Logística S.A.",
+      "empresas que utilizan el transporte ferroviario de cargas",
+      "oferentes de la Licitación Pública Nacional e Internacional de Etapa Múltiple N° 504/2-0004-LPU26",
+      "Estado Nacional"
+    ],
+    "ambito_territorial": "Nacional: líneas ferroviarias General Belgrano, General San Martín y General Urquiza",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:09:49+00:00"
+  },
+  "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351812/20261215",
+  "documento": {
+    "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351812/20261215",
+    "sha256": "0e9451c02397f39cd51d135f64f704bc27270c61b403255d6dc5ab1a250d2d21",
+    "caracteres": 13491
+  },
+  "creada": "2026-12-15T17:51:07+00:00",
+  "cadena": {
+    "version": "3pasos-v1",
+    "modelo_barato": "claude-haiku-5-5",
+    "modelo_principal": "claude-opus-5-5",
+    "desde_cache": false,
+    "intentos_traductor": 2,
+    "llamadas": [
+      {
+        "paso": "extractor",
+        "modelo": "claude-haiku-5-5",
+        "entrada": 2,
+        "salida": 6088,
+        "usd": 0.003044
+      },
+      {
+        "paso": "traductor",
+        "modelo": "claude-opus-5-5",
+        "entrada": 2,
+        "salida": 10072,
+        "usd": 0.201448
+      },
+      {
+        "paso": "auditor",
+        "modelo": "claude-haiku-5-5",
+        "entrada": 2,
+        "salida": 6413,
+        "usd": 0.003207
+      },
+      {
+        "paso": "traductor",
+        "modelo": "claude-opus-5-5",
+        "entrada": 2,
+        "salida": 10524,
+        "usd": 0.210488
+      },
+      {
+        "paso": "auditor",
+        "modelo": "claude-haiku-5-5",
+        "entrada": 2,
+        "salida": 4845,
+        "usd": 0.002423
+      }
+    ],
+    "usd_estimado": 0.42061,
+    "prompts": {
+      "extraer_ficha": "6fc331ec8bf5",
+      "traducir_ficha": "fe019a4be323",
+      "auditar_coloquial": "d86c95698809"
+    }
+  },
+  "extraccion": {
+    "norma": "Resolución 2175/2026 (Ministerio de Economía)",
+    "tipo_documento": "resolución",
+    "que_cambia": [
+      {
+        "descripcion": "Autoriza el llamado a la Subasta Pública N° 504/2-00017-SPU26 para la venta por remate público nacional e internacional, con base del lote de material rodante de la Línea General San Martín de Belgrano Cargas y Logística S.A.",
+        "cita_id": "c1"
+      },
+      {
+        "descripcion": "Dispone que la subasta se realice a través del Sistema de Gestión Electrónica SUBAST.AR, conforme al decreto 416/2025.",
+        "cita_id": "c2"
+      },
+      {
+        "descripcion": "Aprueba el Pliego Único de Bases y Condiciones y sus anexos (PLIEG-2026-119315720-APN-ST#MEC).",
+        "cita_id": "c3"
+      },
+      {
+        "descripcion": "Dispone la publicación del llamado en el Boletín Oficial, en el sitio web del Banco Mundial (DGMARKET) y en el sitio web del Ministerio de Economía, por diez días hábiles.",
+        "cita_id": "c4"
+      },
+      {
+        "descripcion": "Fija el plazo y horario para consultas a la documentación de la subasta.",
+        "cita_id": "c6"
+      },
+      {
+        "descripcion": "Fija el plazo y horario para el cierre de inscripción de los interesados.",
+        "cita_id": "c7"
+      },
+      {
+        "descripcion": "Fija la fecha y hora del acto de apertura de inscripción.",
+        "cita_id": "c8"
+      },
+      {
+        "descripcion": "Establece que las ofertas se presentan a través del módulo SUBAST.AR de la plataforma COMPR.AR, con el formulario electrónico correspondiente, y que la apertura es un acto público electrónico.",
+        "cita_id": "c9"
+      },
+      {
+        "descripcion": "Designa a María Pilar Trejo como Evaluador Titular, a Alberto Armando Mautino como Evaluador Suplente y a Diego Martín Chaher como Coordinador de la subasta.",
+        "cita_id": "c10"
+      },
+      {
+        "descripcion": "Autoriza a la Secretaría de Transporte a emitir las circulares aclaratorias necesarias en el procedimiento.",
+        "cita_id": "c12"
+      },
+      {
+        "descripcion": "Faculta a la Secretaría de Transporte y a la Unidad Ejecutora Especial Temporaria 'Agencia de Transformación de Empresas Públicas' a requerir a Belgrano Cargas y Logística S.A. asistencia técnica y operativa.",
+        "cita_id": "c13"
+      },
+      {
+        "descripcion": "Establece que la resolución entra en vigencia el día de su publicación en el Boletín Oficial.",
+        "cita_id": "c14"
+      }
+    ],
+    "montos_y_plazos": [
+      {
+        "tipo": "plazo",
+        "valor": "diez (10) días hábiles",
+        "descripcion": "Término de publicación del llamado a la subasta",
+        "cita_id": "c4"
+      },
+      {
+        "tipo": "fecha",
+        "valor": "02/02/2027 a las 10:00 horas",
+        "descripcion": "Plazo y horario final para consultas a la documentación de la subasta",
+        "cita_id": "c6"
+      },
+      {
+        "tipo": "fecha",
+        "valor": "18/02/2027 a las 10:29 horas",
+        "descripcion": "Plazo y horario para el cierre de inscripción de los interesados",
+        "cita_id": "c7"
+      },
+      {
+        "tipo": "fecha",
+        "valor": "18/02/2027 a las 10:30 horas",
+        "descripcion": "Plazo y horario del acto de apertura de inscripción",
+        "cita_id": "c8"
+      },
+      {
+        "tipo": "fecha",
+        "valor": "13/12/2026",
+        "descripcion": "Fecha de emisión de la resolución (Ciudad de Buenos Aires)",
+        "cita_id": "c15"
+      }
+    ],
+    "grupos_afectados": [
+      {
+        "grupo": "Interesados y oferentes en la subasta pública",
+        "como": "Pueden consultar la documentación, inscribirse y presentar ofertas a través del módulo SUBAST.AR de COMPR.AR, dentro de los plazos fijados.",
+        "cita_id": "c9"
+      },
+      {
+        "grupo": "Belgrano Cargas y Logística S.A.",
+        "como": "Puede ser requerida por la Secretaría de Transporte y por la Unidad Ejecutora Especial Temporaria para prestar asistencia técnica y operativa en la subasta.",
+        "cita_id": "c13"
+      },
+      {
+        "grupo": "Evaluadores titular y suplente y coordinador designados",
+        "como": "Son designados para intervenir en el procedimiento de la subasta.",
+        "cita_id": "c10"
+      }
+    ],
+    "no_informa": [
+      "Precio base o valor de venta del lote de material rodante (el documento menciona 'con base del Lote' pero no informa el monto)",
+      "Cantidad de unidades o detalle del material rodante que compone el lote",
+      "Costo fiscal o presupuestario de la medida",
+      "Destino y funcionamiento del producido de la venta en la parte dispositiva (las referencias al fideicomiso figuran solo en los considerandos)",
+      "Contenido de los anexos del pliego, que no se publican en el Boletín Oficial",
+      "Resultado o adjudicación de la subasta"
+    ],
+    "citas": [
+      {
+        "id": "c1",
+        "texto": "Autorízase el llamado a Subasta Pública N° 504/2-00017-SPU26 para la venta por remate público nacional e internacional"
+      },
+      {
+        "id": "c2",
+        "texto": "será llevada a cabo a través del Sistema de Gestión Electrónica para las subastas públicas"
+      },
+      {
+        "id": "c3",
+        "texto": "Apruébanse el Pliego Único de Bases y Condiciones y sus anexos (PLIEG-2026-119315720-APN-ST#MEC)"
+      },
+      {
+        "id": "c4",
+        "texto": "El llamado a la Subasta Pública N° 504/2-00017-SPU26 será publicado en el Boletín Oficial de la República Argentina"
+      },
+      {
+        "id": "c5",
+        "texto": "en todos los casos por el término de diez (10) días hábiles."
+      },
+      {
+        "id": "c6",
+        "texto": "Hasta el 02/02/2027 a las 10:00 horas."
+      },
+      {
+        "id": "c7",
+        "texto": "Hasta el 18/02/2027 a las 10:29 horas."
+      },
+      {
+        "id": "c8",
+        "texto": "18/02/2027 a las 10:30 horas."
+      },
+      {
+        "id": "c9",
+        "texto": "Las ofertas se deberán presentar a través del módulo SUBAST.AR de la plataforma COMPR.AR"
+      },
+      {
+        "id": "c10",
+        "texto": "Desígnase en calidad de Evaluador Titular para el presente procedimiento a María Pilar Trejo"
+      },
+      {
+        "id": "c11",
+        "texto": "y con el rol de Coordinador de la subasta a Diego Martín Chaher"
+      },
+      {
+        "id": "c12",
+        "texto": "Autorízase a la Secretaría de Transporte del Ministerio de Economía a emitir las circulares aclaratorias"
+      },
+      {
+        "id": "c13",
+        "texto": "podrán requerir a Belgrano Cargas y Logística S.A. asistencia técnica y operativa"
+      },
+      {
+        "id": "c14",
+        "texto": "entrará en vigencia el día de su publicación en el Boletín Oficial"
+      },
+      {
+        "id": "c15",
+        "texto": "Ciudad de Buenos Aires, 13/12/2026"
+      },
+      {
+        "id": "c16",
+        "texto": "El/los Anexo/s que integra/n este(a) Resolución no se publica/n."
+      }
+    ]
+  },
+  "auditorias": [
+    {
+      "aprobado": false,
+      "errores": [
+        {
+          "tipo": "cita_invalida",
+          "frase": "La subasta vende un lote de material rodante (vehículos que circulan por las vías) de la Línea General San Martín.",
+          "explicacion": "La cita c1 solo dice que se autoriza la subasta pública N° 504/2-00017-SPU26 para la venta por remate. No menciona material rodante, vehículos ni la Línea General San Martín."
+        },
+        {
+          "tipo": "alucinacion",
+          "frase": "La inscripción de interesados cierra el 18 de febrero de 2027 a las 10:29.",
+          "explicacion": "La cita c7 solo dice 'Hasta el 18/02/2027 a las 10:29 horas', sin decir qué se cierra. Llamarlo cierre de inscripción es una interpretación no respaldada. Se repite en el resumen, en qué cambia, en montos y plazos, en el ejemplo y en una pregunta."
+        },
+        {
+          "tipo": "alucinacion",
+          "frase": "Los interesados pueden hacer consultas sobre la documentación hasta el 2 de febrero de 2027 a las 10:00.",
+          "explicacion": "La cita c6 solo dice 'Hasta el 02/02/2027 a las 10:00 horas'. No dice que el plazo sea para consultas sobre la documentación. Además, la frase tiene 18 palabras, y el límite es 17."
+        },
+        {
+          "tipo": "alucinacion",
+          "frase": "El acto de apertura es el 18 de febrero de 2027 a las 10:30.",
+          "explicacion": "La cita c8 solo dice '18/02/2027 a las 10:30 horas'. No dice que sea el acto de apertura. La etiqueta no está en las citas."
+        },
+        {
+          "tipo": "alucinacion",
+          "frase": "El Ministerio designa a una evaluadora titular, un evaluador suplente y un coordinador de la subasta.",
+          "explicacion": "Las citas c10 y c11 designan un Evaluador Titular y un Coordinador. No mencionan un evaluador suplente."
+        },
+        {
+          "tipo": "alucinacion",
+          "frase": "Las tres personas que el Ministerio designa para evaluar y coordinar la subasta.",
+          "explicacion": "Las citas designan dos personas (un evaluador titular y un coordinador), no tres. El cuenta es incorrecta y el evaluador suplente no aparece en las citas."
+        },
+        {
+          "tipo": "alucinacion",
+          "frase": "La Agencia de Transformación de Empresas Públicas también puede pedir esa ayuda.",
+          "explicacion": "La cita c13 empieza en 'podrán requerir a Belgrano Cargas...' y no nombra a la Agencia de Transformación de Empresas Públicas. Esa atribución no está respaldada por la cita."
+        },
+        {
+          "tipo": "alucinacion",
+          "frase": "La subasta vende un lote de material rodante de Belgrano Cargas y Logística.",
+          "explicacion": "La cita c1 no menciona a Belgrano Cargas y Logística. Esa empresa aparece en c13, que habla de pedir asistencia, no de quién vende el lote."
+        },
+        {
+          "tipo": "otro",
+          "frase": "La subasta vende un lote de material rodante (vehículos que circulan por las vías) de la Línea General San Martín.",
+          "explicacion": "La frase tiene 20 palabras, más del límite de 17 de la guía de estilo."
+        },
+        {
+          "tipo": "alucinacion",
+          "frase": "El llamado sale en el Boletín Oficial durante 10 días hábiles (sin fines de semana ni feriados).",
+          "explicacion": "La cita c5 dice 'por el término de diez (10) días hábiles' sin indicar que se trate de la publicación en el Boletín. La aclaración 'sin fines de semana ni feriados' tampoco está en las citas."
+        },
+        {
+          "tipo": "alucinacion",
+          "frase": "Resolución 2175/2026 del Ministerio de Economía: subasta de material rodante de Belgrano Cargas.",
+          "explicacion": "El título usa el número 2175/2026 y el material rodante de Belgrano Cargas. Ninguna de las citas indica el número de la resolución ni el tipo de bien."
+        },
+        {
+          "tipo": "otro",
+          "frase": "El documento no informa en sus artículos a dónde va el dinero de la venta. Solo menciona un fideicomiso en las razones que da antes de los artículos.",
+          "explicacion": "Las citas no incluyen los considerandos. La afirmación sobre el fideicomiso no se puede verificar con el material auditado y no tiene cita."
+        },
+        {
+          "tipo": "alucinacion",
+          "frase": "¿Qué uso tenía ese material en la Línea General San Martín?",
+          "explicacion": "La pregunta de revisión experta presupone que el material está en la Línea General San Martín. Ese dato no aparece en las citas."
+        },
+        {
+          "tipo": "alucinacion",
+          "frase": "¿A quién pueden pedirle ayuda técnica y operativa la Secretaría de Transporte y la Agencia de Transformación de Empresas Públicas?",
+          "explicacion": "La pregunta de opción múltiple nombra a la Agencia de Transformación de Empresas Públicas, que la cita c13 no menciona."
+        },
+        {
+          "tipo": "alucinacion",
+          "frase": "¿Qué pasa el 18 de febrero de 2027 a las 10:29?",
+          "explicacion": "La respuesta correcta 'Cierra la inscripción de los interesados' se basa en una etiqueta que c7 no respalda. La cita solo da fecha y hora."
+        },
+        {
+          "tipo": "alucinacion",
+          "frase": "Una empresa del exterior quiere comprar el lote de material rodante. Lee el pliego con las reglas de la subasta y tiene una duda. Puede consultar hasta el 2 de febrero de 2027 a las 10:00. Después se inscribe, como máximo hasta el 18 de febrero de 2027 a las 10:29. Ese mismo día, a las 10:30, es el acto de apertura.",
+          "explicacion": "El ejemplo usa las etiquetas de consulta, inscripción y acto de apertura, que las citas c6, c7 y c8 no respaldan. Además, el lote de material rodante no aparece en las citas."
+        }
+      ],
+      "origen": "auditor"
+    },
+    {
+      "aprobado": false,
+      "errores": [
+        {
+          "tipo": "otro",
+          "frase": "El documento no informa qué dicen los anexos del pliego, porque no se publican en el Boletín Oficial.",
+          "explicacion": "La oración tiene 18 palabras y la guía permite un máximo de 17 (sección 1.1). Hay que partirla en dos."
+        },
+        {
+          "tipo": "alucinacion",
+          "frase": "La resolución también aprueba el pliego, que es el documento con las reglas de la subasta.",
+          "explicacion": "La cita c3 solo dice que se aprueba el Pliego Único de Bases y Condiciones y sus anexos. No dice que el pliego sea 'el documento con las reglas de la subasta'. La explicación es una glosa que no aparece en las citas. Es un caso dudoso, pero conviene marcarlo."
+        },
+        {
+          "tipo": "otro",
+          "frase": "La resolución fija un término de 10 días hábiles para todos los casos.",
+          "explicacion": "La cita c5 es un fragmento: 'en todos los casos por el término de diez (10) días hábiles'. La ficha presenta el plazo como regla general, pero no dice para qué actos rige, y las citas no lo indican. El alcance queda sin respaldo. Caso dudoso."
+        }
+      ],
+      "origen": "auditor"
+    }
+  ],
+  "titulo_simple": "Llamado a la subasta pública 504/2-00017-SPU26 para una venta por remate",
+  "bloques": [
+    {
+      "texto": "## Resumen\n",
+      "citas": []
+    },
+    {
+      "texto": "La resolución autoriza el llamado a una subasta pública para vender por remate.\n",
+      "citas": [
+        {
+          "texto_citado": "Autorízase el llamado a Subasta Pública N° 504/2-00017-SPU26 para la venta por remate público nacional e internacional"
+        }
+      ]
+    },
+    {
+      "texto": "El remate es nacional e internacional y se hace por un sistema electrónico.\n",
+      "citas": [
+        {
+          "texto_citado": "Autorízase el llamado a Subasta Pública N° 504/2-00017-SPU26 para la venta por remate público nacional e internacional"
+        },
+        {
+          "texto_citado": "será llevada a cabo a través del Sistema de Gestión Electrónica para las subastas públicas"
+        }
+      ]
+    },
+    {
+      "texto": "La resolución también aprueba el pliego, que es el documento con las reglas de la subasta.\n",
+      "citas": [
+        {
+          "texto_citado": "Apruébanse el Pliego Único de Bases y Condiciones y sus anexos (PLIEG-2026-119315720-APN-ST#MEC)"
+        }
+      ]
+    },
+    {
+      "texto": "La resolución rige desde el día en que sale publicada en el Boletín Oficial.\n",
+      "citas": [
+        {
+          "texto_citado": "entrará en vigencia el día de su publicación en el Boletín Oficial"
+        }
+      ]
+    },
+    {
+      "texto": "## Qué cambia\n",
+      "citas": []
+    },
+    {
+      "texto": "La resolución autoriza el llamado a la Subasta Pública 504/2-00017-SPU26.\n",
+      "citas": [
+        {
+          "texto_citado": "Autorízase el llamado a Subasta Pública N° 504/2-00017-SPU26 para la venta por remate público nacional e internacional"
+        }
+      ]
+    },
+    {
+      "texto": "La venta es por remate público, nacional e internacional.\n",
+      "citas": [
+        {
+          "texto_citado": "Autorízase el llamado a Subasta Pública N° 504/2-00017-SPU26 para la venta por remate público nacional e internacional"
+        }
+      ]
+    },
+    {
+      "texto": "La subasta se hace por el Sistema de Gestión Electrónica para subastas públicas.\n",
+      "citas": [
+        {
+          "texto_citado": "será llevada a cabo a través del Sistema de Gestión Electrónica para las subastas públicas"
+        }
+      ]
+    },
+    {
+      "texto": "La resolución aprueba el Pliego Único de Bases y Condiciones y sus anexos.\n",
+      "citas": [
+        {
+          "texto_citado": "Apruébanse el Pliego Único de Bases y Condiciones y sus anexos (PLIEG-2026-119315720-APN-ST#MEC)"
+        }
+      ]
+    },
+    {
+      "texto": "El pliego es el documento con las reglas de la subasta.\n",
+      "citas": [
+        {
+          "texto_citado": "Apruébanse el Pliego Único de Bases y Condiciones y sus anexos (PLIEG-2026-119315720-APN-ST#MEC)"
+        }
+      ]
+    },
+    {
+      "texto": "Los anexos de la resolución no se publican.\n",
+      "citas": [
+        {
+          "texto_citado": "El/los Anexo/s que integra/n este(a) Resolución no se publica/n."
+        }
+      ]
+    },
+    {
+      "texto": "El llamado a la subasta va a salir publicado en el Boletín Oficial.\n",
+      "citas": [
+        {
+          "texto_citado": "El llamado a la Subasta Pública N° 504/2-00017-SPU26 será publicado en el Boletín Oficial de la República Argentina"
+        }
+      ]
+    },
+    {
+      "texto": "La resolución fija un término de 10 días hábiles para todos los casos.\n",
+      "citas": [
+        {
+          "texto_citado": "en todos los casos por el término de diez (10) días hábiles."
+        }
+      ]
+    },
+    {
+      "texto": "La resolución fija tres fechas con hora, todas en febrero de 2027.\n",
+      "citas": [
+        {
+          "texto_citado": "Hasta el 02/02/2027 a las 10:00 horas."
+        },
+        {
+          "texto_citado": "Hasta el 18/02/2027 a las 10:29 horas."
+        },
+        {
+          "texto_citado": "18/02/2027 a las 10:30 horas."
+        }
+      ]
+    },
+    {
+      "texto": "Las partes citadas no dicen qué etapa corresponde a cada fecha.\n",
+      "citas": [
+        {
+          "texto_citado": "Hasta el 02/02/2027 a las 10:00 horas."
+        },
+        {
+          "texto_citado": "Hasta el 18/02/2027 a las 10:29 horas."
+        },
+        {
+          "texto_citado": "18/02/2027 a las 10:30 horas."
+        }
+      ]
+    },
+    {
+      "texto": "Quienes hacen ofertas tienen que presentarlas por el módulo SUBAST.AR de la plataforma COMPR.AR.\n",
+      "citas": [
+        {
+          "texto_citado": "Las ofertas se deberán presentar a través del módulo SUBAST.AR de la plataforma COMPR.AR"
+        }
+      ]
+    },
+    {
+      "texto": "La resolución designa a una persona como evaluador titular del procedimiento.\n",
+      "citas": [
+        {
+          "texto_citado": "Desígnase en calidad de Evaluador Titular para el presente procedimiento a María Pilar Trejo"
+        }
+      ]
+    },
+    {
+      "texto": "También designa a una persona como coordinador de la subasta.\n",
+      "citas": [
+        {
+          "texto_citado": "y con el rol de Coordinador de la subasta a Diego Martín Chaher"
+        }
+      ]
+    },
+    {
+      "texto": "La Secretaría de Transporte del Ministerio de Economía puede emitir circulares aclaratorias (avisos que aclaran puntos).\n",
+      "citas": [
+        {
+          "texto_citado": "Autorízase a la Secretaría de Transporte del Ministerio de Economía a emitir las circulares aclaratorias"
+        }
+      ]
+    },
+    {
+      "texto": "La resolución permite pedir ayuda técnica y operativa a Belgrano Cargas y Logística S.A.\n",
+      "citas": [
+        {
+          "texto_citado": "podrán requerir a Belgrano Cargas y Logística S.A. asistencia técnica y operativa"
+        }
+      ]
+    },
+    {
+      "texto": "La parte citada no dice quién puede hacer ese pedido.\n",
+      "citas": [
+        {
+          "texto_citado": "podrán requerir a Belgrano Cargas y Logística S.A. asistencia técnica y operativa"
+        }
+      ]
+    },
+    {
+      "texto": "La resolución rige desde el día en que se publica en el Boletín Oficial.\n",
+      "citas": [
+        {
+          "texto_citado": "entrará en vigencia el día de su publicación en el Boletín Oficial"
+        }
+      ]
+    },
+    {
+      "texto": "## A quién afecta\n",
+      "citas": []
+    },
+    {
+      "texto": "Quienes quieran presentar ofertas en el remate, que es nacional e internacional.\n",
+      "citas": [
+        {
+          "texto_citado": "Autorízase el llamado a Subasta Pública N° 504/2-00017-SPU26 para la venta por remate público nacional e internacional"
+        },
+        {
+          "texto_citado": "Las ofertas se deberán presentar a través del módulo SUBAST.AR de la plataforma COMPR.AR"
+        }
+      ]
+    },
+    {
+      "texto": "Belgrano Cargas y Logística S.A., a la que se puede pedir ayuda técnica y operativa.\n",
+      "citas": [
+        {
+          "texto_citado": "podrán requerir a Belgrano Cargas y Logística S.A. asistencia técnica y operativa"
+        }
+      ]
+    },
+    {
+      "texto": "La Secretaría de Transporte, que puede emitir circulares aclaratorias.\n",
+      "citas": [
+        {
+          "texto_citado": "Autorízase a la Secretaría de Transporte del Ministerio de Economía a emitir las circulares aclaratorias"
+        }
+      ]
+    },
+    {
+      "texto": "Las personas que la resolución designa como evaluador titular y como coordinador de la subasta.\n",
+      "citas": [
+        {
+          "texto_citado": "Desígnase en calidad de Evaluador Titular para el presente procedimiento a María Pilar Trejo"
+        },
+        {
+          "texto_citado": "y con el rol de Coordinador de la subasta a Diego Martín Chaher"
+        }
+      ]
+    },
+    {
+      "texto": "Desde cuándo: desde el día en que la resolución sale en el Boletín Oficial.\n",
+      "citas": [
+        {
+          "texto_citado": "entrará en vigencia el día de su publicación en el Boletín Oficial"
+        }
+      ]
+    },
+    {
+      "texto": "## Un ejemplo concreto\n",
+      "citas": []
+    },
+    {
+      "texto": "Esta norma no tiene un efecto que se pueda mostrar con un caso cotidiano.\n",
+      "citas": []
+    },
+    {
+      "texto": "## Montos y plazos\n",
+      "citas": []
+    },
+    {
+      "texto": "La resolución tiene fecha del 13 de diciembre de 2026, en la Ciudad de Buenos Aires.\n",
+      "citas": [
+        {
+          "texto_citado": "Ciudad de Buenos Aires, 13/12/2026"
+        }
+      ]
+    },
+    {
+      "texto": "La resolución fija un término de 10 días hábiles para todos los casos.\n",
+      "citas": [
+        {
+          "texto_citado": "en todos los casos por el término de diez (10) días hábiles."
+        }
+      ]
+    },
+    {
+      "texto": "Primera fecha límite: hasta el 2 de febrero de 2027 a las 10:00.\n",
+      "citas": [
+        {
+          "texto_citado": "Hasta el 02/02/2027 a las 10:00 horas."
+        }
+      ]
+    },
+    {
+      "texto": "Segunda fecha límite: hasta el 18 de febrero de 2027 a las 10:29.\n",
+      "citas": [
+        {
+          "texto_citado": "Hasta el 18/02/2027 a las 10:29 horas."
+        }
+      ]
+    },
+    {
+      "texto": "Tercera fecha: 18 de febrero de 2027 a las 10:30.\n",
+      "citas": [
+        {
+          "texto_citado": "18/02/2027 a las 10:30 horas."
+        }
+      ]
+    },
+    {
+      "texto": "Las partes citadas no dicen qué etapa corresponde a cada una de esas fechas.\n",
+      "citas": [
+        {
+          "texto_citado": "Hasta el 02/02/2027 a las 10:00 horas."
+        },
+        {
+          "texto_citado": "Hasta el 18/02/2027 a las 10:29 horas."
+        },
+        {
+          "texto_citado": "18/02/2027 a las 10:30 horas."
+        }
+      ]
+    },
+    {
+      "texto": "## Lo que el documento no informa\n",
+      "citas": []
+    },
+    {
+      "texto": "El documento no informa el precio base ni el valor de venta de lo que se subasta.\n",
+      "citas": []
+    },
+    {
+      "texto": "El documento no informa la cantidad ni el detalle de los bienes que se venden.\n",
+      "citas": []
+    },
+    {
+      "texto": "El documento no informa costo fiscal.\n",
+      "citas": []
+    },
+    {
+      "texto": "El documento no informa en sus artículos a dónde va el dinero de la venta.\n",
+      "citas": []
+    },
+    {
+      "texto": "El documento no informa qué dicen los anexos del pliego, porque no se publican en el Boletín Oficial.\n",
+      "citas": []
+    },
+    {
+      "texto": "El documento no informa el resultado de la subasta ni quién gana la compra.\n",
+      "citas": []
+    },
+    {
+      "texto": "## Puntos para la revisión experta\n",
+      "citas": []
+    },
+    {
+      "texto": "- ¿Qué bienes se venden en esta subasta y cuál es su precio base?\n",
+      "citas": []
+    },
+    {
+      "texto": "- ¿Qué etapa de la subasta corresponde a cada fecha que fija la resolución?\n",
+      "citas": []
+    },
+    {
+      "texto": "- ¿Qué dicen los anexos del pliego, que no se publican, y cómo se pueden consultar?\n",
+      "citas": []
+    },
+    {
+      "texto": "- ¿Qué ventajas y desventajas tiene hacer la subasta por un sistema electrónico?\n",
+      "citas": []
+    },
+    {
+      "texto": "- ¿A dónde va el dinero que se obtenga con la venta?\n",
+      "citas": []
+    },
+    {
+      "texto": "- ¿Qué alcance tiene la ayuda técnica y operativa que se puede pedir a Belgrano Cargas y Logística S.A.?\n",
+      "citas": []
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Qué autoriza la resolución?",
+      "opciones": [
+        "La compra de trenes nuevos",
+        "El llamado a una subasta pública para vender por remate",
+        "Un aumento de las tarifas de transporte",
+        "La creación de una empresa del Estado"
+      ],
+      "indice_correcta": 1,
+      "cita_textual": "Autorízase el llamado a Subasta Pública N° 504/2-00017-SPU26 para la venta por remate público nacional e internacional",
+      "dificultad": "facil"
+    },
+    {
+      "pregunta": "¿Desde cuándo rige la resolución?",
+      "opciones": [
+        "Desde el 1 de enero de 2027",
+        "Desde que termina la subasta",
+        "Desde el día en que se publica en el Boletín Oficial",
+        "90 días después de publicarse"
+      ],
+      "indice_correcta": 2,
+      "cita_textual": "entrará en vigencia el día de su publicación en el Boletín Oficial",
+      "dificultad": "facil"
+    },
+    {
+      "pregunta": "¿Por dónde se presentan las ofertas?",
+      "opciones": [
+        "Por el módulo SUBAST.AR de la plataforma COMPR.AR",
+        "En papel, en una oficina del Ministerio",
+        "Por correo postal",
+        "En persona, en un remate en una estación de tren"
+      ],
+      "indice_correcta": 0,
+      "cita_textual": "Las ofertas se deberán presentar a través del módulo SUBAST.AR de la plataforma COMPR.AR",
+      "dificultad": "media"
+    },
+    {
+      "pregunta": "¿Quién puede emitir circulares aclaratorias en este procedimiento?",
+      "opciones": [
+        "Belgrano Cargas y Logística S.A.",
+        "El Banco Central",
+        "Cualquier persona que haga una oferta",
+        "La Secretaría de Transporte del Ministerio de Economía"
+      ],
+      "indice_correcta": 3,
+      "cita_textual": "Autorízase a la Secretaría de Transporte del Ministerio de Economía a emitir las circulares aclaratorias",
+      "dificultad": "media"
+    },
+    {
+      "pregunta": "¿Qué dice la resolución sobre sus anexos?",
+      "opciones": [
+        "Que se publican completos en el Boletín Oficial",
+        "Que no se publican",
+        "Que se van a escribir después de la subasta",
+        "Que la resolución no tiene anexos"
+      ],
+      "indice_correcta": 1,
+      "cita_textual": "El/los Anexo/s que integra/n este(a) Resolución no se publica/n.",
+      "dificultad": "dificil"
+    },
+    {
+      "pregunta": "¿Cuál de estas fechas con hora aparece en la resolución?",
+      "opciones": [
+        "2 de enero de 2027 a las 12:00",
+        "28 de febrero de 2027 a las 10:00",
+        "13 de marzo de 2027 a las 10:30",
+        "2 de febrero de 2027 a las 10:00"
+      ],
+      "indice_correcta": 3,
+      "cita_textual": "Hasta el 02/02/2027 a las 10:00 horas.",
+      "dificultad": "dificil"
+    }
+  ],
+  "metricas": {
+    "frases": 32,
+    "frases_con_cita": 32,
+    "porcentaje_con_cita": 100.0,
+    "frases_sin_cita": [],
+    "palabras_valorativas": []
+  },
+  "estado": "revision_manual",
+  "alertas": [
+    "Rechazada en 2 intento(s) del Traductor; requiere revisión manual"
+  ]
+}

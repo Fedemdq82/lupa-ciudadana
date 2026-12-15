@@ -30,5 +30,12 @@
     "bytes": 60841
   },
   "texto_sha256": "b0f16c139b865ba4f80f97a9718d26dec74602cf3a5223b93ee0ae22d8946287",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Tratados y Convenios Internacionales (MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO): Tratados y Convenios Internacionales - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

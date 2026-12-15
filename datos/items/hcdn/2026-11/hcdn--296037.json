@@ -34,5 +34,21 @@
   "id": "hcdn--296037",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:13+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Saneamiento cloacal, vertidos de efluentes y preservación de la Reserva Natural Provincial y Municipal Humedal Caleta Olivia",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que solicita al Poder Ejecutivo abordar problemáticas del sistema cloacal, posibles vertidos de efluentes y la preservación de un humedal de reserva en la ciudad de Caleta Olivia. Alcance limitado a una localidad y un área natural; no modifica normas generales y no tiene carácter vinculante. No hay comienzo de texto disponible para verificar medidas concretas.",
+    "afectados": [
+      "vecinos de Caleta Olivia",
+      "prestadores del servicio de saneamiento cloacal",
+      "ecosistema del Humedal Caleta Olivia"
+    ],
+    "ambito_territorial": "Caleta Olivia, provincia de Santa Cruz",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:16:25+00:00"
+  }
 }

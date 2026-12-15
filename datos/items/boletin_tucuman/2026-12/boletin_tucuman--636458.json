@@ -31,5 +31,28 @@
     "bytes": 6110
   },
   "texto_sha256": "6386a5ce147de782abed27bcf97b5cf9f0fac1c63659dacc9d4a9987a1e811f8",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: ley",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Ley 10028: Modifíquese la Ley N° 6941 (texto consolidado por Ley N° 9924) de la manera que a continuación se indica: 1.- Incorporar como nuevo Artículo 1º, el siguiente t…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Adhesión provincial a la Ley Nacional de Lengua de Señas Argentina (Ley 27.710) y modificación de la Ley 6941",
+    "importancia": 2,
+    "motivo_importancia": "Adhiere la Provincia de Tucumán a la Ley Nacional 27.710 de Lengua de Señas Argentina y reordena los artículos de la Ley 6941 (texto consolidado por Ley 9924). El texto recibido no describe el contenido de la Ley 6941 ni las obligaciones concretas, por lo que se asigna la importancia más baja compatible con lo que dice: alcance provincial para personas sordas y usuarias de la lengua de señas.",
+    "afectados": [
+      "personas sordas o con discapacidad auditiva usuarias de la Lengua de Señas Argentina",
+      "organismos provinciales alcanzados por la Ley 6941"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:14:51+00:00"
+  }
 }

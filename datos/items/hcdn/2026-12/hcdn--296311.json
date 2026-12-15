@@ -35,5 +35,19 @@
   "id": "hcdn--296311",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:45:00+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de la Cámara por el 15° aniversario de una escuela de música",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que declara de interés de la Cámara el 15° aniversario de la Escuela Popular de Música de Madres de Plaza de Mayo, Línea Fundadora \"Miguel Ángel Estrella\". Es una declaración ceremonial sin efectos normativos sobre derechos u obligaciones.",
+    "afectados": [
+      "Escuela Popular de Música de Madres de Plaza de Mayo, Línea Fundadora \"Miguel Ángel Estrella\""
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:33:50+00:00"
+  }
 }

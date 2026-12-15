@@ -36,5 +36,20 @@
   "id": "hcdn--296048",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:11+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Pedido de informes sobre modificaciones a la reglamentación del Régimen de Incentivo para Grandes Inversiones (RIGI)",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución que solicita información al Poder Ejecutivo sobre cambios en la reglamentación del RIGI; no modifica por sí mismo derechos ni obligaciones. Los datos disponibles (título y sumario, sin texto) no permiten precisar el alcance de los cambios reglamentarios.",
+    "afectados": [
+      "Poder Ejecutivo nacional",
+      "empresas inversoras adheridas o candidatas al RIGI"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:17:23+00:00"
+  }
 }

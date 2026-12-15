@@ -34,5 +34,20 @@
   "id": "hcdn--296192",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:20+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Agravante por instigación pública a cometer delitos mediante difusión amplificada en entornos digitales (incorpora art. 209 ter al Código Penal)",
+    "importancia": 3,
+    "motivo_importancia": "Alcanza a quienes instiguen públicamente a cometer delitos y usen deliberadamente medios para amplificar su alcance; eleva en un tercio el mínimo y el máximo de la pena de ese delito. Es una modificación acotada a una conducta específica del Código Penal. Solo se dispone del título y sumario oficial, sin texto completo del articulado.",
+    "afectados": [
+      "personas que instiguen públicamente a cometer delitos",
+      "usuarios de medios digitales y plataformas de difusión masiva que difundan instigaciones a delito"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:26:16+00:00"
+  }
 }

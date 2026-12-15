@@ -36,5 +36,21 @@
   "id": "hcdn--295711",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:31+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Pedido de informes al Poder Ejecutivo sobre el ingreso y egreso del país de un senador extranjero y su grupo familiar",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución que solicita información al Poder Ejecutivo sobre el ingreso y egreso del país de una persona y su grupo familiar. No crea obligaciones ni cambia derechos generales; el texto no está disponible y alcanza a un caso individual.",
+    "afectados": [
+      "Senador brasileño Flavio Nantes Bolsonaro",
+      "Grupo familiar del senador Flavio Nantes Bolsonaro",
+      "Poder Ejecutivo nacional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:51:39+00:00"
+  }
 }

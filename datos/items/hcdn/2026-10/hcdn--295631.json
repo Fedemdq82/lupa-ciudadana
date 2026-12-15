@@ -34,5 +34,19 @@
   "id": "hcdn--295631",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:34+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por aniversario de fundación del municipio de Capitán Solari",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa beneplácito por el 142º aniversario de la fundación del municipio de Capitán Solari, Chaco; no modifica derechos ni obligaciones.",
+    "afectados": [
+      "habitantes del municipio de Capitán Solari"
+    ],
+    "ambito_territorial": "Capitán Solari, provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:46:10+00:00"
+  }
 }

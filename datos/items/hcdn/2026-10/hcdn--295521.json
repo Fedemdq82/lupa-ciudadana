@@ -34,5 +34,20 @@
   "id": "hcdn--295521",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Transporte ferroviario de pasajeros de larga distancia: pedido de informes sobre interrupción y suspensión de servicios",
+    "importancia": 3,
+    "motivo_importancia": "Proyecto de comunicación que solicita al Poder Ejecutivo informes sobre la interrupción y suspensión de los servicios ferroviarios de pasajeros de larga distancia entre CABA y Córdoba y entre CABA y Tucumán. Alcanza a las personas que usan esos corredores, sin modificar normas generales. El texto de inicio no está disponible, por lo que la importancia se asigna con los datos del título.",
+    "afectados": [
+      "pasajeros de trenes de larga distancia en el corredor CABA-Córdoba",
+      "pasajeros de trenes de larga distancia en el corredor CABA-Tucumán"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires, Córdoba y Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:38:00+00:00"
+  }
 }

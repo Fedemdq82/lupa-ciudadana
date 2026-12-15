@@ -24,5 +24,19 @@
   "id": "senado--25-cd-2026",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-09T00:36:12+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Ratificación de designación de secretario parlamentario del Senado",
+    "importancia": 1,
+    "motivo_importancia": "Comunica la ratificación en el cargo de un secretario parlamentario del Senado por el período 10/12/2026 al 9/12/2027; es un trámite interno del Poder Legislativo sin efecto general sobre la población.",
+    "afectados": [
+      "personal del Honorable Senado de la Nación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:40:58+00:00"
+  }
 }

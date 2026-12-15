@@ -35,5 +35,20 @@
   "id": "hcdn--295740",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:29+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Rechazo a la Resolución 2076/2026 del INAES que suspende la autorización de funcionamiento de cooperativas y mutuales",
+    "importancia": 3,
+    "motivo_importancia": "Es un proyecto de resolución que expresa rechazo y no tiene efecto normativo propio. Alcanza a cooperativas y mutuales, pero el texto disponible no indica cuántas entidades ni qué regiones resultan afectadas por la resolución 2076/2026 que cuestiona.",
+    "afectados": [
+      "cooperativas",
+      "mutuales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:53:49+00:00"
+  }
 }

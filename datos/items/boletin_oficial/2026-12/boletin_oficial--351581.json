@@ -30,5 +30,12 @@
     "bytes": 55356
   },
   "texto_sha256": "3c38bb39ae7a4fe8f8231ae6bdcf8bce2594e4bf86aaa397e444f72a6a11604e",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Resolución 552/2026 (INSTITUTO NACIONAL DE CINE Y ARTES AUDIOVISUALES): Declarar ganadores del concurso de “LARGOMETRAJE PARA GRANDES AUDIENCIAS 2026” convocado por Resolución INCAA N° 218/2026 a los siguientes proyectos: (i) Quiro…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

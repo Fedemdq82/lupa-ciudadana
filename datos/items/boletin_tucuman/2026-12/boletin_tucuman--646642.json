@@ -32,5 +32,28 @@
     "bytes": 7954
   },
   "texto_sha256": "f8147c9114ccbcfa280e1f141c91e0ea9d20ee51d223eafba4f766f081964b09",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fija un monto, plazo o valor",
+    "regla": "fijase|fijanse|fijar\\b",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 65 (IPAAT): Fijar, con carácter definitivo y finalidad orientativa, en el veintiocho con treinta y siete por ciento (28,37 %) el porcentaje de la producción de azúcar físi…"
+  },
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Fijación del porcentaje de azúcar excedente del consumo interno, zafra 2026 (IPAAT)",
+    "importancia": 3,
+    "motivo_importancia": "Fija con carácter definitivo en 28,37 % el porcentaje de azúcar físico excedente del consumo interno de la zafra 2026, a partir de la producción de Tucumán, Salta y Jujuy. Alcanza a los ingenios azucareros y destilerías de alcohol de la provincia, con efecto sectorial acotado y finalidad orientativa.",
+    "afectados": [
+      "ingenios azucareros de Tucumán",
+      "destilerías de alcohol de la provincia de Tucumán"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:21:39+00:00"
+  }
 }

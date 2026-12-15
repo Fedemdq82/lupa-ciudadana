@@ -35,5 +35,20 @@
   "id": "hcdn--295404",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Pedido de informes al Poder Ejecutivo sobre la evolución del empleo registrado",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución que solicita información al Poder Ejecutivo sobre el empleo registrado en el país. No modifica normas ni genera obligaciones para particulares; su alcance temático es nacional, pero su efecto directo es limitado.",
+    "afectados": [
+      "Poder Ejecutivo Nacional",
+      "trabajadores registrados"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:32:03+00:00"
+  }
 }

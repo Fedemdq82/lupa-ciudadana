@@ -35,5 +35,21 @@
   "id": "hcdn--295403",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:46+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Obras sociales de las Fuerzas Armadas (IOSFA y OSFA): restablecimiento de prestaciones",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que exhorta al Poder Ejecutivo a garantizar el restablecimiento de las prestaciones de IOSFA y OSFA en la ciudad de Rosario; alcanza a los afiliados de esas obras sociales en esa ciudad. No hay texto adicional disponible, por lo que se asigna importancia baja al no poder determinar un alcance mayor.",
+    "afectados": [
+      "afiliados de IOSFA y OSFA en la ciudad de Rosario",
+      "personal de las Fuerzas Armadas en actividad y retirado con cobertura de dichas obras sociales",
+      "grupos familiares de los afiliados"
+    ],
+    "ambito_territorial": "Ciudad de Rosario, provincia de Santa Fe",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:31:58+00:00"
+  }
 }

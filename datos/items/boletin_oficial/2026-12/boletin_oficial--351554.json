@@ -30,5 +30,12 @@
     "bytes": 52601
   },
   "texto_sha256": "7a2e0987fcabd462b89bb3e04b7973487255e2a82bd6e5b481f8e2e4481dd4f6",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1461/2026 (JUSTICIA): Nómbrase VOCAL DE LA CÁMARA NACIONAL DE APELACIONES DEL TRABAJO DE LA CAPITAL FEDERAL, SALA IX, al doctor Matías Sebastián MORENO ESPEJA (D.N.I. Nº 25.608.346).",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

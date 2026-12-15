@@ -35,5 +35,21 @@
   "id": "hcdn--295793",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:26+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Deterioro de la capacidad operativa de los policlínicos PAMI I y II de Rosario",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto es una resolución que expresa preocupación y denuncia el deterioro de dos policlínicos PAMI en la ciudad de Rosario; alcanza a sus usuarios y a un territorio acotado. No tiene efecto normativo general y el texto disponible es sólo el título y el sumario, por lo que se asigna la importancia más baja compatible con lo que dice.",
+    "afectados": [
+      "afiliados al PAMI que se atienden en los policlínicos PAMI I y II de Rosario",
+      "personas mayores afiliadas al PAMI en Rosario",
+      "personal de los policlínicos PAMI I y II de Rosario"
+    ],
+    "ambito_territorial": "Ciudad de Rosario, provincia de Santa Fe",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:02:41+00:00"
+  }
 }

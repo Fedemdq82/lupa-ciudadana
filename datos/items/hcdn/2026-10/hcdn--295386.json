@@ -34,5 +34,20 @@
   "id": "hcdn--295386",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:49+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés del 70° aniversario de una parroquia",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración ceremonial que declara de interés de la Cámara el 70° aniversario de la Parroquia San Juan Bosco; no tiene efectos normativos generales ni obligaciones para terceros.",
+    "afectados": [
+      "feligreses de la Parroquia San Juan Bosco",
+      "comunidad del departamento de San Martín"
+    ],
+    "ambito_territorial": "Departamento de San Martín, provincia de San Juan",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:30:48+00:00"
+  }
 }

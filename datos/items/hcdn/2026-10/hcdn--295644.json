@@ -34,5 +34,21 @@
   "id": "hcdn--295644",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:35+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Pedido de informes sobre la declaración de interés público de campamentos ecoturísticos e infraestructura en parques nacionales",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo que no modifica normas por sí mismo; se refiere a una iniciativa de una sola empresa para desarrollar y explotar comercialmente campamentos e infraestructura en diversos parques nacionales. El alcance está limitado a un proveedor y a parques específicos no detallados en el texto disponible.",
+    "afectados": [
+      "Empresa Huttopia Argentina S.R.L.",
+      "Visitantes de parques nacionales alcanzados por los campamentos ecoturísticos",
+      "Administración de Parques Nacionales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:46:57+00:00"
+  }
 }

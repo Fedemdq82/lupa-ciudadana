@@ -30,5 +30,12 @@
     "bytes": 53003
   },
   "texto_sha256": "04e92d0b4bae84d473eb0cba4a89cdaf1f3a7b4fef8867b2e158d6e1435e1d27",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1466/2026 (JUSTICIA): Nómbranse CONJUECES DE LOS TRIBUNALES ORALES EN LO CRIMINAL Y CORRECCIONAL DE LA CAPITAL FEDERAL a los doctores Martín José ADROGUÉ (D.N.I. N° 21.110.394), Gui…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

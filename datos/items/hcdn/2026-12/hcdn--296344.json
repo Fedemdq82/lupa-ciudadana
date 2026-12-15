@@ -34,5 +34,20 @@
   "id": "hcdn--296344",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:58+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Repudio a descalificaciones y presiones públicas del Presidente contra el director del ODSA-UCA sobre libertad de expresión",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución de la Cámara de Diputados que expresa repudio hacia declaraciones del Presidente de la Nación contra Agustín Salvia, director del Observatorio de la Deuda Social Argentina (UCA). No tiene efecto normativo general; su alcance se limita a una persona y a un observatorio. El texto disponible es solo el título y el sumario, sin desarrollo del contenido.",
+    "afectados": [
+      "Agustín Salvia, director del Observatorio de la Deuda Social Argentina (ODSA-UCA)",
+      "Observatorio de la Deuda Social Argentina (ODSA-UCA)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:36:22+00:00"
+  }
 }

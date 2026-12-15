@@ -30,5 +30,12 @@
     "bytes": 52745
   },
   "texto_sha256": "140de3fef92c02a1dad74aa3c4471d56cb2530e4f4b92edbcf5de352dc1067ab",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1103/2026 (ENTE NACIONAL DE COMUNICACIONES): INSCRIBIR a la firma NETGO S.A.S. en el Registro de Servicios TIC como Operador Móvil Virtual (OMV) básico.",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

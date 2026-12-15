@@ -30,5 +30,12 @@
     "bytes": 59034
   },
   "texto_sha256": "cde69cf20156078842b20e665e0905f368a3e1f598dad1cd91795d8a5cb4e550",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "dase por designad|danse por designad|dese por designad",
+    "decidio": "reglas",
+    "resumen": "Resolución 401/2026 (JEFATURA DE GABINETE DE MINISTROS - SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRATIVA): Dase por designada con carácter transitorio, a partir del 1° de octubre de 2026 y por el plazo de CIENTO OCHENTA (180) días hábiles, a la señora María Pía TOBÍ…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

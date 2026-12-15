@@ -34,5 +34,19 @@
   "id": "hcdn--295834",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:23+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un acuerdo y gestiones bilaterales para un puente internacional",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración que declara de interés de la Cámara el acuerdo y las gestiones bilaterales para construir un puente internacional entre Candelaria (Misiones) y Campichuelo (Paraguay). No crea obligaciones ni modifica normas; su efecto es declarativo.",
+    "afectados": [
+      "habitantes de Candelaria (Misiones) y de Campichuelo (Paraguay)"
+    ],
+    "ambito_territorial": "Provincia de Misiones (Candelaria), con vínculo internacional con la República del Paraguay (Campichuelo)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:05:39+00:00"
+  }
 }

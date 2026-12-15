@@ -32,5 +32,38 @@
     "bytes": 6319
   },
   "texto_sha256": "271faaa3204cbbf613d6832b256ebc32b3d6d237131f8c1d03c7617acc09ce85",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "servicios"
+    ],
+    "resumen": "Decreto 2917/3 (MEyP): Autorízase al Sr. Ministro de Economía y Producción, C.P. Daniel Víctor Abad a trasladarse -utilizando la vía aérea- a la Ciudad Autónoma de Buenos Aires el dí…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Autorización de viaje oficial de ministro y encargado de despacho de la cartera",
+    "importancia": 1,
+    "motivo_importancia": "Decreto de trámite interno que autoriza el viaje oficial a Ciudad Autónoma de Buenos Aires del ministro de Economía y Producción (23 al 25/11/2026), encarga la atención de esa cartera al ministro de Gobierno y Justicia e imputa los gastos de pasajes y viáticos a partidas presupuestarias. No tiene efecto general sobre la población.",
+    "afectados": [
+      "Ministro de Economía y Producción de la Provincia de Tucumán",
+      "Ministro de Gobierno y Justicia de la Provincia de Tucumán"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:19:19+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Decreto de trámite interno que autoriza el viaje oficial a Ciudad Autónoma de Buenos Aires del ministro de Economía y Producción (23 al 25/11/2026), encarga la atención de esa cartera al ministro de Gobierno y Justicia e imputa los gastos de pasajes y viáticos a partidas presupuestarias. No tiene efecto general sobre la población.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Decreto 2917/3 (MEyP): Autorízase al Sr. Ministro de Economía y Producción, C.P. Daniel Víctor Abad a trasladarse -utilizando la vía aérea- a la Ciudad Autónoma de Buenos Aires el dí…",
+    "fecha": "2026-12-15T16:19:19+00:00"
+  }
 }

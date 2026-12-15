@@ -30,5 +30,30 @@
     "bytes": 58780
   },
   "texto_sha256": "9f61fbfe3ebcb6044b65871677bb86e4f916e80243d3fb0f3db8a87b26418154",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Resolución 558/2026 (INSTITUTO NACIONAL DE CINE Y ARTES AUDIOVISUALES): Autorizar la implementación del concurso “CORTOMETRAJE DE ANIMACIÓN 2026”. ARTÍCULO 2º.- Aprobar el presupuesto en concepto de premios identificado como IF-202…"
+  },
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Concurso de premios para cortometrajes de animación (fomento audiovisual)",
+    "importancia": 2,
+    "motivo_importancia": "Autoriza el concurso \"Cortometraje de Animación 2026\", aprueba sus bases, un modelo de contrato y un modelo de pagaré, y establece un plazo de presentación del 21/12/2026 al 28/01/2027. Alcanza a realizadores integrales que presenten proyectos de cortometrajes de animación; el monto del presupuesto de premios figura en un anexo no incluido en el texto disponible.",
+    "afectados": [
+      "realizadores integrales de cine de animación",
+      "productores audiovisuales que presenten proyectos al concurso"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:04:40+00:00"
+  }
 }

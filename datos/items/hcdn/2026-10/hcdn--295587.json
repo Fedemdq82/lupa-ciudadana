@@ -36,5 +36,20 @@
   "id": "hcdn--295587",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:36+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Asistencia social extraordinaria por inundaciones y crecidas (fenómeno \"El Niño\")",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que insta al Poder Ejecutivo a ejecutar un plan de asistencia extraordinario para la provincia de Corrientes por inundaciones y crecidas. Alcance limitado a una provincia y no tiene efecto normativo directo. El texto completo no fue provisto, así que la clasificación se basa solo en título y sumario.",
+    "afectados": [
+      "habitantes de la provincia de Corrientes afectados por inundaciones y crecidas",
+      "Poder Ejecutivo nacional"
+    ],
+    "ambito_territorial": "Provincia de Corrientes",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:42:56+00:00"
+  }
 }

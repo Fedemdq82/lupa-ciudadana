@@ -34,5 +34,20 @@
   "id": "hcdn--296321",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:59+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Protección de trabajadores rurales frente a temperaturas extremas (modificaciones a la Ley 26727, Régimen de Trabajo Agrario)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto modifica la Ley 26727 en materia de protección de trabajadores rurales frente a temperaturas extremas, lo que alcanza a personas que trabajan en actividades agrarias y a sus empleadores. Solo se dispone del título y del sumario, sin texto articulado, por lo que el alcance concreto de las obligaciones no puede determinarse; se asigna importancia 3 por ser una regulación sectorial acotada.",
+    "afectados": [
+      "trabajadores rurales",
+      "empleadores del sector agrario"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:34:37+00:00"
+  }
 }

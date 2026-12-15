@@ -30,5 +30,33 @@
     "bytes": 61169
   },
   "texto_sha256": "1b124d919867c83073614a9a7d8a55539a06231d3d67ccf53001e690109d49b0",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "servicios"
+    ],
+    "resumen": "Resolución 345/2026 (MINISTERIO DE ECONOMÍA - SECRETARÍA DE ENERGÍA): Instrumentase la emisión de los Certificados de Crédito Fiscal por Compensación establecidos en el Punto 4.3 del Artículo 4° del ACUERDO DE ABASTECIMIENTO DE G…"
+  },
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Subsidios energéticos (SEF) al gas propano indiluido por redes: instrumentación de Certificados de Crédito Fiscal por compensación como Bono Electrónico",
+    "importancia": 3,
+    "motivo_importancia": "Establece la emisión de Certificados de Crédito Fiscal en formato Bono Electrónico para compensar a productores de gas propano por el Acuerdo de Abastecimiento 2026 vinculado a bonificaciones del SEF, y faculta a la Subsecretaría de Hidrocarburos a operar los sistemas de emisión. Alcance sectorial acotado; el texto recortado no incluye el articulado operativo completo.",
+    "afectados": [
+      "empresas productoras de gas propano (YPF S.A., Compañía Mega S.A., Transportadora Gas del Sur S.A., FLXS OGE S.A., CAPEX S.A., Compañía General de Combustibles S.A.)",
+      "prestadoras del servicio de distribución de gas propano indiluido por redes",
+      "usuarios beneficiarios de bonificaciones de gas propano indiluido por redes",
+      "Agencia de Recaudación y Control Aduanero (ARCA)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:10:19+00:00"
+  }
 }

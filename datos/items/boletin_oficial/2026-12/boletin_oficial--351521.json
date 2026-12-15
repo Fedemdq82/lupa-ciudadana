@@ -30,5 +30,12 @@
     "bytes": 55691
   },
   "texto_sha256": "3571e1cb46c3e1f023d9a1f223c0a320de03241949c57151ad15e53fd79e7f27",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Remate",
+    "regla": "rubro: remates oficiales",
+    "decidio": "reglas",
+    "resumen": "Remate Oficial (BANCO DE LA CIUDAD DE BUENOS AIRES): Remate Oficial - BANCO DE LA CIUDAD DE BUENOS AIRES",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

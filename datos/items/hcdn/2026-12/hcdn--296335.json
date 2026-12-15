@@ -36,5 +36,19 @@
   "id": "hcdn--296335",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:58+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Prevención, alerta temprana y respuesta ante eventos de mortalidad inusual de mamíferos marinos",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto crea un régimen federal de prevención, alerta temprana y respuesta ante mortalidad inusual de mamíferos marinos. Solo se dispone del título, sin texto articulado, así que no es posible determinar obligaciones ni destinatarios concretos; se asigna la importancia más baja compatible con lo disponible.",
+    "afectados": [
+      "organismos públicos con competencia en fauna marina y ambiente (no especificado en el texto disponible)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:35:40+00:00"
+  }
 }

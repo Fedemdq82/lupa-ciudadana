@@ -35,5 +35,21 @@
   "id": "hcdn--296039",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:13+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Abstención de Argentina en votación de la Tercera Comisión de la ONU sobre violencia contra mujeres y niñas; pedido de informes",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre la posición adoptada en una votación internacional; no crea ni modifica obligaciones generales y su alcance se limita a requerir información a los organismos del Poder Ejecutivo sobre ese voto.",
+    "afectados": [
+      "Poder Ejecutivo Nacional",
+      "Ministerio de Relaciones Exteriores, Comercio Internacional y Culto",
+      "mujeres y niñas (tema de fondo de la resolución de la ONU)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:16:36+00:00"
+  }
 }

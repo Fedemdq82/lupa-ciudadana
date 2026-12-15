@@ -35,5 +35,20 @@
   "id": "hcdn--295449",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:45+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Régimen de pago diferido de contribuciones patronales para actividades estacionales",
+    "importancia": 3,
+    "motivo_importancia": "Según el título, crea un régimen de pago diferido de contribuciones patronales aplicable a actividades estacionales, lo que afecta a empleadores de ese tipo de actividades. No hay texto disponible para determinar el universo de beneficiarios ni el monto o plazo del diferimiento, por lo que se asigna importancia sectorial.",
+    "afectados": [
+      "empleadores de actividades estacionales",
+      "trabajadores de actividades estacionales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:33:10+00:00"
+  }
 }

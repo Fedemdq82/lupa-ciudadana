@@ -35,5 +35,20 @@
   "id": "hcdn--295900",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:17+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Pedido de informes sobre la visita del Papa León XIV a Buenos Aires y sus actividades",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes verbales dirigido a la Secretaría General de la Presidencia y al Ministerio de Relaciones Exteriores, Comercio Internacional y Culto sobre una visita y actividades del Papa León XIV en Buenos Aires; no crea ni modifica derechos u obligaciones generales, y el alcance se limita a dos organismos y a un evento concreto. El texto disponible no incluye el cuerpo del proyecto.",
+    "afectados": [
+      "Secretaría General de la Presidencia",
+      "Ministerio de Relaciones Exteriores, Comercio Internacional y Culto"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:10:41+00:00"
+  }
 }

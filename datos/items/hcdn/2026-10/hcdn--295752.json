@@ -34,5 +34,20 @@
   "id": "hcdn--295752",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:27+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por triunfo deportivo en carrera de trail running",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución ceremonial que expresa beneplácito por el triunfo de un atleta santacruceño en la clasificación general de los 100 km de la competencia «Ultra Fitz Roy». No tiene efectos normativos sobre derechos u obligaciones.",
+    "afectados": [
+      "atleta José Manuel Cárcamo",
+      "deportistas de trail running"
+    ],
+    "ambito_territorial": "provincia de Santa Cruz",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:54:40+00:00"
+  }
 }

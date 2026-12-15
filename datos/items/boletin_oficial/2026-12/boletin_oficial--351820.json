@@ -30,5 +30,40 @@
     "bytes": 59661
   },
   "texto_sha256": "93d4daa8cb72357ba5236564f53583f954c304106cb09065ab862371c5a393d0",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 4: plata, impuestos, derechos, servicios)",
+    "regla": null,
+    "puntaje": 4,
+    "senales": [
+      "plata",
+      "impuestos",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 1816/2026 (MINISTERIO DE SALUD): Dase por asignadas transitoriamente, a partir del 1º de octubre del 2025, las funciones correspondientes al cargo de Coordinación de Gestión de Personal de la…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Asignación transitoria de funciones en un cargo vacante de Coordinación de Gestión de Personal de la Superintendencia de Servicios de Salud",
+    "importancia": 1,
+    "motivo_importancia": "Resuelve asignar transitoriamente las funciones de un cargo vacante de coordinación de personal de la Superintendencia de Servicios de Salud a una agente de planta permanente del SINEP, con efecto interno en la administración del organismo y sin alcance general. Las señales de impacto del filtro (plata, impuestos, derechos, servicios) no corresponden al contenido del texto, que es una designación de funciones.",
+    "afectados": [
+      "Agente de planta permanente del SINEP asignada a las funciones del cargo",
+      "personal de la Superintendencia de Servicios de Salud"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:10:28+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Resuelve asignar transitoriamente las funciones de un cargo vacante de coordinación de personal de la Superintendencia de Servicios de Salud a una agente de planta permanente del SINEP, con efecto interno en la administración del organismo y sin alcance general. Las señales de impacto del filtro (plata, impuestos, derechos, servicios) no corresponden al contenido del texto, que es una designación de funciones.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 1816/2026 (MINISTERIO DE SALUD): Dase por asignadas transitoriamente, a partir del 1º de octubre del 2025, las funciones correspondientes al cargo de Coordinación de Gestión de Personal de la…",
+    "fecha": "2026-12-15T16:10:28+00:00"
+  }
 }

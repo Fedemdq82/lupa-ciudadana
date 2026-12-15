@@ -31,5 +31,34 @@
     "bytes": 21626
   },
   "texto_sha256": "c06426e61a7fa21cff07c09b98d5e167dfd9ae65a2ae6baf6351fdf6f749fcf6",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 4: plata, impuestos, precios, derechos)",
+    "regla": null,
+    "puntaje": 4,
+    "senales": [
+      "plata",
+      "impuestos",
+      "precios",
+      "derechos"
+    ],
+    "resumen": "Decreto 2974/3 (MEyP): Prorrógase hasta el día 30 de Diciembre de 2026 inclusive, la vigencia del Régimen de Regularización de Deudas Fiscales establecido por el Decreto N° 1243/3 (M…"
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Prórroga y modificación del Régimen de Regularización de Deudas Fiscales (Decreto 1243/3 (ME)-2021), con reducción de intereses y multas",
+    "importancia": 3,
+    "motivo_importancia": "Prorroga hasta el 30/12/2026 un régimen provincial de regularización de deudas tributarias y modifica sus condiciones: alcanza a deudas vencidas y exigibles al 30/09/2026, fija reducciones de intereses (50%, 20% o 30% según la forma de pago) y de multas, y excluye determinadas deudas por retenciones o percepciones. El efecto recae sobre contribuyentes con deudas fiscales provinciales, no sobre el régimen tributario general.",
+    "afectados": [
+      "contribuyentes con deudas tributarias provinciales vencidas y exigibles al 30/09/2026",
+      "agentes de retención y percepción con deudas por retenciones o percepciones no efectuadas",
+      "titulares de multas aplicadas por infracciones de los artículos 83, 86 y 87 del Código Tributario Provincial"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:13:44+00:00"
+  }
 }

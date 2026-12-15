@@ -36,5 +36,20 @@
   "id": "hcdn--295714",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:30+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Pedido de informes al Jefe de Gabinete sobre el ingreso y salida del territorio nacional de un senador extranjero en una aeronave privada",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución que cita al Jefe de Gabinete de Ministros a brindar informes sobre un hecho puntual (ingreso y salida del país de un senador brasileño en una aeronave privada el 27 de octubre de 2026). No crea obligaciones ni derechos generales; su alcance se limita a un funcionario y un evento.",
+    "afectados": [
+      "Jefatura de Gabinete de Ministros",
+      "Senador brasileño Flavio Bolsonaro"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:51:55+00:00"
+  }
 }

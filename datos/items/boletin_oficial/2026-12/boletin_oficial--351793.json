@@ -30,5 +30,29 @@
     "bytes": 59067
   },
   "texto_sha256": "90e97317160089c6902f9ff4d22be6067d95ff5c880d217964cf94e661616b4c",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición 1071/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Procédase al registro del acuerdo obrante en el documento Nº RE-2026-44755035-APN-DGDTEYSS#MCH del Expediente Nº EX-2026-44756696- -APN-DGDTEYSS#MCH, celebrado…"
+  },
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Registro de acuerdo colectivo de gratificación extraordinaria no remunerativa por única vez",
+    "importancia": 2,
+    "motivo_importancia": "Registra un acuerdo salarial entre la Asociación de Trabajadores de la Sanidad Argentina (Filial Buenos Aires) y la Asociación Civil Hospital Alemán, que establece una gratificación extraordinaria no remunerativa por única vez. Alcanza a un solo empleador y a su personal representado por el sindicato signatario.",
+    "afectados": [
+      "trabajadores de la Asociación Civil Hospital Alemán representados por la Asociación de Trabajadores de la Sanidad Argentina (Filial Buenos Aires)"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:09:18+00:00"
+  }
 }

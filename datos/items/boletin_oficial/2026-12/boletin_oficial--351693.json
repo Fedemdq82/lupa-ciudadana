@@ -30,5 +30,22 @@
     "bytes": 63935
   },
   "texto_sha256": "96d129327ca5aa7bf2822b4e7a548d8ca17e1cae45df40b5a05de6381074ebeb",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Mercado de capitales: negociación de certificados de obra pública como VNEI (modificación del Capítulo VI, Título VI de las NORMAS CNV) en consulta pública",
+    "importancia": 3,
+    "motivo_importancia": "Es una consulta pública sobre un proyecto de RG que incorpora los certificados de obra pública a la nómina de VNEI y fija reglas para su negociación en mercados autorizados por la CNV; alcanza a empresas constructoras (en especial MiPyMEs), agentes y mercados autorizados, y tiene efecto sectorial acotado. El texto recibido es parcial y no detalla las disposiciones particulares.",
+    "afectados": [
+      "empresas constructoras (especialmente MiPyMEs)",
+      "mercados autorizados por la CNV",
+      "agentes y entidades autorizadas por la CNV",
+      "inversores en valores negociables"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:05:50+00:00"
+  }
 }

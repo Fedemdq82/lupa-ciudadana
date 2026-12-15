@@ -34,5 +34,20 @@
   "id": "hcdn--295812",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:24+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de una colección de libros infantiles de educación ambiental",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración de interés parlamentario (ceremonial) sobre la colección \"Pequeños guardianes del planeta\"; no crea obligaciones ni derechos. Como no hay texto disponible más allá del título, no se identifican otros efectos.",
+    "afectados": [
+      "niñas y niños lectores",
+      "docentes y familias interesadas en educación ambiental"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:04:04+00:00"
+  }
 }

@@ -32,5 +32,32 @@
     "bytes": 5885
   },
   "texto_sha256": "0198a7bf05e5e85be8f401f71f1356e7cac3d9f9b76513447a7592fad3c36af3",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fideicomiso con fondos públicos",
+    "regla": "fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 100/10 (Comuna Rural El Cadillal): FIDEICOMISO FONDO FIDUCIARIO COMUNA DE EL CADILLAL."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Constitución de fideicomiso de administración de fondos de préstamos y transferencias de una comuna rural",
+    "importancia": 2,
+    "motivo_importancia": "Aviso de trámite de inscripción de un fideicomiso de administración constituido por la Comuna Rural El Cadillal, que aplica fondos cedidos en propiedad fiduciaria a préstamos regidos por la Ley 8.773 y a recursos nacionales y provinciales transferidos a la comuna. Alcance limitado a un organismo municipal y su zona; plazo de seis años.",
+    "afectados": [
+      "Comuna Rural El Cadillal",
+      "Caja Popular de Ahorros de la Provincia (fiduciario)",
+      "Vecinos de la jurisdicción comunal de El Cadillal (beneficiarios indirectos de los fondos)"
+    ],
+    "ambito_territorial": "Comuna Rural El Cadillal, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:18:32+00:00"
+  }
 }

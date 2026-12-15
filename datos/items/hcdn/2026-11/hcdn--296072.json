@@ -36,5 +36,19 @@
   "id": "hcdn--296072",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:55+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Pymes proveedoras de la cadena de valor minera: régimen de incubación y desarrollo tecnológico",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone crear un régimen nacional de incubación y desarrollo tecnológico para proveedores de la cadena de valor minera, dirigido a micro, pequeñas y medianas empresas. Solo se dispone del título y del sumario, sin texto articulado, por lo que no se conocen instrumentos, beneficiarios ni efectos concretos; se asigna la importancia más baja compatible con lo informado.",
+    "afectados": [
+      "micro, pequeñas y medianas empresas (mipymes) proveedoras de la cadena de valor minera"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:18:58+00:00"
+  }
 }

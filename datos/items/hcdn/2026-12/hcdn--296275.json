@@ -34,5 +34,21 @@
   "id": "hcdn--296275",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Economías regionales: rechazo a la derogación de 21 resoluciones del Instituto Nacional de la Yerba Mate",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que expresa rechazo a la derogación de 21 resoluciones del INYM. No tiene efecto normativo directo; el texto disponible es solo el título y no detalla el alcance de las resoluciones derogadas. Alcanza al sector yerbatero, por lo que se asigna importancia 2 por defecto ante datos insuficientes.",
+    "afectados": [
+      "productores de yerba mate",
+      "secaderos y molinos de yerba mate",
+      "sector yerbatero"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:31:22+00:00"
+  }
 }

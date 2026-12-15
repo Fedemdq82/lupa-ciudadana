@@ -34,5 +34,20 @@
   "id": "hcdn--296247",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:10+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por el décimo aniversario del programa \"Belleza por un Futuro\"",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito por el décimo aniversario de un programa impulsado por la Fundación L'Oréal. No tiene efecto normativo sobre derechos u obligaciones.",
+    "afectados": [
+      "Fundación L'Oréal",
+      "participantes del programa \"Belleza por un Futuro\""
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:29:37+00:00"
+  }
 }

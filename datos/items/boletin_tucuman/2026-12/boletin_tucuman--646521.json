@@ -32,5 +32,12 @@
     "bytes": 7106
   },
   "texto_sha256": "dacac98300cc3adb33cd273745cb621d35f0c326bbbe6c43181be95d8ed422b7",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Trámite de una asociación o fundación",
+    "regla": "otorgase (la )?personeria|apruebase la constitucion|apruebese la constitucion|aprobar la constitucion|apruebanse los estatutos|apruebase el estatuto|apruebase la reforma (del|de) estatuto",
+    "decidio": "reglas",
+    "resumen": "Resolución 535 (DPJ): APRUEBESE la constitución y Estatuto Tipo de la “FUNDACION NUEVO RENACER SOCIAL DE JUAN B. ALBERDI”, con domicilio declarado en, ciudad de Juan Bautista Alberd…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

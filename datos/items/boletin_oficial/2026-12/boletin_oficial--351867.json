@@ -30,5 +30,30 @@
     "bytes": 59632
   },
   "texto_sha256": "fdf73e9872609134e4e35b65dbd8a52f8cadb94f5f2866f7f2cb64d0b23e2f1b",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición 1093/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárense homologados el acuerdo y escalas salariales obrantes en el documento Nº RE-2025-141942714-APN-DGDYD#JGM del Expediente N° EX-2025-141944654- -APN-DG…"
+  },
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Homologación de acuerdo y escalas salariales del Convenio Colectivo de Trabajo N° 36/75 (Luz y Fuerza - cooperativas eléctricas)",
+    "importancia": 2,
+    "motivo_importancia": "Declara homologado un acuerdo salarial entre la Federación Argentina de Trabajadores de Luz y Fuerza y la Federación Argentina de Cooperativas de Electricidad y Otros Servicios Públicos Limitada, que fija nuevas condiciones y escalas salariales para el personal alcanzado por el CCT 36/75; el texto indica que su ámbito se limita a las partes firmantes.",
+    "afectados": [
+      "trabajadores de cooperativas de electricidad y servicios públicos representados por la Federación Argentina de Trabajadores de Luz y Fuerza",
+      "cooperativas eléctricas y de otros servicios públicos asociadas a la Federación Argentina de Cooperativas de Electricidad y Otros Servicios Públicos Limitada"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:12:22+00:00"
+  }
 }

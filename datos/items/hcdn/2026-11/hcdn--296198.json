@@ -34,5 +34,19 @@
   "id": "hcdn--296198",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:20+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por el aniversario 130 de la localidad de Quehue",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito por el 130° aniversario de la localidad de Quehue (La Pampa), el 7 de noviembre de 2026. No tiene efectos normativos ni obligaciones.",
+    "afectados": [
+      "habitantes de la localidad de Quehue"
+    ],
+    "ambito_territorial": "Localidad de Quehue, provincia de La Pampa",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:26:37+00:00"
+  }
 }

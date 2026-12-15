@@ -34,5 +34,20 @@
   "id": "hcdn--295796",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:26+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un libro sobre la fuga y juicio de presos peronistas durante la Revolución Libertadora",
+    "importancia": 1,
+    "motivo_importancia": "Es una declaración de interés parlamentario sobre el libro \"Operación Punta Arenas\" del escritor Gonzalo Magliano, sin efecto normativo sobre derechos u obligaciones. No hay texto adicional con el que evaluar otro alcance.",
+    "afectados": [
+      "lectores interesados en la historia política argentina",
+      "autor de la obra"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:02:51+00:00"
+  }
 }

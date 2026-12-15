@@ -34,5 +34,21 @@
   "id": "hcdn--296300",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:45:00+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Impuesto al Valor Agregado: alícuota reducida del 10,5% para aceite de oliva de producción nacional",
+    "importancia": 3,
+    "motivo_importancia": "Proyecto que incorpora el aceite de oliva de producción nacional a la alícuota reducida del 10,5% de IVA (Ley 23349). Alcanza a un producto específico, con efecto sectorial acotado sobre productores y consumidores de aceite de oliva.",
+    "afectados": [
+      "productores de aceite de oliva",
+      "elaboradoras de aceite de oliva",
+      "consumidores de aceite de oliva"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:33:04+00:00"
+  }
 }

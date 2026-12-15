@@ -34,5 +34,20 @@
   "id": "hcdn--295329",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Entidades de seguro: composición y funcionamiento del Consejo Consultivo del Seguro (Ley 20091)",
+    "importancia": 2,
+    "motivo_importancia": "El título indica que el proyecto modifica la composición y el funcionamiento de un órgano consultivo vinculado a la regulación de las entidades de seguro. No hay texto disponible para precisar cambios, por lo que se asigna la importancia más baja compatible con lo informado: alcance limitado a un organismo consultivo.",
+    "afectados": [
+      "entidades aseguradoras",
+      "miembros del Consejo Consultivo del Seguro"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:26:30+00:00"
+  }
 }

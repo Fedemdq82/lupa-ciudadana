@@ -35,5 +35,20 @@
   "id": "hcdn--295943",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Pedido de informes sobre comercio exterior, facilitación fronteriza y control en la frontera norte",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre temas de comercio exterior y control en la frontera norte de Salta. Alcanza a un ámbito provincial y no modifica normas ni obligaciones. El texto disponible solo incluye el título, por lo que no se pueden precisar los puntos consultados.",
+    "afectados": [
+      "operadores de comercio exterior de la frontera norte de Salta",
+      "organismos de control fronterizo"
+    ],
+    "ambito_territorial": "Provincia de Salta",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:13:05+00:00"
+  }
 }

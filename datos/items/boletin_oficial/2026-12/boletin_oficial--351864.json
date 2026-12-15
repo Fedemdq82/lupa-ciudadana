@@ -30,5 +30,29 @@
     "bytes": 59644
   },
   "texto_sha256": "3e9e3d67635122c3dbb5126c9e6db11fc8ddb08d45531f660227d613ee88e7df",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición 1078/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Procédase al registro del acuerdo y escalas salariales obrantes en las páginas 3/4 del documento Nº RE-2024-80326960-APN-DGD#MT del Expediente Nº EX-2024-80329…"
+  },
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Registro de acuerdo y escalas salariales de convenio colectivo de empresa",
+    "importancia": 2,
+    "motivo_importancia": "Registra un acuerdo salarial entre un sindicato y una sola empresa (BAT SRL) dentro del Convenio Colectivo de Trabajo de Empresa N° 1409/14 \"E\"; alcanza a los trabajadores de esa empresa representados por el sindicato.",
+    "afectados": [
+      "trabajadores de BAT SOCIEDAD DE RESPONSABILIDAD LIMITADA representados por el Sindicato Trabajadores de la Industria del Gas Capital y Gran Buenos Aires"
+    ],
+    "ambito_territorial": "todo el país (registro nacional; el texto no especifica la zona de aplicación del acuerdo)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:12:11+00:00"
+  }
 }

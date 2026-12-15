@@ -34,5 +34,19 @@
   "id": "hcdn--295813",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:24+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés del Registro del Estado Civil y Capacidad de las Personas de la provincia de San Juan, por ser el primer registro civil del país",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración de interés ceremonial que no crea ni modifica obligaciones ni derechos; alcanza al Registro del Estado Civil y Capacidad de las Personas de San Juan, según el título.",
+    "afectados": [
+      "Registro del Estado Civil y Capacidad de las Personas de la provincia de San Juan"
+    ],
+    "ambito_territorial": "San Juan",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:04:06+00:00"
+  }
 }

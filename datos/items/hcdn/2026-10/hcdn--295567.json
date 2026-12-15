@@ -34,5 +34,20 @@
   "id": "hcdn--295567",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:38+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Auditoría integral sobre el cumplimiento de la Ley 19800 (Nacional del Tabaco)",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución que expresa que la Cámara vería con agrado que el Poder Ejecutivo impulse una auditoría sobre el cumplimiento de la Ley 19800; no crea ni modifica obligaciones y no tiene efecto normativo directo. El texto disponible no detalla el alcance de la auditoría ni a quiénes alcanzaría.",
+    "afectados": [
+      "productores de tabaco",
+      "empresas de la industria tabacalera"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:41:22+00:00"
+  }
 }

@@ -35,5 +35,20 @@
   "id": "hcdn--295398",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:47+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Comisión investigadora sobre la gestión del CITEDEF (Instituto de Investigaciones Científicas y Técnicas para la Defensa)",
+    "importancia": 2,
+    "motivo_importancia": "Propone crear una comisión investigadora en la Cámara de Diputados para examinar la gestión de un único organismo, el CITEDEF. No hay texto adicional que indique otros alcances; por falta de datos se asigna el nivel más bajo compatible con el alcance declarado.",
+    "afectados": [
+      "CITEDEF (Instituto de Investigaciones Científicas y Técnicas para la Defensa)",
+      "Personal y autoridades del CITEDEF"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:31:33+00:00"
+  }
 }

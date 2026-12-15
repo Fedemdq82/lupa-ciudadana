@@ -30,5 +30,32 @@
     "bytes": 56801
   },
   "texto_sha256": "0a9c2e0c17594c78f4529aa7e223969ea2fd5a10d9780632b071c2e3cd92bfe6",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Actualiza un valor",
+    "regla": "actualizase|actualizanse|actualizar\\b",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "precios"
+    ],
+    "resumen": "Resolución 104/2026 (MINISTERIO DE ECONOMÍA - SECRETARÍA DE MINERÍA): Actualízase el valor del canon anual por pertenencia, de conformidad con lo establecido en la resolución 90 del 11 de julio de 2023 de esta secretaría (RESOL-2…"
+  },
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Actualización del canon anual por pertenencia minera",
+    "importancia": 3,
+    "motivo_importancia": "Actualiza por IPC (2,2% mensual y 33,1% acumulado en 12 meses, según el texto) los montos del canon anual por pertenencia minera, con nuevos valores por km2, por categoría de sustancias y para concesionarios de socavones. Alcanza a titulares de concesiones mineras de todo el país, un sector acotado, con efecto visible en sus pagos anuales.",
+    "afectados": [
+      "titulares de concesiones y pertenencias mineras",
+      "concesionarios de socavones",
+      "titulares de concesiones provisorias de exploración o cateo"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:01:47+00:00"
+  }
 }

@@ -30,5 +30,29 @@
     "bytes": 55430
   },
   "texto_sha256": "63e87ecf14f2e4fa5d79b7d07ff9b63f35cb4e8da92f4df6d55d853859b98481",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Disposición 47/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - SUBDIRECCIÓN GENERAL DE OPERACIONES IMPOSITIVAS DEL INTERIOR): Establecer el Régimen de Reemplazos para casos de ausencia u otro impedimento de la jefaturas correspondiente a la estructura que se detalla a continuación, el…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Régimen de reemplazos de la Dirección Regional Junín (SDG OPII)",
+    "importancia": 1,
+    "motivo_importancia": "Establece el orden de reemplazo de la jefatura de la Dirección Regional Junín de ARCA en casos de ausencia o impedimento, deja sin efecto la disposición DI-2025-39 y no tiene efecto general sobre la población.",
+    "afectados": [
+      "personal de la Dirección Regional Junín de ARCA"
+    ],
+    "ambito_territorial": "Junín (Dirección Regional Junín de ARCA; el texto no indica la provincia)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:02:26+00:00"
+  }
 }

@@ -35,5 +35,26 @@
   "id": "hcdn--296184",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:20+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Marco regulatorio del bioetanol y biocombustibles (mezcla con naftas, subastas, beneficios impositivos)",
+    "importancia": 4,
+    "motivo_importancia": "Establece un régimen específico para el bioetanol separado del biodiésel, con mezcla obligatoria con naftas, subastas y contratos, exenciones impositivas, un bono de crédito fiscal y derogaciones de artículos de la Ley 27640; alcanza a todo el sector de bioetanol y de combustibles líquidos. Los datos disponibles son solo el sumario oficial, sin texto articulado.",
+    "afectados": [
+      "productores de bioetanol",
+      "cooperativas (ampliación del RIMI)",
+      "operadores y sujetos activos de la cadena de bioetanol",
+      "importadores de bioetanol y de materias primas",
+      "empresas que mezclan biocombustibles con naftas",
+      "bocas de expendio de combustibles",
+      "productores de biometano",
+      "operadores de combustible sostenible de aviación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:25:24+00:00"
+  }
 }

@@ -35,5 +35,20 @@
   "id": "hcdn--296263",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Régimen federal de profesionalización y carrera de los organismos de niñez y adolescencia",
+    "importancia": 2,
+    "motivo_importancia": "Según el título, el proyecto crearía un régimen de profesionalización y carrera para los organismos de niñez y adolescencia, alcanzando al personal de esos organismos. No hay texto disponible para precisar el número de destinatarios ni las obligaciones, por lo que se asigna la importancia más baja compatible con lo que se informa.",
+    "afectados": [
+      "personal de organismos de niñez y adolescencia",
+      "organismos de protección de niñez y adolescencia"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:30:23+00:00"
+  }
 }

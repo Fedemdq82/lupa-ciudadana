@@ -35,5 +35,21 @@
   "id": "hcdn--295941",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Prórroga hasta el 31/12/2027 de plazos de los arts. 197 y 212 de la Ley 27802 (Modernización Laboral) y creación de comisión para analizar la actualización de los estatutos del periodista profesional y del empleado administrativo de empresas periodísticas",
+    "importancia": 3,
+    "motivo_importancia": "Proyecto que extiende hasta el 31/12/2027 un plazo previsto en dos artículos de la Ley 27802 y crea una comisión de análisis sobre los estatutos laborales de periodistas y empleados administrativos de empresas periodísticas. El alcance sectorial es acotado; el texto disponible no detalla qué disponen los artículos 197 y 212 ni las obligaciones que se difieren.",
+    "afectados": [
+      "periodistas profesionales",
+      "empleados administrativos de empresas periodísticas",
+      "empresas periodísticas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:12:56+00:00"
+  }
 }

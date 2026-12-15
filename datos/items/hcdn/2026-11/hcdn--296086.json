@@ -35,5 +35,20 @@
   "id": "hcdn--296086",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:55+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Declaración de monumento natural nacional de una especie de felino silvestre (Leopardus pajeros)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto declara monumento natural nacional a una especie animal (gato del pajonal). El texto disponible es solo el título y el sumario, sin articulado, por lo que no se pueden identificar obligaciones, restricciones ni destinatarios concretos; se asigna importancia 2 por alcance acotado a una especie.",
+    "afectados": [
+      "Gato del pajonal (Leopardus pajeros / Leopardus colocolo)",
+      "Organismos de aplicación ambiental (sin especificar en el texto disponible)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:19:59+00:00"
+  }
 }

@@ -35,5 +35,20 @@
   "id": "hcdn--295450",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:45+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Declaración de monumento histórico nacional a una cosechadora autopropulsada",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto que declara monumento histórico nacional a una máquina cosechadora identificada como \"Rotania\" de la ciudad de Sunchales. Su efecto es simbólico y patrimonial sobre un bien concreto, sin cambios en derechos u obligaciones generales. El texto disponible es solo el título, así que no se conocen otros alcances.",
+    "afectados": [
+      "Comunidad de Sunchales",
+      "Patrimonio histórico y cultural de la provincia de Santa Fe"
+    ],
+    "ambito_territorial": "Ciudad de Sunchales, provincia de Santa Fe",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:33:16+00:00"
+  }
 }

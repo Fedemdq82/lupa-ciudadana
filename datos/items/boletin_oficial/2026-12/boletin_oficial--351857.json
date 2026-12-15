@@ -30,5 +30,32 @@
     "bytes": 60835
   },
   "texto_sha256": "9e5247267acc457bd872c661ebfe5781b26673a69ee201a414d7281f6e1ac1f6",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Disposición 1089/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárese homologado el acuerdo obrante en las paginas 1/2 del documento Nº RE-2026-74407557-APN-CGDTEYS#MCH del Expediente Nº EX-2026-74409386- -APN-CGDTEYS#M…"
+  },
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Homologación de acuerdo salarial en el sector petrolero y gasífero privado (personal jerárquico y profesional)",
+    "importancia": 3,
+    "motivo_importancia": "Homologa un acuerdo colectivo que fija nuevas condiciones salariales y un anexo técnico para el personal jerárquico y profesional de empresas de exploración, producción y servicios petroleros representadas por el sindicato firmante. Efecto sectorial acotado a un gremio y a un tipo de personal, sin alcance general sobre la población.",
+    "afectados": [
+      "Personal jerárquico y profesional del sector petrolero y gasífero privado",
+      "Empresas de exploración y producción de hidrocarburos",
+      "Empresas de servicios petroleros",
+      "Sindicato de Personal Jerárquico y Profesional del Petróleo y Gas Privado de Salta, Jujuy y Formosa"
+    ],
+    "ambito_territorial": "Salta, Jujuy y Formosa (ámbito de representatividad del sindicato firmante; norma de alcance nacional)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:11:58+00:00"
+  }
 }

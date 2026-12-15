@@ -35,5 +35,21 @@
   "id": "hcdn--295395",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:47+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "produccion_comercio",
+    "subtema": "Puertos: intervención del Puerto de Ushuaia (proyecto de comisión especial investigadora)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone crear una comisión especial investigadora en la Cámara de Diputados sobre la intervención del Puerto de Ushuaia. Alcanza a un solo puerto y a su gestión; el texto disponible es solo el título y el sumario, sin detalle de facultades, plazos ni integrantes.",
+    "afectados": [
+      "Puerto de Ushuaia",
+      "operadores y usuarios del puerto de Ushuaia",
+      "Honorable Cámara de Diputados de la Nación"
+    ],
+    "ambito_territorial": "Ushuaia, provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:31:22+00:00"
+  }
 }

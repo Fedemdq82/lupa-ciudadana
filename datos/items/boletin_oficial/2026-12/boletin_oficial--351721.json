@@ -30,5 +30,28 @@
     "bytes": 58794
   },
   "texto_sha256": "644c87b211ee52640a939c074d7178c71cd4a73a78695dc747bb984c72eb1a0c",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "decreto de necesidad y urgencia",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Decreto 1490/2026 (RADIO Y TELEVISIÓN ARGENTINA SOCIEDAD ANÓNIMA UNIPERSONAL - CONTENIDOS ARTÍSTICOS E INFORMATIVOS SOCIEDAD ANÓNIMA UNIPERSONAL): Acéptase, a partir del 1º de diciembre de 2026, la renuncia del señor Carlos María CURCI GONZÁLEZ (D.N.I. N° 23.326.918) al cargo de Interventor de RADIO Y TEL…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Designación de interventor en RTA S.A.U. y Contenidos Artísticos e Informativos S.A.U. (medios públicos) y aceptación de renuncias",
+    "importancia": 1,
+    "motivo_importancia": "Designa a un interventor en dos sociedades anónimas estatales de medios públicos y acepta dos renuncias a partir del 1 de diciembre de 2026; es un acto de designación sin efecto general sobre derechos u obligaciones de la población.",
+    "afectados": [
+      "Personal y órganos de conducción de Radio y Televisión Argentina S.A.U.",
+      "Personal y órganos de conducción de Contenidos Artísticos e Informativos S.A.U."
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:06:38+00:00"
+  }
 }

@@ -32,5 +32,32 @@
     "bytes": 5930
   },
   "texto_sha256": "de0660ffbadee0a0ef5f317f4945acce2196cd3c6fb58bcd7aa5e7102b3ee384",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fideicomiso con fondos públicos",
+    "regla": "fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 100/10 (Comuna Rural Gobernador Garmendia): FIDEICOMISO FONDO FIDUCIARIO COMUNA DE GOBERNADOR GARMENDIA."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Fideicomiso de administración de fondos de préstamos y transferencias de una comuna rural",
+    "importancia": 2,
+    "motivo_importancia": "Aviso de inscripción de un fideicomiso de administración constituido por la Comuna Rural Gobernador Garmendia, que destina fondos cedidos en propiedad fiduciaria a préstamos regidos por la Ley 8.773 y a recursos nacionales y provinciales transferidos a la comuna; alcanza a un único organismo municipal y a su ámbito local, con plazo de seis años.",
+    "afectados": [
+      "Comuna Rural Gobernador Garmendia",
+      "Caja Popular de Ahorros de la Provincia (fiduciario)",
+      "habitantes de la comuna rural Gobernador Garmendia"
+    ],
+    "ambito_territorial": "Comuna Rural Gobernador Garmendia, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:17:48+00:00"
+  }
 }

@@ -36,5 +36,21 @@
   "id": "hcdn--296001",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:15+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Exploración y explotación de recursos naturales en la plataforma continental sin autorización formal (modificación del art. 28 del Decreto 1023/2001)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto modifica el artículo 28 del régimen de contrataciones, referido a la exploración, explotación, transporte o comercialización de recursos naturales en la plataforma continental sin autorización formal. Alcanza a quienes realicen esas actividades, un grupo acotado de operadores. No hay texto disponible, por lo que se asigna la importancia mínima compatible con lo que indica el título.",
+    "afectados": [
+      "empresas que exploran o explotan recursos naturales en la plataforma continental",
+      "empresas de transporte y comercialización de recursos naturales extraídos de la plataforma continental",
+      "organismos de la Administración Pública Nacional con competencia en contrataciones"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:14:57+00:00"
+  }
 }

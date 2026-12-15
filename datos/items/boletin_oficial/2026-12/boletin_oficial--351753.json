@@ -30,5 +30,12 @@
     "bytes": 53458
   },
   "texto_sha256": "d86a702a1a821f1bcdfef9d73d2530f3ffada2a2689037c6b60bdf58d3b28f0e",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Resolución General 20/2026 (COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77): A todos los efectos administrativos y procesales, la Comisión Arbitral constituye domicilio en San Martin N° 483, Piso 3°, de la Ciudad Autónoma de Buenos Aire…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

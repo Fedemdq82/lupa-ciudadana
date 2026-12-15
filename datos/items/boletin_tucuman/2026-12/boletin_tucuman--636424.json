@@ -31,5 +31,31 @@
     "bytes": 6926
   },
   "texto_sha256": "7b7e7845137b109a3865f6fc032ec40a26b83031ef0b62dfe38c3533c4b4f37c",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: ley",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Ley 10033: Modifícase la Ley N° 6930, en la forma que a continuación se indica: - En el Artículo 1°, reemplazar la expresión: \"los Poderes Legislativo y Judicial y el Hon…"
+  },
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Modificación del ámbito de aplicación de la Ley 6930 (régimen de administración financiera provincial) e actualización de la denominación del ministerio de Hacienda",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a organismos del Estado provincial: incorpora a la Defensoría del Pueblo en las referencias del régimen de la Ley 6930 junto al Poder Legislativo, Poder Judicial y Honorable Tribunal de Cuentas, y reemplaza la mención al Ministerio de Hacienda por Ministerio de Economía y Producción. No crea obligaciones para la población general.",
+    "afectados": [
+      "Defensoría del Pueblo de Tucumán",
+      "Poder Legislativo provincial",
+      "Poder Judicial provincial",
+      "Honorable Tribunal de Cuentas",
+      "Ministerio de Economía y Producción de Tucumán"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:13:39+00:00"
+  }
 }

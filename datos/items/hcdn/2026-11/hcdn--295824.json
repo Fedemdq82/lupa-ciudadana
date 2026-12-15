@@ -34,5 +34,20 @@
   "id": "hcdn--295824",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:23+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Presupuesto nacional 2027: partidas para cancelar fondos comprometidos con la provincia de La Rioja",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que solicita al Poder Ejecutivo incluir partidas en el Presupuesto 2027 para cancelar fondos comprometidos con la provincia de La Rioja. Alcance limitado a una provincia; el texto disponible es solo el título, sin montos ni detalle de los compromisos, por lo que se asigna la importancia más baja compatible con los datos.",
+    "afectados": [
+      "Gobierno de la provincia de La Rioja",
+      "Poder Ejecutivo nacional"
+    ],
+    "ambito_territorial": "La Rioja",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:04:55+00:00"
+  }
 }

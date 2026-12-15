@@ -30,5 +30,12 @@
     "bytes": 60528
   },
   "texto_sha256": "739e9e0c24c5113de20848f96ddb8a81d61eb01866578c359dfbf25f167475db",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Resolución 1288/2026 (MINISTERIO DE SEGURIDAD NACIONAL): Aplícase “RESTRICCION DE CONCURRENCIA ADMINISTRATIVA” a todo evento deportivo en todo el territorio nacional a: ASCONA, Fabián Exequiel con DNI. Nº 42.127.583…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

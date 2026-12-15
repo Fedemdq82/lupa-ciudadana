@@ -37,5 +37,19 @@
   "id": "hcdn--296418",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:45:00+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Soberanía digital (proyecto de ley; texto no disponible)",
+    "importancia": 1,
+    "motivo_importancia": "Solo se dispone del título \"Soberanía digital\" y del sumario, sin texto del articulado, por lo que no puede determinarse el alcance ni el efecto de la medida; se asigna la importancia mínima compatible con los datos disponibles.",
+    "afectados": [
+      "No determinado: el texto del proyecto no está disponible"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:39:39+00:00"
+  }
 }

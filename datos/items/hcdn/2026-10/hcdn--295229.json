@@ -34,5 +34,20 @@
   "id": "hcdn--295229",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Pedido de informes sobre fiscalización y control de declaraciones juradas para la adhesión al Régimen de Incentivo a las Grandes Inversiones (RIGI)",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes de legisladores al Poder Ejecutivo sobre el control de las declaraciones juradas de adhesión al RIGI; no modifica derechos ni obligaciones por sí mismo. El alcance es limitado a la solicitud de información, y el texto recibido solo incluye el título y el sumario, sin contenido de las preguntas.",
+    "afectados": [
+      "empresas que solicitan o tienen adhesión al Régimen de Incentivo a las Grandes Inversiones (RIGI)",
+      "organismos de control del Poder Ejecutivo a cargo de la fiscalización del RIGI"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:24:33+00:00"
+  }
 }

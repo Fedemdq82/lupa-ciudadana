@@ -34,5 +34,20 @@
   "id": "hcdn--295991",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:28+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Pedido de acuerdo del Senado para designar jueza de cámara",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de mensaje que solicita al Senado el acuerdo para designar a la Dra. María Valeria Rosito Peralta Urquiza como jueza de cámara del Tribunal Oral en lo Penal Económico N° 1 de la Capital Federal; es un trámite de designación judicial sin efecto general sobre derechos u obligaciones de la población.",
+    "afectados": [
+      "Magistrados y magistradas del Poder Judicial de la Nación",
+      "Tribunal Oral en lo Penal Económico N° 1 de la Capital Federal"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:57:55+00:00"
+  }
 }

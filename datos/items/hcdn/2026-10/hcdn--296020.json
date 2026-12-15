@@ -34,5 +34,21 @@
   "id": "hcdn--296020",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:31+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Patrimonio arqueológico y cultural; distinción de capital arqueológica y calendario turístico nacional",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto que otorga alcance nacional a la distinción de Perito Moreno (Santa Cruz) como capital arqueológica, vinculada al patrimonio rupestre del departamento Lago Buenos Aires (Cueva de las Manos), y lo incluye en un calendario turístico nacional. Alcance limitado a una localidad y su patrimonio; no se dispone del texto completo para evaluar efectos adicionales.",
+    "afectados": [
+      "habitantes de Perito Moreno y del departamento Lago Buenos Aires",
+      "prestadores turísticos de la zona",
+      "instituciones de investigación y custodia del patrimonio arqueológico"
+    ],
+    "ambito_territorial": "Perito Moreno, provincia de Santa Cruz",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:59:05+00:00"
+  }
 }

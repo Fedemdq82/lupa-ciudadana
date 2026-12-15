@@ -34,5 +34,20 @@
   "id": "hcdn--295537",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:39+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Pedido de informes sobre el trámite de cese de la autorización para explotar la línea de colectivo 136",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto pide informes al Poder Ejecutivo sobre el trámite de cese de la autorización para explotar las trazas de la línea 136, solicitado por una empresa. Alcanza a una empresa y a los usuarios de una línea, y no crea ni modifica obligaciones generales.",
+    "afectados": [
+      "Sargento Cabral S.A. de Transporte",
+      "usuarios de la línea de colectivo 136"
+    ],
+    "ambito_territorial": "No especificado en el texto disponible (proyecto de jurisdicción nacional)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:39:12+00:00"
+  }
 }

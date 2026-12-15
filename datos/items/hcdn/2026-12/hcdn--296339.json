@@ -37,5 +37,21 @@
   "id": "hcdn--296339",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:58+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Pedido de informes sobre la Disposición 7/2026 del Centro Nacional de Ciberseguridad",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución que cita al Jefe de Gabinete de Ministros y a la Secretaria de Innovación, Ciencia y Tecnología a comisiones para informar sobre la Disposición 7/2026 del Centro Nacional de Ciberseguridad. El texto disponible no describe el contenido ni el alcance de la disposición, por lo que se asigna la importancia más baja compatible con lo que sí dice.",
+    "afectados": [
+      "Centro Nacional de Ciberseguridad",
+      "Jefatura de Gabinete de Ministros",
+      "Secretaría de Innovación, Ciencia y Tecnología"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:35:59+00:00"
+  }
 }

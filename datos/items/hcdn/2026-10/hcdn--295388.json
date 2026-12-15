@@ -35,5 +35,21 @@
   "id": "hcdn--295388",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:49+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Obras de reforzamiento y construcción de defensas del Puente Interprovincial General Manuel Belgrano",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de declaración que solicita al Poder Ejecutivo ejecutar obras de refuerzo y construcción de defensas del puente que une Corrientes y Chaco. Alcance limitado a una infraestructura puntual y a las zonas de ambas provincias vinculadas a ella; no es una norma con efecto general.",
+    "afectados": [
+      "Usuarios del Puente Interprovincial General Manuel Belgrano",
+      "Habitantes de las localidades de Corrientes y Chaco vinculadas por el puente",
+      "Poder Ejecutivo Nacional (destinatario del pedido)"
+    ],
+    "ambito_territorial": "Provincias de Corrientes y Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:30:59+00:00"
+  }
 }

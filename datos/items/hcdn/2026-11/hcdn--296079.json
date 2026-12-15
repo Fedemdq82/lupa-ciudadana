@@ -35,5 +35,20 @@
   "id": "hcdn--296079",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:56+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Negociaciones políticas, institucionales y comerciales con la República de Turquía en el marco del Mercosur",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución no vinculante que solicita al Poder Ejecutivo retomar negociaciones con un único país (Turquía) en el marco del Mercosur; no modifica por sí mismo derechos ni obligaciones, y el texto disponible no detalla efectos sobre sectores específicos.",
+    "afectados": [
+      "Poder Ejecutivo nacional",
+      "sectores con vínculos comerciales con la República de Turquía"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:19:31+00:00"
+  }
 }

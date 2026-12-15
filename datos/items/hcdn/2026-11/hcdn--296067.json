@@ -34,5 +34,20 @@
   "id": "hcdn--296067",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:10+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Pedido de informes al Poder Ejecutivo sobre una explosión e incendio ocurridos el 13 de noviembre de 2026",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes sin efecto normativo que alcanza a un hecho puntual en Lanús, Provincia de Buenos Aires. El texto disponible solo contiene el título y el sumario, sin detalle de las preguntas, por lo que se asigna el nivel más bajo compatible con lo que dice.",
+    "afectados": [
+      "Vecinos de Lanús afectados por la explosión e incendio",
+      "Poder Ejecutivo nacional (destinatario del pedido de informes)"
+    ],
+    "ambito_territorial": "Lanús, provincia de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:18:43+00:00"
+  }
 }

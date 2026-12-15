@@ -35,5 +35,20 @@
   "id": "hcdn--296330",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:58+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Pedido de informes al Poder Ejecutivo sobre la Disposición 7/2026 del Centro Nacional de Ciberseguridad y su articulación con el proyecto de ley de defensa de la soberanía nacional",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de información dirigido al Poder Ejecutivo sobre los fundamentos de una disposición del Centro Nacional de Ciberseguridad y su relación con un proyecto de ley; no crea ni modifica obligaciones por sí mismo, y el texto disponible es solo el título y el sumario, sin contenido sustantivo de la disposición.",
+    "afectados": [
+      "Poder Ejecutivo nacional",
+      "Centro Nacional de Ciberseguridad"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:35:15+00:00"
+  }
 }

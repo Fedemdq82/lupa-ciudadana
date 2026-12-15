@@ -34,5 +34,19 @@
   "id": "hcdn--296372",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Reconocimiento a la presentación de una revista musical en San Juan",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa reconocimiento a la presentación oficial de la revista \"Tres para el canto - Historia y trayectoria, 33 años de música\", a realizarse el 10 de diciembre de 2026 en San Juan. No tiene efecto normativo sobre derechos u obligaciones.",
+    "afectados": [
+      "autores y editores de la revista \"Tres para el canto\""
+    ],
+    "ambito_territorial": "San Juan",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:38:25+00:00"
+  }
 }

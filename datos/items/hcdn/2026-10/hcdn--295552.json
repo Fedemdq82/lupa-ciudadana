@@ -37,5 +37,21 @@
   "id": "hcdn--295552",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:38+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Prevención y mitigación de daños por eventos de la fase cálida del fenómeno El Niño (ENOS) de alta intensidad; creación de comisión bicameral de seguimiento",
+    "importancia": 3,
+    "motivo_importancia": "Proyecto de ley de alcance nacional que propone un régimen de prevención y mitigación de daños por eventos El Niño de alta intensidad y crea una comisión bicameral de seguimiento. Solo se dispone del título y del sumario, sin texto articulado, por lo que no se pueden determinar las obligaciones concretas ni el impacto fiscal; se asigna importancia 3 por alcance nacional de una regulación técnica aún no sancionada.",
+    "afectados": [
+      "población de zonas expuestas a eventos climáticos El Niño (inundaciones, sequías y otros daños)",
+      "organismos del Estado nacional con competencias en emergencias y gestión de riesgo",
+      "legisladores integrantes de la comisión bicameral propuesta"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:40:17+00:00"
+  }
 }

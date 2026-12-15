@@ -30,5 +30,12 @@
     "bytes": 52594
   },
   "texto_sha256": "4855730bd5757c58c8a8dd9501b5495b9761d3383acbb8ed39014d0d70768fb0",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1480/2026 (JUSTICIA): Nómbrase JUEZ DE CÁMARA DEL TRIBUNAL ORAL EN LO CRIMINAL Y CORRECCIONAL N° 10 DE LA CAPITAL FEDERAL al doctor Sixto MIHURA GRADIN (D.N.I. Nº 23.124.561).",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

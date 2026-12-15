@@ -34,5 +34,20 @@
   "id": "hcdn--295984",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:24+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Designación de vocal de la Cámara Nacional de Casación en lo Criminal y Correccional de la Capital Federal (Vocalía N° 7)",
+    "importancia": 2,
+    "motivo_importancia": "Solicita acuerdo del Senado para designar a una persona como vocal de una vocalía de un único tribunal de alzada; alcance limitado a ese organismo y al cargo indicado.",
+    "afectados": [
+      "Cámara Nacional de Casación en lo Criminal y Correccional de la Capital Federal",
+      "personas sometidas a la jurisdicción de la Cámara en causas penales"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires (Capital Federal)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:14:35+00:00"
+  }
 }

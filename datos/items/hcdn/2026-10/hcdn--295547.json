@@ -34,5 +34,19 @@
   "id": "hcdn--295547",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:39+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito por medida cautelar que suspende el pago en cuotas de sentencias laborales",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa beneplácito por una medida cautelar; no crea ni modifica obligaciones ni derechos. El texto disponible no describe el alcance de la medida cautelar.",
+    "afectados": [
+      "trabajadores con sentencias laborales a cobrar en cuotas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:39:49+00:00"
+  }
 }

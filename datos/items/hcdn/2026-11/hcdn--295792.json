@@ -34,5 +34,20 @@
   "id": "hcdn--295792",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:26+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Despidos masivos en empresas de Villa Constitución (Gentec S.R.L. y Plantium S.A.)",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que expresa repudio por despidos en dos firmas de Villa Constitución, sin efecto normativo general; alcance limitado a sus trabajadores. Fue retirado según la observación oficial. No hay texto adicional para ampliar el análisis.",
+    "afectados": [
+      "trabajadores de Gentec S.R.L.",
+      "trabajadores de Plantium S.A."
+    ],
+    "ambito_territorial": "Villa Constitución, provincia de Santa Fe",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:02:37+00:00"
+  }
 }

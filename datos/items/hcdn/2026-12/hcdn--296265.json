@@ -36,5 +36,23 @@
   "id": "hcdn--296265",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Regulación y protección de menores de edad en la captación, formación y comercialización de franquicias de futbolistas",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto alcanza a futbolistas menores de edad en procesos de captación, formación y comercialización de sus franquicias, un grupo acotado dentro del sector deportivo. Solo se dispone del título, sin texto articulado, por lo que el alcance concreto de las obligaciones no puede determinarse.",
+    "afectados": [
+      "futbolistas menores de edad",
+      "familias de futbolistas menores de edad",
+      "clubes de fútbol",
+      "captadores y agentes de futbolistas",
+      "empresas que comercializan franquicias de futbolistas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:30:32+00:00"
+  }
 }

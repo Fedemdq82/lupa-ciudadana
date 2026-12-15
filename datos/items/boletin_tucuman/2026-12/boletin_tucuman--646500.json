@@ -32,5 +32,33 @@
     "bytes": 5950
   },
   "texto_sha256": "d794b27583cd7104244edc00a800daab7ead20ee39606abf568329ea1076e1f4",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fideicomiso con fondos públicos",
+    "regla": "fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)",
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Decreto 100/10 (Comuna Rural Agua Dulce): FIDEICOMISO FONDO FIDUCIARIO COMUNA DE AGUA DULCE - LA SOLEDAD."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Fideicomiso de administración de fondos de préstamos y asignaciones de recursos de una comuna rural",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a la Comuna Rural Agua Dulce - La Soledad: se publica el aviso de inscripción de un contrato de fideicomiso de administración que destina fondos cedidos en propiedad fiduciaria a préstamos de la Ley 8.773 y a recursos nacionales y provinciales que la comuna transfiera al fideicomiso, por un plazo de seis años. Alcance limitado a un organismo municipal.",
+    "afectados": [
+      "Comuna Rural Agua Dulce - La Soledad",
+      "Caja Popular de Ahorros de la Provincia (fiduciario)",
+      "Habitantes de la comuna Agua Dulce - La Soledad"
+    ],
+    "ambito_territorial": "Comuna Rural Agua Dulce - La Soledad, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:18:50+00:00"
+  }
 }

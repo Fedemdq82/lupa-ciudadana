@@ -30,5 +30,12 @@
     "bytes": 52682
   },
   "texto_sha256": "6b68dc8c99554eae4a9ff8b38f2bd3f0159e1df039390edc6b84ccec8a29cfe8",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1474/2026 (MINISTERIO PÚBLICO): Nómbrase FISCAL GENERAL DE LA UNIDAD FISCAL SAN LUIS, PROVINCIA DE SAN LUIS, al doctor Federico Miguel BAQUIONI (D.N.I. N° 29.759.236).",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

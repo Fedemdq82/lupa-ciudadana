@@ -34,5 +34,21 @@
   "id": "hcdn--295527",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:39+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Derechos de las víctimas de delitos contra la integridad sexual en el Código Penal (modificación del art. 67)",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto modifica el artículo 67 del Código Penal para ampliar los derechos de las víctimas de delitos contra la integridad sexual a personas de cualquier edad. Alcanza a víctimas de esos delitos en todo el país, con efecto sectorial acotado. No se dispone del texto del articulado, por lo que el alcance exacto de la modificación no pudo verificarse.",
+    "afectados": [
+      "víctimas de delitos contra la integridad sexual",
+      "personas de cualquier edad",
+      "operadores del sistema judicial penal"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:38:30+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 51658
   },
   "texto_sha256": "8e1d879082644e17b5674ddbe5f01702e2dad9c3757e50a27ebb699cd04d8a2d",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1076/2026 (ENTE NACIONAL DE COMUNICACIONES): Otorgar a la firma SESIC SERVICIOS EMPRESARIALES S.A.S., Licencia para la prestación de Servicios TICs, sean fijos o móviles, alámbricos o inalámbricos, nacion…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

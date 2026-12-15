@@ -34,5 +34,19 @@
   "id": "hcdn--295862",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Repudio y preocupación por ataque contra mujeres trans en Palermo (CABA)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución no vinculante que expresa repudio y preocupación por un ataque ocurrido el 2 de noviembre de 2026 en los bosques de Palermo; no crea ni modifica derechos u obligaciones.",
+    "afectados": [
+      "mujeres trans"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:07:59+00:00"
+  }
 }

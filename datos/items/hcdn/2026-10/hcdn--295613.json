@@ -35,5 +35,24 @@
   "id": "hcdn--295613",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:45+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Procedimiento tributario: destino de mercaderías decomisadas con resolución firme (sustitución del art. 78 de la Ley 11683)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto modifica el art. 78 de la Ley 11683 para permitir la entrega gratuita de bienes decomisados con resolución firme a provincias, CABA y municipios para programas de asistencia social, con control de aptitud, trazabilidad y prohibición de comercialización. El alcance es acotado a un destino específico de bienes decomisados, sin datos de volumen ni de población alcanzada, ya que no se dispone del texto del articulado.",
+    "afectados": [
+      "provincias",
+      "Ciudad Autónoma de Buenos Aires",
+      "municipios",
+      "programas de asistencia social",
+      "personas destinatarias de asistencia social",
+      "titulares de mercaderías decomisadas con resolución firme"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:44:46+00:00"
+  }
 }

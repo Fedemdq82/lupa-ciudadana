@@ -34,5 +34,20 @@
   "id": "hcdn--295766",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:37+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés cultural de una obra musical",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que declara de interés cultural la obra \"Francisco, el musical del fin del mundo\" a presentarse en la sala Caras y Caretas. Es una declaración de interés sin efecto normativo general sobre derechos u obligaciones.",
+    "afectados": [
+      "público asistente a la obra",
+      "elenco y equipo de producción de la obra"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:55:41+00:00"
+  }
 }

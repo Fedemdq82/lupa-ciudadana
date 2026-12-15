@@ -34,5 +34,19 @@
   "id": "hcdn--296118",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:53+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Reconocimiento deportivo a judocas representantes de Santa Cruz",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que expresa reconocimiento a las judocas que representaron a la provincia de Santa Cruz en los Juegos Binacionales de La Araucanía; es ceremonial y no crea obligaciones ni derechos generales.",
+    "afectados": [
+      "judocas de la provincia de Santa Cruz que participaron en la XXXIII edición de los Juegos Binacionales de La Araucanía"
+    ],
+    "ambito_territorial": "Santa Cruz",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:22:23+00:00"
+  }
 }

@@ -34,5 +34,21 @@
   "id": "hcdn--295459",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:45+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ambiente",
+    "subtema": "Emergencias climáticas: criterios de asignación y transferencia de recursos del Fondo de Aportes del Tesoro Nacional",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de resolución que solicita al Poder Ejecutivo publicar los criterios de asignación y transferencia de fondos del Tesoro Nacional destinados a emergencias climáticas. No tiene efecto normativo directo; alcanza a los organismos que administran esos fondos y a las jurisdicciones que los reciben, y el texto disponible no detalla más destinatarios.",
+    "afectados": [
+      "Poder Ejecutivo nacional y organismos que administran el Fondo de Aportes del Tesoro Nacional",
+      "provincias y municipios que reciben transferencias para emergencias climáticas",
+      "población afectada por emergencias climáticas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:33:51+00:00"
+  }
 }

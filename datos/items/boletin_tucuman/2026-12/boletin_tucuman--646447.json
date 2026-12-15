@@ -32,5 +32,32 @@
     "bytes": 5891
   },
   "texto_sha256": "a0a77714dbcbd6f092f1adda862a7f76ff878e52bb78484b956ec0cce459e37d",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fideicomiso con fondos públicos",
+    "regla": "fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 100/10 (Comuna Rural El Timbó): FIDEICOMISO FONDO FIDUCIARIO COMUNA DE EL TIMBÓ."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Fideicomiso de administración de fondos de préstamos y transferencias de la Comuna Rural El Timbó",
+    "importancia": 2,
+    "motivo_importancia": "Aviso de trámite de inscripción de un contrato de fideicomiso de administración de la Comuna Rural El Timbó, con plazo de seis años, que aplica fondos cedidos en propiedad fiduciaria a préstamos previstos en la Ley 8.773 y a recursos nacionales y provinciales transferidos a la comuna. Alcanza a un solo municipio comunal y a sus fondos, sin efecto general sobre la población de otras jurisdicciones.",
+    "afectados": [
+      "Comuna Rural El Timbó",
+      "Caja Popular de Ahorros de la Provincia (fiduciario)",
+      "Habitantes de la comuna de El Timbó (destinatarios indirectos de los fondos administrados)"
+    ],
+    "ambito_territorial": "Comuna Rural El Timbó, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:16:25+00:00"
+  }
 }

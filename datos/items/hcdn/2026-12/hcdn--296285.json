@@ -34,5 +34,20 @@
   "id": "hcdn--296285",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:56+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Ratificación de cargo de Secretaria Administrativa de la Honorable Cámara de Diputados",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que ratifica en su cargo a la Secretaria Administrativa de la Cámara de Diputados; es una designación interna del organismo, sin efecto general sobre la población. El texto disponible no incluye más detalles.",
+    "afectados": [
+      "Honorable Cámara de Diputados de la Nación",
+      "personal administrativo de la Cámara de Diputados"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:31:58+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 53095
   },
   "texto_sha256": "acf05aea8ce881e69e1c840f22aac5ad0a343566f90c4665477089175775c0d7",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1107/2026 (ENTE NACIONAL DE COMUNICACIONES): INSCRIBIR a la firma VIDEO CABLE COLOR ARTEAGA S.A. en el Registro de Servicios TIC el servicio de Valor Agregado - Acceso Internet.",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

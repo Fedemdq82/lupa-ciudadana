@@ -34,5 +34,20 @@
   "id": "hcdn--295829",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:23+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de la IX edición del Encuentro Internacional de la Industria Naval (EINAVAL 2026)",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que declara de interés de la Cámara un encuentro de la industria naval a realizarse del 18 al 20 de noviembre de 2026 en Mar del Plata. Es un acto declarativo sin efecto normativo sobre derechos u obligaciones.",
+    "afectados": [
+      "sector de la industria naval",
+      "participantes y organizadores del EINAVAL 2026"
+    ],
+    "ambito_territorial": "Mar del Plata, provincia de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:05:18+00:00"
+  }
 }

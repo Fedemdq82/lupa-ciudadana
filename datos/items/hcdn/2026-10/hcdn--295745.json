@@ -34,5 +34,20 @@
   "id": "hcdn--295745",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:27+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Extinción del vínculo laboral (modificación del artículo 256 de la Ley 20.744, Contrato de Trabajo)",
+    "importancia": 3,
+    "motivo_importancia": "El título indica que modifica un único artículo de la Ley de Contrato de Trabajo sobre la extinción del vínculo laboral, por lo que alcanzaría a trabajadores en relación de dependencia regidos por esa ley y a sus empleadores. No se dispone del texto del articulado, así que no se puede determinar el alcance exacto del cambio; se asigna importancia 3 por esa limitación y podría revisarse al contar con el texto.",
+    "afectados": [
+      "trabajadores en relación de dependencia del sector privado regidos por la Ley 20.744",
+      "empleadores del sector privado"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:54:14+00:00"
+  }
 }

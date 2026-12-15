@@ -30,5 +30,12 @@
     "bytes": 52536
   },
   "texto_sha256": "dc18817913df9a866a42cd471db48d2edb088f4c8f6c426497d1ed537911941b",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN): Conformar el cambio de denominación de N.S.A. SEGUROS GENERALES S.A. por GALLION SEGUROS S.A. y la consecuente reforma del artículo 1° de su Estatuto Social, c…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

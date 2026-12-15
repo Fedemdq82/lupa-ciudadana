@@ -35,5 +35,20 @@
   "id": "hcdn--296100",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:54+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Pedido de informes sobre obras de la Escuela Industrial de Procesos Energéticos (EIPE) y del Centro de Interpretación",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que solicita al Poder Ejecutivo informes sobre obras de una escuela y un centro de interpretación en la localidad de Los Antiguos, con alcance limitado a un establecimiento y un centro en una sola localidad. No hay texto disponible más allá del título y sumario, por lo que no se conocen los puntos concretos del pedido.",
+    "afectados": [
+      "comunidad educativa de la Escuela Industrial de Procesos Energéticos (EIPE)",
+      "habitantes de la localidad de Los Antiguos"
+    ],
+    "ambito_territorial": "Los Antiguos, provincia de Santa Cruz",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:21:10+00:00"
+  }
 }

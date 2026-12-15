@@ -31,5 +31,34 @@
     "bytes": 9889
   },
   "texto_sha256": "ec3ab8b80f201f2789e1e0f7b19f8cae2ef49576ec6ed71fcf5d1ffa562092b1",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, derechos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 12943 (I.P.S.S.T.): ) AUTORIZAR el incremento del 5,77% a partir del 01/10/2026, de los valores unitarios que abona la Obra Social Subsidio de Salud por las practicas que brindan…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Incremento de valores de prestaciones de la Obra Social Subsidio de Salud (odontología, cirugía maxilofacial y diálisis)",
+    "importancia": 2,
+    "motivo_importancia": "Autoriza un aumento del 5,77% desde el 01/10/2026 en los valores que la Obra Social Subsidio de Salud paga a 16 prestadores nominados (7 odontólogos, 6 cirujanos de cabeza, cuello y maxilofacial y 3 centros de diálisis), alcance limitado a un organismo y a esos prestadores.",
+    "afectados": [
+      "Afiliados y beneficiarios de la Obra Social Subsidio de Salud",
+      "Odontólogos prestadores de la Obra Social Subsidio de Salud",
+      "Cirujanos de cabeza, cuello y maxilofacial prestadores de la Obra Social Subsidio de Salud",
+      "Centros de diálisis prestadores de la Obra Social Subsidio de Salud"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:14:39+00:00"
+  }
 }

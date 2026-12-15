@@ -32,5 +32,12 @@
     "bytes": 7134
   },
   "texto_sha256": "11dc5ddb04b67116699aa1f8114a76b0307d96382691bc614ba8cf402679210d",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Trámite de una asociación o fundación",
+    "regla": "otorgase (la )?personeria|apruebase la constitucion|apruebese la constitucion|aprobar la constitucion|apruebanse los estatutos|apruebase el estatuto|apruebase la reforma (del|de) estatuto",
+    "decidio": "reglas",
+    "resumen": "Resolución 540 (DPJ): APRUEBESE la constitución y Estatuto Tipo de la “FUNDACIÓN FEDERAL PARA LA DEFENSA CONSTITUCIONAL DE CIUDADANOS, CONSUMIDORES Y USUARIOS”, con domicilio declar…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

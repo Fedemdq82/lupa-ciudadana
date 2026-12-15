@@ -35,5 +35,23 @@
   "id": "hcdn--295503",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:50+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Creación del Complejo Penitenciario Federal en Tucumán (Servicio Penitenciario Federal, con asiento en Trancas)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto crea un complejo penitenciario federal con asiento en Trancas, Tucumán, para alojar detenidos federales de esa jurisdicción y evitar su alojamiento en comisarías y traslados a otras provincias. Su alcance se limita a una provincia y a los detenidos federales y personal de esa jurisdicción. El texto del comienzo no está disponible, así que no se incluyen detalles de presupuesto ni de dotación.",
+    "afectados": [
+      "personas detenidas a disposición de la justicia federal en Tucumán",
+      "Justicia federal de Tucumán",
+      "Servicio Penitenciario Federal",
+      "comisarías de la provincia de Tucumán que alojan detenidos federales",
+      "Ministerio de Seguridad Nacional"
+    ],
+    "ambito_territorial": "Provincia de Tucumán (asiento en Trancas)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:36:56+00:00"
+  }
 }

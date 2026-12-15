@@ -35,5 +35,21 @@
   "id": "hcdn--295965",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:33+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Obligación alimentaria de hijos mayores de edad con discapacidad (Código Civil y Comercial, art. 663 bis)",
+    "importancia": 3,
+    "motivo_importancia": "Propone incorporar un artículo 663 bis al Código Civil y Comercial que extendería la obligación alimentaria más allá de los 21 o 25 años para hijos mayores que no pueden sostenerse por su discapacidad; alcanza a los hijos mayores con discapacidad en esa situación y a sus progenitores obligados. No se dispone del texto completo, así que la valoración se basa solo en el título y el sumario oficial.",
+    "afectados": [
+      "hijos mayores de edad con discapacidad que no pueden sostenerse por sí mismos",
+      "progenitores obligados a prestar alimentos",
+      "personas que trabajan en la justicia de familia"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:56:22+00:00"
+  }
 }

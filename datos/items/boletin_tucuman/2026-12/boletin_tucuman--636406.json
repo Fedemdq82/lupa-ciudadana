@@ -31,5 +31,12 @@
     "bytes": 10164
   },
   "texto_sha256": "1ba4f01654c57c7498af430383fcf7e6bc8d000c158b9406291b5b8f5eba150c",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Acordada 1189: ORDENAR a la Secretaría de Superintendencia a efectuar la publicación de edictos en el Boletín Oficial de la Provincia de Tucumán y en el Boletín Oficial Judic…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

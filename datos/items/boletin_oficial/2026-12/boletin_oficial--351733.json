@@ -30,5 +30,12 @@
     "bytes": 58447
   },
   "texto_sha256": "0580e2dec009f71912aa0454800e9d435363ab0ce7ba4fb64ff68cb3796bccca",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Prórroga de una designación",
+    "regla": "dase por prorrogad.*designaci|danse por prorrogad.*designaci",
+    "decidio": "reglas",
+    "resumen": "Resolución 2143/2026 (MINISTERIO DE ECONOMÍA): Danse por prorrogadas, a partir del 27 de noviembre de 2026 y por el término de ciento ochenta (180) días hábiles, las designaciones transitorias de los funcio…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

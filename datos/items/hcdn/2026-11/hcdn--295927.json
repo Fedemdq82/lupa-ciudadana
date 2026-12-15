@@ -34,5 +34,20 @@
   "id": "hcdn--295927",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:17+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de la conmemoración del 50° aniversario de la masacre de Margarita Belén (1976)",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración que expresa el interés de la Cámara en una conmemoración histórica; no crea obligaciones ni derechos ni tiene efecto normativo general.",
+    "afectados": [
+      "población de la provincia del Chaco",
+      "familiares y organizaciones de memoria de las víctimas de la masacre de Margarita Belén"
+    ],
+    "ambito_territorial": "Provincia del Chaco",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:12:11+00:00"
+  }
 }

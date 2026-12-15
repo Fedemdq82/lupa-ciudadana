@@ -30,5 +30,12 @@
     "bytes": 60511
   },
   "texto_sha256": "e85241f3fc34d31fd62e410f8325cdc5e8b710f43cf77438e62546ae2b3b5afb",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Prórroga de una designación",
+    "regla": "dase por prorrogad.*designaci|danse por prorrogad.*designaci",
+    "decidio": "reglas",
+    "resumen": "Resolución 567/2026 (SECRETARÍA GENERAL): Dase por prorrogada, a partir del 25 de noviembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria dispuesta por la RE…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

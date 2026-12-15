@@ -34,5 +34,20 @@
   "id": "hcdn--296029",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:32+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Pronunciamiento sobre el ingreso y tránsito por Argentina de un senador federal brasileño",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de declaración que expresa una posición del Senado sobre una actuación del Gobierno nacional; no tiene efecto normativo sobre derechos u obligaciones. Sólo se conoce el título, sin texto del cuerpo, por lo que se asigna la importancia mínima compatible con lo que indica.",
+    "afectados": [
+      "Senador federal brasileño Flavio Nantes Bolsonaro",
+      "Gobierno nacional"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:59:45+00:00"
+  }
 }

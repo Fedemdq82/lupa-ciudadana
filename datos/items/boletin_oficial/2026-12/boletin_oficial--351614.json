@@ -30,5 +30,12 @@
     "bytes": 53186
   },
   "texto_sha256": "11fa37aad072636589f3d36622b026e5faebe87c5fe3de4921b0d36ab21ba760",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1084/2026 (ENTE NACIONAL DE COMUNICACIONES): Cancelar los Registros para la prestación del Servicio de Valor Agregado -Llamadas Masivas y Servicio de Valor Agregado Alarma por Vínculo Físico, oportunament…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

@@ -30,5 +30,12 @@
     "bytes": 52607
   },
   "texto_sha256": "e24984857b3159f14bbadc3a23d76f4438d935922c5333fc993fc9201290b6c2",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1451/2026 (JUSTICIA): Nómbrase JUEZA DEL JUZGADO FEDERAL DE PRIMERA INSTANCIA DE LA SEGURIDAD SOCIAL N° 6 DE LA CAPITAL FEDERAL a la doctora Valeria Alicia BERTOLINI (D.N.I. Nº 25.6…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

@@ -30,5 +30,36 @@
     "bytes": 61857
   },
   "texto_sha256": "e14f15ea080121b9a3f992922464636092e35be84a8664f2bfc09e94c49684ae",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 5: plata, impuestos, precios, derechos, servicios)",
+    "regla": null,
+    "puntaje": 5,
+    "senales": [
+      "plata",
+      "impuestos",
+      "precios",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Disposición 1057/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): “...cuando en el seno de la representación de una de las partes no hubiere unanimidad, prevalecerá la opinión de la mayoría de los integrantes...”, extremo de…"
+  },
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Homologación de acuerdo salarial y actas complementarias en el marco del CCT 88/90 (enseñanza privada), con aporte solidario",
+    "importancia": 3,
+    "motivo_importancia": "Homologa un acuerdo colectivo de modificaciones salariales y sumas no remunerativas para el sector de institutos de enseñanza privada representados por ADIDEP en la provincia de Buenos Aires, y fija condiciones sobre el aporte solidario y la contribución empresaria a la entidad sindical. Alcance sectorial acotado a un convenio y a una jurisdicción provincial.",
+    "afectados": [
+      "Personal docente y no docente de institutos de enseñanza privada de la provincia de Buenos Aires",
+      "Institutos de enseñanza privada representados por ADIDEP",
+      "Institutos de enseñanza privada confesional representados por CONSUDEC",
+      "Sindicato Argentino de Empleados y Obreros de la Enseñanza Privada (SAEOEP)"
+    ],
+    "ambito_territorial": "Provincia de Buenos Aires",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:09:03+00:00"
+  }
 }

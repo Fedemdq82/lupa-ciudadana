@@ -36,5 +36,23 @@
   "id": "hcdn--295762",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:37+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Alivio y reestructuración de deudas de consumo de las familias con sobreendeudamiento (mediación obligatoria, suspensión de ejecuciones, tope al interés compensatorio y punitorio de la Ley 25065, registro nacional)",
+    "importancia": 4,
+    "motivo_importancia": "Alcanza a hogares con ingresos de hasta diez salarios mínimos que destinan más del 35% de sus ingresos netos al pago de deudas de consumo, y modifica la Ley 25065 de tarjetas de crédito en materia de intereses. El análisis se basa solo en el sumario oficial, porque no se dispuso del texto del proyecto.",
+    "afectados": [
+      "hogares con sobreendeudamiento y con ingresos de hasta diez salarios mínimos",
+      "entidades que otorgan crédito de consumo y tarjetas de crédito",
+      "cesionarios de carteras de deuda de consumo",
+      "Subsecretaría de Defensa del Consumidor y Lealtad Comercial (autoridad de aplicación)",
+      "provincias (invitadas a adherir)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:55:21+00:00"
+  }
 }

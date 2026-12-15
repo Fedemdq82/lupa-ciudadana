@@ -34,5 +34,21 @@
   "id": "hcdn--295341",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:48+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Código Penal: delito de defraudación (modificación del art. 173)",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto modifica un único artículo del Código Penal sobre el delito de defraudación. Solo se dispone del título porque no hay texto disponible, así que no puede determinarse el alcance concreto de la modificación; se asigna la importancia más baja compatible con lo que se sabe.",
+    "afectados": [
+      "personas imputadas por delito de defraudación",
+      "víctimas de defraudación",
+      "operadores del sistema judicial penal"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:27:15+00:00"
+  }
 }

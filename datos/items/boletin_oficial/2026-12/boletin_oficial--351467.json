@@ -30,5 +30,12 @@
     "bytes": 52837
   },
   "texto_sha256": "40d716ad39ad5659fa55fec581b09c52cf5166712486bb2fe8e7d4df8237ec86",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "designase|designanse|designese|designar\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1444/2026 (MINISTERIO DE SALUD): Desígnase, a partir del 27 de noviembre de 2026, en el cargo de Subsecretaria de Coordinación Administrativa de la SECRETARÍA DE GESTIÓN ADMINISTRATIVA del MIN…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

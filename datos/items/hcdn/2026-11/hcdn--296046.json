@@ -35,5 +35,21 @@
   "id": "hcdn--296046",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:11+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Alfabetización mediática, informacional y en inteligencia artificial (AMI+IA) en el sistema educativo; modificación de la Ley 26206",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto propone garantizar la alfabetización mediática, informacional y en inteligencia artificial en todo el sistema educativo nacional y modifica la Ley 26206. Solo se dispone del título y no hay texto del articulado, por lo que el alcance concreto no puede determinarse; se asigna importancia 3 por regulación sectorial con consecuencias para estudiantes y docentes.",
+    "afectados": [
+      "estudiantes del sistema educativo nacional",
+      "docentes",
+      "instituciones educativas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:17:10+00:00"
+  }
 }

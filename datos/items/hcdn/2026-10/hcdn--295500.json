@@ -34,5 +34,20 @@
   "id": "hcdn--295500",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:42+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Concesión de rutas nacionales: pedido de informes sobre el Tramo Noroeste de la Red Federal de Concesiones",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes de la Cámara de Diputados al Poder Ejecutivo sobre la concesión del Tramo Noroeste (rutas nacionales 9 y 34, Salta). No modifica normas ni obligaciones generales; alcance limitado a un tramo vial y a quienes lo usan o están vinculados a su concesión. El texto completo no fue provisto, así que la clasificación se basa en el título y el sumario.",
+    "afectados": [
+      "usuarios de las rutas nacionales 9 y 34 en la provincia de Salta",
+      "concesionaria del Tramo Noroeste de la Red Federal de Concesiones"
+    ],
+    "ambito_territorial": "Provincia de Salta",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:36:46+00:00"
+  }
 }

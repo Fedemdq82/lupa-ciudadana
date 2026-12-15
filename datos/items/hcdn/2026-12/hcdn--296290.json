@@ -36,5 +36,23 @@
   "id": "hcdn--296290",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:51+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Régimen electoral: elecciones primarias abiertas, simultáneas y optativas (PASO) y modificaciones a las leyes 26571 y 26215",
+    "importancia": 4,
+    "motivo_importancia": "El proyecto modifica el régimen de elecciones primarias (PASO) y las leyes 26571 y 26215, que alcanzan a electores, partidos y alianzas en elecciones nacionales. Solo se dispone del título y el sumario, sin texto articulado, por lo que el alcance concreto de cada cambio no puede determinarse.",
+    "afectados": [
+      "electores",
+      "partidos políticos",
+      "alianzas electorales",
+      "Justicia Electoral",
+      "Cámara Nacional Electoral"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:32:19+00:00"
+  }
 }

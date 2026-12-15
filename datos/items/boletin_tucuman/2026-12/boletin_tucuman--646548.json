@@ -32,5 +32,37 @@
     "bytes": 6602
   },
   "texto_sha256": "719aaed078fe8e3acb89a4568760eeeea15f3a60f592970e70f56d07fd138baa",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "servicios"
+    ],
+    "resumen": "Decreto 2919/14 (MGyJ): Autorízase al Ministro de Gobierno y Justicia, Sr. Regino Néstor Amado a trasladarse en misión oficial a la Ciudad Autónoma de Buenos Aires, vía aérea, el día…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Autorización de viaje en misión oficial del Ministro de Gobierno y Justicia a CABA",
+    "importancia": 1,
+    "motivo_importancia": "Autoriza un viaje oficial del Ministro de Gobierno y Justicia a la Ciudad Autónoma de Buenos Aires (18 al 20/11/2026) para participar de un evento, con viáticos y pasajes a cargo de la jurisdicción. No tiene efecto general sobre la población.",
+    "afectados": [
+      "Ministro de Gobierno y Justicia de Tucumán"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:19:53+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Autoriza un viaje oficial del Ministro de Gobierno y Justicia a la Ciudad Autónoma de Buenos Aires (18 al 20/11/2026) para participar de un evento, con viáticos y pasajes a cargo de la jurisdicción. No tiene efecto general sobre la población.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Decreto 2919/14 (MGyJ): Autorízase al Ministro de Gobierno y Justicia, Sr. Regino Néstor Amado a trasladarse en misión oficial a la Ciudad Autónoma de Buenos Aires, vía aérea, el día…",
+    "fecha": "2026-12-15T16:19:53+00:00"
+  }
 }

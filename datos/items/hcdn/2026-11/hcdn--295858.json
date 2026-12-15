@@ -35,5 +35,20 @@
   "id": "hcdn--295858",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Fondo nacional de fortalecimiento de clubes de barrio y de pueblo",
+    "importancia": 3,
+    "motivo_importancia": "Según el título, crea un fondo nacional para fortalecer a los clubes de barrio y de pueblo y modifica las leyes 27098 y 27346. No hay texto disponible con montos, fuentes de financiamiento ni detalle de las modificaciones, por lo que se asigna importancia 3 como efecto sectorial acotado.",
+    "afectados": [
+      "clubes de barrio",
+      "clubes de pueblo"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:07:39+00:00"
+  }
 }

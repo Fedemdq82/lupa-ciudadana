@@ -35,5 +35,20 @@
   "id": "hcdn--296106",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:54+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Situación presupuestaria, salarial y laboral del Hospital de Pediatría SAMIC \"Prof. Dr. Juan P. Garrahan\"",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de declaración que expresa preocupación por la situación presupuestaria, salarial y laboral de un único hospital pediátrico; no crea ni modifica obligaciones generales. Solo se dispone del título, sin texto del cuerpo, por lo que se asigna la importancia más baja compatible con lo que se sabe.",
+    "afectados": [
+      "personal del Hospital de Pediatría Garrahan",
+      "pacientes pediátricos del Hospital Garrahan y sus familias"
+    ],
+    "ambito_territorial": "nacional (Hospital de Pediatría SAMIC Prof. Dr. Juan P. Garrahan)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:21:38+00:00"
+  }
 }

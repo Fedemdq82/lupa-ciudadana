@@ -32,5 +32,38 @@
     "bytes": 6308
   },
   "texto_sha256": "693f6dacf2c791afdaef1172ec8464a0fc9f2585b93fd9c553cd98e812de3c44",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "servicios"
+    ],
+    "resumen": "Decreto 2756/3 (MEyP): Autorízase al Sr. Ministro de Economía y Producción, C.P. Daniel Victor Abad a trasladarse -utilizando la vía aérea- a la Ciudad Autónoma de Buenos Aires el dí…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Autorización de viaje oficial del ministro de Economía y Producción y encargo interino de la cartera",
+    "importancia": 1,
+    "motivo_importancia": "Decreto provincial que autoriza el viaje oficial del ministro de Economía y Producción a CABA (16 al 17/11/2026) y encarga la atención interina de su cartera al ministro de Gobierno y Justicia. Es un trámite interno sin efecto general sobre la población.",
+    "afectados": [
+      "Ministerio de Economía y Producción de Tucumán",
+      "Ministerio de Gobierno y Justicia de Tucumán"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:15:28+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Decreto provincial que autoriza el viaje oficial del ministro de Economía y Producción a CABA (16 al 17/11/2026) y encarga la atención interina de su cartera al ministro de Gobierno y Justicia. Es un trámite interno sin efecto general sobre la población.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Decreto 2756/3 (MEyP): Autorízase al Sr. Ministro de Economía y Producción, C.P. Daniel Victor Abad a trasladarse -utilizando la vía aérea- a la Ciudad Autónoma de Buenos Aires el dí…",
+    "fecha": "2026-12-15T16:15:28+00:00"
+  }
 }

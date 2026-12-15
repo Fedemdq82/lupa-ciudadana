@@ -30,5 +30,12 @@
     "bytes": 57196
   },
   "texto_sha256": "22a2ed78e4d2a6e29ef94fae941bd1a6734ee0c4e81c5d319400ad348a2f6d8d",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Prórroga de una designación",
+    "regla": "dase por prorrogad.*designaci|danse por prorrogad.*designaci",
+    "decidio": "reglas",
+    "resumen": "Resolución 2170/2026 (MINISTERIO DE ECONOMÍA): Dase por prorrogada, desde el 16 de octubre de 2025 y por el término de ciento ochenta (180) días hábiles, la designación transitoria de David Mielnik (D.N.I.…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

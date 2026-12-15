@@ -36,5 +36,20 @@
   "id": "hcdn--295782",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:26+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Creación de un sistema nacional de alertas tempranas en contrataciones públicas (control de procesos de compra del Estado)",
+    "importancia": 2,
+    "motivo_importancia": "El título indica la creación de un sistema nacional de alertas tempranas para contrataciones públicas, pero no hay texto disponible para determinar sus funciones, facultades ni destinatarios. Por el título, alcanza a los procesos de contratación del Estado, por lo que el alcance parece limitado a organismos públicos y proveedores; se asigna la importancia más baja compatible con lo que dice el título.",
+    "afectados": [
+      "organismos de la administración pública nacional que realizan contrataciones públicas",
+      "proveedores del Estado"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:01:53+00:00"
+  }
 }

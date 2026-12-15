@@ -30,5 +30,16 @@
     "bytes": 57360
   },
   "texto_sha256": "81789e79d0fd5227fb347cbe95cd68caa382a880644371f26cfaf8a7442b51a1",
-  "estado": "descargado"
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: impuestos, derechos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "impuestos",
+      "derechos"
+    ],
+    "resumen": "Resolución General 21/2026 (COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77): Declárense vigentes, a partir del 1° de enero del año 2027, las modificaciones a los artículos 16, 18,19 y 31 del Convenio Multilateral del 18.8.77, de conform…"
+  }
 }

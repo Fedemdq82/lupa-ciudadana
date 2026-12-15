@@ -35,5 +35,21 @@
   "id": "hcdn--295839",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:23+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Repudio a un ataque homofóbico y pedido a la justicia de investigación con perspectiva de género y agravantes por orientación sexual",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de declaración sin efecto normativo que expresa repudio por un hecho puntual ocurrido en el departamento Colón, Córdoba, e insta a las autoridades judiciales a considerar perspectiva de género y agravantes por odio a la orientación sexual en la investigación. Alcance limitado a un hecho, una zona y sus autoridades judiciales.",
+    "afectados": [
+      "Parejas del mismo sexo y personas LGBTIQ+ del departamento Colón, Córdoba",
+      "Víctimas del ataque y su entorno",
+      "Autoridades judiciales que intervienen en la investigación"
+    ],
+    "ambito_territorial": "Departamento Colón, provincia de Córdoba",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:05:58+00:00"
+  }
 }

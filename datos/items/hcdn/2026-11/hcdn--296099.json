@@ -34,5 +34,20 @@
   "id": "hcdn--296099",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:54+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un libro sobre el legado político y social del Papa Francisco",
+    "importancia": 1,
+    "motivo_importancia": "Es un proyecto de resolución que declara de interés de la Cámara una obra editorial del periodista Gustavo Sylvestre; no tiene efectos normativos generales sobre derechos u obligaciones.",
+    "afectados": [
+      "autor de la obra (periodista Gustavo Sylvestre)",
+      "lectores interesados en el legado del Papa Francisco"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:21:05+00:00"
+  }
 }

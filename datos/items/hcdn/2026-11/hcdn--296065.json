@@ -34,5 +34,20 @@
   "id": "hcdn--296065",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:10+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de un festival de arquitectura y ciudad",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de resolución que declara de interés de la Cámara la primera edición de \"Open House Salta\", festival abierto y gratuito de arquitectura y ciudad a realizarse el 10 y 11 de abril de 2027 en la ciudad de Salta. Es una declaración ceremonial sin efectos normativos generales.",
+    "afectados": [
+      "público interesado en arquitectura y ciudad",
+      "organizadores del festival"
+    ],
+    "ambito_territorial": "Salta (ciudad de Salta, provincia de Salta)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:18:35+00:00"
+  }
 }

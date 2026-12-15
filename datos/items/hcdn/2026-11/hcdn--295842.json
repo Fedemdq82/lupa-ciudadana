@@ -35,5 +35,21 @@
   "id": "hcdn--295842",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Gratuidad del transporte público en jornadas electorales nacionales (régimen federal)",
+    "importancia": 3,
+    "motivo_importancia": "Según el título, crea un régimen federal de gratuidad del transporte público aplicable en jornadas electorales nacionales, alcanzando a los usuarios del transporte público en esos días y a los prestadores del servicio. No hay texto disponible, así que no se conocen cobertura, financiamiento ni mecanismo de compensación; la clasificación es provisional.",
+    "afectados": [
+      "usuarios del transporte público de pasajeros",
+      "prestadores del servicio de transporte público de pasajeros",
+      "jurisdicciones (nacional, provincial y municipal) que regulan o subsidian el transporte público"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:06:12+00:00"
+  }
 }

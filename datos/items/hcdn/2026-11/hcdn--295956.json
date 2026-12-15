@@ -37,5 +37,21 @@
   "id": "hcdn--295956",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ciencia_tecnologia_comunicaciones",
+    "subtema": "Ciberseguridad en la cadena de suministro de equipamiento para infraestructuras críticas de telecomunicaciones",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución que pide a funcionarios informes sobre la Disposición 7/2026, que fija requisitos técnicos de seguridad de la cadena de suministro para equipamiento de infraestructuras críticas de telecomunicaciones. No modifica normas ni crea obligaciones por sí mismo; su alcance se limita a los organismos citados y a los actores del sector alcanzados por la disposición.",
+    "afectados": [
+      "operadores de telecomunicaciones",
+      "proveedores de equipamiento para infraestructuras críticas de telecomunicaciones",
+      "organismos citados: Jefatura de Gabinete de Ministros, Secretaría de Innovación, Ciencia y Tecnología, Centro Nacional de Ciberseguridad y Ente Nacional de Comunicaciones"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:14:01+00:00"
+  }
 }

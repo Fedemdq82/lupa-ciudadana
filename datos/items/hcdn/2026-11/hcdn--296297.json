@@ -34,5 +34,20 @@
   "id": "hcdn--296297",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Convocatoria a sesiones extraordinarias del Congreso de la Nación",
+    "importancia": 2,
+    "motivo_importancia": "Comunica el decreto 1433/26 que convoca a sesiones extraordinarias del Congreso de la Nación entre el 1 de enero y el 31 de diciembre de 2026. Su alcance se limita al funcionamiento y la agenda del Poder Legislativo; no establece obligaciones para la población. El comienzo del texto no está disponible, por lo que la clasificación se basa solo en el título y el sumario.",
+    "afectados": [
+      "Congreso de la Nación",
+      "legisladores nacionales"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:30:03+00:00"
+  }
 }

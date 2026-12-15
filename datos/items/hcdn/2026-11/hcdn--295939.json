@@ -35,5 +35,19 @@
   "id": "hcdn--295939",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Protección y transición laboral frente a la inteligencia artificial y la automatización; creación de un observatorio de IA, tecnología y empleo",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto está marcado como retirado en TP N° 174, por lo que no tiene efectos vigentes. No hay texto disponible para determinar el alcance de sus medidas; por el título, alcanzaría a personas trabajadoras ante la automatización y crearía un observatorio, pero no se puede confirmar el número de destinatarios.",
+    "afectados": [
+      "personas trabajadoras afectadas por la inteligencia artificial y la automatización"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:12:46+00:00"
+  }
 }

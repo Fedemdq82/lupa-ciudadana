@@ -32,5 +32,32 @@
     "bytes": 5943
   },
   "texto_sha256": "3fe1b8a2d3a2ac1fa3fc42701e3ee66df99b523a7302121784039589f6ea5cd7",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fideicomiso con fondos públicos",
+    "regla": "fideicomiso (fondo )?(fiduciario )?(de la |del )?(comuna|municipalidad|municipio|provincia|estado)",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 100/10 (Comuna Rural Quilmes y Los Sueldos): FIDEICOMISO FONDO FIDUCIARIO COMUNA DE QUILMES Y LOS SUELDOS."
+  },
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Fideicomiso de administración de fondos de préstamos y recursos de una comuna rural",
+    "importancia": 2,
+    "motivo_importancia": "Aviso de trámite de inscripción de un fideicomiso de administración constituido por la Comuna Rural de Quilmes y Los Sueldos con la Caja Popular de Ahorros de la Provincia como fiduciario, para aplicar fondos cedidos a convenios de préstamos de la Ley 8.773 y recursos nacionales y provinciales transferidos por la comuna. Alcanza a un solo organismo municipal y tiene plazo de seis años desde el 04/03/2026; el texto no informa montos.",
+    "afectados": [
+      "Comuna Rural de Quilmes y Los Sueldos",
+      "Caja Popular de Ahorros de la Provincia (fiduciario)",
+      "Vecinos de la comuna beneficiarios de los préstamos o recursos administrados"
+    ],
+    "ambito_territorial": "Comuna Rural de Quilmes y Los Sueldos, provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:17:35+00:00"
+  }
 }

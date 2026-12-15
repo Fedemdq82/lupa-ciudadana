@@ -34,5 +34,20 @@
   "id": "hcdn--295961",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:15+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Declaración de interés de la incorporación del Campo de Piedra Pómez a la tercera selección de 100 sitios de patrimonio geológico de la IUGS",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa el interés de la Cámara en la incorporación de un sitio de Catamarca a una selección internacional de patrimonio geológico. No crea obligaciones ni derechos y no tiene efecto normativo general.",
+    "afectados": [
+      "Habitantes de la provincia de Catamarca",
+      "Comunidad científica y turística vinculada al patrimonio geológico"
+    ],
+    "ambito_territorial": "Provincia de Catamarca",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:14:21+00:00"
+  }
 }

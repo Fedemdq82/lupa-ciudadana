@@ -30,5 +30,12 @@
     "bytes": 70848
   },
   "texto_sha256": "4a7fd1ca693c2fb61da689d711da76278960bef8ecfa134da3145e6cfd739254",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Estructura interna de un organismo",
+    "regla": "apruebase la estructura organizativa|apruebanse las estructuras|modificar el organigrama|modificase el organigrama|suprimense las unidades|suprimase la unidad",
+    "decidio": "reglas",
+    "resumen": "Resolución 334/2026 (ADMINISTRACIÓN NACIONAL DE ESTABLECIMIENTOS DE SALUD): Apruébase la estructura organizativa de segundo nivel operativo de esta ADMINISTRACIÓN NACIONAL DE ESTABLECIMIENTOS DE SALUD (ANES), organismo descentralizado…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

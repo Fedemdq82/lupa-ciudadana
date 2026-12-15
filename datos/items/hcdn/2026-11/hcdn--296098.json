@@ -35,5 +35,20 @@
   "id": "hcdn--296098",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:54+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Repudio a cesantías y suspensiones de trabajadores y representantes sindicales en el Hospital Garrahan",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto expresa repudio a una resolución del Consejo de Administración del Hospital Garrahan que dispuso cesantías y suspensiones de trabajadores y representantes sindicales. Alcanza a los agentes de ese hospital; no tiene efecto normativo general y el texto disponible solo contiene el título.",
+    "afectados": [
+      "trabajadores del Hospital Garrahan",
+      "representantes sindicales del Hospital Garrahan"
+    ],
+    "ambito_territorial": "Ciudad Autónoma de Buenos Aires (Hospital Garrahan, de jurisdicción nacional)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:21:02+00:00"
+  }
 }

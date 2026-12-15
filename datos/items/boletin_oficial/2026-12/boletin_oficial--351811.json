@@ -30,5 +30,32 @@
     "bytes": 66224
   },
   "texto_sha256": "5b08118c511f1d3a87933614044e965acabd4db57422fa42d37407e3c86c0d80",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: derechos, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 2174/2026 (MINISTERIO DE ECONOMÍA): Autorízase el llamado a Subasta Pública N° 504/2-0018-SPU26 para la venta por remate público nacional e internacional con base del Lote de material rodante cor…"
+  },
+  "clasificacion": {
+    "categoria": "infraestructura_transporte_vivienda",
+    "subtema": "Privatización de Belgrano Cargas y Logística S.A.: licitación de concesión de vías e inmuebles y venta del material rodante",
+    "importancia": 3,
+    "motivo_importancia": "Autoriza el llamado a licitación para concesionar vías e inmuebles de las Líneas General Belgrano, General San Martín y General Urquiza, con opción de compra del material rodante, en el marco de la privatización de Belgrano Cargas y Logística S.A.; alcanza al servicio ferroviario de cargas de esas líneas, de alcance sectorial. El texto recibido es parcial y no detalla plazos ni condiciones de las concesiones.",
+    "afectados": [
+      "Belgrano Cargas y Logística S.A.",
+      "oferentes de la Licitación Pública Nacional e Internacional de Etapa Múltiple N° 504/2-0004-LPU26",
+      "empresas que usan el servicio ferroviario de cargas de las Líneas General Belgrano, General San Martín y General Urquiza"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:09:44+00:00"
+  }
 }

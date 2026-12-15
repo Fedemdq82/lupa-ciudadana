@@ -30,5 +30,29 @@
     "bytes": 59156
   },
   "texto_sha256": "f1daf18750cdf23adf45a90bc2703d3d5b8e5fa426d68dcbbcd1709b10cdf6b7",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Reemplaza el texto de una norma",
+    "regla": "sustituyese|sustituyense|sustituir\\b",
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 1484/2026 (ADMINISTRACIÓN PÚBLICA NACIONAL): Sustitúyese del Anexo I -Organigrama de Aplicación de la Administración Nacional centralizada hasta nivel de Subsecretaría-, aprobado por el artículo 1° del De…"
+  },
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Organización de la Administración Pública Nacional: objetivos y organigrama de la Secretaría Legal y Técnica de la Presidencia",
+    "importancia": 2,
+    "motivo_importancia": "Modifica el Organigrama de Aplicación y los Objetivos de la Secretaría Legal y Técnica de la Presidencia de la Nación (define cinco subsecretarías y sus objetivos). Alcance limitado a un organismo; no cambia derechos de la población. El gasto se atiende con partidas existentes de la jurisdicción 20.02.",
+    "afectados": [
+      "Personal y áreas de la Secretaría Legal y Técnica de la Presidencia de la Nación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:02:41+00:00"
+  }
 }

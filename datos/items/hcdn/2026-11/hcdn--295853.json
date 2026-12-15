@@ -35,5 +35,22 @@
   "id": "hcdn--295853",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:22+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "justicia_seguridad",
+    "subtema": "Código Penal: modificaciones al tratamiento penal del delito de abigeato",
+    "importancia": 3,
+    "motivo_importancia": "Proyecto que propone modificar el tratamiento penal del delito de abigeato (robo de ganado) en el Código Penal de la Nación; alcanza a todo el país, con efectos visibles sobre productores ganaderos y personas imputadas por ese delito. No se dispone del texto del articulado, así que el alcance concreto de los cambios no puede determinarse.",
+    "afectados": [
+      "productores ganaderos",
+      "establecimientos rurales",
+      "personas imputadas por delito de abigeato",
+      "operadores del sistema judicial y penal"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:07:15+00:00"
+  }
 }

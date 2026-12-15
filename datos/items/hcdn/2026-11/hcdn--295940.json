@@ -35,5 +35,21 @@
   "id": "hcdn--295940",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:16+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Modificaciones a la Ley 27802 de Modernización Laboral para preservar el marco específico de protección del trabajo periodístico",
+    "importancia": 3,
+    "motivo_importancia": "Proyecto que modifica la Ley 27802 de Modernización Laboral y declara que preserva el marco jurídico específico de protección del trabajo de la actividad periodística. Alcanza a trabajadores de la actividad periodística y a sus empleadores; el texto completo no fue provisto, por lo que el alcance de cada modificación no puede precisarse.",
+    "afectados": [
+      "periodistas en relación de dependencia",
+      "empresas de medios de comunicación",
+      "trabajadores alcanzados por la Ley 27802 de Modernización Laboral"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:12:51+00:00"
+  }
 }

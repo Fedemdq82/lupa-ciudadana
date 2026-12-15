@@ -34,5 +34,21 @@
   "id": "hcdn--296225",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:12+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Solicitud de habilitación de paso fronterizo con Chile para uso minero y logístico",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de comunicación que solicita, a través de la Comisión Administradora del Tratado con Chile sobre Integración y Complementación Minera, habilitar un paso fronterizo de uso minero y logístico en el departamento Calingasta. El alcance es local y no crea obligaciones ni modifica normas generales; el texto no detalla plazos ni destinatarios adicionales.",
+    "afectados": [
+      "actividad minera en el departamento Calingasta",
+      "operadores logísticos y de transporte de la zona",
+      "comunidades del departamento Calingasta"
+    ],
+    "ambito_territorial": "Departamento Calingasta, provincia de San Juan",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:28:21+00:00"
+  }
 }

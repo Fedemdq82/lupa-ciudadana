@@ -30,5 +30,12 @@
     "bytes": 59306
   },
   "texto_sha256": "705a46db0354892f4a7107fe86f686381d0d322677fd38037dff053ff14c7a7c",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición 1066/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárese homologado el acuerdo celebrado entre la FEDERACIÓN ARGENTINA DE LA INDUSTRIA DE LA INDUMENTARIA Y AFINES (F.A.I.I.A.), por la parte empleadora, y la…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

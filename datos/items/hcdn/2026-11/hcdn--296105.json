@@ -34,5 +34,20 @@
   "id": "hcdn--296105",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:54+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Relaciones bilaterales con Brasil (proyecto de declaración sobre preocupación por el deterioro diplomático)",
+    "importancia": 2,
+    "motivo_importancia": "Es un proyecto de declaración que expresa preocupación por el deterioro de las relaciones diplomáticas entre Argentina y Brasil; no tiene efecto normativo directo sobre derechos u obligaciones. El texto de comienzo no está disponible, por lo que la clasificación se basa solo en el título y el sumario.",
+    "afectados": [
+      "Gobierno de la República Argentina",
+      "Gobierno de la República Federativa del Brasil"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:21:33+00:00"
+  }
 }

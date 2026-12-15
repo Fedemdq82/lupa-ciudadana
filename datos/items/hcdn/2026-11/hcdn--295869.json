@@ -35,5 +35,20 @@
   "id": "hcdn--295869",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "economia_finanzas",
+    "subtema": "Destino de neumáticos decomisados por infracción aduanera",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración no vinculante que expresa que vería con agrado que el Poder Ejecutivo destine neumáticos decomisados por infracción al Código Aduanero a vehículos oficiales de organismos públicos provinciales y municipales de zonas de frontera; no crea obligaciones ni modifica normas.",
+    "afectados": [
+      "organismos públicos provinciales y municipales de zonas de frontera",
+      "vehículos oficiales de organismos públicos de zonas de frontera"
+    ],
+    "ambito_territorial": "Zonas de frontera (provincias y municipios fronterizos)",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:08:29+00:00"
+  }
 }

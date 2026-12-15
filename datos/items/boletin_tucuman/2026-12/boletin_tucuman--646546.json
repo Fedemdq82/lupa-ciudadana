@@ -32,5 +32,34 @@
     "bytes": 4657
   },
   "texto_sha256": "05e3084431e4bd7b9c8bcbb89f1b627a12a62a047ef32d9579196a32886f5006",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 4795 (DGC): DGC"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Resolución de la DGC sin texto disponible (solo título y encabezado)",
+    "importancia": 1,
+    "motivo_importancia": "Solo se dispone del título y el encabezado de la Resolución 4795 de la DGC de Tucumán; el documento no describe su contenido, a quién alcanza ni qué cambia, por lo que se asigna la importancia mínima compatible con los datos.",
+    "afectados": [
+      "no determinado en los datos disponibles"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:19:46+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Solo se dispone del título y el encabezado de la Resolución 4795 de la DGC de Tucumán; el documento no describe su contenido, a quién alcanza ni qué cambia, por lo que se asigna la importancia mínima compatible con los datos.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 4795 (DGC): DGC",
+    "fecha": "2026-12-15T16:19:46+00:00"
+  }
 }

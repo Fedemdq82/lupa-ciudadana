@@ -35,5 +35,20 @@
   "id": "hcdn--295856",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:21+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Régimen de promoción de clubes de barrio y de pueblo (Ley 27098): tarifa social básica, contenido mínimo, inscripción única y garantías de continuidad",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto modifica la Ley 27098 de promoción de clubes de barrio y de pueblo en cuatro aspectos (tarifa social básica, contenido mínimo, inscripción única y garantías de continuidad), lo que alcanza a clubes de barrio y de pueblo del país. Solo se dispone del título y no del texto, por lo que el alcance concreto de cada modificación no puede precisarse; se asigna importancia 3 por tratarse de un efecto sectorial acotado.",
+    "afectados": [
+      "clubes de barrio y de pueblo",
+      "entidades inscriptas en el régimen de promoción de clubes de barrio y de pueblo"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:07:29+00:00"
+  }
 }

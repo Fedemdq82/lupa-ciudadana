@@ -30,5 +30,32 @@
     "bytes": 60213
   },
   "texto_sha256": "f33ec637a0f596f8b991a4ded3df70899ab70bb51f5ab61ca93dc0c1b2407985",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Prohíbe algo",
+    "regla": "prohibese|prohibense|prohibir\\b",
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Disposición 7787/2026 (ADMINISTRACIÓN NACIONAL DE MEDICAMENTOS, ALIMENTOS Y TECNOLOGÍA MÉDICA): Prohíbese el uso, comercialización, publicidad, publicación en plataformas de venta en línea y distribución en todo el territorio nacional del producto “ALCOHO…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Prohibición de uso, comercialización, publicidad y distribución de un desinfectante domisanitario sin registro vigente (ANMAT)",
+    "importancia": 2,
+    "motivo_importancia": "Alcanza a un único producto (alcohol etílico 70° marca SANICOL) de una sola firma, Alcofrac S.A., que se prohíbe en todo el país hasta su regularización. El texto es un texto parcial: solo se ven los primeros 6000 caracteres y el artículo 2° aparece cortado.",
+    "afectados": [
+      "consumidores y usuarios que adquirieron o usan el producto ALCOHOL ETÍLICO 70° SANICOL",
+      "Laboratorio de Especialidad Medicinal ALCOFRAC S.A.",
+      "comercios y plataformas de venta en línea que comercializan o publican el producto"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:08:09+00:00"
+  }
 }

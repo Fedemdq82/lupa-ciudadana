@@ -36,5 +36,22 @@
   "id": "hcdn--295625",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:35+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "educacion_cultura_deporte",
+    "subtema": "Protección de asignaciones específicas para el fomento cinematográfico y la comunicación audiovisual pública (modifica ley 17741 y ley 27802)",
+    "importancia": 2,
+    "motivo_importancia": "Solo se dispone del título y el sumario, sin texto del articulado. Según el título, el proyecto modifica disposiciones de la ley 27802 y de la ley 17741 sobre asignaciones específicas para fomento cinematográfico y comunicación audiovisual pública; el alcance concreto de los cambios no puede determinarse, por lo que se asigna la importancia más baja compatible con la información disponible.",
+    "afectados": [
+      "productores cinematográficos y audiovisuales",
+      "INCAA y sus beneficiarios de fomento",
+      "medios de comunicación audiovisual pública",
+      "trabajadores del sector audiovisual"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:45:47+00:00"
+  }
 }

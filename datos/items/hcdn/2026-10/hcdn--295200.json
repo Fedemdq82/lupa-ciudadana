@@ -36,5 +36,22 @@
   "id": "hcdn--295200",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:54+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Régimen previsional especial para hijos con discapacidad intelectual ante el fallecimiento de sus progenitores (jubilaciones y pensiones)",
+    "importancia": 3,
+    "motivo_importancia": "Propone un régimen especial de protección previsional para hijos con discapacidad intelectual cuyos progenitores fallecen, y modifica las leyes 24241 y 27793. Alcanza a un grupo acotado de personas, pero crea una prestación previsional con efectos visibles para ellos. No hay texto del articulado disponible, así que el alcance concreto se infiere solo del título y el sumario.",
+    "afectados": [
+      "hijos con discapacidad intelectual de personas afiliadas o beneficiarias fallecidas",
+      "familias de personas con discapacidad intelectual",
+      "beneficiarios del Sistema Integrado Previsional Argentino (ley 24241)",
+      "beneficiarios de la ley 27793"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:22:43+00:00"
+  }
 }

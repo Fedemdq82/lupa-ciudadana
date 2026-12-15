@@ -35,5 +35,21 @@
   "id": "hcdn--296306",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:45:00+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Creación de un observatorio federal sobre la economía popular",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone crear un organismo de observación federal sobre la economía popular. Solo consta el título, sin texto del articulado, por lo que no se conocen funciones, facultades ni destinatarios concretos; se asigna el nivel más bajo compatible con un organismo de alcance limitado.",
+    "afectados": [
+      "trabajadores de la economía popular",
+      "unidades productivas de la economía popular",
+      "organismos públicos nacionales y provinciales vinculados a la economía popular"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:33:35+00:00"
+  }
 }

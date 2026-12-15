@@ -30,5 +30,12 @@
     "bytes": 59158
   },
   "texto_sha256": "f40c4550fd87e6b0efcce71e53b7ff11b70b3d0f2aaf167417d6caac7fcbc6e6",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Prórroga de una designación",
+    "regla": "prorrogase.*designaci|prorroganse.*designaci|prorrogar.*designaci",
+    "decidio": "reglas",
+    "resumen": "Resolución 1814/2026 (MINISTERIO DE SALUD): Prorróganse a partir del 5 de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, las designaciones transitorias del Mg. Nicolás REFOJO (D…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

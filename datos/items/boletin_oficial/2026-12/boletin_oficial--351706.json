@@ -30,5 +30,12 @@
     "bytes": 59538
   },
   "texto_sha256": "63037517776cdfff64e55934872a362684ba7afdd1b896d925ab3db61b311891",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PASO DE LOS LIBRES): del Código Aduanero, ante el Tribunal Fiscal de la Nación o Demanda Contenciosa ante el Juez Federal competente, de forma excluyente, dentro del plazo previsto…",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

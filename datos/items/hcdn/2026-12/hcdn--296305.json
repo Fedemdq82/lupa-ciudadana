@@ -34,5 +34,22 @@
   "id": "hcdn--296305",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:45:00+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "derechos_familia_consumidores",
+    "subtema": "Protección de consumidores frente a la cobranza abusiva y la cesión de créditos (modificaciones a la Ley 24240)",
+    "importancia": 3,
+    "motivo_importancia": "El título indica modificaciones a la Ley 24240 de defensa del consumidor sobre cobranza abusiva y cesión de créditos, lo que alcanzaría a consumidores con deudas o créditos y a quienes cobran o ceden créditos. No hay texto disponible para determinar el alcance de los cambios, por lo que se asigna la importancia 3.",
+    "afectados": [
+      "consumidores con deudas o créditos",
+      "entidades financieras y otros acreedores que otorgan crédito",
+      "empresas de cobranza de deudas",
+      "cesionarios de créditos"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:33:30+00:00"
+  }
 }

@@ -35,5 +35,21 @@
   "id": "hcdn--295672",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:33+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "relaciones_exteriores_defensa",
+    "subtema": "Régimen de paso no inocente para buques y artefactos navales en espacios marítimos vinculados a Malvinas, Georgias del Sur y Sandwich del Sur",
+    "importancia": 2,
+    "motivo_importancia": "El título indica que alcanzaría al tránsito de buques o artefactos navales que se dirijan a puertos de Malvinas, Georgias del Sur y Sandwich del Sur y a sus espacios marítimos e insulares. Alcance acotado a un tipo específico de tránsito y a esos espacios; no se dispone del texto completo para determinar efectos operativos adicionales.",
+    "afectados": [
+      "buques y artefactos navales que se dirijan a puertos de las Islas Malvinas, Georgias del Sur y Sandwich del Sur",
+      "empresas navieras y operadores de transporte marítimo",
+      "Fuerzas Armadas y organismos de control marítimo"
+    ],
+    "ambito_territorial": "Espacios marítimos e insulares vinculados a las Islas Malvinas, Georgias del Sur y Sandwich del Sur",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:48:53+00:00"
+  }
 }

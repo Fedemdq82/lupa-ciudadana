@@ -31,5 +31,12 @@
     "bytes": 8698
   },
   "texto_sha256": "cba3a327d41ed702bddda006111a69c13e6eaa3791ab21133de87e63ed3657a1",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Destrucción de expedientes archivados",
+    "regla": "((disponer|dispongase|disponese) (el )?)?expurgo|destruccion de (los )?expedientes",
+    "decidio": "reglas",
+    "resumen": "Resolución 527 (SI.PRO.SA.): Disponer el expurgo y destrucción de las historias clínicas detalladas en el anexo del presente acto resolutivo, conforme Decreto N.º 277/3 (MEyP) de fecha 5/2…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

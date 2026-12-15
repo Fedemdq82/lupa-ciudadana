@@ -36,5 +36,21 @@
   "id": "hcdn--296338",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-15T13:44:57+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Promoción y reactivación de cuencas hidrocarburíferas maduras",
+    "importancia": 3,
+    "motivo_importancia": "El proyecto crea un régimen nacional para promover, reactivar y sostener cuencas hidrocarburíferas maduras. Solo se dispone del título, sin texto articulado, por lo que el alcance concreto no puede determinarse; se asigna importancia 3 como efecto sectorial acotado a la actividad hidrocarburífera.",
+    "afectados": [
+      "empresas operadoras de cuencas hidrocarburíferas maduras",
+      "provincias con cuencas hidrocarburíferas maduras",
+      "sector hidrocarburífero"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:35:54+00:00"
+  }
 }

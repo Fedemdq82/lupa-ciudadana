@@ -32,5 +32,32 @@
     "bytes": 7511
   },
   "texto_sha256": "f64091136db45d5f72c5723f4ee3e04e319ee44526986d4845445a9034d9eeb6",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2920/3 (SH): Increméntase el Presupuesto General 2026, en la Jurisdicción 33 - SAF MDS DIR. DE ADM. MINISTERIO DE DESARROLLO SOCIAL: -Incorpórase: • El Programa 53: CE N° 8…"
+  },
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Incremento presupuestario y creación de cuenta especial para el Programa Federal Primera Infancia (Secretaría de Niñez, Adolescencia y Familia)",
+    "importancia": 2,
+    "motivo_importancia": "Incorpora al Presupuesto General 2026 de la Jurisdicción 33 (Ministerio de Desarrollo Social) partidas por unos $51,4 millones para el Programa Federal Primera Infancia, con recursos de los Recursos 17722 y 22731. Es una modificación presupuestaria de alcance acotado a un programa y a un organismo.",
+    "afectados": [
+      "niños de primera infancia alcanzados por el Programa Federal Primera Infancia",
+      "familias beneficiarias del programa",
+      "Secretaría de Niñez, Adolescencia y Familia",
+      "Ministerio de Desarrollo Social de la provincia"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:17:25+00:00"
+  }
 }

@@ -34,5 +34,20 @@
   "id": "hcdn--296278",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T14:46:52+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Juicio político contra un ministro nacional por mal desempeño",
+    "importancia": 2,
+    "motivo_importancia": "Proyecto de resolución de la Cámara de Diputados que propone promover juicio político contra el ministro de Relaciones Exteriores, Comercio Internacional y Culto, Pablo Quirno, por la causal de mal desempeño. Alcanza a un funcionario y no contiene efectos normativos generales; el texto recibido no incluye el cuerpo del proyecto.",
+    "afectados": [
+      "Ministro de Relaciones Exteriores, Comercio Internacional y Culto, Pablo Quirno",
+      "Honorable Cámara de Diputados de la Nación"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:31:34+00:00"
+  }
 }

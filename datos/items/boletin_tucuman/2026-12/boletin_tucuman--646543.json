@@ -32,5 +32,37 @@
     "bytes": 7585
   },
   "texto_sha256": "97beddc8f75936dacb4b020901f8c52f97eb3f84be15b5b0aaf242e622b4525e",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, derechos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 3060/3 (MEyP): Otórgase, por única vez y por agente, al personal de la Administración Pública Centralizada, Organismos descentralizados y de las Comunas Rurales, que presta s…"
+  },
+  "clasificacion": {
+    "categoria": "trabajo_seguridad_social",
+    "subtema": "Ayuda social por única vez para agentes de la Administración Pública Provincial (diciembre 2026)",
+    "importancia": 3,
+    "motivo_importancia": "Otorga una ayuda social no remunerativa y no bonificable de $200.000 por agente al personal de la Administración Pública Centralizada, organismos descentralizados y comunas rurales que presta servicios en diciembre de 2026, con alcance sectorial provincial; el texto no indica la cantidad de agentes alcanzados ni el monto fiscal total.",
+    "afectados": [
+      "personal de la Administración Pública Centralizada de la Provincia de Tucumán",
+      "personal de organismos descentralizados provinciales",
+      "personal de las Comunas Rurales",
+      "personal del Escalafón Docente (pago proporcional por puntaje si no alcanza 145 puntos)",
+      "beneficiarios de la Renta Vitalicia Héroes de Malvinas",
+      "beneficiarios de la Ley N° 6639 (ex Dipos)",
+      "personal alcanzado por el Decreto Acuerdo N° 125/3-SH-09/10/1995",
+      "excluido: personal que se acogió al Sistema de Retiro Voluntario Programado (Ley 9.764)"
+    ],
+    "ambito_territorial": "Provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:19:34+00:00"
+  }
 }

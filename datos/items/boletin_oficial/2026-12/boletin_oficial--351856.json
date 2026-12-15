@@ -30,5 +30,12 @@
     "bytes": 51894
   },
   "texto_sha256": "d53f811baa29c515eeb6c42fbc46911e7af0fc63ac077038a2bb1033616b2c2e",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Recurso de un particular",
+    "regla": "rechazase|rechazanse|rechazar\\b|recurso\\b",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN): Rechazar el Plan de Regularización y Saneamiento propuesto por ASEGURADORES DE CAUCIONES SOCIEDAD ANÓNIMA COMPAÑIA DE SEGUROS (CUIT 30-51891934-9) mediante la…",
+    "fecha": "2026-12-15T16:00:38+00:00"
+  }
 }

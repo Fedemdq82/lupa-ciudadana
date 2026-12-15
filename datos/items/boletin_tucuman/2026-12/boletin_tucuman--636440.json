@@ -31,5 +31,34 @@
     "bytes": 4657
   },
   "texto_sha256": "dd8281a7360c097bb038f1033d761da016b082ebc7308f806b06a2ed03f9cebb",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 4738 (DGC): DGC"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Resolución de la DGC sin texto disponible",
+    "importancia": 1,
+    "motivo_importancia": "Solo se dispone del título y del sumario (\"DGC\"), sin texto que indique el contenido, los destinatarios ni los efectos de la resolución; se asigna la importancia mínima compatible con los datos disponibles.",
+    "afectados": [
+      "No determinado: el documento no especifica destinatarios"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:14:03+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Solo se dispone del título y del sumario (\"DGC\"), sin texto que indique el contenido, los destinatarios ni los efectos de la resolución; se asigna la importancia mínima compatible con los datos disponibles.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Resolución 4738 (DGC): DGC",
+    "fecha": "2026-12-15T16:14:03+00:00"
+  }
 }

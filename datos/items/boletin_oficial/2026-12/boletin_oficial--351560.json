@@ -30,5 +30,12 @@
     "bytes": 52596
   },
   "texto_sha256": "51999a1f18ab4b17c72ef85f70639d0818ae11626a5098cb1d217425c37a48f6",
-  "estado": "descargado"
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1481/2026 (JUSTICIA): Nómbrase JUEZA DE CÁMARA DEL TRIBUNAL ORAL EN LO CRIMINAL Y CORRECCIONAL N° 30 DE LA CAPITAL FEDERAL a la doctora Romina MONTELEONE (D.N.I. Nº 26.272.414).",
+    "fecha": "2026-12-15T16:00:37+00:00"
+  }
 }

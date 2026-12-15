@@ -34,5 +34,19 @@
   "id": "hcdn--296196",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:20+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "ceremonial",
+    "subtema": "Beneplácito y reconocimiento a emprendimientos pampeanos",
+    "importancia": 1,
+    "motivo_importancia": "Proyecto de declaración que expresa beneplácito y reconocimiento a emprendimientos de La Pampa seleccionados para la final nacional del concurso \"Emprendimiento Argentino 2026\" en CABA los días 19 y 20 de noviembre. No tiene efecto normativo general.",
+    "afectados": [
+      "emprendimientos pampeanos seleccionados en el concurso \"Emprendimiento Argentino 2026\""
+    ],
+    "ambito_territorial": "La Pampa",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:26:31+00:00"
+  }
 }

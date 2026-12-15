@@ -34,5 +34,20 @@
   "id": "hcdn--295968",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:33+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "instituciones_estado",
+    "subtema": "Control parlamentario de decretos de necesidad y urgencia (modificación de la Ley 26122)",
+    "importancia": 4,
+    "motivo_importancia": "Modifica el régimen legal de los decretos de necesidad y urgencia, de delegación legislativa y de promulgación parcial de leyes, alcanzando la forma en que el Congreso controla esos decretos; según el sumario, los decretos dejarían de subsistir por silencio legislativo o con aprobación de una sola cámara. Es un régimen relevante del funcionamiento de los poderes del Estado, con efectos generales aunque sin alcance directo sobre derechos individuales.",
+    "afectados": [
+      "Poder Ejecutivo Nacional",
+      "Congreso de la Nación (Cámara de Diputados y Senado)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": true,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:56:37+00:00"
+  }
 }

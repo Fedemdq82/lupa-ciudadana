@@ -35,5 +35,20 @@
   "id": "hcdn--295888",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:17+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "energia_mineria",
+    "subtema": "Régimen de gas natural (Ley 24076): incorporación de la figura del subdistribuidor",
+    "importancia": 2,
+    "motivo_importancia": "El proyecto propone modificar la Ley 24076 para incorporar la figura del subdistribuidor de gas natural. El texto disponible solo contiene el título y el sumario, sin detalle de obligaciones ni de destinatarios, por lo que se asigna la importancia mínima compatible con los datos.",
+    "afectados": [
+      "empresas distribuidoras de gas natural",
+      "subdistribuidores de gas natural (figura que el proyecto incorpora)"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:09:48+00:00"
+  }
 }

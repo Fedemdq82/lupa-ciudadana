@@ -35,5 +35,21 @@
   "id": "hcdn--295830",
   "jurisdiccion_clave": "nacional",
   "descargado": "2026-12-11T16:20:23+00:00",
-  "estado": "descargado"
+  "estado": "clasificado",
+  "clasificacion": {
+    "categoria": "salud_desarrollo_social",
+    "subtema": "Obra social de las Fuerzas Armadas (IOSFA): disolución y liquidación",
+    "importancia": 2,
+    "motivo_importancia": "Es un pedido de informes al Poder Ejecutivo sobre el proceso de disolución y liquidación del IOSFA; no modifica por sí mismo derechos ni obligaciones. El texto disponible solo incluye el título, por lo que no se puede determinar el número de beneficiarios alcanzados, y se asigna la importancia más baja compatible con lo que dice.",
+    "afectados": [
+      "afiliados al IOSFA (personal de las Fuerzas Armadas)",
+      "familiares derechohabientes de afiliados al IOSFA",
+      "jubilados y pensionados de las Fuerzas Armadas"
+    ],
+    "ambito_territorial": "todo el país",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T17:05:23+00:00"
+  }
 }

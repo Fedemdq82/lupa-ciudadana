@@ -32,5 +32,37 @@
     "bytes": 7289
   },
   "texto_sha256": "387647808be85a450da40ebc35fbec879aa536955fe93414722477891dc147ed",
-  "estado": "descargado"
+  "estado": "archivado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2845/7 (SES): Autorízase a los empleados del Departamento General de Policía, Comisario Inspector Lazarte Víctor Marcelo, DNI Nº 27.960.124, y Oficial Subayudante Serrizuela…"
+  },
+  "clasificacion": {
+    "categoria": "administrativo_rutinario",
+    "subtema": "Autorización de viaje en misión oficial de dos empleados policiales a CABA",
+    "importancia": 1,
+    "motivo_importancia": "Autoriza a dos empleados del Departamento General de Policía a viajar a CABA del 18 al 20 de noviembre de 2026 para acompañar a una comitiva de 10 veteranos de Malvinas, con viáticos imputados al presupuesto de la repartición; no tiene efecto general ni erogación para el Estado provincial por traslado.",
+    "afectados": [
+      "empleados del Departamento General de Policía (Comisario Inspector Lazarte Víctor Marcelo y Oficial Subayudante Serrizuela María Florencia)",
+      "comitiva de 10 veteranos de guerra de Malvinas"
+    ],
+    "ambito_territorial": "provincia de Tucumán",
+    "candidato_asunto": false,
+    "modelo": "claude-haiku-5-5",
+    "prompt": "fce529e10245",
+    "fecha": "2026-12-15T16:21:57+00:00"
+  },
+  "archivo": {
+    "motivo": "La IA la clasificó como administrativo_rutinario: Autoriza a dos empleados del Departamento General de Policía a viajar a CABA del 18 al 20 de noviembre de 2026 para acompañar a una comitiva de 10 veteranos de Malvinas, con viáticos imputados al presupuesto de la repartición; no tiene efecto general ni erogación para el Estado provincial por traslado.",
+    "regla": "clasificación con IA",
+    "decidio": "ia",
+    "resumen": "Decreto 2845/7 (SES): Autorízase a los empleados del Departamento General de Policía, Comisario Inspector Lazarte Víctor Marcelo, DNI Nº 27.960.124, y Oficial Subayudante Serrizuela…",
+    "fecha": "2026-12-15T16:21:57+00:00"
+  }
 }
