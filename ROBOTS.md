@@ -79,7 +79,14 @@ lanzaba menos de 1 de cada 5 en este repositorio). Hay tres defensas:
    hubo una corrida que anduvo; si la hubo, no hace nada.
 2. El guardián corre cada hora y dispara a mano lo que lleva más de 2 horas
    sin arrancar.
-3. Si todo eso falla, se puede lanzar a mano: Actions → el robot → Run workflow.
+3. **Plan B si la PC está apagada**: si la lectura diaria lleva más de 1 hora
+   esperando a la PC, el guardián lanza otra igual en los servidores de GitHub
+   (en Actions aparece como "Ingesta diaria: plan B en GitHub"). Actualiza todo
+   menos Diputados, que solo responde desde Argentina; Diputados se completa
+   solo en la próxima corrida de la PC. La corrida que esperaba a la PC no se
+   cancela: corre cuando la prendas. También se puede lanzar a mano: Actions →
+   Ingesta diaria → Run workflow → tildar "Plan B".
+4. Si todo eso falla, se puede lanzar a mano: Actions → el robot → Run workflow.
 
 Si el guardián tampoco corrió, revisá en Actions que los workflows no estén
 desactivados (GitHub los apaga si el repositorio pasa 60 días sin cambios).

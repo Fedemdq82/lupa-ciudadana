@@ -19,7 +19,7 @@ import requests
 import yaml
 
 from . import (Hallazgo, armar_estado, claves_en_cuerpo, cuerpo_issue, enlaces, estado_robot, hora_ar,
-               horarios, leer_cron, muestra_por_sitio, revisar_corridas, revisar_datos,
+               hace_falta_plan_b, horarios, leer_cron, muestra_por_sitio, revisar_corridas, revisar_datos,
                ultima_corrida)
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -182,6 +182,19 @@ def main(argv=None) -> int:
                 except requests.HTTPError as e:
                     h.append(Hallazgo(f"{robot['id']}:disparo" if robot["id"] != "ingesta" else "disparo",
                                       "problema", f"El guardián no pudo disparar «{robot['nombre']}»: "
+                                      f"{e.response.status_code}.", None, robot["id"]))
+            if hace_falta_plan_b(runs, ahora, cfg, robot) and not args.solo_leer:
+                try:
+                    gh.send("POST", f"/actions/workflows/{wf}/dispatches",
+                            {"ref": "main", "inputs": {"en_github": True}})
+                    print(f"{robot['nombre']}: la PC no responde, plan B en GitHub ({hora_ar(ahora)})")
+                    h.append(Hallazgo(f"{robot['id']}:plan_b:{ahora:%Y-%m-%d}", "aviso",
+                                      "La PC no respondió: el guardián lanzó el plan B en los servidores de "
+                                      "GitHub. Se actualiza todo menos Diputados, que se completa cuando "
+                                      "vuelva la PC.", None, robot["id"]))
+                except requests.HTTPError as e:
+                    h.append(Hallazgo(f"{robot['id']}:plan_b_error", "problema",
+                                      f"El guardián no pudo lanzar el plan B de «{robot['nombre']}»: "
                                       f"{e.response.status_code}.", None, robot["id"]))
             hallazgos += h
     else:

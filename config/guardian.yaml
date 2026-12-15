@@ -16,6 +16,9 @@ robots:
     cuando: Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)
     en_pc: true
     disparar_si_atrasa: true
+    # Si la corrida espera más de horas_en_cola a la PC, se lanza otra en los
+    # servidores de GitHub (todo menos Diputados). Ver ROBOTS.md.
+    plan_b: true
   - id: compras_nacion
     workflow: compras-nacion.yml
     nombre: Compras del país

@@ -1,4 +1,6 @@
 name: Ingesta diaria
+# El plan B (ver ROBOTS.md) se reconoce por el título; el guardián lo busca.
+run-name: "${{ inputs.en_github && 'Ingesta diaria: plan B en GitHub' || 'Ingesta diaria' }}"
 
 on:
   schedule:
@@ -13,6 +15,10 @@ on:
     - cron: "29 16 * * 1-5"
   workflow_dispatch:
     inputs:
+      en_github:
+        description: "Plan B: correr en los servidores de GitHub aunque haya PC (sin Diputados)"
+        type: boolean
+        default: false
       forzar_semanales:
         description: "Correr también InfoLEG y SAIJ provincial aunque no sea lunes"
         type: boolean
@@ -36,8 +42,10 @@ defaults:
   run:
     shell: bash
 
+# El plan B tiene su propio turno: si no, quedaría esperando detrás de las
+# corridas trabadas en la cola de la PC apagada.
 concurrency:
-  group: ingesta
+  group: ${{ inputs.en_github && 'ingesta-plan-b' || 'ingesta' }}
   cancel-in-progress: false
 
 jobs:
@@ -66,7 +74,8 @@ jobs:
     # máquina en el país y crear la variable del repositorio
     # RUNNER_INGESTA=self-hosted (Settings → Secrets and variables → Actions →
     # Variables). Sin la variable corre en los servidores de GitHub.
-    runs-on: ${{ vars.RUNNER_INGESTA || 'ubuntu-latest' }}
+    # Plan B (en_github): en los servidores de GitHub aunque haya PC.
+    runs-on: ${{ inputs.en_github && 'ubuntu-latest' || vars.RUNNER_INGESTA || 'ubuntu-latest' }}
     timeout-minutes: 240
     env:
       # En Windows la consola usa cp1252 y un print con "→" cortaba la
@@ -111,7 +120,8 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           # Ruta al ejecutable de Claude Code si el servicio del runner no lo
           # encuentra en el PATH (por ejemplo C:/Users/<vos>/.local/bin/claude.exe).
-          CLAUDE_BIN: ${{ vars.CLAUDE_BIN }}
+          # En el plan B no se usa: es una ruta de la PC.
+          CLAUDE_BIN: ${{ !inputs.en_github && vars.CLAUDE_BIN || '' }}
           FUENTE: ${{ inputs.fuente }}
           DESDE: ${{ inputs.desde }}
         run: |
