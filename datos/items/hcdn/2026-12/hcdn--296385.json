@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296385",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL LIBRO \"CAPITALISMO AGRARIO EN LOS MARGENES. DOS TERRITORIOS ANTE LA LOGICA DEL AGRONEGOCIO\".",
+  "fecha": "2026-12-11",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296385",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6659-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL LIBRO \"CAPITALISMO AGRARIO EN LOS MARGENES. DOS TERRITORIOS ANTE LA LOGICA DEL AGRONEGOCIO\".",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6659-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "BASTERRA, LUIS EUGENIO",
+    "autor_distrito": "FORMOSA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 191",
+    "texto_pdf": "6b1c0c77d37d0.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296385",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:57+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646667",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3136/3 (MEyP) del 11/12/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646667/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3136/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 3.136/3 (MEyP), del 11/12/2026.  \r\nVISTO el Decreto N° 1772/3 (ME)-2020, y \r\nCONSIDERANDO: \r\nQue a través del artículo 1° del Decreto citado en el Visto, se estableció en el Impuesto de Sellos la alícuota del cero por ciento (0%) para los actos, contratos y operaciones que instrumenten las garantías y contra garantías que se otorguen en las formas y condiciones previstas en el Título II de la Ley Nacional N° 24467, siempre que se encuentren vinculadas a créditos otorgados a empresas MiPymes; \r\nQue dicho beneficio fue establecido originalmente hasta el 31 de Diciembre de 2020, siendo objeto de sucesivas prórrogas hasta el 31 de Diciembre de 2026; \r\nQue persistiendo las razones que motivaron el otorgamiento y mantenimiento del referido beneficio, es que resulta necesario continuar con la medida de carácter fiscal excepcional hasta el 31 de Diciembre de 2027, en los términos y condiciones fijados por el Decreto N° 1772/3 (ME)-2020; \r\nQue de conformidad a las facultades establec",
+  "texto": "DECRETO N° 3136/3 (MEyP) del 11/12/2026\nBoletin n°: 31.342 - Aviso n°: 276.435 - Fecha Boletín: 15/12/2026\nDECRETO N° 3.136/3 (MEyP), del 11/12/2026.  \r\nVISTO el Decreto N° 1772/3 (ME)-2020, y \r\nCONSIDERANDO: \r\nQue a través del artículo 1° del Decreto citado en el Visto, se estableció en el Impuesto de Sellos la alícuota del cero por ciento (0%) para los actos, contratos y operaciones que instrumenten las garantías y contra garantías que se otorguen en las formas y condiciones previstas en el Título II de la Ley Nacional N° 24467, siempre que se encuentren vinculadas a créditos otorgados a empresas MiPymes; \r\nQue dicho beneficio fue establecido originalmente hasta el 31 de Diciembre de 2020, siendo objeto de sucesivas prórrogas hasta el 31 de Diciembre de 2026; \r\nQue persistiendo las razones que motivaron el otorgamiento y mantenimiento del referido beneficio, es que resulta necesario continuar con la medida de carácter fiscal excepcional hasta el 31 de Diciembre de 2027, en los términos y condiciones fijados por el Decreto N° 1772/3 (ME)-2020; \r\nQue de conformidad a las facultades establecidas por el artículo 14 de la Ley N° 8467 (TC), corresponde dictar la medida administrativa que disponga al respecto; \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1º.- Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido por el artículo 1° del Decreto N° 1772/3 (ME)-2020, en los términos y condiciones fijados por el citado instrumento legal.- \r\nARTICULO 2º.- El presente Decreto será refrendado por el Sr. Ministro de Economía y Producción. - \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646667/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3136-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276435,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646667",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:44+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646667.html.gz",
+    "sha256": "b04fe5bfc570055130e3e32449e22cbf856c4faf7660bf7d67de147c669cecda",
+    "bytes": 6251
+  },
+  "texto_sha256": "73888407c87f5a5891e4c075614b5d96e533057fca85c542b4c8c3464ef0b3df",
+  "estado": "descargado"
+}

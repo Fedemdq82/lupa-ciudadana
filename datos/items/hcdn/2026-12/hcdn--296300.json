@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296300",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "IMPUESTO AL VALOR AGREGADO - LEY 23349 -. INCORPORACION DEL ACEITE DE OLIVA DE PRODUCCION NACIONAL A LA ALICUOTA REDUCIDA DEL 10,5%.",
+  "fecha": "2026-12-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296300",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6569-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "IMPUESTO AL VALOR AGREGADO - LEY 23349 -. INCORPORACION DEL ACEITE DE OLIVA DE PRODUCCION NACIONAL A LA ALICUOTA REDUCIDA DEL 10,5%.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6569-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ANDINO, CRISTIAN",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 11,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 187",
+    "texto_pdf": "6b11c83009b9d.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296300",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:45:00+00:00",
+  "estado": "descargado"
+}

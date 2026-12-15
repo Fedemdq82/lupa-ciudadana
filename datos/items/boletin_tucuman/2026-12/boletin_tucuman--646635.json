@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646635",
+  "tipo": "norma_vigente",
+  "titulo": "LEY N° 10039 del 11/12/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646635/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Ley 10039",
+  "organismo": null,
+  "sumario_oficial": "Ley Nº 10.039 \r\n\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de \r\n\r\nLEY:\r\n\r\nArtículo 1º.- Modifíquese la Ley N° 8899 de la manera que a continuación se indica: \r\n\r\n1. Incorpórese como nuevo Artículo 1º, el siguiente texto: \r\n\r\n\"Artículo 1°.- Declárese el día 13 de Noviembre de cada año como Día Provincial dela Lucha contra el Grooming y el Cyberbullying.\" \r\n\r\n2. Renumerar los Artículos 1° al 8° que pasan a ser 2° al 9° respectivamente. \r\n\r\nArt. 2°.- Comuníquese. \r\n\r\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los veinticinco días del mes de noviembre del año dos mil veintiséis. \r\nC.P.N. Miguel Ángel Acevedo, Presidente H. Legislatura de Tucumán.\r\nClaudio Antonio Pérez, Secretario H. Legislatura de Tucumán.\r\n\r\nREGISTRADA BAJO EL N° 10.039.- \r\nSan Miguel de Tucumán, 11 de Diciembre de 2026.- \r\nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Artículo 71 de la Constitución Provincial, cúmplase, comuníquese",
+  "texto": "LEY N° 10039 del 11/12/2026\nBoletin n°: 31.342 - Aviso n°: 276.432 - Fecha Boletín: 15/12/2026\nLey Nº 10.039 \r\n\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de \r\n\r\nLEY:\r\n\r\nArtículo 1º.- Modifíquese la Ley N° 8899 de la manera que a continuación se indica: \r\n\r\n1. Incorpórese como nuevo Artículo 1º, el siguiente texto: \r\n\r\n\"Artículo 1°.- Declárese el día 13 de Noviembre de cada año como Día Provincial dela Lucha contra el Grooming y el Cyberbullying.\" \r\n\r\n2. Renumerar los Artículos 1° al 8° que pasan a ser 2° al 9° respectivamente. \r\n\r\nArt. 2°.- Comuníquese. \r\n\r\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los veinticinco días del mes de noviembre del año dos mil veintiséis. \r\nC.P.N. Miguel Ángel Acevedo, Presidente H. Legislatura de Tucumán.\r\nClaudio Antonio Pérez, Secretario H. Legislatura de Tucumán.\r\n\r\nREGISTRADA BAJO EL N° 10.039.- \r\nSan Miguel de Tucumán, 11 de Diciembre de 2026.- \r\nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Artículo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y archívese en el Registro Oficial de Leyes y Decretos.\r\nC.P.N. Osvaldo Francisco Jaldo, Gobernador de Tucumán.\r\nDr. Eugenio R. Agüero Gamboa, Ministro de Seguridad.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646635/2",
+  "extra": {
+    "clave_norma": "tucuman/ley-10039-2026",
+    "rubro": "LEY",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276432,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646635",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:51+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646635.html.gz",
+    "sha256": "d56c48fb714a545584c31957fb670bfa9efb405f71c6ac125dfb279b2c72f9f9",
+    "bytes": 5960
+  },
+  "texto_sha256": "9fbea9774f5e614a85b1aafae6e20d115dcd1e3d529a9490d717de838847a351",
+  "estado": "descargado"
+}

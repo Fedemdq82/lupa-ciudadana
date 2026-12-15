@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646641",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3145/3 (MEyP) del 11/12/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646641/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3145/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 3.145/3 (MEyP), del 11/12/2026.  \r\nVISTO el Decreto N° 1998/3 (ME)-2023, y \r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto, se estableció, hasta el 31 de Mayo de 2025 inclusive, la alícuota diferencial del uno con cinco por ciento (1,5%) en el Impuesto sobre los Ingresos Brutos para determinadas actividades relacionadas con prestadores de servicios turísticos que se encuentren inscriptos en el \"Registro Provincial de Prestadores de Servicios Turísticos\" establecido por el artículo 18 y concordantes de la Ley N° 7484; \r\nQue el citado Decreto fue objeto de sucesivas prórrogas desde su establecimiento hasta el 31 de Diciembre de 2026; \r\nQue persistiendo las razones que motivaron el otorgamiento del referido beneficio y su extensión, es que resulta necesario prorrogar la aplicación del mismo hasta el 31 de Diciembre de 2027; \r\nQue de conformidad con la facultad establecida por el artículo 11 de la Ley N° 8467 (TC), corresponde dictar la medida administrativa que di",
+  "texto": "DECRETO N° 3145/3 (MEyP) del 11/12/2026\nBoletin n°: 31.342 - Aviso n°: 276.444 - Fecha Boletín: 15/12/2026\nDECRETO N° 3.145/3 (MEyP), del 11/12/2026.  \r\nVISTO el Decreto N° 1998/3 (ME)-2023, y \r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto, se estableció, hasta el 31 de Mayo de 2025 inclusive, la alícuota diferencial del uno con cinco por ciento (1,5%) en el Impuesto sobre los Ingresos Brutos para determinadas actividades relacionadas con prestadores de servicios turísticos que se encuentren inscriptos en el \"Registro Provincial de Prestadores de Servicios Turísticos\" establecido por el artículo 18 y concordantes de la Ley N° 7484; \r\nQue el citado Decreto fue objeto de sucesivas prórrogas desde su establecimiento hasta el 31 de Diciembre de 2026; \r\nQue persistiendo las razones que motivaron el otorgamiento del referido beneficio y su extensión, es que resulta necesario prorrogar la aplicación del mismo hasta el 31 de Diciembre de 2027; \r\nQue de conformidad con la facultad establecida por el artículo 11 de la Ley N° 8467 (TC), corresponde dictar la medida administrativa que disponga al respecto; \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido en el Decreto N° 1998/3 (ME)-2023.- \r\nARTICULO 2º.- El presente Decreto será refrendado por el Señor Ministro de Economía y Producción.- \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646641/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3145-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276444,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646641",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:36+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646641.html.gz",
+    "sha256": "83818e373b5e6dfe67462f2f08b1e0479c71563a06d6e9d3e8720be66d81827b",
+    "bytes": 6046
+  },
+  "texto_sha256": "ae819b79bc839c2a81eb0ed3c7595a1c8b01c715448832ca1335864f490c3925",
+  "estado": "descargado"
+}

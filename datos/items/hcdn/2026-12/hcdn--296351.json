@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296351",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "COMPETITIVIDAD FINANCIERA.",
+  "fecha": "2026-12-09",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296351",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de mensaje 14-PE-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "OBJETO: MODERNIZAR EL CREDITO Y LAS GARANTIAS, DESARROLLAR EL MERCADO DE CAPITALES Y AMPLIAR EL FINANCIAMIENTO PRODUCTIVO",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "14-PE-2026",
+    "tipo_proyecto": "MENSAJE",
+    "autor": "MILEI, JAVIER GERARDO",
+    "autor_distrito": null,
+    "autor_bloque": "PODER EJECUTIVO",
+    "cantidad_firmantes": 5,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL",
+      "FINANZAS",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 189",
+    "texto_pdf": "6b19561fd5f3a.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296351",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:57+00:00",
+  "estado": "descargado"
+}

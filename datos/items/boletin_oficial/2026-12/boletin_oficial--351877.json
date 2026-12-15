@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351877",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - ADMINISTRACIÓN NACIONAL DE AVIACIÓN CIVIL",
+  "fecha": "2026-12-15",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351877/20261215",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "ADMINISTRACIÓN NACIONAL DE AVIACIÓN CIVIL",
+  "sumario_oficial": "",
+  "texto": "La ADMINISTRACIÓN NACIONAL DE AVIACIÓN CIVIL (ANAC), con domicilio en Balcarce N.º 690 de la Ciudad Autónoma de Buenos Aires, emplaza por TREINTA (30) días corridos desde la publicación del presente a quienes invoquen derechos sobre las aeronaves matrículas N670C, N188PR, LV-MIU, y una aeronave PIPER PA-31P NAVAJO cuya matrícula no ha podido ser identificada; para que comparezcan y procedan a reclamarlas y retirarlas en el marco del Expediente N.º EX-2026-114689157-APN-DGLTYA#ANAC.La presente notificación da inicio al plazo de SEIS (6) meses previsto en el artículo 74 del Código Aeronáutico, vencido el cual, las aeronaves podrán reputarse abandonadas a favor del Estado Nacional, conforme al Decreto N.º 664/2024.\nSebastián Emilio Rizzuto, Jefe de Departamento, Dirección General Legal, Técnica y Administrativa.\ne. 14/12/2026 N° 93507/26 v. 15/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES  - ANTERIOR",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351877",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:51+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--351877.html.gz",
+    "sha256": "8c8ca6d1c36541de062e12308705a0d5e4dd13f8ce079f4958ebbeff7bad7f93",
+    "bytes": 52641
+  },
+  "texto_sha256": "9e6e0b87271010b4827c14c8a462a2074d9a64465ca95525065920818a54e5cc",
+  "estado": "descargado"
+}

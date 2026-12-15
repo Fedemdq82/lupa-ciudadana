@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296315",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN DE ACREDITACION DE EDAD PARA EL ACCESO A REDES SOCIALES.",
+  "fecha": "2026-12-04",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296315",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6578-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN DE ACREDITACION DE EDAD PARA EL ACCESO A REDES SOCIALES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6578-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "LOPEZ, JIMENA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 15,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "COMUNICACIONES E INFORMATICA",
+      "FAMILIAS, NIÑEZ Y JUVENTUDES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 188",
+    "texto_pdf": "6b12ec0bce5fa.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296315",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:58+00:00",
+  "estado": "descargado"
+}

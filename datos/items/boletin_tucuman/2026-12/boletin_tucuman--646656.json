@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646656",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2924/3 (MEyP) del 18/11/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646656/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2924/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 2.924/3 (MEyP), del 18/11/2026.  \r\nVISTO que resulta necesario autorizar al señor Ministro de Economía y Producción de la Provincia C.P. Daniel Víctor Abad, a trasladarse a la Ciudad Autónoma de Buenos Aires, y \r\nCONSIDERANDO: \r\nQue dicho traslado, es a fin de que el funcionario mantenga reuniones con autoridades nacionales. \r\nQue asimismo se hace necesario designar al funcionario que reemplazará al titular de la cartera del Ministerio de Economía y Producción. \r\nQue, en consecuencia, corresponde dictar la pertinente medida administrativa que disponga al respecto, de conformidad al Decreto-Acuerdo N° 9/3 (ME) de fecha 30 de enero de 2007 y sus modificatorios. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°: Autorízase al Sr. Ministro de Economía y Producción, C.P. Daniel Víctor Abad a trasladarse -utilizando la vía aérea- a la Ciudad Autónoma de Buenos Aires el día 30/11/2026, a fin de cumplir la misión oficial encomendada, retornando a esta Provinci",
+  "texto": "DECRETO N° 2924/3 (MEyP) del 18/11/2026\nBoletin n°: 31.342 - Aviso n°: 276.413 - Fecha Boletín: 15/12/2026\nDECRETO N° 2.924/3 (MEyP), del 18/11/2026.  \r\nVISTO que resulta necesario autorizar al señor Ministro de Economía y Producción de la Provincia C.P. Daniel Víctor Abad, a trasladarse a la Ciudad Autónoma de Buenos Aires, y \r\nCONSIDERANDO: \r\nQue dicho traslado, es a fin de que el funcionario mantenga reuniones con autoridades nacionales. \r\nQue asimismo se hace necesario designar al funcionario que reemplazará al titular de la cartera del Ministerio de Economía y Producción. \r\nQue, en consecuencia, corresponde dictar la pertinente medida administrativa que disponga al respecto, de conformidad al Decreto-Acuerdo N° 9/3 (ME) de fecha 30 de enero de 2007 y sus modificatorios. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°: Autorízase al Sr. Ministro de Economía y Producción, C.P. Daniel Víctor Abad a trasladarse -utilizando la vía aérea- a la Ciudad Autónoma de Buenos Aires el día 30/11/2026, a fin de cumplir la misión oficial encomendada, retornando a esta Provincia el 02/12/2026. \r\nARTICULO 2°: Encárgase la atención de la cartera del Ministerio de Economía y Producción al Sr. Ministro de Gobierno y Justicia. \r\nARTICULO 3°: Déjase establecido que los gastos de pasajes y viáticos para el cumplimiento de lo dispuesto por el art. 1º será imputado a las partidas específicas con que a tales efectos cuenta la Unidad de Organización N° 420 - en el presupuesto general 2026. \r\nARTICULO 4°: El presente decreto será refrendado por el Sr. Ministro de Obras, Infraestructura y Transporte Público. \r\nARTICULO 5°: Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646656/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2924-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276413,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646656",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:38+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646656.html.gz",
+    "sha256": "52309e0b9a5bd875eabd26ce3a912630b8d0964703c6f2fdc66bb82708460db4",
+    "bytes": 6323
+  },
+  "texto_sha256": "351acd235774fed775321610ff8c3585ca2904ef97dc084298e6b5af60ec55b8",
+  "estado": "descargado"
+}

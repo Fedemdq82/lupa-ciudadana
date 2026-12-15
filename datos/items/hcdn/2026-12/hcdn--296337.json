@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296337",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "RECONOCIMIENTO HISTORICO, MORAL, JURIDICO Y PREVISIONAL DE LOS PARTICIPANTES EN LAS OPERACIONES MILITARES DEL TEATRO DE OPERACIONES DEL ATLANTICO SUR DURANTE EL CONFLICTO BELICO DE 1982.",
+  "fecha": "2026-12-09",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296337",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6621-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "RECONOCIMIENTO HISTORICO, MORAL, JURIDICO Y PREVISIONAL DE LOS PARTICIPANTES EN LAS OPERACIONES MILITARES DEL TEATRO DE OPERACIONES DEL ATLANTICO SUR DURANTE EL CONFLICTO BELICO DE 1982.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6621-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "BRÜGGE, JUAN FERNANDO",
+    "autor_distrito": "CORDOBA",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEFENSA NACIONAL",
+      "PREVISION Y SEGURIDAD SOCIAL",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 189",
+    "texto_pdf": "6b19a69600a16.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296337",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:58+00:00",
+  "estado": "descargado"
+}

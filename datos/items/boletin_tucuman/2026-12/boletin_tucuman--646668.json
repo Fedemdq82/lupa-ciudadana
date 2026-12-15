@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646668",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3138/3 (MEyP) del 11/12/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646668/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3138/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 3.138/3 (MEyP), del 11/12/2026.  \r\nVISTO el Decreto N° 1697/3 (ME)-2022 y sus modificatorios, y \r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto, se estableció un esquema de alícuotas diferenciales en el Impuesto sobre los Ingresos Brutos para la actividad de transporte automotor de cargas con determinadas condiciones; \r\nQue la vigencia del referido esquema se prorrogó sucesivamente hasta el 31/12/2026; \r\nQue razones de oportunidad, mérito y conveniencia aconsejan prorrogar nuevamente el beneficio alicuotario; \r\nPor ello, y de conformidad a las facultades establecidas por el artículo 11 de la Ley N° 8467 (TC), \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido en el Decreto N° 1697/3 (ME)-2022 y sus modificatorios.  \r\nARTICULO 2º.- El presente Decreto será refrendado por el señor Ministro de Economía y Producción.- \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y",
+  "texto": "DECRETO N° 3138/3 (MEyP) del 11/12/2026\nBoletin n°: 31.342 - Aviso n°: 276.437 - Fecha Boletín: 15/12/2026\nDECRETO N° 3.138/3 (MEyP), del 11/12/2026.  \r\nVISTO el Decreto N° 1697/3 (ME)-2022 y sus modificatorios, y \r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto, se estableció un esquema de alícuotas diferenciales en el Impuesto sobre los Ingresos Brutos para la actividad de transporte automotor de cargas con determinadas condiciones; \r\nQue la vigencia del referido esquema se prorrogó sucesivamente hasta el 31/12/2026; \r\nQue razones de oportunidad, mérito y conveniencia aconsejan prorrogar nuevamente el beneficio alicuotario; \r\nPor ello, y de conformidad a las facultades establecidas por el artículo 11 de la Ley N° 8467 (TC), \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido en el Decreto N° 1697/3 (ME)-2022 y sus modificatorios.  \r\nARTICULO 2º.- El presente Decreto será refrendado por el señor Ministro de Economía y Producción.- \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646668/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3138-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276437,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646668",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:45+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646668.html.gz",
+    "sha256": "888223b34f2894999e1cb75136211ad3d198645d7bdd17a28de65b5ecff2ba37",
+    "bytes": 5634
+  },
+  "texto_sha256": "d1eaf91a2b5f5166bc5f22e448479c9e91404d58c68a00f88b0fcae964831681",
+  "estado": "descargado"
+}

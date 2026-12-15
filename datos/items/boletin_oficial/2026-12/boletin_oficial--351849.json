@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351849",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+  "fecha": "2026-12-15",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351849/20261215",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+  "sumario_oficial": "",
+  "texto": "El INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL (INAES), con domicilio en Av. Belgrano Nº 1656, (CABA) informa que por Resolución RESFC-2026-2442-APN-DI#INAES, obrante en el expediente EX-2026- 113314747-APN-CSCYM#INAES, se ordenó suspender el servicio de crédito a la COOPERATIVA DE CRÉDITO KONFIANZA LTDA., matrícula Nº 33.018, CUIT: 33-71044463-9, de conformidad a lo normado en el artículo 1 incisos c) y d) de la Resolución INAES 1659/16 (T.O. Resol. Nº 3916/18). Asimismo, se dispuso la instrucción de sumario, en los términos contemplados en el Anexo I la Resolución 1659/16 (TO Res. 3916/18). Se notifica además que he sido designada instructora sumariante. Fdo: Dra Melina Guassardo.\nMelina Guassardo, Instructora Sumariante, Coordinación de Sumarios a Cooperativas y Mutuales.\ne. 15/12/2026 N° 93826/26 v. 15/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351849",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:23+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--351849.html.gz",
+    "sha256": "6e9e14bb07855598010d710f34c9324dd511a3c4767d7d378225f66c2aa3e6bd",
+    "bytes": 52703
+  },
+  "texto_sha256": "b9f6b5198811815bdb81d44abc52c13434cae538484aa1e0644e170689e34619",
+  "estado": "descargado"
+}

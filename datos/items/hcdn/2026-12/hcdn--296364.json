@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296364",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR ADHESION AL DIA INTERNACIONAL DE LOS DERECHOS HUMANOS Y AL DIA DE LA RESTAURACION DE LA DEMOCRACIA EN ARGENTINA QUE SE CONMEMORAN EL 10 DE DICIEMBRE DE CADA AÑO.",
+  "fecha": "2026-12-10",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296364",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6651-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR ADHESION AL DIA INTERNACIONAL DE LOS DERECHOS HUMANOS Y AL DIA DE LA RESTAURACION DE LA DEMOCRACIA EN ARGENTINA QUE SE CONMEMORAN EL 10 DE DICIEMBRE DE CADA AÑO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6651-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "AGUIRRE, HILDA",
+    "autor_distrito": "LA RIOJA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DERECHOS HUMANOS Y GARANTIAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 190",
+    "texto_pdf": "6b1be9a005a4b.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296364",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:57+00:00",
+  "estado": "descargado"
+}

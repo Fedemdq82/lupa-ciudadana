@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296325",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES VERBALES AL MINISTRO DE RELACIONES EXTERIORES, COMERCIO EXTERIOR Y CULTO, PABLO QUIRNO, RESPECTO DEL GIRO EN LA POLITICA EXTERIOR Y COMERCIAL EXPUESTO POR EL PRESIDENTE DE LA NACION, JAVIER MILEI, EN EL MARCO DE LA 69.ª CUMBRE DE JEFES DE ESTADO DEL MERCADO COMUN DEL SUR.",
+  "fecha": "2026-12-04",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296325",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6597-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES VERBALES AL MINISTRO DE RELACIONES EXTERIORES, COMERCIO EXTERIOR Y CULTO, PABLO QUIRNO, RESPECTO DEL GIRO EN LA POLITICA EXTERIOR Y COMERCIAL EXPUESTO POR EL PRESIDENTE DE LA NACION, JAVIER MILEI, EN EL MARCO DE LA 69.ª CUMBRE DE JEFES DE ESTADO DEL MERCADO COMUN DEL SUR.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6597-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MONZON, ROXANA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "RELACIONES EXTERIORES Y CULTO",
+      "MERCOSUR"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 188",
+    "texto_pdf": "6b134130d542d.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296325",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:59+00:00",
+  "estado": "descargado"
+}

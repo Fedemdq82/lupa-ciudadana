@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646666",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3134/3 (MEyP) del 11/12/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646666/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3134/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 3.134/3 (MEyP), del 11/12/2026.  \r\nVISTO el Decreto N° 2495/3 (MEyP)-2025, y\r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto, se estableció la alícuota del cero por ciento (0%) en el Impuestos para los Ingresos Brutos para para los ingresos obtenidos por las prestaciones de servicios terapéuticos, incluyendo el transporte automotor, a personas con discapacidad; \r\nQue persistiendo las circunstancias que motivaron el dictado de la norma que estableció el beneficio, es que resulta necesario continuar con la medida de carácter fiscal excepcional hasta el 31 de Diciembre de 2027, en los términos y condiciones fijados por el Decreto N° 2495/3 (MEyP)-2025; \r\nPor ello,  \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido en el Decreto N° 2495/3 (MEyP)-2025.- \r\nARTICULO 2°.- El presente Decreto será refrendado por el Sr Ministro de Economía y Producción.- \r\nARTICULO 3°.- Dése",
+  "texto": "DECRETO N° 3134/3 (MEyP) del 11/12/2026\nBoletin n°: 31.342 - Aviso n°: 276.433 - Fecha Boletín: 15/12/2026\nDECRETO N° 3.134/3 (MEyP), del 11/12/2026.  \r\nVISTO el Decreto N° 2495/3 (MEyP)-2025, y\r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto, se estableció la alícuota del cero por ciento (0%) en el Impuestos para los Ingresos Brutos para para los ingresos obtenidos por las prestaciones de servicios terapéuticos, incluyendo el transporte automotor, a personas con discapacidad; \r\nQue persistiendo las circunstancias que motivaron el dictado de la norma que estableció el beneficio, es que resulta necesario continuar con la medida de carácter fiscal excepcional hasta el 31 de Diciembre de 2027, en los términos y condiciones fijados por el Decreto N° 2495/3 (MEyP)-2025; \r\nPor ello,  \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido en el Decreto N° 2495/3 (MEyP)-2025.- \r\nARTICULO 2°.- El presente Decreto será refrendado por el Sr Ministro de Economía y Producción.- \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646666/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3134-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276433,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646666",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:43+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646666.html.gz",
+    "sha256": "38bc5b11ee1d1e631d8b6b869e980266396206b72b4c938321036c8846b60aa6",
+    "bytes": 5657
+  },
+  "texto_sha256": "29036648e3c4fa72976f0bdece59f5111ab7655ca8b7f4ae6f5900436edde4d7",
+  "estado": "descargado"
+}

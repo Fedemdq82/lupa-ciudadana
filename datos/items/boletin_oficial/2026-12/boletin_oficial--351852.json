@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351852",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+  "fecha": "2026-12-15",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351852/20261215",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "",
+  "texto": "En cumplimiento del Art. 32 del Decreto Nº 2183/91, se comunica a terceros interesados la solicitud de inscripción en el Registro Nacional de la Propiedad de Cultivares, de la creación fitogenética de cáñamo (Cannabis sativa L.) de nombre CIRO INTA-ACCS obtenida por Instituto Nacional de Tecnología Agropecuaria (INTA).\nSolicitante: Instituto Nacional de Tecnología Agropecuaria (INTA)\nRepresentante legal: Marcelo Labarta\nIng. Agr. Patrocinante: Mariana Virginia Kandus\nFundamentación de novedad:\nSe compara CIRO INTA - ACCS / Bobybuva / Aromito en los siguientes caracteres: Intensidad del color verde de la hoja: oscura/ligera/oscura; Longitud del pecíolo: medio/largo/corto; Coloración antociánica del pecíolo: fuerte/débil/débil; Número de folíolos: bajo/bajo/muy bajo; Inflorescencia-contenido de THC%: ausente o muy bajo/ausente o muy bajo/bajo; Proporción de plantas femeninas: alta/alta/media; Proporción de plantas masculinas: ausente o baja/ausente o baja/media; Altura de planta: de baja a media/media/media; Tallo principal: longitud de entrenudo: medio/medio/corto.\nFecha de verificación de estabilidad: 01/04/2022\nSe recibirán las impugnaciones que se presenten dentro de los TREINTA (30) días de aparecido este aviso.\nMariano Alejandro Mangieri, a cargo de Despacho, Dirección Nacional de Registro de Variedades.\ne. 15/12/2026 N° 93944/26 v. 15/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351852",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:26+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--351852.html.gz",
+    "sha256": "fd2477762db236ac50f2a39a5c6d34e3e8b90eaf6fb3be8ce1cc54628b4302f4",
+    "bytes": 53092
+  },
+  "texto_sha256": "207b92d792ad50bfc36af6e24772d07bed56d9f2def8c6b299ddf69cc23bb359",
+  "estado": "descargado"
+}

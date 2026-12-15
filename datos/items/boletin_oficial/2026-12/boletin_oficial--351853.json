@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351853",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+  "fecha": "2026-12-15",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351853/20261215",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "",
+  "texto": "En cumplimiento del Art. 32 del Decreto Nº 2183/91, se comunica a terceros interesados la solicitud de inscripción en el Registro Nacional de la Propiedad de Cultivares, de la creación fitogenética de MANDARINO ( Citrus clementina hort. Ex Tanaka x Citrus reticulata Blanco) de nombre SWEET COTT 2 obtenida por QUALIAGRO S.A.\nSolicitante: QUALIAGRO S.A.\nRepresentante legal: Alicia Graciela Álvarez\nIng. Agr. Patrocinante: Alejandro José Jara Podesta\nFundamentación de novedad:\nCaracteres en los que la variedad candidata muestra diferencias respecto a su testigo\nExpresión de la variedad candidata Sweet Cott 2\nExpresión de la variedad testigo AS-2\nAnteras: viabilidad del polen\nAusente\nPresente\nFruto: número de semillas\nAusente o muy bajo\nAlto\nHabito de floración\nFlorece una vez\nFlorece más de una vez\nFecha de verificación de estabilidad: 02/05/2015\nSe recibirán las impugnaciones que se presenten dentro de los TREINTA (30) días de aparecido este aviso.\nMariano Alejandro Mangieri, a cargo de Despacho, Dirección Nacional de Registro de Variedades.\ne. 15/12/2026 N° 93818/26 v. 15/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351853",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:27+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--351853.html.gz",
+    "sha256": "85d91b98a7b460b9acebb2f907af7654b07ed9b963d97ed5bca8a8c4d90bdbfe",
+    "bytes": 53034
+  },
+  "texto_sha256": "e8f7fc2d9b259a332d77aae0b445168074d50b2142b3055bd52352b1e2d4421f",
+  "estado": "descargado"
+}

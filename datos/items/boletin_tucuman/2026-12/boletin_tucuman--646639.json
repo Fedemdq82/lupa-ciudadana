@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646639",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3141/3 (MEyP) del 11/12/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646639/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3141/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 3.141/3 (MEyP), del 11/12/2026. \r\nVISTO el Decreto N° 1525/3 (ME)-2023 y su modificatorio, y \r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto, se estableció un tratamiento diferencial alicuotario en el Impuesto sobre los Ingresos Brutos para las ventas de bienes derivados de las actividades identificadas con los códigos de actividad 154110, 154120, 154191 y 154199, del Nomenclador de Actividades y Alícuotas Impuesto sobre los Ingresos Brutos del artículo 7° de la Ley N° 8467 (TC), cuando las mismas se realicen a consumidores finales; \r\nQue persistiendo las razones que motivaron el otorgamiento del referido beneficio, es que resulta necesario continuar con la medida de carácter fiscal excepcional establecida para dichas actividades durante el período fiscal 2027, resultando oportuno y pertinente, a tal efecto, adecuar los parámetros establecidos en el artículo 3° del Decreto N° 1525/3 (ME)-2023 y su modificatorio; \r\nQue de conformidad con la facultad establecida ",
+  "texto": "DECRETO N° 3141/3 (MEyP) del 11/12/2026\nBoletin n°: 31.342 - Aviso n°: 276.440 - Fecha Boletín: 15/12/2026\nDECRETO N° 3.141/3 (MEyP), del 11/12/2026. \r\nVISTO el Decreto N° 1525/3 (ME)-2023 y su modificatorio, y \r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto, se estableció un tratamiento diferencial alicuotario en el Impuesto sobre los Ingresos Brutos para las ventas de bienes derivados de las actividades identificadas con los códigos de actividad 154110, 154120, 154191 y 154199, del Nomenclador de Actividades y Alícuotas Impuesto sobre los Ingresos Brutos del artículo 7° de la Ley N° 8467 (TC), cuando las mismas se realicen a consumidores finales; \r\nQue persistiendo las razones que motivaron el otorgamiento del referido beneficio, es que resulta necesario continuar con la medida de carácter fiscal excepcional establecida para dichas actividades durante el período fiscal 2027, resultando oportuno y pertinente, a tal efecto, adecuar los parámetros establecidos en el artículo 3° del Decreto N° 1525/3 (ME)-2023 y su modificatorio; \r\nQue de conformidad con la facultad establecida por el artículo 11 de la Ley N° 8467 (TC), corresponde dictar la medida administrativa que disponga al respecto; \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido en el Decreto N° 1525/3 (ME)-2023 y su modificatorio.\r\nARTICULO 2º.- Sustituir el artículo 3° del Decreto N° 1525/3 (ME)-2023, por el siguiente: \r\n\"ARTICULO 3º.- La alícuota establecida en el artículo anterior quedará reducida al dos con cinco por ciento (2,5%) cuando el total de ingresos gravados, no gravados y exentos del contribuyente atribuibles a la Provincia de Tucumán en el período fiscal 2025, por el desarrollo de las actividades comprendidas en el artículo 1º, no supere la suma de Pesos doscientos treinta y nueve millones doscientos treinta mil quinientos ochenta ($239.230.580). \r\nCuando se trate de contribuyentes que hayan iniciado actividades con posterioridad al 10 de Enero de 2026, quedarán comprendidos en el tratamiento del párrafo anterior a partir del primer día del tercer mes de operaciones, siempre que el total de los ingresos gravados, no gravados y exentos obtenidos durante los dos primeros meses a partir del inicio de las mismas no supere la suma de Pesos treinta y nueve millones ochocientos setenta y un mil setecientos sesenta ($39.871.760).\".- \r\nARTICULO 3°.- El presente Decreto tendrá vigencia a partir del anticipo del Impuesto sobre los Ingresos Brutos correspondiente al mes de Enero de 2027, inclusive.  \r\nARTICULO 4º.- El presente Decreto será refrendado por el señor Ministro de Economía y Producción.- \r\nARTICULO 5°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646639/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3141-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276440,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646639",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:34+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646639.html.gz",
+    "sha256": "170c03022332d6ccff2ea03092a8f34ce68f06e0a53385bd744158cf9cf5a3b1",
+    "bytes": 7476
+  },
+  "texto_sha256": "8873a102d68758372f24bad13e65881ee78a897a9ec734692c63713fc70afd60",
+  "estado": "descargado"
+}

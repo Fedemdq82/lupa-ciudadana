@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296346",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECONOCIMIENTO POR LA DISTINCION \"GRAN PREMIO PROVINCIAL DE HONOR ALMAFUERTE\" 2026, OTORGADA AL POETA Y ESCRITOR CARLOS RAUL RISSO.",
+  "fecha": "2026-12-09",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296346",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6599-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECONOCIMIENTO POR LA DISTINCION \"GRAN PREMIO PROVINCIAL DE HONOR ALMAFUERTE\" 2026, OTORGADA AL POETA Y ESCRITOR CARLOS RAUL RISSO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6599-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "JULIANO, PABLO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 189",
+    "texto_pdf": "6b1969065c35b.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296346",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:57+00:00",
+  "estado": "descargado"
+}

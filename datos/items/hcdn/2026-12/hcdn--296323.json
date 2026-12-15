@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296323",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECHAZO AL DNU 1443/2026 QUE AUTORIZA LA SALIDA DE PERSONAL Y MEDIOS DE LAS FUERZAS ARMADAS PARA REALIZAR EL EJERCICIO MILITAR PASSEX EN ESTADOS UNIDOS.",
+  "fecha": "2026-12-04",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296323",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6580-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECHAZO AL DNU 1443/2026 QUE AUTORIZA LA SALIDA DE PERSONAL Y MEDIOS DE LAS FUERZAS ARMADAS PARA REALIZAR EL EJERCICIO MILITAR PASSEX EN ESTADOS UNIDOS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6580-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PROPATO, AGUSTINA LUCRECIA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "DEFENSA NACIONAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 188",
+    "texto_pdf": "6b12ed9ec601a.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296323",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:59+00:00",
+  "estado": "descargado"
+}

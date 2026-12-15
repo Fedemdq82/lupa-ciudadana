@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351844",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición Sintetizada 12539/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-15",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351844/20261215",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición Sintetizada 12539/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "DI-2026-12539-APN-DNLAYR#ENACOM FECHA 04/12/2026\nEX-2026-93471507-APNDNLAYR#ENACOM\nLA DIRECCIÓN NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES ha dispuesto; 1.- Inscribir a la firma STARNOVA GROUP SOCIEDAD ANÓNIMA, bajo el N° P.P. MIL CUATROCIENTOS SETENTA Y CUATRO (1.474) para la oferta y prestación de los siguientes servicios: ENCOMIENDA/PAQUETE POSTAL, CECOGRAMA y ENVÍO COURIER con cobertura total en el ámbito nacional e internacional. MENSAJERÍA URBANA con cobertura en la CIUDAD AUTÓNOMA DE BUENOS AIRES y en el ÁREA METROPOLITANA DE BUENOS AIRES. 2.- Notifíquese, comuníquese a la ARCA, publíquese en extracto y cumplido, archívese. Firmado: Sofia Angelica Fariña. Directora Nacional de la DIRECCION NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 15/12/2026 N° 93915/26 v. 15/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-sintetizada-12539-2026",
+    "rubro": "DISPOSICIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351844",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:18+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--351844.html.gz",
+    "sha256": "fb2fd62dcd45cd4f190ef6c9423a03f40d4228f445ad6927d4d7b1d511101eb3",
+    "bytes": 53052
+  },
+  "texto_sha256": "9e7d0e9c5c01cef047b4b8a9deb5264e01d554c2bbff4fe98813bc3e02f40dd6",
+  "estado": "descargado"
+}

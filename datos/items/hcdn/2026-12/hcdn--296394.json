@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296394",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LA DECISION DEL GOBIERNO NACIONAL DE IMPEDIR EL INGRESO AL PAIS DEL DIRIGENTE POLITICO ESPAÑOL ENRIQUE SANTIAGO ROMERO, SECRETARIO GENERAL DEL PARTIDO COMUNISTA DE ESPAÑA.",
+  "fecha": "2026-12-11",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296394",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6668-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LA DECISION DEL GOBIERNO NACIONAL DE IMPEDIR EL INGRESO AL PAIS DEL DIRIGENTE POLITICO ESPAÑOL ENRIQUE SANTIAGO ROMERO, SECRETARIO GENERAL DEL PARTIDO COMUNISTA DE ESPAÑA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6668-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "AGUIRRE, HILDA",
+    "autor_distrito": "LA RIOJA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 7,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "POBLACION Y DESARROLLO HUMANO",
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 191",
+    "texto_pdf": "6b1c288270206.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296394",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:57+00:00",
+  "estado": "descargado"
+}

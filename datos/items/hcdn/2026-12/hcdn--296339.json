@@ -1,0 +1,41 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296339",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CITAR AL JEFE DE GABINETE DE MINISTROS Y A LA SECRETARIA DE INNOVACION, CIENCIA Y TECNOLOGIA ANTE LAS COMISIONES DE DEFENSA DEL CONSUMIDOR..., CIENCIA Y TECNOLOGIA Y SEGURIDAD INTERIOR, PARA QUE BRINDEN INFORMES RESPECTO A LA DISPOSICION 7/2026 DEL CENTRO NACIONAL DE CIBERSEGURIDAD.",
+  "fecha": "2026-12-09",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296339",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6622-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "CITAR AL JEFE DE GABINETE DE MINISTROS Y A LA SECRETARIA DE INNOVACION, CIENCIA Y TECNOLOGIA ANTE LAS COMISIONES DE DEFENSA DEL CONSUMIDOR..., CIENCIA Y TECNOLOGIA Y SEGURIDAD INTERIOR, PARA QUE BRINDEN INFORMES RESPECTO A LA DISPOSICION 7/2026 DEL CENTRO NACIONAL DE CIBERSEGURIDAD.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6622-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "CASTAGNETO, CARLOS DANIEL",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "DEFENSA DEL CONSUMIDOR, DEL USUARIO Y DE LA COMPETENCIA",
+      "CIENCIA, TECNOLOGIA E INNOVACION PRODUCTIVA",
+      "SEGURIDAD INTERIOR"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 189",
+    "texto_pdf": "6b19a73720872.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296339",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:58+00:00",
+  "estado": "descargado"
+}

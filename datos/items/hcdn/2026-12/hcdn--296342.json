@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296342",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL SUBCAMPEONATO QUE OBTUVO LA DEPORTISTA ISABELLA ARMANI FERNANDEZ EN EL APARATO SUELO DE LA CATEGORIA INFANTIL NIVEL 4 DURANTE EL TORNEO NACIONAL FEDERATIVO DE GIMNASIA ARTISTICA FEMENINA, REALIZADO EN LA PROVINCIA DE LA PAMPA, EN NOVIEMBRE DE 2026.",
+  "fecha": "2026-12-09",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296342",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6627-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL SUBCAMPEONATO QUE OBTUVO LA DEPORTISTA ISABELLA ARMANI FERNANDEZ EN EL APARATO SUELO DE LA CATEGORIA INFANTIL NIVEL 4 DURANTE EL TORNEO NACIONAL FEDERATIVO DE GIMNASIA ARTISTICA FEMENINA, REALIZADO EN LA PROVINCIA DE LA PAMPA, EN NOVIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6627-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "LANESAN SANCHO, MOIRA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 189",
+    "texto_pdf": "6b19bd6eb331c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296342",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:58+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296331",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR PESAR Y SOLICITAR INFORMES AL PODER EJECUTIVO SOBRE EL FALLECIMIENTO DE LA ADOLESCENTE DENISSE AGÜERO CACERES, VICTIMA DE BULLYING, OCURRIDO EL 27 DE NOVIEMBRE DE 2026 EN RESISTENCIA, PROVINCIA DEL CHACO.",
+  "fecha": "2026-12-04",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296331",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6591-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR PESAR Y SOLICITAR INFORMES AL PODER EJECUTIVO SOBRE EL FALLECIMIENTO DE LA ADOLESCENTE DENISSE AGÜERO CACERES, VICTIMA DE BULLYING, OCURRIDO EL 27 DE NOVIEMBRE DE 2026 EN RESISTENCIA, PROVINCIA DEL CHACO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6591-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MOLINA, JUAN CARLOS",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 33,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "EDUCACION",
+      "FAMILIAS, NIÑEZ Y JUVENTUDES",
+      "ACCION SOCIAL Y SALUD PUBLICA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 188",
+    "texto_pdf": "6b132e4ab9f19.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296331",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:59+00:00",
+  "estado": "descargado"
+}

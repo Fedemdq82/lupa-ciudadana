@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296347",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR SOLIDARIDAD CON EL DIRECTOR DEL OBSERVATORIO DE LA DEUDA SOCIAL ARGENTINA, AGUSTIN SALVIA Y SU EQUIPO POR LOS AGRAVIOS Y DESCALIFICACIONES DEL PRESIDENTE DE LA NACION, JAVIER MILEI, Y OTROS FUNCIONARIOS.",
+  "fecha": "2026-12-09",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296347",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6615-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR SOLIDARIDAD CON EL DIRECTOR DEL OBSERVATORIO DE LA DEUDA SOCIAL ARGENTINA, AGUSTIN SALVIA Y SU EQUIPO POR LOS AGRAVIOS Y DESCALIFICACIONES DEL PRESIDENTE DE LA NACION, JAVIER MILEI, Y OTROS FUNCIONARIOS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6615-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "TROTTA, NICOLAS ALFREDO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 189",
+    "texto_pdf": "6b199041e9e58.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296347",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:58+00:00",
+  "estado": "descargado"
+}

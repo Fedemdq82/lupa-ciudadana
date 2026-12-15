@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296353",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SUPLEMENTO SALARIAL PARA COMBATIENTES DE INCENDIOS FORESTALES DEL SISTEMA FEDERAL DE MANEJO DEL FUEGO DE LA ADMINISTRACION PUBLICA NACIONAL. CREACION.",
+  "fecha": "2026-12-10",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296353",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6638-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "SUPLEMENTO SALARIAL PARA COMBATIENTES DE INCENDIOS FORESTALES DEL SISTEMA FEDERAL DE MANEJO DEL FUEGO DE LA ADMINISTRACION PUBLICA NACIONAL. CREACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6638-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "SERQUIS, ADRIANA CRISTINA",
+    "autor_distrito": "RIO NEGRO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 15,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 190",
+    "texto_pdf": "6b1af5d995ba7.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296353",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:57+00:00",
+  "estado": "descargado"
+}

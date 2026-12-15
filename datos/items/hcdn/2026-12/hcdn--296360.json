@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296360",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL VINCULO FORMAL DE SANTIAGO CAPUTO CON LA ADMINISTRACION PUBLICA NACIONAL Y SU CUSTODIA PERSONAL POR PARTE DE LA SIDE.",
+  "fecha": "2026-12-10",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296360",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6646-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL VINCULO FORMAL DE SANTIAGO CAPUTO CON LA ADMINISTRACION PUBLICA NACIONAL Y SU CUSTODIA PERSONAL POR PARTE DE LA SIDE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6646-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ARRIETA, LOURDES MICAELA",
+    "autor_distrito": "MENDOZA",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "SEGURIDAD INTERIOR"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 190",
+    "texto_pdf": "6b1b2ad483e28.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296360",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:57+00:00",
+  "estado": "descargado"
+}

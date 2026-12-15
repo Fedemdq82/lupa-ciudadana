@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296356",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "GARANTIZAR EL ACCESO EFECTIVO, IGUALITARIO, SEGURO Y OPORTUNO DE LAS PERSONAS MAYORES, A LOS TRAMITES, PRESTACIONES, PROCEDIMIENTOS ADMINISTRATIVOS Y SERVICIOS ESENCIALES.",
+  "fecha": "2026-12-10",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296356",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6640-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "GARANTIZAR EL ACCESO EFECTIVO, IGUALITARIO, SEGURO Y OPORTUNO DE LAS PERSONAS MAYORES, A LOS TRAMITES, PRESTACIONES, PROCEDIMIENTOS ADMINISTRATIVOS Y SERVICIOS ESENCIALES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6640-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "JULIANO, PABLO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DE LAS PERSONAS MAYORES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 190",
+    "texto_pdf": "6b1afae9823f4.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296356",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:57+00:00",
+  "estado": "descargado"
+}

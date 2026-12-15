@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296391",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL DICTADO DEL DNU 1483/2026 POR EL CUAL SE HABILITA LA DIFUSION DE LOS RESULTADOS DE LAS EVALUACIONES EDUCATIVAS IDENTIFICANDO A CADA INSTITUCION.",
+  "fecha": "2026-12-11",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296391",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6679-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL DICTADO DEL DNU 1483/2026 POR EL CUAL SE HABILITA LA DIFUSION DE LOS RESULTADOS DE LAS EVALUACIONES EDUCATIVAS IDENTIFICANDO A CADA INSTITUCION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6679-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MONZON, ROXANA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "EDUCACION"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 191",
+    "texto_pdf": "6b1c7ff9aabbb.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296391",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:57+00:00",
+  "estado": "descargado"
+}

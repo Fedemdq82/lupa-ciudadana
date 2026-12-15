@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646640",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3143/3 (MEyP) del 11/12/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646640/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3143/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO Nº 3.143/3 (MEyP), del 11/12/2026. \r\nVISTO el Decreto N° 3922/3 (MEyP)-2025, y \r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto, se prorrogó para el período fiscal 2026 la vigencia de la alícuota diferencial del dos coma cinco por ciento (2,5%) en el Impuesto sobre los Ingresos Brutos para las actividades de comercialización mayorista y minorista de productos farmacéuticos, establecida por el Decreto N° 721/3 (ME)-2018 y sus modificatorios; \r\nQue persistiendo las razones que motivaron el otorgamiento y mantenimiento del referido beneficio, es que resulta necesario continuar con la medida de carácter fiscal excepcional establecida para dichas actividades durante el período fiscal 2027, siendo necesario, a tal efecto, adecuar los parámetros establecidos en el artículo 2° del citado Decreto N° 721/3 (ME)-2018 y sus modificatorios; \r\nQue de conformidad a la facultad establecida por el artículo 11 de la Ley N° 8467 (TC), corresponde dictar la medida administrativa que d",
+  "texto": "DECRETO N° 3143/3 (MEyP) del 11/12/2026\nBoletin n°: 31.342 - Aviso n°: 276.442 - Fecha Boletín: 15/12/2026\nDECRETO Nº 3.143/3 (MEyP), del 11/12/2026. \r\nVISTO el Decreto N° 3922/3 (MEyP)-2025, y \r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto, se prorrogó para el período fiscal 2026 la vigencia de la alícuota diferencial del dos coma cinco por ciento (2,5%) en el Impuesto sobre los Ingresos Brutos para las actividades de comercialización mayorista y minorista de productos farmacéuticos, establecida por el Decreto N° 721/3 (ME)-2018 y sus modificatorios; \r\nQue persistiendo las razones que motivaron el otorgamiento y mantenimiento del referido beneficio, es que resulta necesario continuar con la medida de carácter fiscal excepcional establecida para dichas actividades durante el período fiscal 2027, siendo necesario, a tal efecto, adecuar los parámetros establecidos en el artículo 2° del citado Decreto N° 721/3 (ME)-2018 y sus modificatorios; \r\nQue de conformidad a la facultad establecida por el artículo 11 de la Ley N° 8467 (TC), corresponde dictar la medida administrativa que disponga al respecto; \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido en el Decreto N° 721/3 (ME)-2018 y sus modificatorios.\r\nARTICULO 2º.- Sustituir el artículo 2° del Decreto N° 721/3 (ME)-2018 y sus modificatorios, por el siguiente: \r\n\"ARTICULO 2º.- La alícuota diferencial establecida en el artículo 1º resultará procedente cuando el total de ingresos gravados, no gravados y exentos de las actividades allí citadas, atribuibles a la Provincia de Tucumán en el período fiscal 2025, no excedan la suma de pesos ciento veinticinco millones seiscientos cincuenta y cinco mil novecientos cincuenta ($125.655.950). \r\nCuando se trate de contribuyentes que hayan iniciado tales actividades con posterioridad al 1º de Enero de 2026, la alícuota diferencial establecida en el artículo 1º resultará aplicable siempre que el total de los ingresos gravados, no gravados y exentos de las citadas actividades atribuibles a la Provincia de Tucumán obtenidos durante los dos primeros meses a partir del inicio de las mismas no supere la suma de pesos veinte millones novecientos sesenta y dos mil seiscientos veinte ($20.962.620).\".- \r\nARTICULO 3°.- El presente Decreto tendrá vigencia a partir del anticipo del Impuesto sobre los Ingresos Brutos correspondiente al mes de Enero de 2027, inclusive.- \r\nARTICULO 4°.- El presente Decreto será refrendado por el Sr. Ministro de Economía y Producción.- \r\nARTICULO 5º.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646640/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3143-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276442,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646640",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:35+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646640.html.gz",
+    "sha256": "8d0d40b94ff7da197b35a3800f4e657328b31381807e1e1187be1c5cc26c659b",
+    "bytes": 7351
+  },
+  "texto_sha256": "10b0fbc81dac3db56efd442a96a4853c9f1d29c0d54f6833d8e129823cb9dc04",
+  "estado": "descargado"
+}

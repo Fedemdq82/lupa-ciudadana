@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351848",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+  "fecha": "2026-12-15",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351848/20261215",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+  "sumario_oficial": "",
+  "texto": "El INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL (INAES), con domicilio en Av. Belgrano Nº 172, (CABA) informa a la poblacion que por Resolución RESFC-2026-2522-APN-DI#INAES, se ordenó suspender la operatoria de la FEDERACION DE COOPERATIVAS DE TRABAJO “RENEE SALAMANCA” C.C.C LTDA , matrícula 26.314, CUIT. 30-70876432-5, de conformidad a lo normado en el artículo 1 incisos d) de la Resolución INAES 1659/16 (T.O. 3916/18). Asimismo, se ordenó la instrucción de sumario en los términos contemplados en la Resolución 1659/16 (TO Res. 3916/18), conforme el anexo I de esa Resolución. Se notifica además que he sido designado como instructor sumariante FDO: abogado Nicolás Rene Fernández, instructor sumariante de la Coordinacion de Sumarios a Cooperativas y Mutuales del Instituto Nacional de Asociativismo y Economia Social (INAES).\nNicolas Rene Fernandez, Instructor Sumariante, Coordinación de Sumarios a Cooperativas y Mutuales.\ne. 15/12/2026 N° 93817/26 v. 15/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351848",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:22+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--351848.html.gz",
+    "sha256": "4d4396255992d7e6102c5a36f90de0a444e1f31d92a40f6037d72b6405e13e15",
+    "bytes": 52851
+  },
+  "texto_sha256": "fb6677d1f170e13e7faf40c94e391a6dbf4fb702f87ea43b4bc5cad9554761d4",
+  "estado": "descargado"
+}

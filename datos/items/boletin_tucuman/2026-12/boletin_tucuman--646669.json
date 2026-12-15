@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646669",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3140/3 (MEyP) del 11/12/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646669/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3140/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 3.140/3 (MEyP), del 11/12/2026.  \r\nVISTO el Decreto N° 2.609/3 (ME)-2020, sus modificatorios y su complementario, y \r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto se estableció, bajo determinadas condiciones, en cero por ciento (0%), las alícuotas de los Impuestos sobre los Ingresos Brutos y de Sellos respecto de las actividades artísticas desarrolladas dentro de la Provincia de Tucumán; \r\nQue dichos beneficios resultan de aplicación también para la actividad de \"Producción de filmes y videocintas\" en los términos establecidos por el Decreto N° 89/3 (ME)-2022; \r\nQue los citados Decretos fueron objeto de sucesivas prórrogas desde su establecimiento hasta el 31 de Diciembre de 2026; \r\nQue deviene oportuno y necesario prorrogar los citados beneficios a efectos de continuar propiciando y fomentando la actividad artística y audiovisual en la Provincia de Tucumán; \r\nPor ello, y de conformidad con las facultades establecidas por los artículos 11 y 14 de la Ley N° 846",
+  "texto": "DECRETO N° 3140/3 (MEyP) del 11/12/2026\nBoletin n°: 31.342 - Aviso n°: 276.439 - Fecha Boletín: 15/12/2026\nDECRETO N° 3.140/3 (MEyP), del 11/12/2026.  \r\nVISTO el Decreto N° 2.609/3 (ME)-2020, sus modificatorios y su complementario, y \r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto se estableció, bajo determinadas condiciones, en cero por ciento (0%), las alícuotas de los Impuestos sobre los Ingresos Brutos y de Sellos respecto de las actividades artísticas desarrolladas dentro de la Provincia de Tucumán; \r\nQue dichos beneficios resultan de aplicación también para la actividad de \"Producción de filmes y videocintas\" en los términos establecidos por el Decreto N° 89/3 (ME)-2022; \r\nQue los citados Decretos fueron objeto de sucesivas prórrogas desde su establecimiento hasta el 31 de Diciembre de 2026; \r\nQue deviene oportuno y necesario prorrogar los citados beneficios a efectos de continuar propiciando y fomentando la actividad artística y audiovisual en la Provincia de Tucumán; \r\nPor ello, y de conformidad con las facultades establecidas por los artículos 11 y 14 de la Ley N° 8467 (TC), \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Sustituir en los artículos 1° y 5° del Decreto N° 2.609/3 (ME)-2020 y sus modificatorios, la expresión \"31 de diciembre de 2026\", por la siguiente: \"31 de Diciembre de 2027\".- \r\nARTICULO 2º.- Prorrogar hasta el 31 de Diciembre de 2027, inclusive, la vigencia del Decreto N° 89/3 (ME)-2022.- \r\nARTICULO 3°.- El presente Decreto tendrá vigencia a partir del 1° de Enero de 2027 inclusive.- \r\nARTICULO 4°.- El presente Decreto será refrendado por el señor Ministro de Economía y Producción.- \r\nARTICULO 5º.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646669/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3140-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276439,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646669",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:46+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646669.html.gz",
+    "sha256": "49aeac1e7df80153ef529e43dfc1146ac9c088909d183249fb39351adffb7ce6",
+    "bytes": 6378
+  },
+  "texto_sha256": "6c02268a515c7b0485fa14ab88b7eeb91e69ff49583230c6dbd87337e955182c",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296343",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL PRIMER PUESTO QUE OBTUVO LA DEPORTISTA AYNARA AMELI HERNANDEZ MORETA EN EL APARATO SUELO DE LA CATEGORIA INFANTIL NIVEL 5, DURANTE EL TORNEO NACIONAL FEDERATIVO DE GIMNASIA ARTISTICA FEMENINA, DESARROLLADO EN LA PROVINCIA DE LA PAMPA, EN NOVIEMBRE DE 2026.",
+  "fecha": "2026-12-09",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296343",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6628-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL PRIMER PUESTO QUE OBTUVO LA DEPORTISTA AYNARA AMELI HERNANDEZ MORETA EN EL APARATO SUELO DE LA CATEGORIA INFANTIL NIVEL 5, DURANTE EL TORNEO NACIONAL FEDERATIVO DE GIMNASIA ARTISTICA FEMENINA, DESARROLLADO EN LA PROVINCIA DE LA PAMPA, EN NOVIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6628-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "LANESAN SANCHO, MOIRA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 189",
+    "texto_pdf": "6b19bdde69ae0.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296343",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:58+00:00",
+  "estado": "descargado"
+}

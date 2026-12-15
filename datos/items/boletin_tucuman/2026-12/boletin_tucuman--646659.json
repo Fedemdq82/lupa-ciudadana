@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646659",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2946/5 (MED) del 24/11/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646659/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2946/5",
+  "organismo": "MED",
+  "sumario_oficial": "DECRETO N° 2.946/5 (MEd), del 24/11/2026.  \r\nEXPEDIENTE N° 011488/230-E-18.- \r\nVISTO la Resolución Ministerial N° 2476/5 (MEd) de fecha 07 de septiembre de 2026, y \r\nCONSIDERANDO: \r\nQue, por el citado instrumento legal, cuya copia obra a fojas 50/51, se propone al Poder Ejecutivo la imposición del nombre \"Gaspar Bernardo Lasalle\", a la Escuela N° 134 de la Localidad de Mascio Sud, Departamento Simoca, dependiente del Ministerio de Educación. \r\nQue el Artículo 1º de la Ley N° 8.066 prevé que los establecimientos educativos públicos de gestión estatal, creados o a crearse, llevarán el nombre de personalidades eximias fallecidas, en reconocimiento a servicios extraordinarios prestados a la Provincia, a la Nación o a la humanidad, así como a la destacada trayectoria de una persona en beneficio del bien común o del interés general. También podrá imponerse a los establecimientos educativos nombres que rememoren gestas históricas o fechas preclaras de la historia provincial o nacional. \r\nPor ",
+  "texto": "DECRETO N° 2946/5 (MED) del 24/11/2026\nBoletin n°: 31.342 - Aviso n°: 276.419 - Fecha Boletín: 15/12/2026\nDECRETO N° 2.946/5 (MEd), del 24/11/2026.  \r\nEXPEDIENTE N° 011488/230-E-18.- \r\nVISTO la Resolución Ministerial N° 2476/5 (MEd) de fecha 07 de septiembre de 2026, y \r\nCONSIDERANDO: \r\nQue, por el citado instrumento legal, cuya copia obra a fojas 50/51, se propone al Poder Ejecutivo la imposición del nombre \"Gaspar Bernardo Lasalle\", a la Escuela N° 134 de la Localidad de Mascio Sud, Departamento Simoca, dependiente del Ministerio de Educación. \r\nQue el Artículo 1º de la Ley N° 8.066 prevé que los establecimientos educativos públicos de gestión estatal, creados o a crearse, llevarán el nombre de personalidades eximias fallecidas, en reconocimiento a servicios extraordinarios prestados a la Provincia, a la Nación o a la humanidad, así como a la destacada trayectoria de una persona en beneficio del bien común o del interés general. También podrá imponerse a los establecimientos educativos nombres que rememoren gestas históricas o fechas preclaras de la historia provincial o nacional. \r\nPor ello, y de conformidad con lo dictaminado por Fiscalía de Estado a fojas 53/54 (Dictamen Fiscal N° 2002/2026), \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- IMPÓNESE el nombre \"Gaspar Bernardo Lasalle\", a la Escuela Nº 134 de la Localidad de Mascio Sud, Departamento Simoca, establecimiento dependiente del Ministerio de Educación, por los motivos expresados en los considerandos precedentes. \r\nARTICULO 2°.- El presente Decreto será refrendado por la señora Ministra de Educación y firmado por la señora Secretaría de Estado de Educación. \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646659/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2946-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276419,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646659",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:41+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646659.html.gz",
+    "sha256": "3410d794d7df0abc256d89452e1c0c4cf1f1d8fc3cfdebd64d54f049827fe315",
+    "bytes": 6346
+  },
+  "texto_sha256": "48435d2eedafe5612b898b840f5ccda84b0458196db98e1042db63c3674419c0",
+  "estado": "descargado"
+}

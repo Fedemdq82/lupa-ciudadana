@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646655",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2940/1 del 20/11/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646655/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2940/1",
+  "organismo": null,
+  "sumario_oficial": "DECRETO N° 2.940/1, del 20/11/2026.   \r\nVISTO, que se encontrará de regreso en la Provincia el Titular del Poder Ejecutivo, C.P.N. Osvaldo Francisco Jaldo, a partir del día 21 de noviembre de 2026, y \r\nCONSIDERANDO: \r\nQue corresponde dar cumplimiento con lo dispuesto por el Artículo 91º de la Constitución de la Provincia. \r\nPor ello, \r\n\r\nEL VICE-GOBERNADOR DE LA PROVINCIA EN EJERCICIO DEL PODER EJECUTIVO \r\nDECRETA: \r\n\r\nARTICULO 1°.- Queda nuevamente en posesión del Poder Ejecutivo de la Provincia, su Titular, C.P.N. Osvaldo Francisco Jaldo, a partir del 21 de noviembre de 2026. \r\nARTICULO 2°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción, y firmado por el señor Secretario General de la Gobernación. \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "texto": "DECRETO N° 2940/1 del 20/11/2026\nBoletin n°: 31.342 - Aviso n°: 276.411 - Fecha Boletín: 15/12/2026\nDECRETO N° 2.940/1, del 20/11/2026.   \r\nVISTO, que se encontrará de regreso en la Provincia el Titular del Poder Ejecutivo, C.P.N. Osvaldo Francisco Jaldo, a partir del día 21 de noviembre de 2026, y \r\nCONSIDERANDO: \r\nQue corresponde dar cumplimiento con lo dispuesto por el Artículo 91º de la Constitución de la Provincia. \r\nPor ello, \r\n\r\nEL VICE-GOBERNADOR DE LA PROVINCIA EN EJERCICIO DEL PODER EJECUTIVO \r\nDECRETA: \r\n\r\nARTICULO 1°.- Queda nuevamente en posesión del Poder Ejecutivo de la Provincia, su Titular, C.P.N. Osvaldo Francisco Jaldo, a partir del 21 de noviembre de 2026. \r\nARTICULO 2°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción, y firmado por el señor Secretario General de la Gobernación. \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646655/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2940-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276411,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646655",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:37+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646655.html.gz",
+    "sha256": "84000735bda73a2cf4062bf79f69e5969832da98632bb22698d0d88cc6dbea5c",
+    "bytes": 5397
+  },
+  "texto_sha256": "8a7ffe566b1170fb8c04270b0edecce4d1554c51dc90dfddc68b4f59cf8662b6",
+  "estado": "descargado"
+}

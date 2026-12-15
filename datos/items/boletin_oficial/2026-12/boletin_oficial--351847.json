@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351847",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA JUJUY",
+  "fecha": "2026-12-15",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351847/20261215",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA JUJUY",
+  "sumario_oficial": "",
+  "texto": "EDICTO PARA ANUNCIAR APERTURA Y CORRIDO DE VISTA\nSe notifica en los términos del Art. 1013 inc. h) del C.A. al/los involucrado/s, de la Apertura y Corrido de Vista de los siguientes Sumarios Contenciosos que en planilla anexa se adjunta, en trámite ante esta Aduana, sito en Colectora S. Capra S/Nº, Palpalá, para que en el plazo de (10) días hábiles de notificados, más los que le correspondan en razón de la distancia (Art. 1036 del C.A.), comparezcan a los efectos de evacuar defensa y ofrecer pruebas bajo apercibimiento de rebeldía (Art. 1001 al 1005 C.A.). Dentro del mismo plazo el supuesto responsable podrá impugnar las actuaciones sumariales cumplidas, con fundamentos en los defectos de forma de que adolecieren, no pudiendo hacerlo en lo sucesivo conforme el Art. 1104 del C.A. De igual manera se les hace saber que en la primera presentación deberán constituir domicilio dentro del radio urbano de esta ciudad, conforme lo prescripto por los arts. 1001 al 1003 del C.A., bajo apercibimiento de proceder conforme lo establecido en los arts. 1006 al 1010 del C.A. El que concurriere en su representación deberá acreditar personería jurídica conforme lo establecido por el Art. 1013 y ss. del Código Aduanero. En caso de que se planteen o debatan cuestiones jurídicas será obligatorio el patrocinio letrado conforme art. 1034 del C.A., se intima así mismo a adherir al servicio “web” SICNEA conforme Res. Gral.4966/2021.-\nGaston Emilio Virosta, Empleado Administrativo.\nNOTA: El/los Anexo/s que integra/n este(a) Aviso Oficial se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 15/12/2026 N° 93956/26 v. 15/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351847",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:21+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--351847.html.gz",
+    "sha256": "68d336706bfa2f24a2a166649dc0645705017bc3b46f18859385ba6abe49e469",
+    "bytes": 55253
+  },
+  "texto_sha256": "e1e10a196b15dc0fb0e207d4ce3b74d91f1364d2fb02ddf878e37a94222e921e",
+  "estado": "descargado"
+}

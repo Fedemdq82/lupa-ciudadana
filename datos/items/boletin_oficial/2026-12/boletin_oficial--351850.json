@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351850",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+  "fecha": "2026-12-15",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351850/20261215",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+  "sumario_oficial": "",
+  "texto": "El INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL (INAES), con domicilio en Av. Belgrano Nº 1656, (CABA) informa que por RESFC-2026-2411-APN-DI#INAES, se ordenó suspender la operatoria de la COOPERATIVA DE TRABAJO “LA NUEVA SAN ANDRES” LIMITADA, matrícula Nº 72.378, CUIT 30-71925416-7, con domicilio legal en Camino Real s/n, localidad de Arenaza, partido de Lincoln, provincia de Buenos Aires, en los términos establecidos en el artículo 1° incisos c) y d) de la Resolución Nº 1659/16 (T.O. Res. Nº 3916/18).Asimismo, se dispuso la instrucción de sumario, en los términos contemplados en la Resolución 1659/16 (TO Res. 3916/18), conforme el anexo I de esa normativa. Se notifica además que he sido designada como instructora sumariante y en tal carácter se emplaza a la entidad para que dentro del plazo de DIEZ (10) días, más los que le correspondan por derecho en razón de la distancia, presente su descargo y ofrezca prueba de que intente valerse (Art. 1º inc. F ap 1 y 2 de la Ley Nº 19.549). FDO: Dra. Viviana Andrea Martínez.\nViviana Andrea Martinez, Instructora Sumariante, Coordinación de Sumarios a Cooperativas y Mutuales.\ne. 15/12/2026 N° 93875/26 v. 15/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351850",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:24+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--351850.html.gz",
+    "sha256": "ab81cb4e4f8c3473de4d06264cfc7b663adec7a147401ad66c2f9696b6e9123a",
+    "bytes": 53062
+  },
+  "texto_sha256": "2476ef6a983238f7aa7db8de80587240e5c6daee3dcf771727badc8ea43f8e45",
+  "estado": "descargado"
+}

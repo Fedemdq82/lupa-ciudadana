@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296326",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA RESOLUCION 2015/2026 DEL MINISTERIO DE ECONOMIA POR LA QUE SE DESAFECTA DEL USO FERROVIARIO UN INMUEBLE DEL CUADRO DE LA ESTACION MERCEDES, LINEA SARMIENTO, RAMAL \"S.B.\", PROVINCIA DE BUENOS AIRES.",
+  "fecha": "2026-12-04",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296326",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6584-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA RESOLUCION 2015/2026 DEL MINISTERIO DE ECONOMIA POR LA QUE SE DESAFECTA DEL USO FERROVIARIO UN INMUEBLE DEL CUADRO DE LA ESTACION MERCEDES, LINEA SARMIENTO, RAMAL \"S.B.\", PROVINCIA DE BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6584-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "SELVA, SABRINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 9,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL",
+      "TRANSPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 188",
+    "texto_pdf": "6b12f6a3a5470.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296326",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:59+00:00",
+  "estado": "descargado"
+}

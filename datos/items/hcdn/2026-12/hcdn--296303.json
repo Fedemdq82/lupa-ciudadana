@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296303",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN DE FOMENTO A LA GENERACION DISTRIBUIDA SOLAR RESIDENCIAL, AGROPECUARIA Y PYME. - LEY 27424 -. MODIFICACIONES SOBRE APROVECHAMIENTO DE LA ENERGIA SOLAR FOTOVOLTAICA.",
+  "fecha": "2026-12-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296303",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6565-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN DE FOMENTO A LA GENERACION DISTRIBUIDA SOLAR RESIDENCIAL, AGROPECUARIA Y PYME. - LEY 27424 -. MODIFICACIONES SOBRE APROVECHAMIENTO DE LA ENERGIA SOLAR FOTOVOLTAICA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6565-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ANDINO, CRISTIAN",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 7,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ENERGIA Y COMBUSTIBLES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 187",
+    "texto_pdf": "6b11c61b0af59.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296303",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:45:00+00:00",
+  "estado": "descargado"
+}

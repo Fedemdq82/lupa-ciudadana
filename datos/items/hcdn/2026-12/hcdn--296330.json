@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296330",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LOS FUNDAMENTOS DE LA DISPOSICION DEL CENTRO NACIONAL DE CIBERSEGURIDAD N° 7/2026 Y SU ARTICULACION CON EL PROYECTO DE LEY DE DEFENSA DE LA SOBERANIA NACIONAL.",
+  "fecha": "2026-12-04",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296330",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6576-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LOS FUNDAMENTOS DE LA DISPOSICION DEL CENTRO NACIONAL DE CIBERSEGURIDAD N° 7/2026 Y SU ARTICULACION CON EL PROYECTO DE LEY DE DEFENSA DE LA SOBERANIA NACIONAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6576-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "SELVA, SABRINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 9,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CIENCIA, TECNOLOGIA E INNOVACION PRODUCTIVA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 188",
+    "texto_pdf": "6b12e917b9c76.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296330",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:58+00:00",
+  "estado": "descargado"
+}

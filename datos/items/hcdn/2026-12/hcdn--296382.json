@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296382",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "ESTABLECESE LA GRATUIDAD ABSOLUTA EN LOS TRAMITE DE OBTENCION, RENOVACION O RECATEGORIZACION DE LA LICENCIA DE CONDUCIR PROFESIONAL PARA TRABAJADORES DEL TRANSPORTE AUTOMOTOR DE PASAJEROS.",
+  "fecha": "2026-12-11",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296382",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6667-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "ESTABLECESE LA GRATUIDAD ABSOLUTA EN LOS TRAMITE DE OBTENCION, RENOVACION O RECATEGORIZACION DE LA LICENCIA DE CONDUCIR PROFESIONAL PARA TRABAJADORES DEL TRANSPORTE AUTOMOTOR DE PASAJEROS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6667-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "DEL PLA, ROMINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "PARTIDO OBRERO EN EL FRENTE DE IZQUIERDA Y DE TRABAJADORES-U",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 191",
+    "texto_pdf": "6b1c2788db40e.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296382",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:57+00:00",
+  "estado": "descargado"
+}

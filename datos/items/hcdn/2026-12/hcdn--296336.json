@@ -1,0 +1,41 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296336",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN DE COMERCIALIZACION ELECTRONICA Y DISTRIBUCION DE ARTIFICIOS PIROTECNICOS.",
+  "fecha": "2026-12-09",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296336",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6620-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN DE COMERCIALIZACION ELECTRONICA Y DISTRIBUCION DE ARTIFICIOS PIROTECNICOS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6620-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "TORRES, ALEJANDRA",
+    "autor_distrito": "CORDOBA",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 12,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "COMERCIO",
+      "COMUNICACIONES E INFORMATICA",
+      "SEGURIDAD INTERIOR",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 189",
+    "texto_pdf": "6b19a5d5cee7a.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296336",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:58+00:00",
+  "estado": "descargado"
+}

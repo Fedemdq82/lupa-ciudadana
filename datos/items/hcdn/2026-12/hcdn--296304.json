@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296304",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "GARANTIZASE LA ACCESIBILIDAD COMUNICACIONAL DE LAS PERSONAS SORDAS EN LOS SERVICIOS DE GUARDIA DE LOS ESTABLECIMIENTOS DE SALUD PUBLICOS Y PRIVADOS, MEDIANTE LA DISPONIBILIDAD DE INTERPRETES DE LENGUA DE SEÑAS ARGENTINA (LSA).",
+  "fecha": "2026-12-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296304",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6566-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "GARANTIZASE LA ACCESIBILIDAD COMUNICACIONAL DE LAS PERSONAS SORDAS EN LOS SERVICIOS DE GUARDIA DE LOS ESTABLECIMIENTOS DE SALUD PUBLICOS Y PRIVADOS, MEDIANTE LA DISPONIBILIDAD DE INTERPRETES DE LENGUA DE SEÑAS ARGENTINA (LSA).",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6566-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ANDINO, CRISTIAN",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 6,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA",
+      "DISCAPACIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 187",
+    "texto_pdf": "6b11c69551097.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296304",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:45:00+00:00",
+  "estado": "descargado"
+}

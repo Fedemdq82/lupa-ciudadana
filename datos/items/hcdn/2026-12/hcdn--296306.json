@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296306",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CREACION DEL OBSERVATORIO FEDERAL DE LA ECONOMIA POPULAR.",
+  "fecha": "2026-12-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296306",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6570-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "CREACION DEL OBSERVATORIO FEDERAL DE LA ECONOMIA POPULAR.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6570-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ANDINO, CRISTIAN",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 11,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION DEL TRABAJO",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 187",
+    "texto_pdf": "6b11c945e7954.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296306",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:45:00+00:00",
+  "estado": "descargado"
+}

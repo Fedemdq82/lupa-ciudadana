@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296301",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "MARCO DE ACOMPAÑAMIENTO, RESPETO, INTEGRIDAD Y ASISTENCIA DURANTE LA ANESTESIA Y SEDACION - LEY MARIAS -.",
+  "fecha": "2026-12-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296301",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6568-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "MARCO DE ACOMPAÑAMIENTO, RESPETO, INTEGRIDAD Y ASISTENCIA DURANTE LA ANESTESIA Y SEDACION - LEY MARIAS -.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6568-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ANDINO, CRISTIAN",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 4,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA",
+      "DERECHOS HUMANOS Y GARANTIAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 187",
+    "texto_pdf": "6b11c7aa082e9.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296301",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:45:00+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646625",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2949/1 (FE) del 24/11/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646625/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2949/1",
+  "organismo": "FE",
+  "sumario_oficial": "DECRETO N° 2.949/1 (FE), del 24/11/2026.  \r\nEXPEDIENTE Nº 1.612/170-DGE-2026.- \r\nVISTO, las presentes actuaciones mediante las cuales la Dirección General del Empleo Público, eleva una nómina de agentes en condición de activos de la Administración Pública Provincial, que, según el control efectuado por su Departamento de Planificación y Administración, han obtenido el beneficio jubilatorio, y \r\nCONSIDERANDO: \r\nQue a fs. 3/49 se adjuntan las fojas de servicios de cada agente y correo electrónico remitido por ANSeS, en donde consta la fecha de cobro de la prestación previsional obtenida. \r\nQue a fs. 50 el Departamento Investigaciones Administrativas dependiente de la Dirección General del Empleo Público informa que: con respecto al agente Julio Cesar Mansilla, en el marco del Expte. N° 4.195/325-OA-2007 se remitió a la repartición de origen, conclusión sin determinar responsabilidad ni aconsejar sanción alguna. Y en cuanto al Sr. Hector Hugo Fernández, mediante Expte. N° 14.641/323-D-201",
+  "texto": "DECRETO N° 2949/1 (FE) del 24/11/2026\nBoletin n°: 31.342 - Aviso n°: 276.412 - Fecha Boletín: 15/12/2026\nDECRETO N° 2.949/1 (FE), del 24/11/2026.  \r\nEXPEDIENTE Nº 1.612/170-DGE-2026.- \r\nVISTO, las presentes actuaciones mediante las cuales la Dirección General del Empleo Público, eleva una nómina de agentes en condición de activos de la Administración Pública Provincial, que, según el control efectuado por su Departamento de Planificación y Administración, han obtenido el beneficio jubilatorio, y \r\nCONSIDERANDO: \r\nQue a fs. 3/49 se adjuntan las fojas de servicios de cada agente y correo electrónico remitido por ANSeS, en donde consta la fecha de cobro de la prestación previsional obtenida. \r\nQue a fs. 50 el Departamento Investigaciones Administrativas dependiente de la Dirección General del Empleo Público informa que: con respecto al agente Julio Cesar Mansilla, en el marco del Expte. N° 4.195/325-OA-2007 se remitió a la repartición de origen, conclusión sin determinar responsabilidad ni aconsejar sanción alguna. Y en cuanto al Sr. Hector Hugo Fernández, mediante Expte. N° 14.641/323-D-2018 se instruyó una investigación sumarial, la cual fue remitida a la Dirección General de Transporte en fecha 5 de diciembre de 2019, aconsejando cesantía. \r\nQue el artículo 9° inciso 4) de la ley N° 5.473 dispone que el agente dejará de pertenecer a la Administración Pública por la obtención del beneficio de la Jubilación ordinaria. \r\nQue en consecuencia, corresponde el dictado del acto administrativo que disponga al respecto. \r\nPor ello, y en virtud del Dictamen Fiscal N° 2.004 de fecha 5 de noviembre de 2026, obrante a fs. 51/52, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1 ° .- Dispónese el cese -sin derecho a indemnización- de los agentes que se detallan en el Anexo Único que forma parte integrante del presente instrumento legal, conforme a lo normado por el artículo 9° inciso 4) de la Ley 5.473, en virtud de lo considerado. \r\nARTICULO 2°.- La Dirección General del Empleo Público será la encargada de supervisar las medidas conducentes para disponer el egreso de los agentes. \r\nARTICULO 3°.- El presente Decreto será refrendado por el señor Ministro de Gobierno y Justicia. \r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646625/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2949-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276412,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646625",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:26+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646625.html.gz",
+    "sha256": "fec2031930fbf8528ae4cb054fcb68fee2683cf773ed37eabb4c84be824cd7c2",
+    "bytes": 7284
+  },
+  "texto_sha256": "59cdade2930f65b6ce0748e17e4330056bc3769d403fa1a9dd78c8f2a59ab1f8",
+  "estado": "descargado"
+}

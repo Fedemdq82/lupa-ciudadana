@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296395",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO A LA CAMPAÑA DIFUNDIDA EN REDES SOCIALES \"GRAN PIOLADERA NACIONAL\", POR PROMOVER Y BANALIZAR LA VIOLENCIA SEXUAL Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-12-11",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296395",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6656-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO A LA CAMPAÑA DIFUNDIDA EN REDES SOCIALES \"GRAN PIOLADERA NACIONAL\", POR PROMOVER Y BANALIZAR LA VIOLENCIA SEXUAL Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6656-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "JULIANO, PABLO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DERECHOS HUMANOS Y GARANTIAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 191",
+    "texto_pdf": "6b1c060a4eb8b.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296395",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:57+00:00",
+  "estado": "descargado"
+}

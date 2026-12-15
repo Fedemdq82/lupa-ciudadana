@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296340",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LAS OBRAS DE DRAGADO, AMPLIACION, CIERRE DE CAUCE Y RELLENO INICIADAS EL 12 DE NOVIEMBRE DE 2026 POR LA REPUBLICA DEL PARAGUAY FRENTE AL RIO BERMEJO.",
+  "fecha": "2026-12-09",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296340",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6624-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LAS OBRAS DE DRAGADO, AMPLIACION, CIERRE DE CAUCE Y RELLENO INICIADAS EL 12 DE NOVIEMBRE DE 2026 POR LA REPUBLICA DEL PARAGUAY FRENTE AL RIO BERMEJO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6624-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "BASTERRA, LUIS EUGENIO",
+    "autor_distrito": "FORMOSA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 6,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO",
+      "INTERESES MARITIMOS, FLUVIALES, PESQUEROS Y PORTUARIOS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 189",
+    "texto_pdf": "6b19bb5564550.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296340",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:58+00:00",
+  "estado": "descargado"
+}

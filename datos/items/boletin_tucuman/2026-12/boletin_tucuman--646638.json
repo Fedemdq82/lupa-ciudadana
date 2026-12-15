@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646638",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3139/3 (MEyP) del 11/12/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646638/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3139/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 3.139/3 (MEyP), del 11/12/2026. \r\nVISTO el Decreto N° 1228/3 (MEyP)-2024, y\r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto, se estableció, bajo determinadas condiciones y hasta el 31 de Julio de 2024 inclusive, la alícuota diferencial del cero por ciento (0%) en los Impuestos sobre los Ingresos Brutos y para la Salud Pública para la actividad de \"Fabricación de papel y cartón\"; \r\nQue por su parte, mediante sucesivas prórrogas, se dispuso continuar hasta el 31 de Diciembre de 2026, con la medida fiscal de carácter excepcional; \r\nQue persistiendo las razones que motivaron el otorgamiento del referido beneficio y su extensión, es que resulta necesario prorrogar nuevamente la aplicación del mismo hasta el 31 de Diciembre de 2027; \r\nQue de conformidad con las facultades establecidas por los artículos 11 y 55 de la Ley N° 8467 (TC), corresponde dictar la medida administrativa que disponga al respecto; \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTIC",
+  "texto": "DECRETO N° 3139/3 (MEyP) del 11/12/2026\nBoletin n°: 31.342 - Aviso n°: 276.438 - Fecha Boletín: 15/12/2026\nDECRETO N° 3.139/3 (MEyP), del 11/12/2026. \r\nVISTO el Decreto N° 1228/3 (MEyP)-2024, y\r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto, se estableció, bajo determinadas condiciones y hasta el 31 de Julio de 2024 inclusive, la alícuota diferencial del cero por ciento (0%) en los Impuestos sobre los Ingresos Brutos y para la Salud Pública para la actividad de \"Fabricación de papel y cartón\"; \r\nQue por su parte, mediante sucesivas prórrogas, se dispuso continuar hasta el 31 de Diciembre de 2026, con la medida fiscal de carácter excepcional; \r\nQue persistiendo las razones que motivaron el otorgamiento del referido beneficio y su extensión, es que resulta necesario prorrogar nuevamente la aplicación del mismo hasta el 31 de Diciembre de 2027; \r\nQue de conformidad con las facultades establecidas por los artículos 11 y 55 de la Ley N° 8467 (TC), corresponde dictar la medida administrativa que disponga al respecto; \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido en el Decreto N° 1228/3 (MEyP)-2024.- \r\nARTICULO 2°.- El presente Decreto será refrendado por el Señor Ministro de Economía y Producción.- \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646638/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3139-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276438,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646638",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:33+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646638.html.gz",
+    "sha256": "f272916c31853a1d3fc2225b8bc69fd84788197cc8fe580889bbda85495c5128",
+    "bytes": 5961
+  },
+  "texto_sha256": "c10532ff9a46d19a8829a30e0a8f85834f1f0f979eec3a8ff164c83e799ace0c",
+  "estado": "descargado"
+}

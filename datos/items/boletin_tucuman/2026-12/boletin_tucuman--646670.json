@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646670",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3142/3 (MEyP) del 11/12/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646670/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3142/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 3.142/3 (MEyP), del 11/12/2026. \r\nVISTO el Decreto N° 1562/3 (MEyP)-2025, y\r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto se dispuso que, bajo determinadas condiciones, no resultará de aplicación lo dispuesto en el quinto párrafo del artículo 7° de la Ley N° 8467 (TC), hasta el 31 de Diciembre de 2025 inclusive -prorrogado hasta el 31 de Diciembre de 2026 por Decreto N° 3921/3 (MEyP)-2025-, para las ventas de bienes derivados de la actividad industrial manufacturera correspondiente a los códigos de actividades que se detallan en el Anexo del Decreto N° 3800/3 (ME)-2005 y sus modificatorios, realizadas por los sujetos alcanzados por la citada norma; \r\nQue razones de oportunidad, mérito y conveniencia aconsejan prorrogar el beneficio dispuesto por el mencionado Decreto N° 1562/3 (MEyP)-2025, hasta el 31 de Diciembre de 2027; \r\nPor ello, y de conformidad con la facultad establecida por el artículo 11 de la Ley N° 8467 (TC), \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDEC",
+  "texto": "DECRETO N° 3142/3 (MEyP) del 11/12/2026\nBoletin n°: 31.342 - Aviso n°: 276.441 - Fecha Boletín: 15/12/2026\nDECRETO N° 3.142/3 (MEyP), del 11/12/2026. \r\nVISTO el Decreto N° 1562/3 (MEyP)-2025, y\r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto se dispuso que, bajo determinadas condiciones, no resultará de aplicación lo dispuesto en el quinto párrafo del artículo 7° de la Ley N° 8467 (TC), hasta el 31 de Diciembre de 2025 inclusive -prorrogado hasta el 31 de Diciembre de 2026 por Decreto N° 3921/3 (MEyP)-2025-, para las ventas de bienes derivados de la actividad industrial manufacturera correspondiente a los códigos de actividades que se detallan en el Anexo del Decreto N° 3800/3 (ME)-2005 y sus modificatorios, realizadas por los sujetos alcanzados por la citada norma; \r\nQue razones de oportunidad, mérito y conveniencia aconsejan prorrogar el beneficio dispuesto por el mencionado Decreto N° 1562/3 (MEyP)-2025, hasta el 31 de Diciembre de 2027; \r\nPor ello, y de conformidad con la facultad establecida por el artículo 11 de la Ley N° 8467 (TC), \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido en el Decreto N° 1562/3 (MEyP)-2025.- \r\nARTICULO 2º.- El presente Decreto será refrendado por el señor Ministro de Economía y Producción.- \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646670/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3142-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276441,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646670",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:47+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646670.html.gz",
+    "sha256": "7bbbcd6a30b5b29a7a738cf7a0f4b04951bda047ca9e740b32f0cbf0d9d9d4f2",
+    "bytes": 5951
+  },
+  "texto_sha256": "3271da3a42ae418387366050d6dd5cb0f92ae08f67a95ad6edc4640f7312de5e",
+  "estado": "descargado"
+}

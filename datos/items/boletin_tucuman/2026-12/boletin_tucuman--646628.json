@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646628",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2945/7 (SES) del 24/11/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646628/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2945/7",
+  "organismo": "SES",
+  "sumario_oficial": "DECRETO N° 2.945/7 (SES), del 24/11/2026.  \r\nEXPEDIENTE N° 85119/213-A-2025.- \r\nVISTO el Decreto N° 779/7(SES) de fecha 15 de Abril del 2026; y \r\nCONSIDERANDO: \r\nQue por el citado acto administrativo, se dispuso declarar clausurada la investigación administrativa y disponer la cesantía de la señora Melina Soledad Herrera, DNI N° 40.236.609, Agente del Departamento General de Policía de la Provincia, en atención a la falta grave cometida prevista en los artículos 12 inciso d) del Reglamento del Régimen Disciplinario Policial (RRDP), de conformidad al artículo 62 punto 1) de la Ley N° 3823. \r\nQue se hace necesario rectificar los párrafos primero y onceavo de los Considerandos del mencionado Decreto, con el propósito de dejar aclarado que la solicitud de cesantía responde al contenido de, la Resolución N° 470/2024 de fecha 04/03/2024, y que la falta al servicio de la agente se produjo en fecha 22/02/2024. \r\nQue, por lo expuesto, resulta procedente dictar un acto administrativo complementa",
+  "texto": "DECRETO N° 2945/7 (SES) del 24/11/2026\nBoletin n°: 31.342 - Aviso n°: 276.418 - Fecha Boletín: 15/12/2026\nDECRETO N° 2.945/7 (SES), del 24/11/2026.  \r\nEXPEDIENTE N° 85119/213-A-2025.- \r\nVISTO el Decreto N° 779/7(SES) de fecha 15 de Abril del 2026; y \r\nCONSIDERANDO: \r\nQue por el citado acto administrativo, se dispuso declarar clausurada la investigación administrativa y disponer la cesantía de la señora Melina Soledad Herrera, DNI N° 40.236.609, Agente del Departamento General de Policía de la Provincia, en atención a la falta grave cometida prevista en los artículos 12 inciso d) del Reglamento del Régimen Disciplinario Policial (RRDP), de conformidad al artículo 62 punto 1) de la Ley N° 3823. \r\nQue se hace necesario rectificar los párrafos primero y onceavo de los Considerandos del mencionado Decreto, con el propósito de dejar aclarado que la solicitud de cesantía responde al contenido de, la Resolución N° 470/2024 de fecha 04/03/2024, y que la falta al servicio de la agente se produjo en fecha 22/02/2024. \r\nQue, por lo expuesto, resulta procedente dictar un acto administrativo complementario. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Rectifícanse parcialmente los párrafos primero y onceavo de los Considerandos del Decreto N° 779/7 (SES) de fecha 15 Abril de 2026, en el único sentido de dejar establecido que: \r\ndonde dice: \"Que la solicitud responde a las conclusiones del sumario administrativo de fecha 04/03/2024\", debe decir: \"Que la solicitud responde al contenido de la Resolución N° 470/2024 de fecha 04/03/2024\"; y \r\ndonde dice: \" ... no concurrió a prestar servicios desde el 27/02/2024 ... \", debe decir: \" ... no concurrió a prestar servicios desde el 22/02/2024 ...\" \r\nARTICULO 2°.- El presente Decreto será refrendado por el señor Ministro de Seguridad y firmado por el señor Secretario de Estado de Seguridad. \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646628/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2945-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276418,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646628",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:29+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646628.html.gz",
+    "sha256": "e618e1c7eb91879f522f4ec9bf5c5c9192da189cd886922244c4513eb0df511c",
+    "bytes": 6590
+  },
+  "texto_sha256": "1e6c3031de8a62849647223d723987fc522e6d58d98541e4cb8869141d9afda8",
+  "estado": "descargado"
+}

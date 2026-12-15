@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296392",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "BENEPLACITO POR EL 82º ANIVERSARIO DE LA FUNDACION DE LA LOCALIDAD \"SANTA SYLVINA\", DE LA PROVINCIA DEL CHACO, A CELEBRARSE EL 18 DE DICIEMBRE DE 2026.",
+  "fecha": "2026-12-11",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296392",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6652-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "BENEPLACITO POR EL 82º ANIVERSARIO DE LA FUNDACION DE LA LOCALIDAD \"SANTA SYLVINA\", DE LA PROVINCIA DEL CHACO, A CELEBRARSE EL 18 DE DICIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6652-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "AGUERO, GUILLERMO CESAR",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "UCR - UNIÓN CÍVICA RADICAL",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "POBLACION Y DESARROLLO HUMANO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 191",
+    "texto_pdf": "6b1bfe67bbb15.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296392",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:57+00:00",
+  "estado": "descargado"
+}

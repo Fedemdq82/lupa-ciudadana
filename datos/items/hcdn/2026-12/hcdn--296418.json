@@ -1,0 +1,41 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296418",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SOBERANIA DIGITAL.",
+  "fecha": "2026-12-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296418",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 2087-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SOBERANIA DIGITAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2087-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "FERNANDEZ SAGASTI, ANABEL",
+    "autor_distrito": "MENDOZA",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "LEGISLACION GENERAL",
+      "SISTEMAS, MEDIOS DE COMUNICACION Y LIBERTAD DE EXPRESION",
+      "DEFENSA NACIONAL",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 96",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296418",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:45:00+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296369",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL DICTAMEN DEL COMITE DE DERECHOS HUMANOS DE LA ONU, QUE DETERMINO QUE LA REPUBLICA DEL ECUADOR VULNERO DIVERSOS ARTICULOS DEL PACTO INTERNACIONAL DE DERECHOS CIVILES Y POLITICOS, EN EL PROCESO JUDICIAL CONOCIDO COMO \"SOBORNOS 2012-2016\", SEGUIDO CONTRA EL EXPRESIDENTE RAFAEL VICENTE CORREA DELGADO.",
+  "fecha": "2026-12-10",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296369",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6634-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL DICTAMEN DEL COMITE DE DERECHOS HUMANOS DE LA ONU, QUE DETERMINO QUE LA REPUBLICA DEL ECUADOR VULNERO DIVERSOS ARTICULOS DEL PACTO INTERNACIONAL DE DERECHOS CIVILES Y POLITICOS, EN EL PROCESO JUDICIAL CONOCIDO COMO \"SOBORNOS 2012-2016\", SEGUIDO CONTRA EL EXPRESIDENTE RAFAEL VICENTE CORREA DELGADO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6634-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "MONZON, ROXANA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 16,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 190",
+    "texto_pdf": "6b1ae5c59b8ae.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296369",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:57+00:00",
+  "estado": "descargado"
+}

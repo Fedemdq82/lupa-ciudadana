@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296335",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN FEDERAL DE PREVENCION, ALERTA TEMPRANA Y RESPUESTA ANTE EVENTOS DE MORTALIDAD INUSUAL DE MAMIFEROS MARINOS.",
+  "fecha": "2026-12-09",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296335",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6603-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN FEDERAL DE PREVENCION, ALERTA TEMPRANA Y RESPUESTA ANTE EVENTOS DE MORTALIDAD INUSUAL DE MAMIFEROS MARINOS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6603-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "LUQUE, JUAN PABLO",
+    "autor_distrito": "CHUBUT",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "INTERESES MARITIMOS, FLUVIALES, PESQUEROS Y PORTUARIOS",
+      "RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 189",
+    "texto_pdf": "6b1977881e397.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296335",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:58+00:00",
+  "estado": "descargado"
+}

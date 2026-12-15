@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296317",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DEROGACION DEL DECRETO DE NECESIDAD Y URGENCIA 1443/26 POR EL QUE SE AUTORIZA LA SALIDA DE TROPAS NACIONALES PARA LA REALIZACION DEL EJERCICIO MILITAR \"PASSEX\".",
+  "fecha": "2026-12-04",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296317",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6581-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DEROGACION DEL DECRETO DE NECESIDAD Y URGENCIA 1443/26 POR EL QUE SE AUTORIZA LA SALIDA DE TROPAS NACIONALES PARA LA REALIZACION DEL EJERCICIO MILITAR \"PASSEX\".",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6581-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "PROPATO, AGUSTINA LUCRECIA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "DEFENSA NACIONAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 188",
+    "texto_pdf": "6b12dcbac13ad.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296317",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:59+00:00",
+  "estado": "descargado"
+}

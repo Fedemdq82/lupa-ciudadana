@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296371",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA DONACION DE LA ULTIMA VIVIENDA DEL EXPRESIDENTE RAUL ALFONSIN, POR PARTE DE SU FAMILIA, DESTINADA A LA CREACION DE LA \"CASA ALFONSIN - ESPACIO CULTURAL Y PATRIMONIAL\", EN LA CIUDAD DE CHASCOMUS, PROVINCIA DE BUENOS AIRES.",
+  "fecha": "2026-12-10",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296371",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6631-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA DONACION DE LA ULTIMA VIVIENDA DEL EXPRESIDENTE RAUL ALFONSIN, POR PARTE DE SU FAMILIA, DESTINADA A LA CREACION DE LA \"CASA ALFONSIN - ESPACIO CULTURAL Y PATRIMONIAL\", EN LA CIUDAD DE CHASCOMUS, PROVINCIA DE BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6631-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "JULIANO, PABLO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 190",
+    "texto_pdf": "6b1ab852d5e8f.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296371",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:57+00:00",
+  "estado": "descargado"
+}

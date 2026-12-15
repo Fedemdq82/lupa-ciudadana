@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646626",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2925/7 (MS) del 18/11/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646626/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2925/7",
+  "organismo": "MS",
+  "sumario_oficial": "DECRETO N° 2.925/7 (MS), del 18/11/2026.  \r\nVISTO, que se hace necesario autorizar al señor Ministro de Seguridad, Eugenio Héctor Agüero Gamboa, a trasladarse en misión oficial, vía aérea, a la Ciudad Autónoma de Buenos Aires, el día 18 de noviembre de 2026, con regreso el día 19 de noviembre de 2026; y \r\nCONSIDERANDO: \r\nQue dicha medida tiene por objeto que el citado funcionario mantenga reuniones con autoridades nacionales. \r\nQue a efectos de cumplimentar con la aludida misión oficial se estima procedente el dictado del pertinente instrumento legal. \r\nQue se hace necesario designar al funcionario que se hará cargo del Despacho del citado Departamento de Estado, mientras dure la ausencia de su titular. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorízase al señor Ministro de Seguridad, Eugenio Héctor Agüero Gamboa, DNI N° 22.664.495, a trasladarse en misión oficial, vía aérea, a la Ciudad Autónoma de Buenos Aires, el día 18 de noviembre de 2026, con re",
+  "texto": "DECRETO N° 2925/7 (MS) del 18/11/2026\nBoletin n°: 31.342 - Aviso n°: 276.414 - Fecha Boletín: 15/12/2026\nDECRETO N° 2.925/7 (MS), del 18/11/2026.  \r\nVISTO, que se hace necesario autorizar al señor Ministro de Seguridad, Eugenio Héctor Agüero Gamboa, a trasladarse en misión oficial, vía aérea, a la Ciudad Autónoma de Buenos Aires, el día 18 de noviembre de 2026, con regreso el día 19 de noviembre de 2026; y \r\nCONSIDERANDO: \r\nQue dicha medida tiene por objeto que el citado funcionario mantenga reuniones con autoridades nacionales. \r\nQue a efectos de cumplimentar con la aludida misión oficial se estima procedente el dictado del pertinente instrumento legal. \r\nQue se hace necesario designar al funcionario que se hará cargo del Despacho del citado Departamento de Estado, mientras dure la ausencia de su titular. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorízase al señor Ministro de Seguridad, Eugenio Héctor Agüero Gamboa, DNI N° 22.664.495, a trasladarse en misión oficial, vía aérea, a la Ciudad Autónoma de Buenos Aires, el día 18 de noviembre de 2026, con regreso el día 19 de noviembre de 2026, en atención a lo señalado precedentemente. \r\nARTICULO 2°.- Facúltase a la Dirección de Administración del Ministerio de Seguridad a proveer al citado funcionario los fondos correspondientes para gastos de viáticos y pasajes, para el cumplimiento de la misión oficial autorizada por el artículo 1° del presente Decreto. \r\nARTICULO 3°.- El gasto que demande el cumplimiento de lo dispuesto por el Art. 1° del presente Decreto será imputado a la partida presupuestaria específica con que al efecto cuenta la Unidad de Organización N° 244 (Ministerio de Seguridad), del Presupuesto General 2026. \r\nARTICULO 4°.- Encárgase la atención del Despacho del Ministerio de Seguridad, mientras dure la ausencia de su titular, al señor Ministro de Economía. \r\nARTICULO 5º.- El presente Decreto será refrendado por el señor Ministro de Obras, Infraestructura y Transporte Público. \r\nARTICULO 6°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646626/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2925-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276414,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646626",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:27+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646626.html.gz",
+    "sha256": "ff41db0d7d92d3be2618740dc52337bb9e5429fdf4b5874704d927214eb30679",
+    "bytes": 6771
+  },
+  "texto_sha256": "e2458a3c1696935df080aab2d73d9579fa11bbfcb20121ed5dcb31dcec6b44ce",
+  "estado": "descargado"
+}

@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646636",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3135/3 (MEyP) del 11/12/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646636/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3135/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 3.135/3 (MEyP), del 11/12/2026.  \r\nVISTO los Decretos Nros. 1577/3 (ME)-2019, 1579/3 (ME)-2019 y 1580/3 (ME)-2019, lo dispuesto por el artículo 2° del Decreto N° 917/3 (ME)-2020, y sus respectivas prórrogas, y \r\nCONSIDERANDO: \r\nQue a través de los citados instrumentos legales se estableció la alícuota del cero por ciento (0%) en el Impuesto sobre los Ingresos Brutos para la producción primaria de granos de soja, de maíz, de trigo y/o de sorgo granífero, para la producción primaria de arándano y para la producción primaria de frutilla, respectivamente, en los términos y condiciones fijados en cada uno de los Decretos; \r\nQue por su parte, mediante el artículo 2° del Decreto N° 917/3 (ME)-2020, se estableció la alícuota del cero por ciento (0%) en el Impuesto sobre los Ingresos Brutos para la producción primaria de palta, siempre y cuando sea comercializada directamente por el propio productor primario; \r\nQue resulta necesario continuar con la medida de carácter fiscal excepcio",
+  "texto": "DECRETO N° 3135/3 (MEyP) del 11/12/2026\nBoletin n°: 31.342 - Aviso n°: 276.434 - Fecha Boletín: 15/12/2026\nDECRETO N° 3.135/3 (MEyP), del 11/12/2026.  \r\nVISTO los Decretos Nros. 1577/3 (ME)-2019, 1579/3 (ME)-2019 y 1580/3 (ME)-2019, lo dispuesto por el artículo 2° del Decreto N° 917/3 (ME)-2020, y sus respectivas prórrogas, y \r\nCONSIDERANDO: \r\nQue a través de los citados instrumentos legales se estableció la alícuota del cero por ciento (0%) en el Impuesto sobre los Ingresos Brutos para la producción primaria de granos de soja, de maíz, de trigo y/o de sorgo granífero, para la producción primaria de arándano y para la producción primaria de frutilla, respectivamente, en los términos y condiciones fijados en cada uno de los Decretos; \r\nQue por su parte, mediante el artículo 2° del Decreto N° 917/3 (ME)-2020, se estableció la alícuota del cero por ciento (0%) en el Impuesto sobre los Ingresos Brutos para la producción primaria de palta, siempre y cuando sea comercializada directamente por el propio productor primario; \r\nQue resulta necesario continuar con la medida de carácter fiscal excepcional establecida para las mencionadas actividades, en virtud de persistir las razones que motivaron el dictado de las disposiciones citadas en el Visto; \r\nQue en consecuencia, y de conformidad a las facultades establecidas por el artículo 11 de la Ley N° 8467 (TC), corresponde dictar la medida administrativa que disponga en tal sentido; \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la vigencia de lo establecido por los Decretos Nros. 1577/3 (ME)-2019, 1579/3 (ME)-2019, 1580/3 (ME)- 2019 y lo dispuesto por el artículo 2° del Decreto N° 917/3 (ME)-2020, en los términos y condiciones fijados por cada uno de los citados instrumentos legales.- \r\nARTICULO 2º.- El presente Decreto será refrendado por el Señor Ministro de Economía y Producción.- \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646636/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3135-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276434,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646636",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:31+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646636.html.gz",
+    "sha256": "37452303c6b4d2106303fb085f73e5233cf25e5e5b7fb90addc8072483398bf4",
+    "bytes": 6614
+  },
+  "texto_sha256": "a216a79090c09d3baf90199bcf171c9f13375b701f342a24432c7b6cae31b06e",
+  "estado": "descargado"
+}

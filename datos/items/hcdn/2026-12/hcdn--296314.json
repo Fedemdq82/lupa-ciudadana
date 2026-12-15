@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296314",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECHAZO AL VIDEO PUBLICADO POR PARTE DEL PRESIDENTE DE LA NACION, JAVIER MILEI, EN EL QUE SE LO REPRESENTA AGREDIENDO FISICAMENTE A PERIODISTAS.",
+  "fecha": "2026-12-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296314",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6547-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECHAZO AL VIDEO PUBLICADO POR PARTE DEL PRESIDENTE DE LA NACION, JAVIER MILEI, EN EL QUE SE LO REPRESENTA AGREDIENDO FISICAMENTE A PERIODISTAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6547-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "FRADE, MONICA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "COALICION CIVICA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LIBERTAD DE EXPRESION",
+      "ASUNTOS CONSTITUCIONALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 187",
+    "texto_pdf": "6b117d3534131.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296314",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:59+00:00",
+  "estado": "descargado"
+}

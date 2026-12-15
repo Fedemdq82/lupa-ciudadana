@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646637",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3137/3 (MEyP) del 11/12/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646637/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3137/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 3.137/3 (MEyP), del 11/12/2026. \r\nVISTO el Decreto N° 4210/3(MEyP)-2024, y\r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto se establecieron alícuotas diferenciales en los Impuestos para la Salud Pública y sobre los Ingresos Brutos para las empresas que se dedican a la explotación de los llamados Call Center, contact center y web hosting; \r\nQue en ese marco, razones de oportunidad, mérito y conveniencia aconsejan establecer nuevamente alícuotas diferenciales en los Impuestos para la Salud Pública y sobre los Ingresos Brutos para las empresas que desarrollen las mencionadas actividades hasta el 31 de Diciembre de 2027; \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la alícuota diferencial del cero por ciento (0%) en el Impuesto para la Salud Pública, para las actividades de Call center, contact center y web hosting.- \r\nARTICULO 2º.- Prorrógase, hasta el 31 de Diciembre de 2027 incl",
+  "texto": "DECRETO N° 3137/3 (MEyP) del 11/12/2026\nBoletin n°: 31.342 - Aviso n°: 276.436 - Fecha Boletín: 15/12/2026\nDECRETO N° 3.137/3 (MEyP), del 11/12/2026. \r\nVISTO el Decreto N° 4210/3(MEyP)-2024, y\r\nCONSIDERANDO: \r\nQue a través del Decreto citado en el Visto se establecieron alícuotas diferenciales en los Impuestos para la Salud Pública y sobre los Ingresos Brutos para las empresas que se dedican a la explotación de los llamados Call Center, contact center y web hosting; \r\nQue en ese marco, razones de oportunidad, mérito y conveniencia aconsejan establecer nuevamente alícuotas diferenciales en los Impuestos para la Salud Pública y sobre los Ingresos Brutos para las empresas que desarrollen las mencionadas actividades hasta el 31 de Diciembre de 2027; \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la alícuota diferencial del cero por ciento (0%) en el Impuesto para la Salud Pública, para las actividades de Call center, contact center y web hosting.- \r\nARTICULO 2º.- Prorrógase, hasta el 31 de Diciembre de 2027 inclusive, la alícuota diferencial del uno por ciento (1%) en el Impuesto Sobre los Ingresos Brutos, para las actividades de Can center, contact center y web hosting.\r\nARTICULO 3°.- El presente Decreto será refrendado por el señor Ministro de Economía y Producción.- \r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646637/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3137-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276436,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646637",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:32+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646637.html.gz",
+    "sha256": "7a36f7271ee9799f3ccf2c048fb5ec97baf459bd8d67c5794d268a67af2c8683",
+    "bytes": 5958
+  },
+  "texto_sha256": "47221a52e913039709437d37afdf07cd8a8616d90b5a63e174994006ac646621",
+  "estado": "descargado"
+}

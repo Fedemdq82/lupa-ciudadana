@@ -1,0 +1,44 @@
+{
+  "fecha": "2026-12-15",
+  "inicio": "2026-12-15T13:43:33+00:00",
+  "fuentes": {
+    "boletin_oficial": {
+      "desde": "2026-12-13",
+      "hasta": "2026-12-15",
+      "nuevos": 81,
+      "vistos": 81
+    },
+    "hcdn": {
+      "desde": "2026-11-29",
+      "hasta": "2026-12-15",
+      "nuevos": 93,
+      "vistos": 149,
+      "ultima_en_fuente": "2026-12-11"
+    },
+    "senado": {
+      "desde": "2026-12-07",
+      "hasta": "2026-12-15",
+      "nuevos": 0,
+      "vistos": 9
+    },
+    "boletin_tucuman": {
+      "desde": "2026-12-13",
+      "hasta": "2026-12-15",
+      "nuevos": 44,
+      "vistos": 44
+    },
+    "legislatura_tucuman": {
+      "desde": "2026-11-30",
+      "hasta": "2026-12-15",
+      "nuevos": 0,
+      "vistos": 0
+    },
+    "concejo_smt": {
+      "desde": "2026-11-30",
+      "hasta": "2026-12-15",
+      "nuevos": 0,
+      "vistos": 0
+    }
+  },
+  "fin": "2026-12-15T13:45:56+00:00"
+}

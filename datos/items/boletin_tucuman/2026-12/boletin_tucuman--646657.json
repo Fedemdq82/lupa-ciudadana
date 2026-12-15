@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646657",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2845/7 (SES) del 17/11/2026",
+  "fecha": "2026-12-15",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646657/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2845/7",
+  "organismo": "SES",
+  "sumario_oficial": "DECRETO N° 2.845/7 (SES), del 17/11/2026.  \r\nEXPEDIENTE N° 5440/208-ADM-2026.- \r\nVISTO, que se hace necesario autorizar a los empleados del Departamento General de Policía, Comisario Inspector Lazarte Víctor Marcelo y Oficial Subayudante Serrizuela María Florencia, a trasladarse en misión oficial, vía terrestre, a la Ciudad Autónoma Buenos Aires, el día 18 de noviembre de 2026, con regreso el día 20 de noviembre del mismo año; y \r\nCONSIDERANDO: \r\nQue la misión oficial tiene por objeto que los citados empleados acompañen a una comitiva de 10 Veteranos de Guerra de Malvinas, que participarán el día 19 de noviembre de 2026, en un acto en la sede de la Cancillería Argentina (Ministerio de Relaciones Exteriores, Comercio Internacional y Culto), sito en calle Esmeralda 1212, Retiro, Ciudad Autónoma de Buenos Aires; y los gastos correspondientes al traslado serán cubiertos por dicha comitiva, no implicando erogación para el Estado Provincial por este concepto. \r\nQue la Dirección de Administra",
+  "texto": "DECRETO N° 2845/7 (SES) del 17/11/2026\nBoletin n°: 31.342 - Aviso n°: 276.415 - Fecha Boletín: 15/12/2026\nDECRETO N° 2.845/7 (SES), del 17/11/2026.  \r\nEXPEDIENTE N° 5440/208-ADM-2026.- \r\nVISTO, que se hace necesario autorizar a los empleados del Departamento General de Policía, Comisario Inspector Lazarte Víctor Marcelo y Oficial Subayudante Serrizuela María Florencia, a trasladarse en misión oficial, vía terrestre, a la Ciudad Autónoma Buenos Aires, el día 18 de noviembre de 2026, con regreso el día 20 de noviembre del mismo año; y \r\nCONSIDERANDO: \r\nQue la misión oficial tiene por objeto que los citados empleados acompañen a una comitiva de 10 Veteranos de Guerra de Malvinas, que participarán el día 19 de noviembre de 2026, en un acto en la sede de la Cancillería Argentina (Ministerio de Relaciones Exteriores, Comercio Internacional y Culto), sito en calle Esmeralda 1212, Retiro, Ciudad Autónoma de Buenos Aires; y los gastos correspondientes al traslado serán cubiertos por dicha comitiva, no implicando erogación para el Estado Provincial por este concepto. \r\nQue la Dirección de Administración de la repartición, indica que la repartición policial cuenta con crédito presupuestario, para atender los gastos de viáticos, para el cumplimiento de la presente misión oficial. \r\nQue a efectos de cumplimentar con la aludida misión oficial, se estima procedente el dictado del pertinente instrumento legal. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorízase a los empleados del Departamento General de Policía, Comisario Inspector Lazarte Víctor Marcelo, DNI Nº 27.960.124, y Oficial Subayudante Serrizuela María Florencia, DNI N° 39.699.072, a trasladarse en misión oficial, vía terrestre, a la Ciudad Autónoma Buenos Aires, el día 18 de noviembre de 2026, con regreso el día 20 de noviembre del mismo año, en atención a lo señalado precedentemente. \r\nARTICULO 2º.- Facúltase a la Dirección de Administración del Departamento General de Policía a proveer a los citados empleados los fondos correspondientes para gastos de viáticos. \r\nARTICULO 3°.- El gasto que demande el cumplimiento de lo dispuesto por el Art. 1° del presente Decreto, en concepto de viáticos, será imputado a las partidas presupuestarias específicas con que al efecto cuenta la Unidad de Organización N° 250 (Departamento General de Policía), del Presupuesto General 2026. \r\nARTICULO 4°.- El presente Decreto será refrendado por el señor Ministro de Seguridad. \r\nARTICULO 5°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646657/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2845-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31342,
+    "numero_aviso": 276415,
+    "edicion": "Número 31.342 del martes, 15 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646657",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-15T13:45:39+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646657.html.gz",
+    "sha256": "ca80188ef544d1023e1bcc7cb552638f1a3c8f43814a800c8445478e2235ca5e",
+    "bytes": 7289
+  },
+  "texto_sha256": "387647808be85a450da40ebc35fbec879aa536955fe93414722477891dc147ed",
+  "estado": "descargado"
+}

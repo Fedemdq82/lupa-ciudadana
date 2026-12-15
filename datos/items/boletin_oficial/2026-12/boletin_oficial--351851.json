@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351851",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+  "fecha": "2026-12-15",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351851/20261215",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "",
+  "texto": "En cumplimiento del Art. 32 del Decreto Nº 2183/91, se comunica a terceros interesados la solicitud de inscripción en el Registro Nacional de la Propiedad de Cultivares, de la creación fitogenética de Frutilla (Fragaria x ananassa Duchesne) de nombre MC18 20 obtenida por MASIA CISCAR S.A.\nSolicitante: MASIA CISCAR S.A.\nRepresentante legal: Marcelo Luis Berti\nIng. Agr. Patrocinante: Carlos Marcelo Rossetti\nFundamentación de novedad:\nCaracteres en los que la variedad candidata se diferencia de sus testigos\nExpresión variedad candidata MC18 20\nExpresión variedad inédita A13 26\nPlanta, forma\nGloboso\nGloboso aplanada\nFlor, separación de los pétalos\nSuperpuestos\nEn contacto\nÉpoca de floración\nTemprana\nMedio\nFecha de verificación de estabilidad: 01/08/2020\nSe recibirán las impugnaciones que se presenten dentro de los TREINTA (30) días de aparecido este aviso.\nMariano Alejandro Mangieri, a cargo de Despacho, Dirección Nacional de Registro de Variedades.\ne. 15/12/2026 N° 93912/26 v. 15/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351851",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-15T13:44:25+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--351851.html.gz",
+    "sha256": "450301bac1dcdb625bdbdd542dd9e7e6d9ba3231c27da598215556f004368be2",
+    "bytes": 52941
+  },
+  "texto_sha256": "8ac4aa73261762ad1c13cd84d3f8e836758ee37e58058bbf68a7af5a919f7a1b",
+  "estado": "descargado"
+}
