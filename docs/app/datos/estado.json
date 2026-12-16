@@ -38,9 +38,9 @@
       "donde": "Servidores de GitHub",
       "cuando": "Lunes a viernes, 9:47 (respaldos 11:19 y 14:53)",
       "estado": "ok",
-      "ultima": "2026-12-16T22:13:13Z",
+      "ultima": "2026-12-16T23:36:16Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/49918095357",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/49933177683",
       "proxima": "2026-12-17T12:47:00+00:00",
       "detalle": null
     },
@@ -62,12 +62,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-16T22:13:24Z",
+      "ultima": "2026-12-16T23:09:42Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/49918135231",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/49928551874",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-16T23:10:04+00:00"
+  "generado": "2026-12-16T23:36:49+00:00"
 }
