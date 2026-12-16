@@ -1,5 +1,41 @@
 [
  {
+  "id": "d6100",
+  "camara": "Diputados",
+  "fecha": "2026-12-16",
+  "numero": "3",
+  "titulo": "APARTAMIENTO DE REGLAMENTO SOLICITADO POR LA DIP. DEL PLA, ROMINA.",
+  "tipo": "",
+  "resultado": "NEGATIVO",
+  "mayoria": "",
+  "expedientes": [],
+  "url": "https://votaciones.hcdn.gob.ar/votacion/6100"
+ },
+ {
+  "id": "d6099",
+  "camara": "Diputados",
+  "fecha": "2026-12-16",
+  "numero": "2",
+  "titulo": "APARTAMIENTO DE REGLAMENTO SOLICITADO POR EL DIP. PAULÓN, ESTEBAN.",
+  "tipo": "",
+  "resultado": "NEGATIVO",
+  "mayoria": "",
+  "expedientes": [],
+  "url": "https://votaciones.hcdn.gob.ar/votacion/6099"
+ },
+ {
+  "id": "d6098",
+  "camara": "Diputados",
+  "fecha": "2026-12-16",
+  "numero": "1",
+  "titulo": "APARTAMIENTO DE REGLAMENTO SOLICITADO POR LA DIP. CAMPO, JULIETA.",
+  "tipo": "",
+  "resultado": "NEGATIVO",
+  "mayoria": "",
+  "expedientes": [],
+  "url": "https://votaciones.hcdn.gob.ar/votacion/6098"
+ },
+ {
   "id": "d6091",
   "camara": "Diputados",
   "fecha": "2026-11-27",
