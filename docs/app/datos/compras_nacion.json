@@ -4,9 +4,9 @@
  "anio": 2026,
  "fuente": "https://www.boletinoficial.gob.ar/seccion/tercera",
  "desde": "2026-11-02",
- "buscado": "2026-12-15",
+ "buscado": "2026-12-16",
  "pareto": 0.8,
- "total_ars": 3850420315.47,
+ "total_ars": 3880550736.07,
  "por_rubro": [
   {
    "clave": "obras",
@@ -14,7 +14,7 @@
    "icono": "🏗️",
    "total": 981539124.89,
    "compras": 4,
-   "participacion": 25.5
+   "participacion": 25.3
   },
   {
    "clave": "limpieza",
@@ -22,7 +22,7 @@
    "icono": "🧹",
    "total": 958762239.21,
    "compras": 6,
-   "participacion": 24.9
+   "participacion": 24.7
   },
   {
    "clave": "alquileres",
@@ -30,15 +30,15 @@
    "icono": "🏢",
    "total": 579600000.0,
    "compras": 1,
-   "participacion": 15.1
+   "participacion": 14.9
   },
   {
    "clave": "otros",
    "nombre": "Otras compras",
    "icono": "📦",
-   "total": 379817698.71,
-   "compras": 7,
-   "participacion": 9.9
+   "total": 396739119.31,
+   "compras": 8,
+   "participacion": 10.2
   },
   {
    "clave": "oficina",
@@ -46,7 +46,7 @@
    "icono": "🖨️",
    "total": 346565140.0,
    "compras": 3,
-   "participacion": 9.0
+   "participacion": 8.9
   },
   {
    "clave": "comida",
@@ -54,15 +54,15 @@
    "icono": "🍞",
    "total": 327315000.0,
    "compras": 3,
-   "participacion": 8.5
+   "participacion": 8.4
   },
   {
    "clave": "vehiculos",
    "nombre": "Autos, combustible y transporte",
    "icono": "🚗",
-   "total": 132087300.01,
-   "compras": 2,
-   "participacion": 3.4
+   "total": 145296300.01,
+   "compras": 3,
+   "participacion": 3.7
   },
   {
    "clave": "ropa",
@@ -108,7 +108,7 @@
    "decreto": "Licitación Pública 1/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 15.5,
+   "participacion": 15.4,
    "rubro": "limpieza",
    "rubro_por": "palabras"
   },
@@ -130,7 +130,7 @@
    "decreto": "Licitación Pública 11/26",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 15.1,
+   "participacion": 14.9,
    "rubro": "alquileres",
    "rubro_por": "palabras"
   },
@@ -152,7 +152,7 @@
    "decreto": "Licitación Pública 693/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 9.1,
+   "participacion": 9.0,
    "rubro": "obras",
    "rubro_por": "palabras"
   },
@@ -175,7 +175,7 @@
    "decreto": "Licitación Pública 33/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 9.0,
+   "participacion": 8.9,
    "rubro": "obras",
    "rubro_por": "palabras"
   },
@@ -197,7 +197,7 @@
    "decreto": "Licitación Pública A0KJ000000-0021-LPU24",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 7.7,
+   "participacion": 7.6,
    "rubro": "comida",
    "rubro_por": "palabras"
   },
@@ -263,7 +263,7 @@
    "decreto": "Licitación Pública 0000013/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 5.4,
+   "participacion": 5.3,
    "rubro": "limpieza",
    "rubro_por": "palabras"
   },
@@ -285,7 +285,7 @@
    "decreto": "Contratación Directa Interadministrativa 23/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 5.1,
+   "participacion": 5.0,
    "rubro": "otros",
    "rubro_por": "otros"
   },
@@ -307,7 +307,7 @@
    "decreto": "Licitación Pública 181/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 3.4,
+   "participacion": 3.3,
    "rubro": "vehiculos",
    "rubro_por": "palabras"
   },
@@ -511,6 +511,50 @@
    "en_pareto": false,
    "participacion": 0.4,
    "rubro": "oficina",
+   "rubro_por": "palabras"
+  },
+  {
+   "id": "bo3-2422318",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL NORTE",
+   "procedimiento": "Licitación Pública 13/2026",
+   "objeto": "Sin descripción en el aviso",
+   "fecha_boletin": "16/12/2026",
+   "fecha": "2026-12-16",
+   "aviso": "2422318",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422318/20261216",
+   "adjudicatarios": [
+    "FUEGOTECNIC S.R.L."
+   ],
+   "monto": 16921420.6,
+   "moneda": "ARS",
+   "cita": "por un importe total de PESOS DIECISEIS MILLONES NOVECIENTOS VEINTIUN MIL CUATROCIENTOS VEINTE CON SESENTA CENTAVOS ($16.921.420,60)",
+   "decreto": "Licitación Pública 13/2026",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 0.4,
+   "rubro": "otros",
+   "rubro_por": "otros"
+  },
+  {
+   "id": "bo3-2422316",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL JUNÍN",
+   "procedimiento": "Licitación Pública 0000022/2026",
+   "objeto": "Adquisición de vehículo aéreo no tripulado (vant), accesorios y servicios asociados para esta arca - dirección regional junín",
+   "fecha_boletin": "16/12/2026",
+   "fecha": "2026-12-16",
+   "aviso": "2422316",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422316/20261216",
+   "adjudicatarios": [
+    "GEOBAUEN S.R.L."
+   ],
+   "monto": 13209000.0,
+   "moneda": "ARS",
+   "cita": "$13.209.000.",
+   "decreto": "Licitación Pública 0000022/2026",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 0.3,
+   "rubro": "vehiculos",
    "rubro_por": "palabras"
   },
   {
@@ -1136,6 +1180,22 @@
    "objeto": "Venta Inmueble Santos Dumont Nº 2.677 - CIUDAD AUTÓNOMA DE BUENOS AIRES",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422152/20261211",
    "fecha_boletin": "11/12/2026"
+  },
+  {
+   "id": "bo3-2422317",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL NEUQUÉN",
+   "procedimiento": "Licitación Pública 11/2026",
+   "objeto": "Servicio de mantenimiento Integral, preventivo, correctivo y de reparaciones menores para el edificio de la Agencia Roca (ARCA-DGI)",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422317/20261216",
+   "fecha_boletin": "16/12/2026"
+  },
+  {
+   "id": "bo3-2422319",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL ADUANERA HIDROVÍA",
+   "procedimiento": "Licitación Pública 68/26",
+   "objeto": "Sin descripción en el aviso",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422319/20261216",
+   "fecha_boletin": "16/12/2026"
   }
  ]
 }
