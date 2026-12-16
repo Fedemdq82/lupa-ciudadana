@@ -1,0 +1,31 @@
+{
+  "fuente": "concejo_smt",
+  "id_externo": "5984",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Orden del Día Reunión IX de fecha 17-12-26 con planillas",
+  "fecha": "2026-12-16",
+  "url": "https://hcdtucuman.com.ar/gestor/wp-content/uploads/2026/12/Orden-del-Dia-Reunion-IX-de-fecha-17-12-26-con-planillas.pdf",
+  "jurisdiccion": {
+    "nivel": "municipal",
+    "provincia": "Tucumán",
+    "municipio": "San Miguel de Tucumán"
+  },
+  "norma": null,
+  "organismo": "Concejo Deliberante de San Miguel de Tucumán",
+  "sumario_oficial": null,
+  "texto": null,
+  "url_texto": "https://hcdtucuman.com.ar/gestor/wp-content/uploads/2026/12/Orden-del-Dia-Reunion-IX-de-fecha-17-12-26-con-planillas.pdf",
+  "extra": {
+    "documento": "orden_del_dia",
+    "entrada_wp": 5976
+  },
+  "id": "concejo_smt--5984",
+  "jurisdiccion_clave": "municipal/tucuman/san-miguel-de-tucuman",
+  "descargado": "2026-12-16T19:41:54+00:00",
+  "original": {
+    "ruta": "originales\\concejo_smt\\2026-12\\concejo_smt--5984.pdf.gz",
+    "sha256": "ef8144d10e68915d14dae3e22f8228cfa3e784779646adde8817e465a9461499",
+    "bytes": 2053027
+  },
+  "estado": "descargado"
+}

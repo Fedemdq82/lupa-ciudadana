@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646724",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 4855 (DGC) del 10/12/2026",
+  "fecha": "2026-12-16",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646724/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 4855",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 4855 (DGC) del 10/12/2026\nBoletin n°: 31.343 - Aviso n°: 276.452 - Fecha Boletín: 16/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646724/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-4855-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31343,
+    "numero_aviso": 276452,
+    "edicion": "Número 31.343 del miércoles, 16 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646724",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-16T19:41:30+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646724.html.gz",
+    "sha256": "4a3571fc9eafd4e681868ec7ec578f7869dc13e96e739e1e5215d00bcebfd032",
+    "bytes": 4657
+  },
+  "texto_sha256": "b97613ccc990aeba055123ea4b4ce7e238b5e097218f9f245f31e5cee422fc8c",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 4855 (DGC): DGC"
+  }
+}

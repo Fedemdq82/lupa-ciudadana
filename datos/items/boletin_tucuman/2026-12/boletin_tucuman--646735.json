@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646735",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2929/3 (MEyP) del 18/11/2026",
+  "fecha": "2026-12-16",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646735/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2929/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 2.929/3 (MEyP), del 18/11/2026. \r\nEXPEDIENTE N° 2497/330-S-2026. \r\nVISTO la Semana de la Producción Orgánica, edición 2026, a desarrollarse en la Ciudad Autónoma de Buenos Aires, entre los días 2 y 3 de diciembre de 2026; y \r\nCONSIDERANDO: \r\nQue en el marco de dicho evento se realizarán la 87º reunión de la Comisión Asesora para la Producción Orgánica y el VI Encuentro Federal de Producción Orgánica, con instancias de intercambio sobre las propuestas provinciales e institucionales y la definición de la agenda de trabajo para 2027. Asimismo, se prevé un taller destinado a la presentación de las acciones desarrolladas por las provincias durante el presente año y de las previstas para el próximo ejercicio. \r\nQue a tales fines resulta necesario autorizar a la Subdirectora de Alimentos, Téc. Claudia Karina Lescano, de la Subsecretaría de Desarrollo Productivo, dependiente de la Secretaría de Estado de Producción del Ministerio de Economía y Producción, a trasladarse en misión ofi",
+  "texto": "DECRETO N° 2929/3 (MEyP) del 18/11/2026\nBoletin n°: 31.343 - Aviso n°: 276.467 - Fecha Boletín: 16/12/2026\nDECRETO N° 2.929/3 (MEyP), del 18/11/2026. \r\nEXPEDIENTE N° 2497/330-S-2026. \r\nVISTO la Semana de la Producción Orgánica, edición 2026, a desarrollarse en la Ciudad Autónoma de Buenos Aires, entre los días 2 y 3 de diciembre de 2026; y \r\nCONSIDERANDO: \r\nQue en el marco de dicho evento se realizarán la 87º reunión de la Comisión Asesora para la Producción Orgánica y el VI Encuentro Federal de Producción Orgánica, con instancias de intercambio sobre las propuestas provinciales e institucionales y la definición de la agenda de trabajo para 2027. Asimismo, se prevé un taller destinado a la presentación de las acciones desarrolladas por las provincias durante el presente año y de las previstas para el próximo ejercicio. \r\nQue a tales fines resulta necesario autorizar a la Subdirectora de Alimentos, Téc. Claudia Karina Lescano, de la Subsecretaría de Desarrollo Productivo, dependiente de la Secretaría de Estado de Producción del Ministerio de Economía y Producción, a trasladarse en misión oficial -vía aérea- a la Ciudad Autónoma de Buenos Aires, con salida el 1 de diciembre de 2026 y regreso a la Provincia -por igual medio- el 3 del mismo mes y año. \r\nPor ello y siendo del caso dictar el correspondiente instrumento legal; \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorízase a la Subdirectora de Alimentos, Téc. Claudia Karina Lescano, de la Subsecretaría de Desarrollo Productivo, dependiente de la Secretaría de Estado de Producción del Ministerio de Economía y Producción, a trasladarse en misión oficial -vía aérea- a la Ciudad Autónoma de Buenos Aires, con salida el 1 de diciembre de 2026 y regreso a la Provincia -por igual medio- el 3 del mismo mes y año, en virtud de lo considerado precedentemente. \r\nARTICULO 2°.- Impútase los gastos de viáticos y pasajes que demande la presente misión oficial a las partidas específicas con que a tal fin dispone la Unidad de Organización 406: Subsecretaría de Desarrollo Productivo, en el Presupuesto General Año 2026. \r\nARTICULO 3°.- El presente Decreto será refrendado por el señor Ministro Economía y Producción y firmado por el señor Secretario de Estado de Producción. \r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese,  publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646735/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2929-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31343,
+    "numero_aviso": 276467,
+    "edicion": "Número 31.343 del miércoles, 16 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646735",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-16T19:41:42+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646735.html.gz",
+    "sha256": "2981df948cd979aaa9657e77cd1464a28b2e22646d4f425a1ea13e41a04ec87e",
+    "bytes": 7058
+  },
+  "texto_sha256": "99d647e2791e88629d847c49939f20b0f2621aa27f91a08ee3b25057178fa92e",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2929/3 (MEyP): Autorízase a la Subdirectora de Alimentos, Téc. Claudia Karina Lescano, de la Subsecretaría de Desarrollo Productivo, dependiente de la Secretaría de Estado de…"
+  }
+}

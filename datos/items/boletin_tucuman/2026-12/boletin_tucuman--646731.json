@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646731",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 555 (DPJ) del 14/12/2026",
+  "fecha": "2026-12-16",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646731/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 555",
+  "organismo": "DPJ",
+  "sumario_oficial": "DIRECCION DE PERSONAS JURIDICAS. RESOLUCION Nº 555/2026-DPJ, del 14/12/2026.\r\nVISTO:\r\nEl Expediente Nº 3350/211-A-2026 y agregados mediante el cual la Entidad denominada “ASOCIACION CIVIL DE BOMBEROS VOLUNTARIOS Y CUERPO DE RESCATE LOS AGUIRRE”, con domicilio declarado en la localidad de San Miguel de Tucumán, Dpto. Capital, Provincia de Tucumán, solicita ante este organismo la autorización para funcionar como Persona Jurídica y;\r\nCONSIDERANDO:\r\nQue corre agregada la documentación de trámite pertinente, entre ellos el instrumento público constitutivo de la entidad (Fs. 173 a 175 en doble faz y Fs. 176) en expediente 3350/211-A-2026, con Estatuto Propio (Fs. 149 a 168) en expediente 3350/211-A-2026.-\r\nQue conforme lo informado por el Área de Asociaciones Civiles, legal y Dirección se ha verificado el cumplimiento de los requisitos legales, normativos y formales establecidos.-\r\nQue en consecuencia, en virtud de lo dispuesto por el Art. 169 y concordantes del Código Civil y Comercial de l",
+  "texto": "RESOLUCIONES N° 555 (DPJ) del 14/12/2026\nBoletin n°: 31.343 - Aviso n°: 276.459 - Fecha Boletín: 16/12/2026\nDIRECCION DE PERSONAS JURIDICAS. RESOLUCION Nº 555/2026-DPJ, del 14/12/2026.\r\nVISTO:\r\nEl Expediente Nº 3350/211-A-2026 y agregados mediante el cual la Entidad denominada “ASOCIACION CIVIL DE BOMBEROS VOLUNTARIOS Y CUERPO DE RESCATE LOS AGUIRRE”, con domicilio declarado en la localidad de San Miguel de Tucumán, Dpto. Capital, Provincia de Tucumán, solicita ante este organismo la autorización para funcionar como Persona Jurídica y;\r\nCONSIDERANDO:\r\nQue corre agregada la documentación de trámite pertinente, entre ellos el instrumento público constitutivo de la entidad (Fs. 173 a 175 en doble faz y Fs. 176) en expediente 3350/211-A-2026, con Estatuto Propio (Fs. 149 a 168) en expediente 3350/211-A-2026.-\r\nQue conforme lo informado por el Área de Asociaciones Civiles, legal y Dirección se ha verificado el cumplimiento de los requisitos legales, normativos y formales establecidos.-\r\nQue en consecuencia, en virtud de lo dispuesto por el Art. 169 y concordantes del Código Civil y Comercial de la Nación, Art. 4 Inc. 1, Art. 11 inc. 1 Ley N° 8367 y su modificatoria por Ley 8884 y Dcto. Reglamentario N° 2942/1- FE;\r\n\r\nLA DIRECCIÓN DE PERSONAS JURÍDICAS\r\nRESUELVE:\r\n\r\nARTÍCULO 1º: APRUEBESE la constitución y el Estatuto Propio de la entidad “ASOCIACION CIVIL DE BOMBEROS VOLUNTARIOS Y CUERPO DE RESCATE LOS AGUIRRE”, con domicilio declarado en la localidad de San Miguel de Tucumán, Dpto. Capital, Provincia de Tucumán, en mérito a lo precedentemente considerado.-\r\nARTÍCULO 2º: OTORGUESE expresamente a la mencionada Asociación autorización estatal para funcionar y actuar como Persona Jurídica.-\r\nARTICULO 3°: DETERMINESE que el texto del Estatuto obrante a Fs. 149 a 168 en expediente 3350/211-A-2026 y que las fotocopias del instrumento constitutivo obrante a Fs. 177 a 180 en doble faz del expediente 3350/211-A-2026 aprobado por el Art. 1° de la presente serán firmadas y selladas por el Sr. Director de este organismo de control.-\r\nARTÍCULO 4º: INDIQUESE a la entidad que deberá proceder a solicitar ante este organismo la\r\nindividualización y rubrica de los libros sociales obligatorios dentro del plazo de 90 días corridos de notificada la presente.-\r\nARTICULO 5°: ORDENESE a las autoridades de la entidad que deberán acreditar ante esta DPJ la obtención del C.U.I.T. institucional, dentro del plazo de hasta 30 días hábiles de publicada la presente resolución en Boletín Oficial.\r\nARTÍCULO 6º: Notifíquese, publíquese en el Boletín Oficial, Regístrese y oportunamente archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646731/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-555-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31343,
+    "numero_aviso": 276459,
+    "edicion": "Número 31.343 del miércoles, 16 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646731",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-16T19:41:34+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646731.html.gz",
+    "sha256": "d39db80dde94f53a8d3e06d730eebcbd172d4f8f64c1745674ab785e8299cc93",
+    "bytes": 7253
+  },
+  "texto_sha256": "c7aa6ce89d9166c55b12691abcf82e337769e5414d55c6026bf88e34381beba8",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Trámite de una asociación o fundación",
+    "regla": "otorgase (la )?personeria|apruebase la constitucion|apruebese la constitucion|aprobar la constitucion|apruebanse los estatutos|apruebase el estatuto|apruebase la reforma (del|de) estatuto",
+    "decidio": "reglas",
+    "resumen": "Resolución 555 (DPJ): APRUEBESE la constitución y el Estatuto Propio de la entidad “ASOCIACION CIVIL DE BOMBEROS VOLUNTARIOS Y CUERPO DE RESCATE LOS AGUIRRE”, con domicilio declarad…",
+    "fecha": "2026-12-16T19:41:57+00:00"
+  }
+}

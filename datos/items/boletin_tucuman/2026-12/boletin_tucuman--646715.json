@@ -1,0 +1,37 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646715",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 4312 (IPVYDU) del 14/10/2026",
+  "fecha": "2026-12-16",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646715/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 4312",
+  "organismo": "IPVYDU",
+  "sumario_oficial": "IPVyDU. RESOLUCION N° 004312, del 14/10/2026. Expte. N° 101008/440-2012.\r\nVISTO, estas actuaciones relacionadas con la vivienda identificada como MANZANA P - CASA 08 DEL PLAN \"240 VIVIENDAS E INFRAESTRUCTURA EN SAN MIGUEL DE TUCUMAN\"; y\r\nCONSIDERANDO:\r\nQue, la mencionada vivienda fue adjudicada, mediante Resolución N° 3894/2001 a la Señora Medina, Berta Guillermina. \r\nQue, a fs. 16 obra Resolución N° 02557/2013, mediante la cual se revoca la Resolución N° 3894/2001, únicamente en lo que respecta a la Señora Medina, por la causal de Falta de Pago. \r\nQue, a fs. 22 obra Acta Comparendo suscripta por la Señora Medina, la cual es tomada como formal Recurso de Reconsideración en contra de la Resolución N° O2557/2013, comprometiéndose a abonar el total de la deuda. \r\nQue, a fs. 32 y fs. 32 vta. el Departamento Recursos Financieros informa, que tras nueva intimación se constata que no se subsanó la situación de mora. \r\nQue, se ha actualizado la deuda y la misma asciende a la suma de $ 862.947,",
+  "texto": "RESOLUCIONES N° 4312 (IPVYDU) del 14/10/2026\nBoletin n°: 31.343 - Aviso n°: 276.409 - Fecha Boletín: 16/12/2026\nIPVyDU. RESOLUCION N° 004312, del 14/10/2026. Expte. N° 101008/440-2012.\r\nVISTO, estas actuaciones relacionadas con la vivienda identificada como MANZANA P - CASA 08 DEL PLAN \"240 VIVIENDAS E INFRAESTRUCTURA EN SAN MIGUEL DE TUCUMAN\"; y\r\nCONSIDERANDO:\r\nQue, la mencionada vivienda fue adjudicada, mediante Resolución N° 3894/2001 a la Señora Medina, Berta Guillermina. \r\nQue, a fs. 16 obra Resolución N° 02557/2013, mediante la cual se revoca la Resolución N° 3894/2001, únicamente en lo que respecta a la Señora Medina, por la causal de Falta de Pago. \r\nQue, a fs. 22 obra Acta Comparendo suscripta por la Señora Medina, la cual es tomada como formal Recurso de Reconsideración en contra de la Resolución N° O2557/2013, comprometiéndose a abonar el total de la deuda. \r\nQue, a fs. 32 y fs. 32 vta. el Departamento Recursos Financieros informa, que tras nueva intimación se constata que no se subsanó la situación de mora. \r\nQue, se ha actualizado la deuda y la misma asciende a la suma de $ 862.947,94 (Pesos Ochocientos Sesenta y Dos Mil Novecientos Cuarenta y Siete con 94/100).\r\nQue, de acuerdo a lo dictaminado por el Departamento Recupero de Viviendas a fs. 33, en fecha 11/08/2026 corresponde dictar el instrumento legal pertinente que Rechace el Recurso incoado por la Señora Medina.\r\nPor ello:\r\n\r\nLA INTERVENCION DEL INSTITUTO PROVINCIAL DE VIVIENDA Y DESARROLLO URBANO DE TUCUMAN\r\nRESUELVE\r\n\r\nArt.1°.- RECHAZAR el Recurso de Reconsideración interpuesto por la Señora Medina, Berta Guillermina DNI N° 10.016.588, en contra de la Resolución N° 02557/2013 correspondiente a la vivienda identificada como MANZANA P - CASA 08 DEL PLAN “240 VIVIENDAS E INFRAESTRUCTURA EN SAN MIGUEL DE TUCUMAN\", en un todo de acuerdo a los considerandos de la presente Resolución.\r\nArt.2°.-COMUNICAR a la interesada. Áreas y Departamentos de este Instituto, a los fines que a cada uno les competa. Cumplido, PASE a la Dirección del Área de Recupero y Regularización Dominial a sus efectos.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646715/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-4312-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31343,
+    "numero_aviso": 276409,
+    "edicion": "Número 31.343 del miércoles, 16 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646715",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-16T19:41:27+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646715.html.gz",
+    "sha256": "cb8d9cd9c45fe1bb187621f21558191a1d5bdaac38d824e37d8c65060bf5ff7f",
+    "bytes": 6628
+  },
+  "texto_sha256": "87347d00c164d7a6b98fd0fe764c485cfdf87307ceb9c15fa9a0a6fba77bea48",
+  "estado": "duplicado",
+  "duplicado_de": "boletin_tucuman--646650"
+}

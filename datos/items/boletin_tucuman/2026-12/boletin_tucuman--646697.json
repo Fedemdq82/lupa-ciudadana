@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646697",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 4846 (DGC) del 10/12/2026",
+  "fecha": "2026-12-16",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646697/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 4846",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 4846 (DGC) del 10/12/2026\nBoletin n°: 31.343 - Aviso n°: 276.450 - Fecha Boletín: 16/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646697/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-4846-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31343,
+    "numero_aviso": 276450,
+    "edicion": "Número 31.343 del miércoles, 16 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646697",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-16T19:41:17+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646697.html.gz",
+    "sha256": "618f89975a32fc4984289530a9c398008653fb6aed9b9608c0354d624e2d982e",
+    "bytes": 4657
+  },
+  "texto_sha256": "8a5b43e75660ffecaa9e773cd32e67d48342fb461adf46206dd2016bb6a9ae4c",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 4846 (DGC): DGC"
+  }
+}

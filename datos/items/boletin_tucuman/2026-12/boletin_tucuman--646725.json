@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646725",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 4857 (DGC) del 10/12/2026",
+  "fecha": "2026-12-16",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646725/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 4857",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 4857 (DGC) del 10/12/2026\nBoletin n°: 31.343 - Aviso n°: 276.454 - Fecha Boletín: 16/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646725/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-4857-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31343,
+    "numero_aviso": 276454,
+    "edicion": "Número 31.343 del miércoles, 16 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646725",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-16T19:41:31+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646725.html.gz",
+    "sha256": "5eb3747e8cdd9e417d4b452dfa5676202ca174314329ece1e9309ccc9675eb11",
+    "bytes": 4657
+  },
+  "texto_sha256": "8a3595680ffa09b4cdd86917d7c20c8e2e7ecd7d478cb6b14d24693d126b3149",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 4857 (DGC): DGC"
+  }
+}

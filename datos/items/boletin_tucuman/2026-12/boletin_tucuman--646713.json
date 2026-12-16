@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646713",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2572/14 (MGyJ) del 19/10/2026",
+  "fecha": "2026-12-16",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646713/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2572/14",
+  "organismo": "MGyJ",
+  "sumario_oficial": "DECRETO N° 2.572/14 (MGyJ), del 19/10/2026. \r\nEXPEDIENTE N° 1108/200-O-2026.- \r\nVISTO, la presentación efectuada por la Organización Social \"RED COMUNITARIA\", mediante la cual solicitan se otorgue un subsidio a las 349 (trescientas cuarenta y nueve) personas que indican en el listado adjunto a la misma, y \r\nCONSIDERANDO: \r\nQue intervienen la Dirección General de Presupuesto de la Provincia y la Asesoría Letrada del Ministerio de Gobierno y Justicia. \r\nQue el Gobierno de la Provincia considera procedente brindar la asistencia económica solicitada, en la medida que las posibilidades del Estado así lo permitan. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Otórgase a las 349 (trescientas cuarenta y nueve) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto, a requerimiento de la Organización Social \"RED COMUNITARIA\", un subsidio por los montos que en cada caso se indica, quedando facultada la Direcci",
+  "texto": "DECRETO N° 2572/14 (MGyJ) del 19/10/2026\nBoletin n°: 31.343 - Aviso n°: 276.474 - Fecha Boletín: 16/12/2026\nDECRETO N° 2.572/14 (MGyJ), del 19/10/2026. \r\nEXPEDIENTE N° 1108/200-O-2026.- \r\nVISTO, la presentación efectuada por la Organización Social \"RED COMUNITARIA\", mediante la cual solicitan se otorgue un subsidio a las 349 (trescientas cuarenta y nueve) personas que indican en el listado adjunto a la misma, y \r\nCONSIDERANDO: \r\nQue intervienen la Dirección General de Presupuesto de la Provincia y la Asesoría Letrada del Ministerio de Gobierno y Justicia. \r\nQue el Gobierno de la Provincia considera procedente brindar la asistencia económica solicitada, en la medida que las posibilidades del Estado así lo permitan. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Otórgase a las 349 (trescientas cuarenta y nueve) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto, a requerimiento de la Organización Social \"RED COMUNITARIA\", un subsidio por los montos que en cada caso se indica, quedando facultada la Dirección de Administración del Ministerio de Gobierno y Justicia, a emitir la correspondiente Orden de Pago, por la suma total de $ 52.350.000 (pesos cincuenta y dos millones trescientos cincuenta mil), con la finalidad señalada precedentemente. \r\nARTICULO 2°.- Impútase el gasto que demande el presente Decreto a la Jurisdicción 11 - SAF MGJ - DIR. ADM. MIN. GOB Y JUSTICIA - Programa 11 - Unidad de Organización 230 - Ministerio de Gobierno y Justicia - Finalidad/Función 131 - Subprograma 00 - Proyecto 00 - Actividad 01 - Financiamiento 10 - Recurso del Tesoro General de la Provincia - Subparcial 514 - Ayudas Sociales a Personas, la suma de $ 52.350.000 - Presupuesto General Vigente. \r\nARTICULO 3°.- Establécese que el pago se hará efectivo a través del Banco Macro S.A.- Cta. Cte. Bancaria N° 360000200983734 - Subsidios del Banco Macro S.A, conforme a la Solicitud de Adhesión al Servicio de Pago suscripta con el Banco Macro S.A. en virtud del Decreto N° 106/14 de fecha 18 de Enero 2024, no implicando erogación alguna, en concepto de comisión del servicio para la provincia. \r\nARTICULO 4°.- El presente decreto será refrendado por el señor Ministro de Gobierno y Justicia.  \r\nARTICULO 5°.- Dése al Registro Oficial de Leyes, y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646713/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2572-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31343,
+    "numero_aviso": 276474,
+    "edicion": "Número 31.343 del miércoles, 16 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646713",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-16T19:41:41+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646713.html.gz",
+    "sha256": "3bc1ca6988aa96748b708356ff8148b2113722b688f7bbe64b2698aaad2d6af0",
+    "bytes": 7294
+  },
+  "texto_sha256": "3be56919b5b217fa9056e5df703723a2ad8c540487d65a2299b11969728d5407",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2572/14 (MGyJ): Otórgase a las 349 (trescientas cuarenta y nueve) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decr…"
+  }
+}
