@@ -1,0 +1,45 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351900",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición 74/2026 - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL MENDOZA",
+  "fecha": "2026-12-16",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351900/20261216",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición 74/2026",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL MENDOZA",
+  "sumario_oficial": "DI-2026-74-E-ARCA-DIRMEN#SDGOPII",
+  "texto": "3A. Sección, Mendoza, 30/11/2026\nVISTO la necesidad de establecer el régimen de reemplazos en el ámbito de la DIRECCIÓN REGIONAL MENDOZA (DI RMEN); y\nCONSIDERANDO\nQue en el marco de la Instrucción General IG-2026 SDG ADM se estableció el procedimiento de designación, registración y notificación de régimen de reemplazos.\nQue por razones funcionales y operativas, resulta necesario establecer el Régimen de Reemplazos para casos de ausencia o impedimento de las jefaturas correspondiente a las estructuras del articulado.\nQue en ejercicio de las facultades conferidas por la Disposición DI-2026-50-E-ARCA-ARCA del 22 de abril de 2026, se procede a disponer en consecuencia.\nPor ello,\nLA DIRECTORA (INT.) DE LA DIRECCIÓN REGIONAL MENDOZA DE LA DIRECCIÓN GENERAL IMPOSITIVA\nDISPONE:\nARTÍCULO 1°: Establecer el Régimen de Reemplazos para casos de ausencia u otro impedimento de las jefaturas correspondiente a las estructuras que se detallan a continuación, el que quedará establecido de la siguiente forma:\nCUIL\nAPELLIDO Y NOMBRE\nDESCRIPCIÓN DE LA ESTRUCTURA QUE REEMPLAZA\nFUNCIÓN DE REEMPLAZO\n27310289057\nCUSIMANO, MARIANELA\nSEC. JUICIOS UNIVERSALES (DI RMEN)\nPRIMER REEMPLAZO\n27355119454\nCORCULL CANGIANI, DANIELA CRISTINA\nSEC. JUICIOS UNIVERSALES (DI RMEN)\nSEGUNDO REEMPLAZO\n27293264525\nBAGLINI, VERONICA\nSEC. JUICIOS UNIVERSALES (DI RMEN)\nTERCER REEMPLAZO\n27280053703\nBUSTOS FUNES, MARIA GUADALUPE\nSEC. PENAL TRIBUTARIO (DI RMEN)\nPRIMER REEMPLAZO\n27364168360\nHODAR, AMPARO\nSEC. PENAL TRIBUTARIO (DI RMEN)\nSEGUNDO REEMPLAZO\n27255640254\nTORNABENE, SILVINA\nSEC. PENAL TRIBUTARIO (DI RMEN)\nTERCER REEMPLAZO\nARTICULO 2°: Hacer saber al personal que el presente acto no agota la vía administrativa y que contra el mismo podrán interponer recurso de reconsideración y/o jerárquico, de conformidad con lo establecido por los artículos 84, 90 y cctes. del Reglamento de Procedimientos Administrativos - Decreto 1759/72 - t.o. 2017; dentro del plazo de VEINTE (20) o TREINTA (30) días hábiles administrativos, respectivamente, computándose ambos plazos a partir del día siguiente de la notificación del presente.\nARTÍCULO 3°: Comuníquese, notifíquese a los interesados, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL para su publicación en el Boletín Oficial y archívese\nSandra Betina Reichel\ne. 16/12/2026 N° 94206/26 v. 16/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-74-2026",
+    "rubro": "DISPOSICIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351900",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-16T05:16:27+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351900.html.gz",
+    "sha256": "bc73c23e19e51dc302f17be4ee90d50a79b6ddd092246e717ff5e7ae95b073b2",
+    "bytes": 55336
+  },
+  "texto_sha256": "a7e45f63349ca588694fb67d593af887f4b740a91d1ba9303a2a6617538b06d3",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 2,
+    "senales": [
+      "impuestos",
+      "derechos"
+    ],
+    "resumen": "Disposición 74/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL MENDOZA): Establecer el Régimen de Reemplazos para casos de ausencia u otro impedimento de las jefaturas correspondiente a las estructuras que se detallan a continuación…"
+  }
+}

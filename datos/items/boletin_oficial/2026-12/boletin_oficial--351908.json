@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351908",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+  "fecha": "2026-12-16",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351908/20261216",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+  "sumario_oficial": "",
+  "texto": "Se comunica a todos los agentes y participantes del MERCADO ELÉCTRICO MAYORISTA (MEM), de acuerdo con lo establecido en el Anexo 31 de la Resolución ex-SE 137/92, sus modificatorias y complementarias, que la firma GAUCHO ENERGY COMERCIALIZADORA S.A. ha presentado su solicitud para ser reconocida y habilitada como participante de dicho mercado en la condición de COMERCIALIZADOR.\nLa presente solicitud se tramita bajo el expediente EX-2026-114295753- -APN-DGDA#MEC, EX-2026-113433195- -APN-DGDA#MEC y EX-2026-116391929- -APN-DGDA#MEC en tramitación conjunta. El plazo para la presentación de objeciones u oposiciones es de diez (10) días corridos a partir de la fecha de la presente publicación.\nMarcelo Daniel Positino, Director Nacional, Dirección Nacional de Regulación y Desarrollo del Sector Eléctrico.\ne. 16/12/2026 N° 94056/26 v. 16/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351908",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-16T05:16:42+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351908.html.gz",
+    "sha256": "32f8035b38f525c74c36c3b618ec3b648d1616667df6af79f79f47b3f680e6fb",
+    "bytes": 52796
+  },
+  "texto_sha256": "1b88b75a39615c3011d4ac20f6129dfb9e8ebd6739ce96ba19aaed98d2d2beb2",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA): Aviso Oficial - MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+    "fecha": "2026-12-16T05:18:05+00:00"
+  }
+}

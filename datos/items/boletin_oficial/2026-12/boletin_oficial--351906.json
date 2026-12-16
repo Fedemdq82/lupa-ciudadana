@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351906",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - MINISTERIO DE ECONOMÍA - SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA",
+  "fecha": "2026-12-16",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351906/20261216",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "MINISTERIO DE ECONOMÍA - SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA",
+  "sumario_oficial": "",
+  "texto": "La SECRETARÍA de AGRICULTURA, GANADERIA y PESCA de la Nación publica la solicitud de registro para la Indicación Geográfica (IG) Queso Banquete Tandil efectuada por la Asociación Civil Cluster Quesero de Tandil, con el propósito de promover, defender y proteger la actividad y el sistema de producción. El Queso conocido como Banquete elaborado en Tandil se distingue porque posee sabor láctico característico a manteca, suave y ligeramente salado; dulce característico y aroma poco acentuado; de color blanco amarillento. Su textura es compacta, lisa, no granulosa, elástica; puede presentar aberturas mecánicas y algunos ojos pequeños; se destaca su forma característica de paralelepípedo rectangular.\nEl área delimitada para la IG es el partido de Tandil que se encuentra ubicado en el sudeste de la provincia de Buenos Aires.\nPodrán acceder al reconocimiento todos los productores situados en el área definida para la IG que cumplen con el protocolo de calidad establecido. De conformidad con lo determinado por el artículo 19 de la Ley N° 25.380 y su similar N° 25.966, toda persona humana o jurídica que justifique un interés legítimo y estimare que algunos de los requisitos establecidos por la norma no han sido debidamente cumplidos, podrá formular oposición al registro por escrito y en forma fundada ante la Autoridad de Aplicación dentro de los treinta (30) días siguientes a la presente publicación.\nEmanuel Alejandro Ferloni, Coordinador, Dirección de Gestión Documental de Agricultura, Ganadería y Pesca.\ne. 16/12/2026 N° 94268/26 v. 16/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351906",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-16T05:16:39+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351906.html.gz",
+    "sha256": "6f756e6265e30093b60617b9f3ec4737c8582fd2f2a3565c32716147d5d21789",
+    "bytes": 53609
+  },
+  "texto_sha256": "481ce0559ba991891ab0ff85e3fc985a4f76ca6c8fbebc5dc8a696d3b461358d",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (MINISTERIO DE ECONOMÍA - SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA): de la Ley N° 25.380 y su similar N° 25.966, toda persona humana o jurídica que justifique un interés legítimo y estimare que algunos de los requisitos establec…",
+    "fecha": "2026-12-16T05:18:05+00:00"
+  }
+}

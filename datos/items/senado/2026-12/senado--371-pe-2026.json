@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "371-PE-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Remite mensaje n° 51/26 que comunica el dictado del decreto de necesidad y urgencia nº 1428/26, que autoríza el despliegue de medios y personal de fuerzas nacionales para la participación en el ejercicio \"operación dragón\" (\"dragão\"/ex-\"uanfex\"), a llevarse a cabo en el",
+  "fecha": "2026-12-15",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/371.26/PE/DC",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 371-PE-2026 (DC)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "JEFATURA DE GABINETE: REMITE MENSAJE N° 51/26 QUE COMUNICA EL DICTADO DEL DECRETO DE NECESIDAD Y URGENCIA Nº 1428/26, QUE AUTORÍZA EL DESPLIEGUE DE MEDIOS Y PERSONAL DE FUERZAS NACIONALES PARA LA PARTICIPACIÓN EN EL EJERCICIO \"OPERACIÓN DRAGÓN\" (\"DRAGÃO\"/EX-\"UANFEX\"), A LLEVARSE A CABO EN EL",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "371-PE-2026",
+    "tipo_proyecto": "DC",
+    "autor": "JEFATURA DE GABINETE",
+    "exp_hcd": null
+  },
+  "id": "senado--371-pe-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-16T05:17:51+00:00",
+  "estado": "descargado"
+}

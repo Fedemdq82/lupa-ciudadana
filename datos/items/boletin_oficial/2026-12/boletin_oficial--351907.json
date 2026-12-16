@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351907",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - MINISTERIO DE ECONOMÍA - SECRETARÍA DE TRANSPORTE",
+  "fecha": "2026-12-16",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351907/20261216",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "MINISTERIO DE ECONOMÍA - SECRETARÍA DE TRANSPORTE",
+  "sumario_oficial": "",
+  "texto": "EDICTO\nEn cumplimiento de lo dispuesto en la Resolución N° 55 del 7 de agosto de 2026 de la SECRETARÍA DE TRANSPORTE del MINISTERIO DE ECONOMÍA, se hace saber a los interesados que la propuesta de modificación del servicio, conjuntamente con sus antecedentes y demás documentación pertinente, se encuentra disponible para su consulta en el sitio web oficial de la Secretaría de Transporte (https://www.argentina.gob.ar/transporte).\nAsimismo, se informa que toda persona humana o jurídica, pública o privada, podrá presentar sus opiniones, observaciones y/o sugerencias respecto de la presente propuesta, las cuales tendrán carácter no vinculante en el plazo de CINCO (5) días hábiles administrativos contados a partir del día siguiente al de la publicación del presente edicto, mediante presentación ingresada únicamente a través del sitio web oficial de la Secretaría de Transporte (https://www.argentina.gob.ar/transporte).\nEXPEDIENTE N°: EX-2026-104360135- -APN-DGDA#MEC\nIDENTIFICACIÓN DEL SOLICITANTE: TRANSPORTE ESCALADA S.A. DE TRANSPORTES\nEMPRESA INVOLUCRADA: TRANSPORTE ESCALADA S.A. DE TRANSPORTES\nLÍNEA INVOLUCRADA: 169\nDESCRIPCIÓN SINTÉTICA DE LA MODIFICACIÓN: supresión total recorrido B; cambio de recorrido, prolongación y cambio de cabecera en los recorridos A (denominación actual coincidente con la proyectada) y C (denominado proyectado B); recorrido proyectado C sobre recorrido proyectado A y recorrido proyectado D sobre recorrido proyectado B, variación de frecuencias de los servicios y variación de parque móvil.\nMODIFICACIONES:\nLink al proyecto de trazado de la línea N° 169:\nhttps://www.google.com/maps/d/u/1/edit?mid=1tcTkm4hzKmF7Hqx7Om3N7P1YUYWoFT0&usp=sharing\nPARQUE MÓVIL PROYECTADO:\nMÁXIMO: CINCUENTA Y CUATRO (54) vehículos.\nMÍNIMO: TREINTA Y OCHO (38) vehículos.\nMariano Ignacio Plencovich, Secretario.\ne. 16/12/2026 N° 94401/26 v. 16/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351907",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-16T05:16:41+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351907.html.gz",
+    "sha256": "937fd0a37d4fc15cbe0e07a405bd708d32cf08a122ded452f42eb42ac2a00e1a",
+    "bytes": 53831
+  },
+  "texto_sha256": "069ca89aed5662c381a8e1779a45f5dd2a79a2bed621ffcdf1c5c5afd68c37e5",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (MINISTERIO DE ECONOMÍA - SECRETARÍA DE TRANSPORTE): Aviso Oficial - MINISTERIO DE ECONOMÍA - SECRETARÍA DE TRANSPORTE",
+    "fecha": "2026-12-16T05:18:05+00:00"
+  }
+}

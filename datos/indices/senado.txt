@@ -19,3 +19,4 @@ senado--2100-s-2026
 senado--2099-s-2026
 senado--2098-s-2026
 senado--2097-s-2026
+senado--371-pe-2026

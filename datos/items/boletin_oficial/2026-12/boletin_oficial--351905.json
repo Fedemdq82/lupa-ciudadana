@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351905",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+  "fecha": "2026-12-16",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351905/20261216",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "",
+  "texto": "En cumplimiento del Art. 32 del Decreto N° 2183/91, se comunica a terceros interesados que, en relación con el aviso publicado en el Boletín Oficial N° 79111/24 de fecha 6 de noviembre de 2024 referido a la inscripción del cultivar denominado CRYSTAL MED AUTO, el solicitante de la inscripción del cultivar ha informado que la variedad corresponde a la especie Cannabis (Cannabis sativa L.), rectificando lo informado en el aviso mencionado.\nSe recibirán las impugnaciones que se presentan dentro de los Diez (10) días de aparecido este comunicado.\nMariano Alejandro Mangieri, a cargo de Despacho, Dirección Nacional de Registro de Variedades.\ne. 16/12/2026 N° 94182/26 v. 16/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351905",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-16T05:16:35+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351905.html.gz",
+    "sha256": "1e5dded4ca979846bd0767f03cd67878a4057471d414bb24a681c6109550fa0c",
+    "bytes": 52368
+  },
+  "texto_sha256": "8e298aadd072846efee2108d9ec764c63632296e154ceb6367e6b15529037b1d",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE SEMILLAS): Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+    "fecha": "2026-12-16T05:18:05+00:00"
+  }
+}
