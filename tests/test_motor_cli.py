@@ -51,3 +51,27 @@ def test_limite_de_uso_revierte(motor_cli_activo):
     params.pop("output_config")  # sin esquema, el falso mira el texto y simula el límite
     lotes._enviar_cli("clasificar", [(r["id"], params, {})])
     assert almacen.buscar(r["id"])["estado"] == "descargado"
+
+
+def test_registro_de_uso_cuenta_la_cache(motor_cli_activo):
+    item = Item(fuente="cli_cache", id_externo="1", tipo="norma_vigente", titulo="Ley 2/2026",
+                fecha="2026-12-07", url="https://ejemplo.gob.ar")
+    almacen.guardar_item(item)
+    clasificar.enviar()
+    ruta = sorted((almacen.RAIZ / "costos").glob("*.json"))[-1]
+    fila = almacen.leer(ruta)[-1]
+    assert fila["lote"].startswith("claude-code-")
+    assert fila["tokens_entrada"] == fila["solicitudes"] * (500 + 2000 + 8000)
+    assert fila["tokens_cache_lectura"] == fila["solicitudes"] * 8000
+    assert fila["usd_estimado"] == 0  # la suscripción no se cobra por token
+    assert fila["usd_equivalente_api"] > 0
+
+
+def test_uso_de_precio_de_cache():
+    from types import SimpleNamespace
+    u = SimpleNamespace(input_tokens=1_000_000, cache_read_input_tokens=1_000_000,
+                        cache_creation_input_tokens=1_000_000, output_tokens=0)
+    r = lotes.uso_de("claude-sonnet-5-5", u)
+    assert r["entrada"] == 3_000_000
+    assert r["usd"] == r["usd_api"] == pytest.approx(2.00 * (1 + 0.1 + 1.25))
+    assert lotes.uso_de("claude-sonnet-5-5", u, suscripcion=True)["usd"] == 0
