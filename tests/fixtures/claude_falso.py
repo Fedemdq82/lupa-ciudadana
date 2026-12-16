@@ -14,7 +14,8 @@ if "--json-schema" in args:
     else:
         salida = {}
     print(json.dumps({"type": "result", "is_error": False, "result": "", "structured_output": salida,
-                      "usage": {"input_tokens": 500, "output_tokens": 50}}))
+                      "usage": {"input_tokens": 500, "cache_creation_input_tokens": 2000,
+                                "cache_read_input_tokens": 8000, "output_tokens": 50}}))
 elif "LIMITE" in entrada:
     print(json.dumps({"type": "result", "is_error": True, "api_error": "usage_limit_reached",
                       "result": "You've hit your session limit"}))

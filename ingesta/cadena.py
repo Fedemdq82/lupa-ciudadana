@@ -50,13 +50,7 @@ VERSION_CADENA = "3pasos-v1"
 ENV_BARATO = "LUPA_MODELO_BARATO"
 ENV_PRINCIPAL = "LUPA_MODELO_PRINCIPAL"
 
-# Precios por millón de tokens (entrada, salida), tarifa estándar en US$ (sin
-# descuento de lote: la cadena hace pedidos sincrónicos).
-PRECIOS = {
-    "claude-haiku-5-5": (0.10, 0.50),
-    "claude-sonnet-5-5": (2.00, 10.00),
-    "claude-opus-5-5": (4.00, 20.00),
-}
+# Los precios y el cálculo de uso están en lotes.uso_de.
 
 
 class ErrorPaso(Exception):
@@ -122,12 +116,11 @@ class Registro:
     llamadas: list[dict] = field(default_factory=list)
 
     def anotar(self, paso: str, params: dict, msg) -> None:
-        uso = getattr(msg, "usage", None)
-        tin = getattr(uso, "input_tokens", 0) or 0
-        tout = getattr(uso, "output_tokens", 0) or 0
-        pin, pout = PRECIOS.get(params["model"], (0, 0))
-        self.llamadas.append({"paso": paso, "modelo": params["model"], "entrada": tin, "salida": tout,
-                              "usd": round((tin * pin + tout * pout) / 1e6, 6)})
+        from .lotes import uso_de
+        # La cadena hace pedidos sincrónicos: tarifa estándar, sin descuento de lote.
+        uso = uso_de(params["model"], getattr(msg, "usage", None),
+                     suscripcion=getattr(msg, "motor", None) == "claude_code")
+        self.llamadas.append({"paso": paso, **uso})
 
     @property
     def usd(self) -> float:
@@ -486,6 +479,9 @@ def procesar_item(r: dict, motor: Motor | None = None, aj: Ajustes | None = None
                    "modelo_principal": aj.modelo_principal, "desde_cache": res.desde_cache,
                    "intentos_traductor": res.intentos_traductor, "llamadas": res.llamadas,
                    "usd_estimado": round(sum(x["usd"] for x in res.llamadas), 6),
+                   "usd_equivalente_api": round(sum(x.get("usd_api", x["usd"]) for x in res.llamadas), 6),
+                   "tokens": {k: sum(x.get(k, 0) for x in res.llamadas)
+                              for k in ("entrada", "cache_lectura", "cache_escritura", "salida")},
                    "prompts": {n: config.prompt(n)[1] for n in
                                ("extraer_ficha", "traducir_ficha", "auditar_coloquial")}},
         "extraccion": res.extraccion,
@@ -533,7 +529,9 @@ def _registrar_costos(llamadas: list[dict]) -> None:
         return
     from . import lotes
     lotes._registrar_costos({"id": f"cadena-{almacen.ahora()}", "tarea": "fichas_3_pasos"},
-                            [{k: x[k] for k in ("modelo", "entrada", "salida", "usd")} for x in llamadas])
+                            [{k: x[k] for k in ("modelo", "entrada", "cache_lectura", "cache_escritura",
+                                                "salida", "usd", "usd_api") if k in x}
+                             for x in llamadas])
 
 
 def ejecutar(motor: Motor | None = None) -> dict:

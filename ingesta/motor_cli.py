@@ -114,7 +114,12 @@ def ejecutar(params: dict) -> tuple[SimpleNamespace, bool]:
         model=params["model"],
         stop_reason="end_turn",
         content=[SimpleNamespace(type="text", text=texto, citations=None)],
-        usage=SimpleNamespace(input_tokens=uso.get("input_tokens", 0),
-                              output_tokens=uso.get("output_tokens", 0)),
+        # Claude Code informa aparte lo que leyó o guardó en caché: input_tokens
+        # solo trae lo que no estaba en caché. Se conservan los tres números.
+        usage=SimpleNamespace(input_tokens=uso.get("input_tokens", 0) or 0,
+                              cache_creation_input_tokens=uso.get("cache_creation_input_tokens", 0) or 0,
+                              cache_read_input_tokens=uso.get("cache_read_input_tokens", 0) or 0,
+                              output_tokens=uso.get("output_tokens", 0) or 0),
+        motor="claude_code",  # se descuenta del cupo de la suscripción, no se cobra por token
     )
     return msg, citas

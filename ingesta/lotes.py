@@ -29,6 +29,31 @@ PRECIOS = {
     "claude-opus-5-5": (4.00, 20.00),
 }
 
+# La caché se cobra distinto: leer cuesta 0,1 veces la entrada y escribir 1,25 veces.
+FACTOR_CACHE_LECTURA = 0.1
+FACTOR_CACHE_ESCRITURA = 1.25
+
+
+def uso_de(modelo: str, usage, *, descuento: float = 1.0, suscripcion: bool = False) -> dict:
+    """Tokens y costo de una respuesta, contando también la caché.
+
+    - entrada: todo lo que leyó el modelo (sin caché + leído de caché + guardado en caché).
+    - usd_api: lo que costaría pagando por token (con el descuento que corresponda).
+    - usd: lo que se paga de verdad; 0 cuando va por la suscripción (consume cupo).
+    """
+    sin_cache = getattr(usage, "input_tokens", 0) or 0
+    lectura = getattr(usage, "cache_read_input_tokens", 0) or 0
+    escritura = getattr(usage, "cache_creation_input_tokens", 0) or 0
+    salida = getattr(usage, "output_tokens", 0) or 0
+    pin, pout = PRECIOS.get(modelo, (0, 0))
+    usd_api = (sin_cache * pin + lectura * pin * FACTOR_CACHE_LECTURA
+               + escritura * pin * FACTOR_CACHE_ESCRITURA + salida * pout) / 1e6 * descuento
+    usd_api = round(usd_api, 6)
+    return {"modelo": modelo, "entrada": sin_cache + lectura + escritura,
+            "cache_lectura": lectura, "cache_escritura": escritura, "salida": salida,
+            "usd_api": usd_api, "usd": 0.0 if suscripcion else usd_api}
+
+
 # Cada tarea registra (al_terminar, al_fallar). al_fallar devuelve el item a
 # su estado anterior para que se reintente en la corrida siguiente.
 Manejador = tuple[Callable[[str, dict, "anthropic.types.Message"], None], Callable[[str], None]]
@@ -84,8 +109,7 @@ def _enviar_cli(tarea: str, solicitudes: list[tuple[str, dict, dict]]) -> None:
             print(f"  [{tarea}] {item_id}: {e}")
             al_fallar(item_id)
             continue
-        uso.append({"modelo": params["model"], "entrada": msg.usage.input_tokens,
-                    "salida": msg.usage.output_tokens, "usd": 0.0})
+        uso.append(uso_de(params["model"], msg.usage, suscripcion=True))
         try:
             al_terminar(item_id, {**meta, "citas_en_linea": citas, "motor": "claude_code"}, msg)
         except Exception as e:  # noqa: BLE001
@@ -142,10 +166,7 @@ def _procesar(c, lote: dict, manejador: Manejador | None) -> None:
 
 
 def _costo(modelo: str, usage) -> dict:
-    entrada, salida = PRECIOS.get(modelo, (0, 0))
-    tin, tout = usage.input_tokens or 0, usage.output_tokens or 0
-    return {"modelo": modelo, "entrada": tin, "salida": tout,
-            "usd": round((tin * entrada + tout * salida) / 1e6 / 2, 6)}  # /2: descuento por lote
+    return uso_de(modelo, usage, descuento=0.5)  # el lote cobra la mitad
 
 
 def _registrar_costos(lote: dict, uso: list[dict]) -> None:
@@ -158,8 +179,12 @@ def _registrar_costos(lote: dict, uso: list[dict]) -> None:
     registros.append({
         "lote": lote["id"], "tarea": lote["tarea"], "fecha": almacen.ahora(),
         "solicitudes": len(uso),
+        # tokens_entrada incluye lo leído y guardado en caché (detallado aparte).
         "tokens_entrada": sum(u["entrada"] for u in uso),
+        "tokens_cache_lectura": sum(u.get("cache_lectura", 0) for u in uso),
+        "tokens_cache_escritura": sum(u.get("cache_escritura", 0) for u in uso),
         "tokens_salida": sum(u["salida"] for u in uso),
-        "usd_estimado": round(sum(u["usd"] for u in uso), 4),  # 0 con la suscripción
+        "usd_estimado": round(sum(u["usd"] for u in uso), 4),  # lo que se paga; 0 con la suscripción
+        "usd_equivalente_api": round(sum(u.get("usd_api", u["usd"]) for u in uso), 4),
     })
     almacen.escribir(ruta, registros)
