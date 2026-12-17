@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "587-OV-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Eleva informe anual referido a la producción y transporte de energía electrica en todo el país y al segmento de distribución en las areas concesionadas a edenor s.a., edesur s.a. periodo comprendido entre el 01/01/25 y el 31/12/25; según lo dis",
+  "fecha": "2026-12-11",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/587.26/OV/CV",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 587-OV-2026 (CV)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "ENTE NACIONAL REGULADOR DE LA ELECTRICIDAD (ENRE): ELEVA INFORME ANUAL REFERIDO A LA PRODUCCIÓN Y TRANSPORTE DE ENERGÍA ELECTRICA EN TODO EL PAÍS Y AL SEGMENTO DE DISTRIBUCIÓN EN LAS AREAS CONCESIONADAS A EDENOR S.A., EDESUR S.A. PERIODO COMPRENDIDO ENTRE EL 01/01/25 Y EL 31/12/25; SEGÚN LO DIS",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "587-OV-2026",
+    "tipo_proyecto": "CV",
+    "autor": "ENTE NACIONAL REGULADOR DE LA ELECTRICIDAD (ENRE)",
+    "exp_hcd": null
+  },
+  "id": "senado--587-ov-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:33:13+00:00",
+  "estado": "descargado"
+}

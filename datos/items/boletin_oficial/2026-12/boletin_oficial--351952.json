@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351952",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Conjunta 8/2026 - SECRETARÍA DE GESTIÓN SANITARIA Y SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351952/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Conjunta 8/2026",
+  "organismo": "SECRETARÍA DE GESTIÓN SANITARIA Y SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA",
+  "sumario_oficial": "RESFC-2026-8-APN-SGS#MS",
+  "texto": "Ciudad de Buenos Aires, 11/12/2026\nVISTO el Expediente N° EX-2026-35591928- -APN-DLEIAER#ANMAT, los Decretos Nros. 815 del 26 de julio de 1999 y sus modificatorios y 50 del 19 de diciembre de 2019 y sus modificatorios, y\nCONSIDERANDO:\nQue la empresa HAULANI S.R.L. (C.U.I.T N° 30-71555251-1) solicitó la incorporación al Código Alimentario Argentino (CAA) de la D-alulosa o alulosa, también denominada D-psicosa, para su utilización en alimentos.\nQue la D-alulosa es un monosacárido de bajo aporte calórico, estructuralmente relacionado con la fructosa, utilizado como ingrediente alimentario con función edulcorante.\nQue, en cuanto a los antecedentes internacionales, su uso ha sido reconocido como seguro en los ESTADOS UNIDOS DE AMÉRICA bajo el sistema “Generally Recognized As Safe” (GRAS) de la Administración de Alimentos y Medicamentos (FDA).\nQue, asimismo, la D-alulosa ha sido incorporada en el ámbito del Food Standards Australia New Zealand (FSANZ) como “novel food”, estableciéndose condiciones para su utilización en alimentos.\nQue, en la REPÚBLICA DE CHILE, se encuentra contemplada en el Reglamento Sanitario de los Alimentos, aprobado por el Decreto N° 977/96, con recomendaciones para su uso.\nQue la alulosa ha ingresado al país en el marco del régimen establecido por el Decreto N° 35/2025, mediante el procedimiento de Aviso de Importación para productos provenientes de los países comprendidos en su Anexo III, evidenciando la necesidad de contar con un encuadre normativo específico en el CAA.\nQue, en virtud de su naturaleza y función tecnológica, corresponde su incorporación al CAA como ingrediente alimentario con función edulcorante, en el Capítulo XXII – Misceláneos del CAA.\nQue la incorporación de la alulosa resulta consistente con la necesidad de adecuar el CAA a los avances científicos y tecnológicos, promoviendo la innovación en la industria alimentaria, sin desatender la protección de la salud de la población.\nQue los Servicios Jurídicos Permanentes de los Organismos involucrados han tomado la intervención de su competencia.\nQue se actúa en virtud de las facultades conferidas por los Decretos Nros. 815 del 26 de julio de 1999 y sus modificatorios y 50 del 19 de diciembre de 2019 y sus modificatorios.\nPor ello,\nEL SECRETARIO DE GESTIÓN SANITARIA\nY\nEL SECRETARIO DE AGRICULTURA, GANADERÍA Y PESCA\nRESUELVEN:\nARTÍCULO 1°.- Incorpórase el ítem 29 al Artículo 1417 del Código Alimentario Argentino (CAA), el que quedará redactado de la siguiente manera: “29. ALULOSA\nSinónimos: D-alulosa; D-psicosa\nDefinición: Monosacárido de bajo aporte calórico, epímero de la D-fructosa en posición C-3, obtenido por conversión enzimática de azúcares provenientes de fuentes vegetales.\nCaracterísticas: Se presenta como polvo cristalino blanco o casi blanco, o como solución acuosa (jarabe), ambos de sabor dulce.\nUso: ingrediente alimentario con función edulcorante en alimentos.\nRotulado: Deberá declararse en la lista de ingredientes como “alulosa” o “jarabe de alulosa”, según corresponda.\nLeyenda obligatoria: “Puede producir efectos laxantes.”\nRestricciones: No se permite su uso en alimentos para lactantes y niños pequeños.\nEspecificaciones: En la forma cristalina:\n- Contenido de alulosa: no menos del 98% en base seca.\n- Humedad: no más de 1,5%.\n- Cenizas totales: no más de 0,1%.\nEn todos los casos:\n- Plomo: no más de 1 mg/kg.\nCuando se presente como solución acuosa (jarabe), su composición deberá ser declarada y cumplir con criterios de calidad e inocuidad adecuados para su uso alimentario.”\nARTÍCULO 2°.- La presente resolución entrará en vigencia al día siguiente de su publicación en el BOLETÍN OFICIAL DE LA REPÚBLICA ARGENTINA.\nARTÍCULO 3°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nHector Saúl Gervacio Flores - Sergio Iraeta\ne. 17/12/2026 N° 94868/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-conjunta-8-2026",
+    "rubro": "RESOLUCIONES CONJUNTAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351952",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:26:09+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351952.html.gz",
+    "sha256": "1939815ed6a31d9de016e4a0e1f3fe0c2ae91c4be38b544027adbb2972723a8c",
+    "bytes": 56832
+  },
+  "texto_sha256": "c4c2d045ff03c31f96e156ab9307552be4db321fc976cb13d205c0a38a6f1ddb",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Agrega algo a una norma",
+    "regla": "incorporase|incorporanse|incorporar\\b",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Resolución Conjunta 8/2026 (SECRETARÍA DE GESTIÓN SANITARIA Y SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA): Incorpórase el ítem 29 al Artículo 1417 del Código Alimentario Argentino (CAA), el que quedará redactado de la siguiente manera: “29. ALULOSA Sinónimos: D-alul…"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646765",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2948/7 (SES) del 24/11/2026",
+  "fecha": "2026-12-17",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646765/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2948/7",
+  "organismo": "SES",
+  "sumario_oficial": "DECRETO N° 2.948/7 (SES), del 24/11/2026.\r\nEXPEDIENTE N° 2888/215-TIC-2026.- \r\nVISTO, que se hace necesario autorizar a los empleados del Servicio Penitenciario Provincial, Sargento Ayudante Vera Salvatierra Luis Antonio, Sargento Ayudante Ricci Diego Nicolas y Subadjutor Lencina Rodrigo Fernando, a trasladarse en misión oficial, vía aérea, a la Ciudad Autónoma de Buenos Aires, el día 25 de noviembre de 2026; con regreso el 28 de noviembre del mismo año; y \r\nCONSIDERANDO: \r\nQue la misión oficial tiene por objeto que los citados empleados participen en una jornada institucional y tecnológica en el Centro de Experiencias de AXIS Communications, Puerto Madero, Ciudad Autónoma de Buenos Aires, dentro del período comprendido entre el 26 y 27 de noviembre de 2026, y atento a que la empresa asume todos los gastos, no implicará erogación alguna para el Estado. \r\nQue a efectos de cumplimentar con la aludida misión oficial, se estima procedente el dictado del pertinente instrumento legal. \r\nPor ",
+  "texto": "DECRETO N° 2948/7 (SES) del 24/11/2026\nBoletin n°: 31.344 - Aviso n°: 276.483 - Fecha Boletín: 17/12/2026\nDECRETO N° 2.948/7 (SES), del 24/11/2026.\r\nEXPEDIENTE N° 2888/215-TIC-2026.- \r\nVISTO, que se hace necesario autorizar a los empleados del Servicio Penitenciario Provincial, Sargento Ayudante Vera Salvatierra Luis Antonio, Sargento Ayudante Ricci Diego Nicolas y Subadjutor Lencina Rodrigo Fernando, a trasladarse en misión oficial, vía aérea, a la Ciudad Autónoma de Buenos Aires, el día 25 de noviembre de 2026; con regreso el 28 de noviembre del mismo año; y \r\nCONSIDERANDO: \r\nQue la misión oficial tiene por objeto que los citados empleados participen en una jornada institucional y tecnológica en el Centro de Experiencias de AXIS Communications, Puerto Madero, Ciudad Autónoma de Buenos Aires, dentro del período comprendido entre el 26 y 27 de noviembre de 2026, y atento a que la empresa asume todos los gastos, no implicará erogación alguna para el Estado. \r\nQue a efectos de cumplimentar con la aludida misión oficial, se estima procedente el dictado del pertinente instrumento legal. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorízase a los empleados del Servicio Penitenciario Provincial, Sargento Ayudante Vera Salvatierra Luis Antonio, DNI N° 28.835.078, Sargento Ayudante Ricci Diego Nicolas, DNI N° 25.844.189 y Subadjutor Lencina Rodrigo Fernando, DNI N° 31.030.760, a trasladarse en misión oficial, vía aérea, a la Ciudad Autónoma de Buenos Aires, el día 25 de noviembre de 2026 con regreso el 25 de noviembre del mismo año, en atención a lo señalado precedentemente. \r\nARTICULO 2º.- Dejase establecido que la referida misión oficial no implicará erogación alguna para el Estado Provincial. \r\nARTICULO 3°.- El presente Decreto será refrendado por el señor Ministro de Seguridad.  \r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646765/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2948-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31344,
+    "numero_aviso": 276483,
+    "edicion": "Número 31.344 del jueves, 17 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646765",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-17T15:33:34+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646765.html.gz",
+    "sha256": "1c6b369fd82e3a2878699cd7822b2901fe7325bd84d2aaae98080323aff89959",
+    "bytes": 6513
+  },
+  "texto_sha256": "b2cceaa1e16f7791aa8f5d2eaf3ead8d6a167c18f5da95c288c9158bb4ffd362",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 2948/7 (SES): Autorízase a los empleados del Servicio Penitenciario Provincial, Sargento Ayudante Vera Salvatierra Luis Antonio, DNI N° 28.835.078, Sargento Ayudante Ricci D…",
+    "fecha": "2026-12-17T15:34:02+00:00"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351953",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Conjunta 9/2026 - SECRETARÍA DE GESTIÓN SANITARIA Y SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351953/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Conjunta 9/2026",
+  "organismo": "SECRETARÍA DE GESTIÓN SANITARIA Y SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA",
+  "sumario_oficial": "RESFC-2026-9-APN-SGS#MS",
+  "texto": "Ciudad de Buenos Aires, 11/12/2026\nVISTO los Expedientes N° EX-2024-141217930- -APN-DLEIAER#ANMAT y N° EX-2025-40062316- -APN-DLEIAER#ANMAT, los Decretos Nros. 815 del 26 de julio de 1999 y sus modificatorios y 50 del 19 de diciembre de 2019 y sus modificatorios, y\nCONSIDERANDO:\nQue tanto la firma Bavosi SA, como el señor Alejandro Walter David, solicitaron la incorporación al Código Alimentario Argentino (CAA) de la semilla del Trigonella foenum-graecum L. n.v Fenogreco o Alholva al listado del Artículo 822 del Capítulo XI “Alimentos Vegetales”.\nQue el fenogreco o alholva es una planta anual perteneciente a la familia Leguminosae cuyas semillas enteras o molidas, se utilizan para dar sabor levemente amargo y/o dulce a diversos alimentos, principalmente a polvos de curry, tés y mezclas de especias.\nQue la germinación mejora el perfil nutricional de las semillas de fenogreco y disminuye el contenido de fibra, facilitando su digestión y absorción, presentando un mayor contenido de antioxidantes.\nQue a nivel internacional el fenogreco se ha utilizado durante siglos como especia culinaria en países europeos y constituye un ingrediente popular en currys en polvo, encurtidos y mezclas de especias en India, Pakistán, Bangladesh y otros países asiáticos.\nQue existe evidencia de consumo en la India, Egipto, Etiopía y Suiza, conocido como methi ka saag (los tallos y las hojas de la planta) como vegetal cocido y como saborizante en quesos.\nQue en España el Real Decreto N° 40/2010, del 15 de enero, incorporó al fenogreco en la reglamentación técnico sanitaria para la elaboración, circulación y comercio de condimentos y especias.\nQue la Asociación Europea de Semillas Germinadas (ESSA por sus siglas en inglés), redactó la Directriz de Higiene de la ESSA para la producción de brotes y semillas para germinación de fenogreco (2017/C 220/03).\nQue la Administración de Alimentos y Medicamentos de Estados Unidos de América (FDA por sus siglas en inglés) establece las definiciones de las especias más usadas entre las cuales se incluye al fenogreco (CPG Sec 525.750 Especias - Definiciones).\nQue los Servicios Jurídicos Permanentes de los organismos involucrados han tomado la intervención de su competencia.\nQue se actúa en virtud de las facultades conferidas por los Decretos Nros. 815 del 26 de julio de 1999 y sus modificatorios y 50 del 19 de diciembre de 2019 y sus modificatorios.\nPor ello,\nEL SECRETARIO DE GESTIÓN SANITARIA\nY\nEL SECRETARIO DE AGRICULTURA, GANADERÍA Y PESCA\nRESUELVEN:\nARTÍCULO 1°.- Incorpórase el fenogreco o alholva (Trigonella foenum-graecum L.) en la tabla del Artículo 822 del Código Alimentario Argentino, bajo el título HORTALIZAS DE HOJAS (EXCEPTO LAS DEL GÉNERO BRASSICA), de la siguiente manera:\n“Nombre común: Fenogreco o alholva, hojas y/o semillas germinadas.\nNombre taxonómico: Trigonella foenum-graecum L.”\nARTÍCULO 2°.- Incorpórese el Artículo 1221 bis al Código Alimentario Argentino, el que quedará redactado de la siguiente manera “Artículo 1221 bis: Se entiende por Fenogreco o alholva a las semillas sanas, limpias y secas de Trigonella foenum-graecum L. enteras o molidas.\nLas semillas deben satisfacer las siguientes exigencias:\nHumedad (100-105 °C): Máximo 11%\nCenizas totales a 500-550 °C: Máximo 7%\nCenizas Insolubles en ácido clorhídrico al 10%: Máximo 1,5%\nEste producto se rotulará: Semillas de Fenogreco o alholva.”\nARTÍCULO 3°.- La presente resolución entrará en vigencia al día siguiente de su publicación en el BOLETÍN OFICIAL DE LA REPÚBLICA ARGENTINA.\nARTÍCULO 4°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nHector Saúl Gervacio Flores - Sergio Iraeta\ne. 17/12/2026 N° 94864/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-conjunta-9-2026",
+    "rubro": "RESOLUCIONES CONJUNTAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351953",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:26:18+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351953.html.gz",
+    "sha256": "c18a4529511ae37779a86520a244e1309a7fbf1335fc974e81f52e77227351f9",
+    "bytes": 56623
+  },
+  "texto_sha256": "ebb0a501f8440c1f24af397bb6a05b8fb8b031e82e064a1e5b58ebfdfde4a587",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Agrega algo a una norma",
+    "regla": "incorporase|incorporanse|incorporar\\b",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución Conjunta 9/2026 (SECRETARÍA DE GESTIÓN SANITARIA Y SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA): Incorpórase el fenogreco o alholva (Trigonella foenum-graecum L.) en la tabla del Artículo 822 del Código Alimentario Argentino, bajo el título HORTALIZAS DE H…"
+  }
+}

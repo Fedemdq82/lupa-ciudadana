@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351968",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351968/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+  "sumario_oficial": "",
+  "texto": "“-----Se pone en conocimiento del Sr. Matías Martín ÁVILA (DNI Nº 29.329.785) que, en el marco del Alcance N° 17549-5-2023/27 (013-SC-54-2023/0), mediante RESOL-2026-353-E-ARCA-ADCOLO#SDGOAI de fecha 25/8/26 y su aprobatoria RESOL-2026-359-E-ARCA-DILEGA#SDGTLA de fecha 14/4/26 (emitida conf. al art. 1115 inc. “a” del C.A.), se ha resuelto su ABSOLUCIÓN de la comisión de la infracción al art. 987 del Cód. Aduanero (Ley N°22.415). Asimismo, se ordenó PONER la mercadería involucrada a disposición de la SECRETARIA GENERAL DE LA PRESIDENCIA DE LA NACIÓN y/o, en su defecto, ordenar su COMERCIALIZACIÓN, conforme al trámite previsto en la Ley N° 25.603 y -supletoriamente- en los arts. 417 inc. c), 421 y 429, siguientes y concordantes del Código Aduanero (Ley N° 22.415), en los casos que así corresponda, sin perjuicio de efectuar su DESTRUCCIÓN si resultare no apta o prohibida su comercialización (arts. 448 y 451 del cuerpo legal citado). Ello en tanto no se presente interesado/a que acredite titularidad sobre la misma, supuesto en el cual deberá darse intervención en forma inmediata a la Oficina Sumarios a los efectos de continuar la investigación. Firmado: Hugo Ramón MARSILLI – Administrador Aduana de Colón - Aduana de Colón sita en Alejo Peyret 114 – COLÓN – ENTRE RÍOS”.-\nHugo Ramon Marsilli, Administrador de Aduana.\ne. 17/12/2026 N° 94771/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351968",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:27:45+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351968.html.gz",
+    "sha256": "b60efe21ac27505cbde4ec3b6dc42cfa1326decc1ee7856ba4ed12c476a45050",
+    "bytes": 53323
+  },
+  "texto_sha256": "587970d8ae059454030d3715210b5025a7338bb1d0a4e9f39d48b51ac6d674bd",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN): inc. “a” del C.A.), se ha resuelto su ABSOLUCIÓN de la comisión de la infracción al art. 987 del Cód. Aduanero (Ley N°22.415).",
+    "fecha": "2026-12-17T15:34:02+00:00"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351958",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición 56/2026 - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL SANTA FE",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351958/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición 56/2026",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL SANTA FE",
+  "sumario_oficial": "DI-2026-56-E-ARCA-DIRSFE#SDGOPII",
+  "texto": "Santa Fe, Santa Fe, 16/12/2026\nVISTO la nota número: NO-2026-03951255-ARCA-DIRSFE#SDGOPII de los registros de esta AGENCIA DE RECAUDACIÓN CONTROL ADUANERO; y\nCONSIDERANDO\nQue por intermedio de las Disposiciones N° DI-2025-13-E-AFIP-DIRSFE#SDGOPII y N° DI-2025-29-EARCA-DIRSFE#SDGOPII, emanadas de la Dirección Regional Santa Fe, se estableció el régimen de reemplazos para casos de ausencia o impedimento de jefaturas de unidades de estructura en jurisdicción de la Dirección Regional Santa Fe.\nQue atendiendo a las razones consignadas en la nota referenciada en el visto de la presente, deviene necesaria la modificación del actual régimen de reemplazos transitorios para casos de ausencia o impedimento de la Jefatura del Distrito Reconquista y de la Oficina Recaudación y Verificaciones dependiente de este último.\nQue existen motivos de índole funcional que tornan indispensable actualizar el citado régimen en el área mencionada precedentemente.\nQue la presente medida se dicta en ejercicio de las atribuciones conferidas por las Disposiciones DI-2026-50-E-ARCA-ARCA y DI-2025-165-E-ARCA-ARCA, y conforme a lo establecido en los artículos 2°, 6° y 7° del Decreto N° 953/2024.\nPor ello,\nEL DIRECTOR DE LA DIRECCIÓN REGIONAL SANTA FE\nDE LA DIRECCIÓN GENERAL IMPOSITIVA\nDE LA AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO\nDISPONE\nARTÍCULO 1°.- Modifíquese el Régimen de Reemplazos Transitorios para casos de ausencia o impedimento de la Jefatura del Distrito Reconquista (DI RSFE) y de la Oficina que le depende, todas bajo la jurisdicción de esta Dirección Regional Santa Fe, el que quedará establecido de la siguiente forma:\nESTRUCTURA A REEMPLAZAR\n1ER. REEMPLAZANTE\n2DO REEMPLAZANTE\n3ER REEMPLAZANTE\nDISTRITO RECONQUISTA (DI RSFE)\nFARIAS BRUNO ALBERTO\nCUIL 23365459029 (*)\nCP FENOGLIO MIRIAM GUADALUPE\nCUIL 23205078584 (*)\nCP NAGEL VERONICA MARIA\nCUIL 27218213044\nOF. RECAUDACIÓN Y VERIFICACIONES (DT RECO)\nFARIAS BRUNO ALBERTO\nCUIL 23365459029\nDELETTIERES EMILIANO\nCUIL 20340458169\nABOG. MAGGIO DANILO ANDRES\nCUIL 20305623637\n(*) Se considera con funciones de Juez Administrativo.\nARTÍCULO 2°: Deróganse las Disposiciones N° DI-2025-13-E-AFIP-DIRSFE#SDGOPII y N° DI-2025-29-E-ARCA-DIRSFE#SDGOPII.\nARTÍCULO 3°: Comuníquese, dése a la Dirección Nacional de Registro Oficial para su publicación, notifíquese y regístrese. Cumplido, archívese.\nCristian Enrique Rodrigo Baella\ne. 17/12/2026 N° 94806/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-56-2026",
+    "rubro": "DISPOSICIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351958",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:26:51+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351958.html.gz",
+    "sha256": "0dce66672cd8a081c8f2793b45f1e1f733151c3709837102915e8882b5ac33fd",
+    "bytes": 55337
+  },
+  "texto_sha256": "06bf8645c3c5d5bedaa5b6aab4e264fb0b834b9db061a6936aa53464abd2ff8d",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Disposición 56/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL SANTA FE): Modifíquese el Régimen de Reemplazos Transitorios para casos de ausencia o impedimento de la Jefatura del Distrito Reconquista (DI RSFE) y de la Oficina que le…"
+  }
+}

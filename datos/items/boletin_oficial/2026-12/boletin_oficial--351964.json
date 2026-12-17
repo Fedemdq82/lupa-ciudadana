@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351964",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351964/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+  "sumario_oficial": "",
+  "texto": "“-----Se pone en conocimiento de la Sra. Bianca VITORIA DE CERQUEIRA (DNI Nº 95.475.094) que en el marco del Alcance Nº 12459-154-2022/56 (013-SC-69-2025/5) y mediante RESOL-2026-253-E-ARCA-ADCOLO#SDGOAI de fecha 30 de Septiembre de 2026, se ha resuelto el ARCHIVO por la presunta comisión de la infracción prevista y penada en el art. 987 del Código Aduanero (conf. aps. “D” Y “E” de la IG-2023-2-E-AFIP-DGADUA). Asimismo, se le HACE SABER que dentro del término perentorio de TREINTA (30) DÍAS hábiles contados a partir de la publicación del presente, previo pago de los tributos liquidados, podrá retirar la mercadería involucrada en el estado en que se encuentra, bajo apercibimiento de tener a la misma por abandonada a favor del Estado Nacional (ap. “I” de la I.G. citada). Firmado: Hugo Ramón MARSILLI – Administrador Aduana de Colón - Aduana de Colón sita en Alejo Peyret 114 – COLÓN – ENTRE RÍOS”.-\nHugo Ramon Marsilli, Administrador de Aduana.\ne. 17/12/2026 N° 94715/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351964",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:27:16+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351964.html.gz",
+    "sha256": "aa812f8f0e9b0b1cce39a3d97c5d0421ff786ef65134907412b8283b1aed7132",
+    "bytes": 52936
+  },
+  "texto_sha256": "231d93344422d6c82b3116d6319034b8d13d60f811150ed06f2e75a61822d9fa",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN): Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+    "fecha": "2026-12-17T15:34:02+00:00"
+  }
+}

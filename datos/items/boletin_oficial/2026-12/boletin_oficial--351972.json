@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351972",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351972/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA",
+  "sumario_oficial": "",
+  "texto": "EDICTO\nHabiéndose diligenciado las notificaciones por vía postal a los domicilios constituidos o denunciados por las personas que más abajo se detallan —habiéndose registrado devoluciones del correo oficial o bien habiendo vencido los plazos de emplazamiento notificatorio fijados sin que los interesados hayan comparecido—, de conformidad con lo establecido en el artículo 1013 del Código Aduanero (Ley N° 22.415), se cita y emplaza a las personas consignadas a continuación para que en el plazo de diez (10) días hábiles administrativos, contados a partir del primer día hábil siguiente la publicación del presente, comparezcan ante la Zona Primaria Aduanera de esta División Aduana, sita en MZA 496, Lotes N,O;P, en el horario de 08:00 a 16:00 hs, a los efectos de presenciar los actos de verificación, clasificación arancelaria, valoración y aforo de las mercaderías secuestradas en el marco de las actuaciones que en cada caso se indican, en los términos previstos por el artículo 1094, inciso b) del Código Aduanero.\nLos citados podrán comparecer personalmente con documento de identidad pertinente, o por medio de apoderado o representante legal debidamente acreditado (arts. 1030 y ss. del C.A.), debiendo constituir domicilio dentro del radio urbano de este asiento aduanero bajo apercibimiento de ley.\nEn caso de incomparecencia en el plazo otorgado, se procederá a realizar la verificación y aforo de la mercadería DE OFICIO, perdiendo todo derecho a impugnar o reclamar el resultado, clasificación arancelaria y/o valoración que de dicho acto resultare. Fdo: José Antonio Viñas – Administrador División Aduana La Rioja – Int: Daniel Baeza- Jefe Sección Inspección Técnica Operativa.\n079-DN\nCausante / I.D.\nMercadería\n103-2026/K\nBAÑOS MEJIAS EDELMIRA ESTHER / 94241745\nHOJAS DE COCA\n105-2026/6\nPEREIRA MARISCAL ARMIN / 32082740\nHOJAS DE COCA\n108-2026/0\nMARQUEZ NICOLASA ISABEL / 42796616\nHOJAS DE COCA\n113-2026/8\nDAVALOS VALENCIA MODESTO FRANKLIN / 94349269\nHOJAS DE COCA\n114-2026/6\nVILLATARCO DIEGO / SIN D.O.I\nHOJAS DE COCA\n115-2026/4\nRIVERO GRISELDA / 28255540\nHOJAS DE COCA\n118-2026/9\nANACHURI LOPEZ HERNAN / 94575227\nHOJAS DE COCA\n122-2026/8\nVILLALOBOS CHOQUE DE OVANDO MARCELINA / 95848924\nHOJAS DE COCA\n123-2026/6\nBILLANUEVA YOMARA / SIN D.O.I\nHOJAS DE COCA\n127-2026/9\nESPINDOLA MARTINEZ ALEX ALVARO / 96480226\nHOJAS DE COCA\n128/2026/7\nOLEA LEONEL / SIN D.O.I\nHOJAS DE COCA\n129-2026/5\nQUINTEROS JAIME SIN D.O.I\nHOJAS DE COCA\n131-2026/8\nALVAREZ CRUZ YESENIA / 95836458\nHOJAS DE COCA\n133-2026/4\nVIRACOCHA MARIA ELENA / SIN D.O.I\nHOJAS DE COCA\n134-2026/2\nQUENAYA HILDA / SIN D.O.I\nHOJAS DE COCA\nJose Antonio Viñas, Administrador de Aduana.\ne. 17/12/2026 N° 94936/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351972",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:28:03+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351972.html.gz",
+    "sha256": "9bfbd83299d5caaf56ff17667c25ea0f95f76885dd2656ea5d65c8aaeb0c1537",
+    "bytes": 55302
+  },
+  "texto_sha256": "4c6d13247ac704771d0098a3da507518047f47306fda54d2d22020b151cf3904",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA): del Código Aduanero (Ley N° 22.415), se cita y emplaza a las personas consignadas a continuación para que en el plazo de diez (10) días hábiles administrativos…",
+    "fecha": "2026-12-17T15:34:02+00:00"
+  }
+}

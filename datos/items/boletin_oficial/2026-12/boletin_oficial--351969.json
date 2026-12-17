@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351969",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA GUALEGUAYCHÚ",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351969/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA GUALEGUAYCHÚ",
+  "sumario_oficial": "",
+  "texto": "De conformidad con lo dispuesto en los artículos 1090 inciso c) y 1101 del Código Aduanero (Ley N.º 22.415), se dispone la APERTURA del sumario contencioso y la CORRIDA DE VISTA de todo lo actuado a las personas que seguidamente se individualizan, a fin de que, dentro del plazo perentorio de DIEZ (10) DÍAS HÁBILES administrativos contados desde la publicación del presente, comparezcan a ejercer su defensa, ofrezcan prueba y acompañen la documentación pertinente o, en su defecto, la individualicen indicando su contenido, localización y persona en cuyo poder se encontrare, bajo apercibimiento de ser declaradas en rebeldía, conforme lo dispuesto en el artículo 1105 del citado cuerpo legal. La instrucción del presente sumario obedece a la presunta comisión de la infracción prevista y penada en el artículo que para cada caso se indica del Código Aduanero. En ese marco, se ha determinado el monto mínimo de la multa eventualmente aplicable, haciéndose saber que el allanamiento y pago voluntario dentro del plazo señalado, junto con el abandono de la mercadería a favor del Estado Nacional (de corresponder), extinguirán la acción penal y evitarán la generación de antecedentes, conforme a lo establecido en los artículos 930 al 932 del mismo cuerpo normativo. Se recuerda que en toda presentación que involucre el planteo de cuestiones jurídicas será obligatorio el patrocinio letrado (art. 1034, C.A.). En la primera presentación deberá constituirse domicilio dentro del radio urbano de esta Aduana (art. 1001, C.A.), bajo apercibimiento de considerarse constituido en esta sede aduanera (art. 1004, C.A.).\nSUMARIO\nENCARTADO\nINFRACCION\nMULTA MINIMA\nTRIBUTOS\n026-SC-63-2026/8\nMEDINA ORTIZ CEVERIANO DNI 96.007.677\nArt. 985\n$ 1.415.038,62\nU$D 815,88\n026-SC-81-2026/8\nGUADALUPE PAOLA VERONICA DNI 25.760.996\nArt. 987\n$ 16.507.414,43\nU$D 6.297,97\n026-SC-103-2026/0\nVARGAS DAHIANA SOLEDAD DNI 46.712.169\nArt. 987\n$ 492.579,82\nU$D 170,79\n026-SC-111-2026/2\nDINIZ DE OLIVERA RAFAEL DNI 38.566.952\nArt. 985\n$ 2.462.032,43\nU$D 1.539,40\n026-SC-126-2026/1\nBERAUD MARTIN DNI 14.818.558\nArt. 977\n$ 2.109.100,00\nU$D 1.440,04\n026-SC-128-2026/8\nROJAS CESAR ANTONIO DNI 26.798.661\nArt. 987\n$ 492.579,82\nU$D 170,79\n026-SC-180-2026/K\nARAMENDIA FERBER JOSE IGNACIO CI 1.846.756-1\nArt 977\n$ 478.016,00\nU$D 215,39\nFirmado: Claudio Alejandro Sobredo – Administrador de la Aduana de Gualeguaychú, sita en Av. Del Valle 275 de Gualeguaychú, Entre Ríos, Tel. 03446-426263.\nClaudio Alejandro Sobredo, Administrador de Aduana.\ne. 17/12/2026 N° 94626/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351969",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:27:48+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351969.html.gz",
+    "sha256": "8036c6d68a5ce60bdf6cc2e15ffa1c1a9d7cfb98038ef7285655253777b754d6",
+    "bytes": 55043
+  },
+  "texto_sha256": "635dacbe2af18660f15ed14d8dda7537e283d5a9b1037a551a38853de93d2826",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA GUALEGUAYCHÚ): del citado cuerpo legal.",
+    "fecha": "2026-12-17T15:34:02+00:00"
+  }
+}

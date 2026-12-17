@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351982",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351982/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "",
+  "texto": "En cumplimiento del Art. 32 del Decreto Nº 2183/91, se comunica a terceros interesados la solicitud de inscripción en el Registro Nacional de la Propiedad de Cultivares, de la creación fitogenética de Cardo de Castilla (Cynara cardunculus L.) de nombre CAPA-01 obtenida por Héctor Roberto Huarte.\nSolicitante: Héctor Roberto Huarte\nRepresentante legal: Héctor Roberto Huarte\nIng. Agr. Patrocinante: María del Rosario Pereyra Zorraquín\nFundamentación de novedad:\nCAPA-01 es una variedad con Hojas de porte: Semierecto, Nervio central: Blanquecino y Altura de la base del capítulo central del tallo principal: Alto.\nFecha de verificación de estabilidad: 30/03/2018\nSe recibirán las impugnaciones que se presenten dentro de los TREINTA (30) días de aparecido este aviso.\nMariano Alejandro Mangieri, a cargo de Despacho, Dirección Nacional de Registro de Variedades.\ne. 17/12/2026 N° 94599/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351982",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:29:10+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351982.html.gz",
+    "sha256": "47b5204fb733f47a53285fff7cccd2ea89e5e36d8d7c7cc87a79c6af73357dc5",
+    "bytes": 52639
+  },
+  "texto_sha256": "26f227ff986ad717a0f65dac3185f66daddd65467d7ea1bba4e295bf8961d5a3",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE SEMILLAS): Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+    "fecha": "2026-12-17T15:34:02+00:00"
+  }
+}

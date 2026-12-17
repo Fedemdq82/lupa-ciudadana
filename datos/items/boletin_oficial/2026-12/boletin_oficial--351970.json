@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351970",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA GUALEGUAYCHÚ",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351970/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA GUALEGUAYCHÚ",
+  "sumario_oficial": "",
+  "texto": "Se hace saber que se ha dictado Resolución en las actuaciones mencionadas mas abajo, referentes a procedimientos realizados por personal de Gendarmería Nacional en Ruta, donde se procedió a interdictar mercaderías en infracción a las normativas aduaneras. Así mismo se hace saber a los/las causantes que podrán interponer demanda contenciosa ante el Juzgado Federal o recurso de apelación ante el Tribunal Fiscal de la Nación en el plazo de quince (15) días a contar desde el día hábil siguiente al de la publicación de la presente, caso en el cual debe comunicarse dicha circunstancia a esta Aduana, en los términos del Art. 1132 2a ap. y 1138 del Código Aduanero.\nDENUNCIA\nENCARTADO\nFECHA\nRESOL. Nº\n026-SC-85-2026/K\nGOMEZ OMAR NICOLAS DNI 36.472.258\n30/11/2026\n435/2026\n026-SC-98-2026/2\nSERNAQUE YOVERA KARLA MARCELA PAS L36272314\n30/11/2026\n437/2026\n026-SC-107-2026/3\nKULIKONSKI MARIANA GISEL DNI 34.367.352\n21/10/2026\n359/2026\n026-SC-100-2026/0\nDOMINGUEZ JUAN GABRIEL DNI 44.388.731\n30/11/2026\n438/2026\n026-SC-101-2026/4\nAGUIRRE ERNESTO EZEQUIEL DNI 39.500.384\n30/11/2026\n433/2026\n026-SC-112-2026/0\nKLEIN CAMILA NICOLE DNI 38.242.665\n30/11/2026\n431/2026\n026-SC-113-2026/9\nACOSTA SANDRA MABEL DNI 38.327.990\n30/11/2026\n432/2026\n026-SC-116-2026/3\nPABLO R. CIGLIUTI LTDA. – ROL 110066440010\n01/10/2026\n322/2026\n026-SC-117-2026/1\nMARIO CORUJO S.A. – ROL 060040100018\n01/10/2026\n320/2026\n026-SC-122-2026/9\nLUJAN JUAN CARLOS DNI 35.832.504\n02/12/2026\n439/2026\n026-SC-132-2026/7\nFERREIRA LOPEZ NESTOR CARMELO – CI (Uy) 3.181.638-7\nNOSSAR S.R.L. – RUT 210465260012\n24/11/2026\n403/2026\n026-SC-143-2022/0\nALMIRON ORTIZ CARLOS DANIEL – CI (Py) 3.527.188\n07/03/2023\n029/2023\nQUEDAN UDS. DEBIDAMENTE NOTIFICADOS.\nFirmado: Claudio Alejandro Sobredo – Administrador de la Aduana de Gualeguaychú, sita en Av. Del Valle 275 de Gualeguaychú, Entre Ríos, Tel. 03446-426263.\nClaudio Alejandro Sobredo, Administrador de Aduana.\ne. 17/12/2026 N° 94632/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351970",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:27:54+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351970.html.gz",
+    "sha256": "4a3a8da59dbd43aa0b024e7433f5720d7cefe73b51a08bc7f06db96e81a3352f",
+    "bytes": 54587
+  },
+  "texto_sha256": "5d18bc1ea60c127793c184f835d1f4fa7156628121bc144bd12c310a1ddaa4f1",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA GUALEGUAYCHÚ): 2a ap. y 1138 del Código Aduanero.",
+    "fecha": "2026-12-17T15:34:02+00:00"
+  }
+}

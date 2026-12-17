@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351978",
+  "tipo": "norma_vigente",
+  "titulo": "Comunicación \"A\" 8522/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351978/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Comunicación \"A\" 8522/2026",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "15/12/2026\nA LAS ENTIDADES FINANCIERAS:\nRef.: Circular SERVI 1-92:\nPago de Beneficios de la Seguridad Social por Cuenta de la Administración Nacional de la Seguridad Social (ANSES). Actualización.\nNos dirigimos a Uds. a fin de hacerles llegar en anexo las hojas que, en reemplazo de las oportunamente provistas, corresponde incorporar en el texto ordenado sobre Pago de Beneficios de la Seguridad Social por Cuenta de la Administración Nacional de la Seguridad Social (ANSES) en función de las disposiciones divulgadas mediante la Comunicación A 8474.\nNo obstante la fecha de vigencia operativa prevista, no existirán impedimentos a que las entidades que así lo deseen puedan presentar las rendiciones bajo el nuevo procedimiento con anterioridad al 1 de abril de 2027.\nSe recuerda que en la página de esta Institución www.bcra.gob.ar, accediendo a “Secciones – Sistema Financiero – MARCO LEGAL Y NORMATIVO – Ordenamientos y resúmenes – Texto ordenados de normativa general”, se encontrarán las modificaciones realizadas con textos resaltados en caracteres especiales (tachado y negrita).\nSaludamos a Uds. atentamente.\nJuan C. Navas, Gerente de Cuentas Corrientes - Matías A. Gutiérrez Girault, Gerente Principal de Sistemas de Pago y Cuentas Corrientes.\nANEXO\nEl ANEXO puede ser consultado en la Biblioteca Prebisch del Banco Central de la República Argentina (Reconquista 250 - Ciudad Autónoma de Buenos Aires) o en el sitio www.bcra.gov.ar Opción “Marco Legal y Normativo”\nNOTA: El/los Anexo/s que integra/n este(a) Comunicación “A” se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 17/12/2026 N° 94724/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "comunicacion-a-8522-2026",
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351978",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:28:48+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351978.html.gz",
+    "sha256": "ab4fb52bbc9d0ecbc71c403e608b9cd399ed94c0d882d26149d5e506982cefb6",
+    "bytes": 55578
+  },
+  "texto_sha256": "b7f0dae04ec7920afcf08773bd4bbc907c037ae4d97350f423089112504a12e6",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Comunicación \"A\" 8522/2026 (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): Comunicación \"A\" 8522/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+    "fecha": "2026-12-17T15:34:02+00:00"
+  }
+}

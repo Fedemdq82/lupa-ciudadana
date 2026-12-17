@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351976",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA SANTO TOMÉ",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351976/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA SANTO TOMÉ",
+  "sumario_oficial": "",
+  "texto": "EDICTO DE NOTIFICACIÓN (ART. 1013 INC.“I” COD. ADUANERO)\nPor desconocerse el domicilio de las personas que se detallan a continuación, se les notifica por este medio que han recaído fallos definitivos en las actuaciones en las que se encuentran involucradas. Asimismo, se les hace saber que contra los actos jurídicos que por la presente se notifican podrá interponerse: a) Demanda contenciosa ante el Juzgado Federal de Primera Instancia de Paso de los Libres (Corrientes), dentro del plazo de quince (15) días de notificada la presente, cuando el monto controvertido sea superior a mil (1.000) UVA, conforme art. 1024 del Código Aduanero; b) Cuando el monto controvertido sea superior a cien (100) UVA y no exceda de mil (1.000) UVA, podrá interponerse, en forma optativa y excluyente, demanda contenciosa ante el Juzgado Federal de Primera Instancia de Paso de los Libres (Corrientes) o Recurso de Apelación ante el Tribunal Fiscal de la Nación, conforme art. 1025 del Código Aduanero; c) Cuando el monto controvertido sea igual o inferior a cien (100) UVA, podrá interponerse la acción prevista en el art. 25 inc. a) de la Ley 19.549, dentro del plazo de noventa (90) días de notificada la presente. Fdo: Sebastián Nieto – Jefe División Aduana de Santo Tomé.\nSC84 NRO.\nCAUSANTE\nCUIT / DNI / CI\nINF. ART. Ley 22.415\nMULTA/TRIBUTOS\nFallo AD SATO\n113-2025/3\nCELIS, ALEJANDRA PAOLA\n33.470.979\n985\n$ 1.822.933,84/ U$S 1.443,46\n985\n2-2026/3\nJOSÉ CARLOS DE SOUZA SILVA\n2063673954\n970\n$ 22.344.608,00\n970\n3-2026/1\nALAOR LUBSCHINSKI RIES\n015780240-05\n970\n$ 22.344.608,00\n970\n4-2026/5\nPAOLO RIGO SILVA\n817499450-53\n970\n$ 22.344.608,00\n970\n5-2026/3\nALEX SANDER SILVEIRA BARBOSA\n1091562965\n970\n$ 22.344.608,00\n970\n6-2026/1\nGABRIEL LEDESMA PIRES\n1105147316\n970\n$ 22.344.608,00\n970\n7-2026/K\nLUYDI SANTOS DUARTE\n5105139728\n970\n$ 22.344.608,00\n970\n8-2026/8\nNICOLLI NATA\n9084993501\n970\n$ 22.344.608,00\n970\n9-2026/6\nPATRICK SANTOS FERREIRA\n037151340-54\n970\n$ 22.344.608,00\n970\n10-2026/5\nCLAUDIO MACHADO FERREIRA\n8033994016\n970\n$ 22.344.608,00\n970\n11-2026/3\nBRUNO DA SILVA\n024707670-83\n970\n$ 22.344.608,00\n970\n12-2026/1\nDIEGO MOIANO PIEGAS\n974551640-68\n970\n$ 22.344.608,00\n970\n13-2026/K\nJEVERTON MATEUS SIQUEIRA FERNANDES\n8059600992\n970\n$ 22.344.608,00\n970\n65-2026/6\nSERGIO ALEJANDRO CASARAY\n30.472.241\n987\n$ 263.406,02/ U$S 502,35\n987\nSebastian Nieto, Administrador de Aduana.\ne. 17/12/2026 N° 94594/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351976",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:28:38+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351976.html.gz",
+    "sha256": "dd0ca59007f634156ea9937eda2f12b7001a75266b6426eeb9295860965482f0",
+    "bytes": 55344
+  },
+  "texto_sha256": "d3db60062a1a2c38e6aa25a906fc031ff6af09407491a3a885de5cd05b51a87f",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA SANTO TOMÉ): INC.“I” COD. ADUANERO) Por desconocerse el domicilio de las personas que se detallan a continuación, se les notifica por este medio que han recaído fallos defi…",
+    "fecha": "2026-12-17T15:34:02+00:00"
+  }
+}

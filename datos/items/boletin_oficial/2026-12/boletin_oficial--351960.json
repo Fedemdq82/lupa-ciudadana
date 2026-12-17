@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351960",
+  "tipo": "norma_vigente",
+  "titulo": "Remate Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL SALTA",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351960/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Remate Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL SALTA",
+  "sumario_oficial": "",
+  "texto": "El día 18 de diciembre de 2026, por CUENTA Y ORDEN DE ARCA-DGI, en el marco de las actuaciones S.C. N.º 30/362663/2023 - EX-2026-03583237-ARCA-DVADSA#SDGOPII (BRUSQUETI, GUILLERMO ANGEL Y OTRO ARCA-DGI, N.O.- 2026-03585724-ARCA-DVADSA#SDGOPII), guardador / representante Sr. José Luis Gallardo, en virtud de las facultades y finalidades previstas en la Ley de Procedimiento Fiscal N° 11.683 y Disposiciones complementarias y resolución administrativa de decomiso, en Barrio 365 Viviendas, manzana 22, casa 1, de la ciudad de Tartagal, Departamento San Martín, Provincia de Salta, a horas 9:00 y con la base de $ 4.000.000, se procederá a la venta por subasta pública de seiscientas (600) bolsas de cincuenta (50) kilogramos cada una (30.000 kg) de maíz partido de segunda calificación: solo apta para consumo animal, estado constatado según diligencias practicadas. TERMINOS Y CONDICIONES PARA LA SUBASTA: La mercadería se subastará en el estado visto que se encuentra. FORMA DE PAGO: 100% del precio de la subasta, Comisión 10% con más el 21% de I.V.A. sobre la comisión corres. a la cond. de Res. Insc., sellado (D.G.R.) 1,2%, todo a cargo del comprador de contado efectivo en el acto de subasta bajo apercibimiento de dejarse sin efecto la adjudicación, perder el postor toda suma entregada y aplicarse al remiso las responsabilidades de Ley. RETIRO DE MERCADERÍA: La misma será entregada al comprador una vez finalizada la subasta, pagado el precio y firmado las actas correspondientes, el traslado está a cargo del comprador. Inf. Corr. y M.P. Marcelo Scarponetti, Mat. Prof. N° 103, Tel. 3874139654-I.V.A. Resp. Insc. Subasta por cuenta y orden de la Agencia de Recaudación y Control Aduanero - Dir. Gral. Impositiva - Dir. Reg. Salta.\nMarcela Isabel Caceres, Jefa de División, División Administrativa.\ne. 17/12/2026 N° 94848/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "REMATES OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351960",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:26:56+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351960.html.gz",
+    "sha256": "bab91996e7624e0f2e3f049dabf72a6c1c9a9cba26186bcc3bfb7e58c1640107",
+    "bytes": 53875
+  },
+  "texto_sha256": "0b601b2838f16430900a05cb25808b54bde3723324c48198c5e7f3cce755765b",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Remate, pero menciona \"precio\": no se descarta por regla",
+    "regla": "rubro: remates oficiales",
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "precios",
+      "servicios"
+    ],
+    "resumen": "Remate Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL SALTA): Remate Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL SALTA"
+  }
+}

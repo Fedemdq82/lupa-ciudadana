@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351951",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Conjunta 7/2026 - SECRETARÍA DE GESTIÓN SANITARIA Y SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351951/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Conjunta 7/2026",
+  "organismo": "SECRETARÍA DE GESTIÓN SANITARIA Y SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA",
+  "sumario_oficial": "RESFC-2026-7-APN-SGS#MS",
+  "texto": "Ciudad de Buenos Aires, 11/12/2026\nVISTO el Expediente N° EX-2026-69024782- -APN-DLEIAER#ANMAT y los Decretos Nros. 815 del 26 de julio de 1999 y sus modificatorios, 50 del 19 de diciembre de 2019 y sus modificatorios, y\nCONSIDERANDO:\nQue el señor JORGE ISAAC CAPUYA (M.I. N° 8.586.982) solicitó la incorporación del sulfato de condroitina sódica al Código Alimentario Argentino (CAA).\nQue el citado compuesto es un glicosaminoglicano lineal sulfatado presente de forma natural en los tejidos conectivos animales, el cual es reconocido como un ingrediente con rol fisiológico para la formulación de suplementos dietarios.\nQue, en materia de antecedentes normativos internacionales, la Agencia Nacional de Vigilancia Sanitaria (ANVISA) de la República Federativa del Brasil lo incluye en la lista de constituyentes autorizados para su uso en suplementos dietarios, con una ingesta diaria máxima de SEISCIENTOS MILIGRAMOS POR DÍA (600 mg/día).\nQue, asimismo, la Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha propuesto una ingesta diaria máxima de QUINIENTOS MILIGRAMOS POR DÍA (500 mg/día).\nQue, en el ordenamiento de los Estados Unidos de América, la Administración de Alimentos y Medicamentos (FDA, por sus siglas en inglés) ha reconocido dicho uso bajo la calificación “Generally Recognized As Safe” (GRAS), en tanto que la Unión Europea lo autoriza expresamente como sustancia apta para suplementos dietarios.\nQue se han registrado antecedentes de fiscalización y evaluación documental sin objeciones para el ingreso al país de suplementos dietarios que contienen sulfato de condroitina sódica en su formulación, en el marco de lo dispuesto por el Decreto N° 35 del 14 de enero de 2025.\nQue, en virtud de los elementos señalados y por la naturaleza del compuesto, resulta pertinente su incorporación como ingrediente para suplementos dietarios en el Artículo 1417 del Capítulo XXII “Misceláneos” del CAA.\nQue dicha medida es consistente con la necesidad de adecuar el CAA a los avances científicos y tecnológicos, promoviendo la innovación en la industria alimentaria sin descuidar la protección de la salud de la población.\nQue los Servicios Jurídicos Permanentes de los organismos involucrados han tomado la intervención de su competencia.\nQue se actúa en virtud de las facultades conferidas por los Decretos Nros. 815 del 26 de julio de 1999 y sus modificatorios y 50 del 19 de diciembre de 2019 y sus modificatorios.\nPor ello,\nEL SECRETARIO DE GESTIÓN SANITARIA\nY\nEL SECRETARIO DE AGRICULTURA, GANADERÍA Y PESCA\nRESUELVEN:\nARTÍCULO 1°.- Incorpórese al Artículo 1417 del Código Alimentario Argentino (CAA), el ítem 30, que quedará redactado de la siguiente manera:\n“30. Sulfato de condroitina sódica: es la sal sódica del glicosaminoglicano lineal sulfatado. El glicosaminoglicano se encuentra presente en forma natural en los tejidos conectivos como cartílagos, tendones, huesos, trozos de cuero, fascias, aponeurosis y productos de la pesca.\nApariencia: Polvo de color blanco a blanquecino\nNúmero CAS: CAS 9082-07-9\nIdentificación y pureza: según lo establecido en USP.\nIngesta diaria máxima: 600 mg/día\nUso: como ingrediente para utilizar en suplementos dietarios.”\nARTÍCULO 2°.- La presente resolución entrará en vigencia al día siguiente de su publicación en el BOLETÍN OFICIAL DE LA REPÚBLICA ARGENTINA.\nARTÍCULO 3°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nHector Saúl Gervacio Flores - Sergio Iraeta\ne. 17/12/2026 N° 94850/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-conjunta-7-2026",
+    "rubro": "RESOLUCIONES CONJUNTAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351951",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:26:03+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351951.html.gz",
+    "sha256": "62320b04d4407c722830dcac4dd2fae972363b48ef7130497950bc66413c1c4b",
+    "bytes": 56531
+  },
+  "texto_sha256": "2dc3753c998724cc145321678f14515e2f9bb79cd232949c77f180b898703228",
+  "estado": "duplicado",
+  "duplicado_de": "boletin_oficial--351829"
+}

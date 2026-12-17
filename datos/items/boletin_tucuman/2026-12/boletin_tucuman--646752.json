@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646752",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 554 (DPJ) del 15/12/2026",
+  "fecha": "2026-12-17",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646752/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 554",
+  "organismo": "DPJ",
+  "sumario_oficial": "DIRECCION DE PERSONAS JURIDICAS. RESOLUCION Nº 554/2026-DPJ, del 15/12/2026.\r\nVISTO:\r\nLo solicitado a fs. 01, del Expte. N° 3883-211-F-2026 y agdos, de la “FUNDACION COMFYE”, con domicilio declarado en San Miguel de Tucumán ,Dpto. Capital Provincia de Tucumán.-\r\nY CONSIDERANDO:\r\nQue la misma ha dado cumplimiento a los requisitos exigidos por el artículo 195 y concordantes del Código Civil y Comercial de la Nación;\r\nQue corre agregada la documentación de trámite pertinente, el Instrumento Público Constitutivo de la Entidad (fs. 69 Y 70 ambas en doble faz) del Expte. Nº 3883-211-F-2026, y el Estatuto Tipo obrante a (fs. 08 a 11) del mismo Expediente\r\nQue la Fundación tiene por objeto lo establecido en su Acta Constitutiva y Estatuto Tipo; \r\nQue atento a lo dictaminado por el Departamento Fundaciones, en orden a lo dispuesto por la Ley N° 8367, articulo 4 inc 1, articulo 11 inc 1, su modificatoria por ley 8884 su Decreto Reglamentario 2942/1 (FE);\r\n\r\nLA DIRECCION DE PERSONAS JURIDICAS\r\nRE",
+  "texto": "RESOLUCIONES N° 554 (DPJ) del 15/12/2026\nBoletin n°: 31.344 - Aviso n°: 276.476 - Fecha Boletín: 17/12/2026\nDIRECCION DE PERSONAS JURIDICAS. RESOLUCION Nº 554/2026-DPJ, del 15/12/2026.\r\nVISTO:\r\nLo solicitado a fs. 01, del Expte. N° 3883-211-F-2026 y agdos, de la “FUNDACION COMFYE”, con domicilio declarado en San Miguel de Tucumán ,Dpto. Capital Provincia de Tucumán.-\r\nY CONSIDERANDO:\r\nQue la misma ha dado cumplimiento a los requisitos exigidos por el artículo 195 y concordantes del Código Civil y Comercial de la Nación;\r\nQue corre agregada la documentación de trámite pertinente, el Instrumento Público Constitutivo de la Entidad (fs. 69 Y 70 ambas en doble faz) del Expte. Nº 3883-211-F-2026, y el Estatuto Tipo obrante a (fs. 08 a 11) del mismo Expediente\r\nQue la Fundación tiene por objeto lo establecido en su Acta Constitutiva y Estatuto Tipo; \r\nQue atento a lo dictaminado por el Departamento Fundaciones, en orden a lo dispuesto por la Ley N° 8367, articulo 4 inc 1, articulo 11 inc 1, su modificatoria por ley 8884 su Decreto Reglamentario 2942/1 (FE);\r\n\r\nLA DIRECCION DE PERSONAS JURIDICAS\r\nRESUELVE:\r\n\r\nARTICULO 1°: APRUEBESE la constitución y Estatuto Tipo de la “FUNDACION COMFYE”, con domicilio declarado en San Miguel de Tucumán , Dpto. Capital, Provincia de Tucumán en mérito a lo precedentemente considerado.-\r\nARTICULO 2°: OTORGUESE expresamente a la mencionada Fundación autorización estatal para funcionar y actuar como Persona Jurídica.\r\nARTICULO 3°: DETERMINESE que el Estatuto Tipo (fs. 08 a 11) del Expte Nº 3883-211-F-2026 y la fotocopia del Instrumento Constitutivo de la Entidad (fs. 71 y 72 ambas en doble faz) del mismo, aprobados por el artículo 1° de la presente serán firmadas y selladas por el Sr. Director de este Organismo de Contralor.-\r\nARTICULO 4°: INDIQUESE a la Entidad que deberá proceder a solicitar ante este organismo de contralor la individualización y rubrica de los libros de administración y contables obligatorios dentro del plazo de 90 días corridos de notificada la presente.-\r\nARTICULO 5°: ORDENESE A las autoridades de la entidad que deberán acreditar ante esta DPJ la obtención del CUIT institucional, dentro del plazo de hasta 30 treinta días hábiles de la Publicación de la presente resolución en Boletín Oficial.\r\nARTICULO 6º: NOTIFIQUESE, REGISTRESE, PUBLIQUESE en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646752/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-554-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31344,
+    "numero_aviso": 276476,
+    "edicion": "Número 31.344 del jueves, 17 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646752",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-17T15:33:28+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646752.html.gz",
+    "sha256": "4b31b1c0024d2d179bd4103edca14b886de357af4d4c8269a5ac704dd30dfafa",
+    "bytes": 6976
+  },
+  "texto_sha256": "85c366b7e9bbcd741b32ac4e9274ae811a8a2c33779cafe5ce92e6b9cb2253d1",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Trámite de una asociación o fundación",
+    "regla": "otorgase (la )?personeria|apruebase la constitucion|apruebese la constitucion|aprobar la constitucion|apruebanse los estatutos|apruebase el estatuto|apruebase la reforma (del|de) estatuto",
+    "decidio": "reglas",
+    "resumen": "Resolución 554 (DPJ): APRUEBESE la constitución y Estatuto Tipo de la “FUNDACION COMFYE”, con domicilio declarado en San Miguel de Tucumán , Dpto.",
+    "fecha": "2026-12-17T15:34:02+00:00"
+  }
+}

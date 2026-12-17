@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646776",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2947/4 (SENAyF) del 24/11/2026",
+  "fecha": "2026-12-17",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646776/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2947/4",
+  "organismo": "SENAyF",
+  "sumario_oficial": "DECRETO N° 2.947/4 (SENAyF), del 24/11/2026.  \r\nVISTO que la señora Secretaria de Estado de Niñez, Adolescencia y Familia del Ministerio de Desarrollo Social, Licenciada Graciela Elizabeth Sare y la señora Directora de Niñez Adolescencia y Familia, Licenciada Gilda Noelia Zurita, deben trasladarse en Misión Oficial a la Ciudad de San Fernando del Valle de Catamarca, provincia de Catamarca y \r\nCONSIDERANDO: \r\nQue el objetivo de la presente misión es participar del I Encuentro Regional NOA: Sistema de Protección y Fuero de Familia el cual se llevará a cabo el día 02 de Diciembre de 2026. \r\nQue las funcionarias se trasladaran vía terrestre el día 01 de diciembre del 2026 regresando por el mismo medio el día 02 del mismo mes y año, \r\nQue en consecuencia, se estima del caso dictar la medida administrativa pertinente, como así también designar a la persona a la cual se le encargará la atención de la Secretaría de Estado de Niñez, Adolescencia y Familia, del Ministerio de Desarrollo Social mi",
+  "texto": "DECRETO N° 2947/4 (SENAyF) del 24/11/2026\nBoletin n°: 31.344 - Aviso n°: 276.484 - Fecha Boletín: 17/12/2026\nDECRETO N° 2.947/4 (SENAyF), del 24/11/2026.  \r\nVISTO que la señora Secretaria de Estado de Niñez, Adolescencia y Familia del Ministerio de Desarrollo Social, Licenciada Graciela Elizabeth Sare y la señora Directora de Niñez Adolescencia y Familia, Licenciada Gilda Noelia Zurita, deben trasladarse en Misión Oficial a la Ciudad de San Fernando del Valle de Catamarca, provincia de Catamarca y \r\nCONSIDERANDO: \r\nQue el objetivo de la presente misión es participar del I Encuentro Regional NOA: Sistema de Protección y Fuero de Familia el cual se llevará a cabo el día 02 de Diciembre de 2026. \r\nQue las funcionarias se trasladaran vía terrestre el día 01 de diciembre del 2026 regresando por el mismo medio el día 02 del mismo mes y año, \r\nQue en consecuencia, se estima del caso dictar la medida administrativa pertinente, como así también designar a la persona a la cual se le encargará la atención de la Secretaría de Estado de Niñez, Adolescencia y Familia, del Ministerio de Desarrollo Social mientras dure la ausencia de su titular. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°. Autorízase a la señora Directora de Niñez, Adolescencia y Familia, Lic. Gilda Noelia Zurita y a la señora Secretaria de Estado de Niñez, Adolescencia y Familia, Lic. Graciela Elizabeth Sare, ambas dependientes del Ministerio de Desarrollo Social a trasladarse en Misión Oficial, vía terrestre, a la Ciudad de San Fernando de Catamarca, provincia de Catamarca el día 01 de diciembre de 2026, regresando por la misma vía, el día 02 de igual mes y año, a fin de participar del I Encuentro Regional NOA: Sistema de Protección y Fuero de Familia. \r\nARTICULO 2°. Impútese los gastos que demande la presente Misión Oficial, a las Partidas Presupuestarias específicas con que cuentan para tal fin la U.O. N° 830 - Secretaría de Estado de Niñez, Adolescencia y Familia del Ministerio de Desarrollo Social, del Presupuesto General en vigencia. \r\nARTICULO 3°. Encárguese la atención de la Secretaría de Estado de Niñez, Adolescencia y Familia a la señora Secretaria de Estado de la Mujer del Ministerio de Desarrollo Social. \r\nARTICULO 4°. El presente decreto será refrendado por el señor Ministro de Desarrollo Social. \r\nARTICULO 5°. Dése al Registro Oficial de Leyes y Decretos; comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646776/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2947-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31344,
+    "numero_aviso": 276484,
+    "edicion": "Número 31.344 del jueves, 17 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646776",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-17T15:33:39+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646776.html.gz",
+    "sha256": "31a36ea7bb06a508d0e3f0c8cffcae75a7335a07f9b5f0e18245718cd457aec0",
+    "bytes": 7083
+  },
+  "texto_sha256": "54bd88a820f15e34bcac141da86a4c426cceaf67692ba1e34d969ac9612cfb31",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2947/4 (SENAyF): Autorízase a la señora Directora de Niñez, Adolescencia y Familia, Lic. Gilda Noelia Zurita y a la señora Secretaria de Estado de Niñez, Adolescencia y Familia…"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351980",
+  "tipo": "norma_vigente",
+  "titulo": "Comunicación \"B\" 13272/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351980/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Comunicación \"B\" 13272/2026",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "15/12/2026\nA LAS ENTIDADES FINANCIERAS\nRef.: Unidad de Valor Adquisitivo actualizable por “CER” - Ley 25.827 (“UVA”).\nNos dirigimos a Uds. para comunicarles, en Anexo, los valores diarios de la Unidad de Valor Adquisitivo (UVA).\nSaludamos a Uds. atentamente.\nBANCO CENTRAL DE LA REPÚBLICA ARGENTINA\nMaría Cecilia Pazos, Subgte. de Administración y Difusión de Series Estadísticas - Adriana Paz, Gerente de Estadísticas Monetarias.\nANEXO\nToda la información disponible puede ser consultada accediendo a: www.bcra.gob.ar / Estadísticas e indicadores / Monetarias y Financieras / Tasas de interés / Tasas y coeficientes de referencia del BCRA / Unidad de Valor Adquisitivo (UVA), series diarias. Archivos de datos:\nhttps://www.bcra.gob.ar/archivos/pdfs/PublicacionesEstadisticas/uvaaaaa.xls, donde aaaa indica el año.\nhttps://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/diar_uva.xls, serie histórica. Referencias\nmetodológicas: https://www.bcra.gob.ar/archivos/pdfs/PublicacionesEstadisticas/bolmetes.pdf.\nhttps://www.bcra.gob.ar/archivos/pdfs/PublicacionesEstadisticas/tasmet.pdf. Consultas:\nestadis.monyfin@bcra.gob.ar. Nota para los usuarios del programa SDDS del FMI: El calendario anticipado de publicaciones para los cuatro próximos meses puede ser consultado en: https://www.bcra.gob.ar/normasespeciales-para-la-divulgacion-de-datos-fmi/\nNOTA: El/los Anexo/s que integra/n este(a) Comunicación “B” se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 17/12/2026 N° 94614/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "comunicacion-b-13272-2026",
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351980",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:28:57+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351980.html.gz",
+    "sha256": "5a1ef154745708fabc1f47320c291cc1e468dc111bbe53c1a38dc23f471acd3b",
+    "bytes": 55471
+  },
+  "texto_sha256": "3df9ba722794f89e59ba2f1043210f4ad45b6255ed0252015aa9639d69a2229e",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Comunicación \"B\" 13272/2026 (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): Comunicación \"B\" 13272/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+    "fecha": "2026-12-17T15:34:02+00:00"
+  }
+}

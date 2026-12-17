@@ -1,0 +1,48 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646764",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2963/3 (SH) del 26/11/2026",
+  "fecha": "2026-12-17",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646764/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2963/3",
+  "organismo": "SH",
+  "sumario_oficial": "DECRETO Nº 2.963/3 (SH), del 26/11/2026.  \r\nEXPEDIENTE N° 1457/618-S-2026 \r\nVISTO las presentes actuaciones mediante las cuales el Sistema Provincial de Salud solicita un Aporte Financiero No Reintegrable, por la suma de $ 1.000.000.000.-, y\r\nCONSIDERANDO: \r\nQue lo tramitado obedece a la necesidad de atender las obligaciones contraídas con su proveedor, Cooperativa Farmacéutica de Provisión y Consumo Alberdi LTDA, en concepto de adquisición de medicamentos, conforme al detalle a fs. 1, correspondiente al mes de noviembre de 2026. \r\nQue en consecuencia resulta menester autorizar a la Dirección de Administración del Ministerio de Economía y Producción, a emitir la correspondiente orden de pago, de acuerdo a lo informado por la Dirección de Programación Económica del Ministerio de Economía y Producción a fs. 2, Contaduría General de la Provincia a fs. 3, la Dirección General de Presupuesto a fs. 4, y Tesorería General de la Provincia a fs. 7 corresponde dictar la pertinente medida adminis",
+  "texto": "DECRETO N° 2963/3 (SH) del 26/11/2026\nBoletin n°: 31.344 - Aviso n°: 276.481 - Fecha Boletín: 17/12/2026\nDECRETO Nº 2.963/3 (SH), del 26/11/2026.  \r\nEXPEDIENTE N° 1457/618-S-2026 \r\nVISTO las presentes actuaciones mediante las cuales el Sistema Provincial de Salud solicita un Aporte Financiero No Reintegrable, por la suma de $ 1.000.000.000.-, y\r\nCONSIDERANDO: \r\nQue lo tramitado obedece a la necesidad de atender las obligaciones contraídas con su proveedor, Cooperativa Farmacéutica de Provisión y Consumo Alberdi LTDA, en concepto de adquisición de medicamentos, conforme al detalle a fs. 1, correspondiente al mes de noviembre de 2026. \r\nQue en consecuencia resulta menester autorizar a la Dirección de Administración del Ministerio de Economía y Producción, a emitir la correspondiente orden de pago, de acuerdo a lo informado por la Dirección de Programación Económica del Ministerio de Economía y Producción a fs. 2, Contaduría General de la Provincia a fs. 3, la Dirección General de Presupuesto a fs. 4, y Tesorería General de la Provincia a fs. 7 corresponde dictar la pertinente medida administrativa. \r\nPor ello, atento lo dictaminado por la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a fs. 5 y al Dictamen Fiscal N° 2135 del 26 de noviembre de 2026, adjunto a fs. 9 de estos actuados, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Otórgase -de conformidad al considerando que antecede- al SISTEMA PROVINCIAL DE SALUD un Aporte Financiero No Reintegrable por la suma de PESOS MIL MILLONES ($1.000.000.000.-), destinado atender las obligaciones contraídas con su proveedor, Cooperativa Farmacéutica de Provisión y Consumo Alberdi LTDA, en concepto de adquisición de medicamentos, correspondiente al mes de noviembre de 2026. \r\nARTICULO 2°.- Autorízase a la Dirección de Administración del Ministerio de Economía y Producción a emitir la correspondiente orden de pago a favor del SISTEMA PROVINCIAL DE SALUD, con imputación a la Jurisdicción 50: SAF Obligaciones a Cargo del Tesoro, Programa 97: Transferencias a Organismos Descentralizados y Autárquicos que Consolidan, Finalidad/Función 199, Subprograma 00, Proyecto 00, Actividad 04: Transferencias Figurativas al SIPROSA, Partida Sub-parcial 912: Contribuciones a Inst. Desc. y Autárquicos que Consolidan, Financiamiento 10: Recursos Tesoro General de la Provincia, del Presupuesto General 2026. \r\nARTICULO 3º.- El presente decreto será refrendado por el señor Ministro de Economía y Producción, y firmado por el señor Secretario de Estado de Hacienda. \r\nARTICULO 4°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646764/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2963-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31344,
+    "numero_aviso": 276481,
+    "edicion": "Número 31.344 del jueves, 17 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646764",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-17T15:33:32+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646764.html.gz",
+    "sha256": "bcb4170a60f9eb585a43f578845a57dae3aec40cdf531e2bf5775eb9ce17f1c2",
+    "bytes": 7282
+  },
+  "texto_sha256": "a041bfdd4649beaa082926beef8c97920e2adbc94e79d912f0bcb27212f5d399",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, impuestos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "impuestos",
+      "servicios"
+    ],
+    "resumen": "Decreto 2963/3 (SH): Otórgase -de conformidad al considerando que antecede- al SISTEMA PROVINCIAL DE SALUD un Aporte Financiero No Reintegrable por la suma de PESOS MIL MILLONES ($…"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351966",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351966/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+  "sumario_oficial": "",
+  "texto": "“-----Se pone en conocimiento de las personas individualizadas al pie del presente, que en el marco de las Actuaciones que se referencian, atento la incomparecencia a contestar la vista oportunamente conferida en los términos del art. 1101 del Código Aduanero (Ley 22.415), se ha resuelto declarar sus REBELDÍAS de acuerdo con el art. 1105 del mismo cuerpo legal. En consecuencia, se les hace saber que el procedimiento continuara aún sin su intervención y que se tiene por constituido sus domicilios en la sede de la Aduana de Colón, donde en adelante quedarán notificadas de pleno derecho todas las providencias y/o resoluciones que se dicten, de conformidad con lo establecido en lo arts. 1004 y 1013 inc. h) del citado código. Firmado: Hugo Ramón Marsilli –Administrador Aduana de Colón- Aduana de Colón sita en Alejo Peyret 114 – COLÓN – ENTRE RÍOS”.-\nApellido y Nombre\nDocumento /CUIT\nActuación N°\nResolución / Fecha\nSILVESTRE MACHIN, Antonio Isaac\nC.I. R.O.U. N.º1.169.656-3\n12459-304-2025 (013-SC-4-2026/4)\nRESOL-2026-255-E-ARCA-ADCOLO#SDGOAI /30-09-2026\nMICHEA, Jaime Claudio Adolfo\nC.I. CHILE N.º 20.005.775-9\n12459-38-2026 (013-SC-19-2026/3)\nRESOL-2026-256-E-ARCA-ADCOLO#SDGOAI /30-09-2026\nVILLARROEL, Claudio Enrique\nDNI N.º 24.665.663\n12459-299-2025 (013-SC-6-2026/0)\nRESOL-2026-257-E-ARCA-ADCOLO#SDGOAI /30-09-2026\nPUGLIA FERNANDEZ, Carlos Maria\nC.I. R.O.U. N.º3.664.527-0\n12459-306-2025 (013-SC-5-2026/2)\nRESOL-2026-258-E-ARCA-ADCOLO#SDGOAI /30-09-2026\nGIORDANO RODRIGUEZ, Luis\nC.I. R.O.U N.°2.835.019-6\n12459-164-2025 (013-SC-53-2025/9)\nRESOL-2026-54-E-ARCA-ADCOLO#SDGOAI /03-03-2026\nHugo Ramon Marsilli, Administrador de Aduana.\ne. 17/12/2026 N° 94758/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351966",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:27:33+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351966.html.gz",
+    "sha256": "32d242b587770ffd7931c6b92c2944261accda5764ef565ecbe9b6af3961928b",
+    "bytes": 53963
+  },
+  "texto_sha256": "293fb3af3e46daebcffbb55c49c0cdf2fbeb0eb17e85dfa058425bc31bbfee41",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN): del Código Aduanero (Ley 22.415), se ha resuelto declarar sus REBELDÍAS de acuerdo con el art. 1105 del mismo cuerpo legal.",
+    "fecha": "2026-12-17T15:34:02+00:00"
+  }
+}

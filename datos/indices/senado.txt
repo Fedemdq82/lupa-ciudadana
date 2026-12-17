@@ -20,3 +20,5 @@ senado--2099-s-2026
 senado--2098-s-2026
 senado--2097-s-2026
 senado--371-pe-2026
+senado--587-ov-2026
+senado--42-p-2026

@@ -1,0 +1,47 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646766",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2927/5 (MED) del 18/11/2026",
+  "fecha": "2026-12-17",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646766/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2927/5",
+  "organismo": "MED",
+  "sumario_oficial": "DECRETO N° 2.927/5 (MEd), del 18/11/2026.  \r\nVISTO que se hace necesario autorizar a la señora Ministra de Educación, Prof. Ester Susana Montaldo, a trasladarse en misión oficial, con destino a la Ciudad Autónoma de Buenos Aires el día 08 de diciembre de 2.026, con retorno el día 10 de diciembre del corriente año, y \r\nCONSIDERANDO: \r\nQue la señora Ministra de Educación participará de la \"158° Asamblea del Consejo Federal de Educación\", que se llevará a cabo el día 09 de diciembre de 2.026, en la Ciudad Autónoma de Buenos Aires. \r\nQue por lo indicado anteriormente, resulta menester designar al funcionario que reemplazará a la titular de la cartera del Ministerio de Educación, estimándose procedente dictar la medida administrativa pertinente. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorízase, en mérito a lo expresado precedentemente, a la señora Ministra de Educación, Prof. Ester Susana Montaldo, a trasladarse en misión oficial, con destino a la Ciudad",
+  "texto": "DECRETO N° 2927/5 (MED) del 18/11/2026\nBoletin n°: 31.344 - Aviso n°: 276.485 - Fecha Boletín: 17/12/2026\nDECRETO N° 2.927/5 (MEd), del 18/11/2026.  \r\nVISTO que se hace necesario autorizar a la señora Ministra de Educación, Prof. Ester Susana Montaldo, a trasladarse en misión oficial, con destino a la Ciudad Autónoma de Buenos Aires el día 08 de diciembre de 2.026, con retorno el día 10 de diciembre del corriente año, y \r\nCONSIDERANDO: \r\nQue la señora Ministra de Educación participará de la \"158° Asamblea del Consejo Federal de Educación\", que se llevará a cabo el día 09 de diciembre de 2.026, en la Ciudad Autónoma de Buenos Aires. \r\nQue por lo indicado anteriormente, resulta menester designar al funcionario que reemplazará a la titular de la cartera del Ministerio de Educación, estimándose procedente dictar la medida administrativa pertinente. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorízase, en mérito a lo expresado precedentemente, a la señora Ministra de Educación, Prof. Ester Susana Montaldo, a trasladarse en misión oficial, con destino a la Ciudad Autónoma de Buenos Aires, vía aérea, el día 08 de diciembre de 2026, con regreso a la Provincia de Tucumán el día 10 de diciembre del corriente año. \r\nARTICULO 2°.- Impútase el gasto resultante de lo establecido en el artículo 1° del presente Decreto a las partidas específicas con que al efecto cuenta la U. O. N° 329 - Denominación: Ministerio de Educación del Presupuesto General Año 2.026. \r\nARTICULO 3°.- Encárgase la atención de la cartera del Ministerio de Educación al señor Ministro de Salud Pública mientras dure la ausencia de su titular. \r\nARTICULO 4°.- El presente Decreto será refrendado por el señor Ministro de Seguridad. \r\nARTICULO 5°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646766/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2927-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31344,
+    "numero_aviso": 276485,
+    "edicion": "Número 31.344 del jueves, 17 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646766",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-17T15:33:34+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646766.html.gz",
+    "sha256": "7815167a40cf33017866b885d971fb82017a0dd0679fc21d7431accb1b971dae",
+    "bytes": 6506
+  },
+  "texto_sha256": "81c425eafa4ed73d4e68729cccce5526376cc9269a0ba1c91db02dd6dbad31a4",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "servicios"
+    ],
+    "resumen": "Decreto 2927/5 (MED): Autorízase, en mérito a lo expresado precedentemente, a la señora Ministra de Educación, Prof."
+  }
+}

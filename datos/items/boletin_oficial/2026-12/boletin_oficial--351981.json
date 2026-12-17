@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351981",
+  "tipo": "norma_vigente",
+  "titulo": "Comunicación \"B\" 13273/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351981/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Comunicación \"B\" 13273/2026",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "16/12/2026\nA LAS ENTIDADES FINANCIERAS:\nRef.: Índice para Contratos de Locación - Ley 27.551 (“ICL”).\nNos dirigimos a Uds. para comunicarles, en Anexo, los valores diarios del Índice para Contratos de Locación (ICL).\nSaludamos a Uds. atentamente.\nBANCO CENTRAL DE LA REPÚBLICA ARGENTINA\nMaría Cecilia Pazos, Subgte. de Administración y Difusión de Series Estadísticas - Adriana Paz, Gerente de Estadísticas Monetarias.\nToda la información disponible puede ser consultada accediendo a: www.bcra.gob.ar / Estadísticas e\nindicadores / Monetarias y Financieras / Tasas de interés / Tasas y coeficientes de referencia del BCRA /\nÍndice para Contratos de Locación (ICL), series diarias. Archivos de datos:\nhttps://www.bcra.gob.ar/archivos/pdfs/PublicacionesEstadisticas/iclaaaa.xls, donde aaaa indica el año.\nhttps://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/diar_icl.xls, serie histórica. Referencias metodológicas: https://www.bcra.gob.ar/archivos/pdfs/PublicacionesEstadisticas/tasmet.pdf. Consultas: estadis.monyfin@bcra.gob.ar.\nANEXO\nNOTA: El/los Anexo/s que integra/n este(a) Comunicación “B” se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 17/12/2026 N° 94773/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "comunicacion-b-13273-2026",
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351981",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:29:05+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351981.html.gz",
+    "sha256": "7ddb557bfa89fa63bb70543322392f6378b96236a22af11e64f66a522c33e8c3",
+    "bytes": 55159
+  },
+  "texto_sha256": "e079f4d61fcb3c5f29e600a499e636089a55f3181bcf3d954e6dc4b063b9ea02",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Comunicación \"B\" 13273/2026 (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): Comunicación \"B\" 13273/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+    "fecha": "2026-12-17T15:34:02+00:00"
+  }
+}

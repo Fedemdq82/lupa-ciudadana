@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "42-P-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Solicita la constitución de una comisión federal de estudio para evaluar la creación de un fondo soberano argentino y un nuevo sistema monetario con referencia dólar-euro, en el marco de la iniciativa argentina 2050.",
+  "fecha": "2026-12-14",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/42.26/P/PP",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 42-P-2026 (PP)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "CHECCHI NILO:  SOLICITA LA CONSTITUCIÓN DE UNA COMISIÓN FEDERAL DE ESTUDIO PARA EVALUAR LA CREACIÓN DE UN FONDO SOBERANO ARGENTINO Y UN NUEVO SISTEMA MONETARIO CON REFERENCIA DÓLAR-EURO, EN EL MARCO DE LA INICIATIVA ARGENTINA 2050.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "42-P-2026",
+    "tipo_proyecto": "PP",
+    "autor": "CHECCHI NILO",
+    "exp_hcd": null
+  },
+  "id": "senado--42-p-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:33:20+00:00",
+  "estado": "descargado"
+}

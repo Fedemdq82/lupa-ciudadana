@@ -1,0 +1,42 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351987",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351987/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+  "sumario_oficial": "",
+  "texto": "SINTESIS: RESOL-2026-535-APN-SSN#MEC Fecha: 15/12/2026\nVisto el EX-2026-35186692-APN-GA#SSN...Y CONSIDERANDO... EL SUPERINTENDENTE DE SEGUROS DE LA NACIÓN RESUELVE: Establecer que DEMING CONSULTING S.R.L. (CUIT 30-71570988-7), se encuentra impedida para ser accionista de entidades aseguradoras y reaseguradoras, por encontrarse incursa en la causal de impedimentos prevista en el punto 7.1.2.1. del Reglamento General de la Actividad Aseguradora (t.o. Resolución SSN N° 38.708 de fecha 6 de noviembre de 2014).\nFdo. Guillermo PLATE – Superintendente de Seguros de la Nación.\nNOTA: La versión completa de la presente Resolución puede ser consultada en https://kronos.ssn.gob.ar/ o personalmente en Avda. Julio A. Roca 721 de esta Ciudad de Buenos Aires.\nRamon Luis Conde, a cargo de Despacho, Gerencia Administrativa.\ne. 17/12/2026 N° 94869/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351987",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:29:45+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351987.html.gz",
+    "sha256": "2e071980f6e8df5fd9099c0193184f6ae0b2cf28bd2c45e00aef059080d31969",
+    "bytes": 52651
+  },
+  "texto_sha256": "8757fb5cda4cce218aaa23d8488a9a158b1bc9bafa25f97bf72a88fb49fdb8e3",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Aviso Oficial (SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN): Establecer que DEMING CONSULTING S.R.L. (CUIT 30-71570988-7), se encuentra impedida para ser accionista de entidades aseguradoras y reaseguradoras, por encontr…"
+  }
+}

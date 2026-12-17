@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351967",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351967/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+  "sumario_oficial": "",
+  "texto": "“-----Se pone en conocimiento de José Luis ABRAHAM PUGA (C.I. R.O.U. Nº 3.515.841-2 ) que en el marco de la Actuación Nº 17549-52-2026 / 013-SC-15-2026/0 y mediante RESOL-2026-140-E-ARCA-ADCOLO#SDGOAI (de fecha 30/4/26) / RESOL-2026-252-E-ARCA-ADCOLO#SDGOAI (de fecha 22/9/26), se ha resuelto APERTURARLE sumario contencioso y CORRERLE VISTA de todo lo actuado (artículo 1.090 inc. “c” y art. 1.101 del Código Aduanero -Ley Nº 22.415-), a los efectos de que en el plazo de (10) días hábiles perentorios contados a partir de la publicación de este acto, presente su defensa y acompañe la documental que estuviere en su poder o, en su caso, la individualice indicando su contenido, lugar y persona en cuyo poder se encontrare, bajo apercibimiento de declarar su rebeldía en los términos del artículo 1105 del Código Aduanero (Ley 22.415.) Ello obedeciendo a que se le imputa la infracción de contrabando menor prevista y penada en el artículo 947 del citado ordenamiento legal, en función de los arts. 864 inc. d) y 871 del mismo (intento de introducir irregularmente al país mercaderías en forma oculta), con motivo del Acta N.º 27/2026 (SITO) de fs. 2 labrada por personal de esta División Aduana de Colón (E.R.) el día 24/4/2026 en el carril de ingreso a la Argentina del Área de Control Integrado del Puente Internacional “General Artigas” (ZPA), cuando siendo las 12:30 horas se revisó los efectos que transportaba en el vehículo que conducía, marca ISUZU, tipo PICK-UP, modelo 4X4, dominio “IAB7491” (Uruguay), detectándose dentro del compartimento del motor la presencia no declarada de DOS (2) GARRAPATICIDA, INSECTICIDA Y PIOJICIDA DE AMPLIO ESPECTRO para bovinos de 5LT c/u marca ECTOLINE de industria brasileña, ordenándose su respectivo secuestro. En dicha presentación deberá constituir domicilio dentro del radio urbano de esta Aduana (art. 1001 C.A.), bajo pena de tenérselo por constituido en los estrados de esta oficina aduanera, donde se les notificará de pleno derecho todas las resoluciones y providencias que se dictaren, en la forma prevista por el art. 1013 inc. h), conforme lo estatuido en el art. 1004 del mismo cuerpo normativo. Téngase presente que solo podrán presentarse por un derecho o un interés que no sea propio aquellas personas que ejercieren una representación legal y quiénes se encontraren inscriptos en la matrícula de procuradores o abogados para actuar ante la Justicia Federal, debiendo en su primera presentación acreditar y acompañar la documentación que acredite su personería, acorde con lo establecido en los arts. 1030 y 1031 del Código Aduanero. Por su parte, en todas las presentaciones que se planteen o debatan cuestiones jurídicas, es obligatorio el patrocinio letrado, conforme lo prevé el art. 1034 del mencionado Código, debiéndose en tal caso denunciar domicilio electrónico SICNEA, bajo el mismo apercibimiento antes indicado para el domicilio constituido (conf. arts. 3° y 4to. punto 4 de la Resolución General Nº 3474/13 AFIP). Finalmente, se le hace saber que la multa que se le podría imponer en el presente sumario contencioso iría de dos (2) a diez (10) veces el valor en plaza de la mercadería involucrada ($422.744,82 conforme Planilla 26013GSM000032 de fs. 7/8), es decir que su graduación podría ser de PESOS OCHOCIENTOS CUARENTA Y CINCO MIL CUATROCIENTOS OCHENTA Y NUEVE CON SESENTA Y CUATRO CENTAVOS ($845.489,64) a PESOS CUATRO MILLONES DOSCIENTOS VEINTISIETE MIL CUATROCIENTOS CUARENTA Y OCHO CON VEINTE CENTAVOS ($4.227.448,20).- Firmado: Marcelo Alejandro Molina – Jefe de Sección- Aduana de Colón- Sita en Alejo Peyret 114 – COLÓN – ENTRE RÍOS”.-\nHugo Ramon Marsilli, Administrador de Aduana.\ne. 17/12/2026 N° 94759/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351967",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:27:42+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351967.html.gz",
+    "sha256": "0772b0e70693e57fa546ec557ea5eb7359ce66efc733662d3b796105c0deba98",
+    "bytes": 55700
+  },
+  "texto_sha256": "0a373c70e300ca5028611c25f4bd0e4e79997839d7a83c182f044a0116a4f0d9",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN): inc. “c” y art. 1.101 del Código Aduanero -Ley Nº 22.415-), a los efectos de que en el plazo de (10) días hábiles perentorios contados a partir de la publicaci…",
+    "fecha": "2026-12-17T15:34:02+00:00"
+  }
+}

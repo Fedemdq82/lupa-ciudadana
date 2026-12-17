@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351983",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - MINISTERIO DE ECONOMÍA - SECRETARÍA DE TRANSPORTE",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351983/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "MINISTERIO DE ECONOMÍA - SECRETARÍA DE TRANSPORTE",
+  "sumario_oficial": "",
+  "texto": "EDICTO\nEn cumplimiento de lo dispuesto en la Resolución N° 55 del 7 de agosto de 2026 de la SECRETARÍA DE TRANSPORTE del MINISTERIO DE ECONOMÍA, se hace saber a los interesados que la propuesta de modificación del servicio, conjuntamente con sus antecedentes y demás documentación pertinente, se encuentra disponible para su consulta en el sitio web oficial de la Secretaría de Transporte (https://www.argentina.gob.ar/transporte).\nAsimismo, se informa que toda persona humana o jurídica, pública o privada, podrá presentar sus opiniones, observaciones y/o sugerencias respecto de la presente propuesta, las cuales tendrán carácter no vinculante en el plazo de CINCO (5) días hábiles administrativos contados a partir del día siguiente al de la publicación del presente edicto, mediante presentación ingresada únicamente a través del sitio web oficial de la Secretaría de Transporte (https://www.argentina.gob.ar/transporte).\nEXPEDIENTE N°: EX-2026-115181651- -APN-DGDA#MEC\nIDENTIFICACIÓN DEL SOLICITANTE: SECRETARÍA DE TRANSPORTE (Autoridad de Aplicación)\nEMPRESAS INVOLUCRADAS: TRANSPORTES 270 S.A. y GRUPO LÍNEA 179 S.A.\nLÍNEAS INVOLUCRADAS: 70 y 179\nDESCRIPCIÓN SINTÉTICA DE LA MODIFICACIÓN: supresión total del recorrido actual B de la línea 179 y del recorrido A de la línea 70; internación de cabecera de los recorridos actuales A y C (nueva denominación B) de la línea 179 y del recorrido actual B de la línea 70 (nueva denominación A); cambio de recorrido A de la línea 179; supresión parcial del recorrido actual B de la línea 70 (nueva denominación A); fraccionado del actual recorrido B de la línea 70 (nueva denominación A) de hasta 25% de los servicios (nueva denominación Fraccionado A POMPEYA-CONSTITUCIÓN); variación de parque móvil de la línea 179 y adecuación de frecuencias.\nMODIFICACIONES:\nLink al proyecto de trazado de las líneas N° 70 y 179: https://www.google.com/maps/d/edit?mid=1WBKc8Qa6lDktmYb0kfy65uWkrM9sw2k&usp=sharing\nPARQUE MÓVIL:\nLÍNEA 70: sin modificación del parque móvil autorizado\nPARQUE MÓVIL MÁXIMO: CUARENTA Y UN (41) vehículos.\nPARQUE MÓVIL MÍNIMO: VEINTINUEVE (29) vehículos.\nLÍNEA 179:\nPARQUE MÓVIL MÁXIMO PROYECTADO: TREINTA Y CINCO (35) vehículos.\nPARQUE MÓVIL MÍNIMO PROYECTADO: VEINTICINCO (25) vehículos.\nEl aviso comprendido en el recuadro, sin omisión alguna que lo invalidaría, se publicará por UN (1) día en el BOLETÍN OFICIAL.\nMariano Ignacio Plencovich, Secretario.\ne. 17/12/2026 N° 94686/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351983",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:29:22+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351983.html.gz",
+    "sha256": "1b2c6566726573bb22734c754e2236d86f7a9daedcae05d948416654ad0c201a",
+    "bytes": 54485
+  },
+  "texto_sha256": "60c10f1a3935a156f34b6c7bc248b258bddef5cb28a3afc066b8ea881a1f2e34",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (MINISTERIO DE ECONOMÍA - SECRETARÍA DE TRANSPORTE): Aviso Oficial - MINISTERIO DE ECONOMÍA - SECRETARÍA DE TRANSPORTE",
+    "fecha": "2026-12-17T15:34:02+00:00"
+  }
+}

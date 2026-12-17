@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351979",
+  "tipo": "norma_vigente",
+  "titulo": "Comunicación \"B\" 13271/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-17",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351979/20261217",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Comunicación \"B\" 13271/2026",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "15/12/2026\nA LAS ENTIDADES FINANCIERAS:\nRef.: Circular OPASI 2 – Coeficiente de estabilización de referencia (CER).\nNos dirigimos a Uds. para comunicarles, en Anexo, los valores diarios del Coeficiente de Estabilización de Referencia (CER).\nSaludamos a Uds. atentamente.\nBANCO CENTRAL DE LA REPUBLICA ARGENTINA\nMaría Cecilia Pazos, Subgte. de Administración y Difusión de Series Estadísticas - Adriana Paz, Gerente de Estadísticas Monetarias.\nANEXO\nToda la información disponible (incluyendo más decimales de los que pueden visualizarse en el siguiente cuadro) puede ser consultada accediendo a: www.bcra.gob.ar / Estadísticas e indicadores/ Monetarias y Financieras / Tasas de interés / Tasas y coeficientes de referencia del BCRA / Coeficiente de Estabilización de Referencia (CER), series diarias. Archivos de datos:\nhttps://www.bcra.gob.ar/archivos/pdfs/PublicacionesEstadisticas/ceraaaa.xls, donde aaaa indica el año.\nhttps://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/diar_cer.xls, serie histórica. Referencias\nmetodológicas: https://www.bcra.gob.ar/archivos/pdfs/PublicacionesEstadisticas/bolmetes.pdf.\nhttps://www.bcra.gob.ar/archivos/pdfs/PublicacionesEstadisticas/tasmet.pdf. Consultas:\nestadis.monyfin@bcra.gob.ar. Nota para los usuarios del programa SDDS del FMI: El calendario anticipado de publicaciones para los cuatro próximos meses puede ser consultado en: https://www.bcra.gob.ar/normasespeciales-para-la-divulgacion-de-datos-fmi/\nNOTA: El/los Anexo/s que integra/n este(a) Comunicación “B” se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 17/12/2026 N° 94613/26 v. 17/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "comunicacion-b-13271-2026",
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351979",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-17T15:28:51+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351979.html.gz",
+    "sha256": "90014a0c5e99e30abaed74f1a02c1b41cf557b182b26ab8d8c2902472cb85fa5",
+    "bytes": 55577
+  },
+  "texto_sha256": "b557cecee4a1268add7596fe19062dbff74104a080ecd336671a0764fcbdd48d",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Comunicación \"B\" 13271/2026 (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): Comunicación \"B\" 13271/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+    "fecha": "2026-12-17T15:34:02+00:00"
+  }
+}
