@@ -5244,5 +5244,34 @@
    }
   ],
   "url": "https://www.senado.gob.ar/votaciones/detalleActa/2914"
+ },
+ {
+  "id": "s2916",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "1",
+  "titulo": "(.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "",
+  "expedientes": [
+   {
+    "texto": "O.D. 578/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/578"
+   },
+   {
+    "texto": "O.D. 579/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/579"
+   },
+   {
+    "texto": "O.D. 580/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/580"
+   },
+   {
+    "texto": "O.D. 581/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/581"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2916"
  }
 ]
