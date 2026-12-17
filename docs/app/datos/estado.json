@@ -26,9 +26,9 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
       "estado": "ok",
-      "ultima": "2026-12-17T17:19:53Z",
+      "ultima": "2026-12-17T18:21:59Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50112324456",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50125090535",
       "proxima": "2026-12-18T11:43:00+00:00",
       "detalle": "infoleg: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
     },
@@ -62,12 +62,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-17T17:20:13Z",
+      "ultima": "2026-12-17T18:04:56Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50112396656",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50121573479",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-17T18:06:01+00:00"
+  "generado": "2026-12-17T18:22:55+00:00"
 }
