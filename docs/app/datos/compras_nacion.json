@@ -4,7 +4,7 @@
  "anio": 2026,
  "fuente": "https://www.boletinoficial.gob.ar/seccion/tercera",
  "desde": "2026-11-02",
- "buscado": "2026-12-16",
+ "buscado": "2026-12-17",
  "pareto": 0.8,
  "total_ars": 3880550736.07,
  "por_rubro": [
@@ -821,6 +821,26 @@
    "rubro_por": "palabras"
   },
   {
+   "id": "bo3-2422375",
+   "organismo": "MINISTERIO PÚBLICO FISCAL - PROCURACIÓN GENERAL DE LA NACIÓN",
+   "procedimiento": "Licitación Pública 20/2026",
+   "objeto": "Sin descripción en el aviso",
+   "fecha_boletin": "17/12/2026",
+   "fecha": "2026-12-17",
+   "aviso": "2422375",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422375/20261217",
+   "adjudicatarios": [
+    "PRORADIO COMUNICACIONES S.R.L."
+   ],
+   "monto": 29344.22,
+   "moneda": "USD",
+   "cita": "por la suma total de dólares estadounidenses veintinueve mil trescientos cuarenta y cuatro con 22/100 (U$S 29.344,22)",
+   "decreto": "Licitación Pública 20/2026",
+   "boletin": "",
+   "rubro": "obras",
+   "rubro_por": "palabras"
+  },
+  {
    "id": "bo3-2421305",
    "organismo": "MINISTERIO PÚBLICO FISCAL - PROCURACIÓN GENERAL DE LA NACIÓN",
    "procedimiento": "Contratación Directa por Monto 18/2026",
@@ -1196,6 +1216,22 @@
    "objeto": "Sin descripción en el aviso",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422319/20261216",
    "fecha_boletin": "16/12/2026"
+  },
+  {
+   "id": "bo3-2422374",
+   "organismo": "BANCO NACIONAL DE DATOS GENÉTICOS",
+   "procedimiento": "Licitación Pública 2/2026",
+   "objeto": "Adquisición insumos para el Laboratorio del BNDG",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422374/20261217",
+   "fecha_boletin": "17/12/2026"
+  },
+  {
+   "id": "bo3-2422376",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL ADUANERA NORESTE",
+   "procedimiento": "Adjudicaciones Noviembre 2026",
+   "objeto": "Sin descripción en el aviso",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422376/20261217",
+   "fecha_boletin": "17/12/2026"
   }
  ]
 }
