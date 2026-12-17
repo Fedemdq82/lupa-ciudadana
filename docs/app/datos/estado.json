@@ -3,8 +3,16 @@
   "estado": "aviso",
   "fecha_datos": "2026-12-16",
   "ultima_ingesta": "2026-12-16T19:41:54+00:00",
-  "proxima_programada": "2026-12-17T11:43:00+00:00",
+  "proxima_programada": "2026-12-18T11:43:00+00:00",
   "problemas": [
+    {
+      "nivel": "aviso",
+      "texto": "La corrida programada de la ingesta del 17/12 08:43 no arrancó: GitHub la lleva atrasada 3 h. El guardián la dispara a mano."
+    },
+    {
+      "nivel": "aviso",
+      "texto": "La corrida programada de «Compras del país» del 17/12 09:47 no arrancó: GitHub la lleva atrasada 2 h. El guardián la dispara a mano."
+    },
     {
       "nivel": "aviso",
       "texto": "infoleg: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
@@ -29,8 +37,8 @@
       "ultima": "2026-12-16T23:09:30Z",
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/49928515283",
-      "proxima": "2026-12-17T11:43:00+00:00",
-      "detalle": "infoleg: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
+      "proxima": "2026-12-18T11:43:00+00:00",
+      "detalle": "La corrida programada de la ingesta del 17/12 08:43 no arrancó: GitHub la lleva atrasada 3 h. El guardián la dispara a mano."
     },
     {
       "id": "compras_nacion",
@@ -41,8 +49,8 @@
       "ultima": "2026-12-16T23:36:16Z",
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/49933177683",
-      "proxima": "2026-12-17T12:47:00+00:00",
-      "detalle": null
+      "proxima": "2026-12-18T12:47:00+00:00",
+      "detalle": "La corrida programada de «Compras del país» del 17/12 09:47 no arrancó: GitHub la lleva atrasada 2 h. El guardián la dispara a mano."
     },
     {
       "id": "congreso",
@@ -53,7 +61,7 @@
       "ultima": "2026-12-17T00:58:21Z",
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/49946324316",
-      "proxima": "2026-12-17T13:37:00+00:00",
+      "proxima": "2026-12-18T13:37:00+00:00",
       "detalle": null
     },
     {
@@ -62,12 +70,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-17T01:35:10Z",
+      "ultima": "2026-12-17T07:44:35Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/49951877592",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50003426906",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-17T07:45:13+00:00"
+  "generado": "2026-12-17T15:20:41+00:00"
 }
