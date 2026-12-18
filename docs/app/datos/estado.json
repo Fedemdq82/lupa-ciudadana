@@ -3,7 +3,7 @@
   "estado": "aviso",
   "fecha_datos": "2026-12-17",
   "ultima_ingesta": "2026-12-17T15:33:58+00:00",
-  "proxima_programada": "2026-12-18T11:43:00+00:00",
+  "proxima_programada": "2026-12-21T11:43:00+00:00",
   "problemas": [
     {
       "nivel": "aviso",
@@ -29,7 +29,7 @@
       "ultima": "2026-12-17T20:40:06Z",
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50152586738",
-      "proxima": "2026-12-18T11:43:00+00:00",
+      "proxima": "2026-12-21T11:43:00+00:00",
       "detalle": "infoleg: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
     },
     {
@@ -41,7 +41,7 @@
       "ultima": "2026-12-17T21:32:40Z",
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50162704123",
-      "proxima": "2026-12-18T12:47:00+00:00",
+      "proxima": "2026-12-21T12:47:00+00:00",
       "detalle": null
     },
     {
@@ -62,12 +62,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-17T23:50:04Z",
+      "ultima": "2026-12-18T05:50:24Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50186761490",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50235265364",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-18T05:51:07+00:00"
+  "generado": "2026-12-18T13:17:24+00:00"
 }
