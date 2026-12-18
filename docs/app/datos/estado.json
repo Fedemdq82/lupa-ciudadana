@@ -1,14 +1,10 @@
 {
   "version": 1,
-  "estado": "problema",
-  "fecha_datos": "2026-12-17",
-  "ultima_ingesta": "2026-12-17T15:33:58+00:00",
+  "estado": "aviso",
+  "fecha_datos": "2026-12-18",
+  "ultima_ingesta": "2026-12-18T18:17:12+00:00",
   "proxima_programada": "2026-12-21T11:43:00+00:00",
   "problemas": [
-    {
-      "nivel": "problema",
-      "texto": "La última corrida de la ingesta (18/12 13:55) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
-    },
     {
       "nivel": "aviso",
       "texto": "infoleg: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
@@ -22,19 +18,19 @@
       "texto": "Enlace roto en la app (404): https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
     }
   ],
-  "issue": "https://github.com/Fedemdq82/lupa-ciudadana/issues/79",
+  "issue": null,
   "robots": [
     {
       "id": "ingesta",
       "nombre": "Lectura diaria de boletines y Congreso",
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
-      "estado": "problema",
-      "ultima": "2026-12-18T16:55:04Z",
-      "resultado": "failure",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50343380234",
+      "estado": "ok",
+      "ultima": "2026-12-18T18:04:09Z",
+      "resultado": "success",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50356300514",
       "proxima": "2026-12-21T11:43:00+00:00",
-      "detalle": "La última corrida de la ingesta (18/12 13:55) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
+      "detalle": "infoleg: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
     },
     {
       "id": "compras_nacion",
@@ -66,12 +62,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-18T17:01:38Z",
+      "ultima": "2026-12-18T17:53:52Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50344619376",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50354418506",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-18T17:54:21+00:00"
+  "generado": "2026-12-18T18:22:10+00:00"
 }
