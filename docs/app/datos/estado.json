@@ -1,10 +1,14 @@
 {
   "version": 1,
-  "estado": "aviso",
+  "estado": "problema",
   "fecha_datos": "2026-12-18",
   "ultima_ingesta": "2026-12-18T18:17:12+00:00",
   "proxima_programada": "2026-12-21T11:43:00+00:00",
   "problemas": [
+    {
+      "nivel": "problema",
+      "texto": "La última corrida de «Qué hace cada legislador» (18/12 17:08) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
+    },
     {
       "nivel": "aviso",
       "texto": "infoleg: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
@@ -18,7 +22,7 @@
       "texto": "Enlace roto en la app (404): https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
     }
   ],
-  "issue": null,
+  "issue": "https://github.com/Fedemdq82/lupa-ciudadana/issues/80",
   "robots": [
     {
       "id": "ingesta",
@@ -26,9 +30,9 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
       "estado": "ok",
-      "ultima": "2026-12-18T18:04:09Z",
+      "ultima": "2026-12-18T20:39:32Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50356300514",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50383838029",
       "proxima": "2026-12-21T11:43:00+00:00",
       "detalle": "infoleg: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
     },
@@ -49,12 +53,12 @@
       "nombre": "Qué hace cada legislador",
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 10:37 (respaldos 12:51 y 16:23)",
-      "estado": "ok",
-      "ultima": "2026-12-18T18:21:18Z",
-      "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50359476240",
+      "estado": "problema",
+      "ultima": "2026-12-18T20:08:56Z",
+      "resultado": "failure",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50378641798",
       "proxima": "2026-12-21T13:37:00+00:00",
-      "detalle": null
+      "detalle": "La última corrida de «Qué hace cada legislador» (18/12 17:08) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
     },
     {
       "id": "guardian",
@@ -62,12 +66,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-18T18:21:06Z",
+      "ultima": "2026-12-18T18:56:55Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50359439411",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50365960825",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-18T18:57:26+00:00"
+  "generado": "2026-12-18T20:40:19+00:00"
 }
