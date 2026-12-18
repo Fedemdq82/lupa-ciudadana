@@ -4,7 +4,7 @@
  "anio": 2026,
  "fuente": "https://www.boletinoficial.gob.ar/seccion/tercera",
  "desde": "2026-11-02",
- "buscado": "2026-12-17",
+ "buscado": "2026-12-18",
  "pareto": 0.8,
  "total_ars": 3880550736.07,
  "por_rubro": [
@@ -1232,6 +1232,22 @@
    "objeto": "Sin descripción en el aviso",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422376/20261217",
    "fecha_boletin": "17/12/2026"
+  },
+  {
+   "id": "bo3-2422502",
+   "organismo": "ARMADA ARGENTINA",
+   "procedimiento": "Licitación Pública 509/2026",
+   "objeto": "imprescindible contar con dichos repuestos constituyendo un requisito excluyente para la ejecución de tareas de Special Depot Level Maintenance (SDLM) en Helicóptero UH-3H matrícula 2-H-242 BuNo 149902",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422502/20261218",
+   "fecha_boletin": "18/12/2026"
+  },
+  {
+   "id": "bo3-2422503",
+   "organismo": "ARMADA ARGENTINA",
+   "procedimiento": "Licitación Pública 510/2026",
+   "objeto": "Indispensable contar con dichos kit constituyendo un requisito excluyente para la ejecución de tareas de Special Depot Level Maintenance (SDLM) en Helicóptero UH-3H matrí-cula 2-H-242 BuNo 149902",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422503/20261218",
+   "fecha_boletin": "18/12/2026"
   }
  ]
 }
