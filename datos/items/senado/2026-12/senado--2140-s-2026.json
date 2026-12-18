@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2140-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de ley que aprueba el tratado de budapest sobre el reconocimiento internacional del depósito de microorganismos a los fines del procedimiento en materia de patentes, adoptado en budapest -hungría- el 28 de abril de 1977 y enmendado el 26 de septiembre de 1980.",
+  "fecha": "2026-12-18",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2140.26/S/PL",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2140-S-2026 (ley)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA EL TRATADO DE BUDAPEST SOBRE EL RECONOCIMIENTO INTERNACIONAL DEL DEPÓSITO DE MICROORGANISMOS A LOS FINES DEL PROCEDIMIENTO EN MATERIA DE PATENTES, ADOPTADO EN BUDAPEST -HUNGRÍA- EL 28 DE ABRIL DE 1977 Y ENMENDADO EL 26 DE SEPTIEMBRE DE 1980.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2140-S-2026",
+    "tipo_proyecto": "PL",
+    "autor": "SENADO DE LA NACION",
+    "exp_hcd": null
+  },
+  "id": "senado--2140-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:16:06+00:00",
+  "estado": "descargado"
+}

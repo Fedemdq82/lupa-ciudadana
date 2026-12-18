@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352045",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352045/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS",
+  "sumario_oficial": "",
+  "texto": "Para conocimiento y demás efectos legales, la Dirección General de Aduanas- Aduana de Posadas, notifica en los términos del Artículo 1013, inciso i) del Código Aduanero; a quien/es acrediten derecho a disponer de los rodados que se detallan, conforme lo estatuye el art. 417 inciso c) del citado texto legal; informandoles que podrán solicitar respecto de los mismos alguna destinación autorizada dentro de los 10 (diez) días corridos contados de la publicación del presente, vencido dicho plazo, se procederá a dar destinación de oficio.\nACTUACION\nDESCRIPCION\nSIGEA 19447-2059-2025\nSC 46-1273-2025/1\nAutomóvil MERCEDES BENZ Modelo C240/2004; Dominio BCH059 (Py)\nSIGEA 19447-2145-2025\nSC 46-1421-2025/1\nAutomóvil FIAT Modelo UNO FIRE 1242 MPI 8V, Dominio KVY 981 (Arg)\nSIGEA 19447-1189-2025\nSC 46-884-2025/5\nMotocicleta KENTON Modelo GLX150 FORZA, Dominio: Sin especificar.\nSIGEA 19447-1269-2025\nSC 46-1469-2025/3\nAutomóvil TOYOTA Modelo SPACIO/1997 STATION WAGON Domino ZAA230 (Py)\nSIGEA 19447-2341-2025\nSC 46-1653-2025/8\nMotocicleta TAIGA Modelo TL 150-12/2022 Dominio 388AAUC (Py)\nSIGEA 19447-1368-2025\nSC46-549-2025/9\nAutomóvil DAEWOO - Modelo CIELO BX/1999 Dominio AHK005 (Py)\nSIGEA 19447-1858-2025\nSC46-1197-2025/2\nAutomóvil RENAULT Modelo KANGOO, Dominio ASZ608 (Py)\nSIGEA 19447-2146-2025\nSC46-1456-2025/6\nMotocicleta KENTON Modelo BLITZ 110 Dominio 111ABKX (Py)\nSIGEA 19447-148-2026\nSC46-317-2026/K\nAutomóvil NISSAN Modelo BLUEBIRD/2004 Dominio BFY414 (Py)\nSIGEA 19447-2747-2025\nSC46-360-2026/8\nAutomóvil TOYOTA Modelo VITZ/2005 Dominio BNR638 (Py)\nSIGEA 19447-1866-2025\nSC46-1170-2025/K\nAutomóvil MITSUBISHI Modelo PAJERO/1995 Dominio BOO941 (Py)\nSIGEA 19447-1608-2025\nSC46-822-2025/K\nMotocicleta KENTON Modelo GTR 150 Dominio 659-NCU (Py)\nSIGEA 19447-2692-2025\nSC46-362-2026/K\nMotocicleta MOTO STAR Modelo SKTUIS -150 Dominio CKD/2013\nSIGEA 19447-1470-2025\nSC46-758-2025/5\nAutomóvil TOYOTA Modelo WISH/2005, Dominio AAMG 143\nSIGEA 19447-195-2026\nSC46-330-2026/3\nMotocicleta KELLER Modelo KN150GY Dominio A090TKE (Arg).\nRoberto Eduardo Zalazar, Administrador de Aduana.\ne. 18/12/2026 N° 95141/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352045",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:12:43+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352045.html.gz",
+    "sha256": "1f0de5724b16c8e3643b2d069dea21e6c4243a0664aee92cb6bd85e26168ebf4",
+    "bytes": 54618
+  },
+  "texto_sha256": "c8abfc97efdb8839ab6de816a3204a9d51b5440f9cb58ebe4ed44ad798804bdb",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS): inciso i) del Código Aduanero; a quien/es acrediten derecho a disponer de los rodados que se detallan, conforme lo estatuye el art. 417 inciso c) del citado te…",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

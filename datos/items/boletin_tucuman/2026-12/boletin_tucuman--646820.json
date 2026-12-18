@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646820",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2957/14 (SERIE) del 25/11/2026",
+  "fecha": "2026-12-18",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646820/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2957/14",
+  "organismo": "SERIE",
+  "sumario_oficial": "DECRETO N° 2.957/14 (SERIE), del 25/11/2026.  \r\nEXPEDIENTE N° 199/810-RI·2026 \r\nVISTO, que resulta necesario autorizar a la señora Secretaria de Estado de Relaciones Internacionales y Empresariales, Lic. María Virginia Avila, a trasladarse en misión oficial a la Ciudad Autónoma de Buenos Aires, el día 30 de noviembre del corriente año; y, \r\nCONSIDERANDO: \r\nQue, durante los días 30 de noviembre y 1 de diciembre, la Secretaria participará en el FORO DE INVERSIONES Y NEGOCIOS DE LA UNIÓN EUROPEA EN ARGENTINA 2026, que tendrá lugar en la Ciudad Autónoma de Buenos Aires. \r\nQue, el día 02 de diciembre la funcionaria participará de una reunión junto al Sr. Vicecanciller de la República Argentina, Juan Manuel Navarro, y a la presidenta de la Federación Argentina de la Magistratura y la Función Judicial (FAM), Mag. Marcela Fabiana Ruiz. \r\nQue se estima procedente el dictado del pertinente instrumento legal. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorízase a ",
+  "texto": "DECRETO N° 2957/14 (SERIE) del 25/11/2026\nBoletin n°: 31.345 - Aviso n°: 276.502 - Fecha Boletín: 18/12/2026\nDECRETO N° 2.957/14 (SERIE), del 25/11/2026.  \r\nEXPEDIENTE N° 199/810-RI·2026 \r\nVISTO, que resulta necesario autorizar a la señora Secretaria de Estado de Relaciones Internacionales y Empresariales, Lic. María Virginia Avila, a trasladarse en misión oficial a la Ciudad Autónoma de Buenos Aires, el día 30 de noviembre del corriente año; y, \r\nCONSIDERANDO: \r\nQue, durante los días 30 de noviembre y 1 de diciembre, la Secretaria participará en el FORO DE INVERSIONES Y NEGOCIOS DE LA UNIÓN EUROPEA EN ARGENTINA 2026, que tendrá lugar en la Ciudad Autónoma de Buenos Aires. \r\nQue, el día 02 de diciembre la funcionaria participará de una reunión junto al Sr. Vicecanciller de la República Argentina, Juan Manuel Navarro, y a la presidenta de la Federación Argentina de la Magistratura y la Función Judicial (FAM), Mag. Marcela Fabiana Ruiz. \r\nQue se estima procedente el dictado del pertinente instrumento legal. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorízase a la señora Secretaria de Estado de Relaciones Internacionales y Empresariales, Lic. María Virginia Avila, a trasladarse en misión oficial, a la Ciudad Autónoma de Buenos Aires, el día 30 de noviembre del corriente año, con regreso a nuestra Provincia, el día 03 de diciembre, conforme los considerando precedentes. \r\nARTICULO 2° Autorízase a la Subdirección de Administración y Despacho de la Secretaría de Estado de Relaciones Internacionales y Empresariales, a proveer a la funcionaria, de los fondos correspondientes para viáticos y pasajes. El pago de viáticos se autoriza por el plazo de 2 días. \r\nARTICULO 3°.- Impútese el gasto que demande el cumplimiento de lo dispuesto en el presente Decreto, a las partidas específicas con que al efecto cuenta la Unidad de Organización N° 095 - Secretaría de Estado de Relaciones Internacionales y Empresariales, del presupuesto general vigente. \r\nARTICULO 4° Encárguese la atención de la Secretaría de Estado de Relaciones Internacionales y Empresariales a la Subsecretaria de Relaciones Internacionales. \r\nARTICULO 5° El presente decreto será refrendado por el señor Ministro de Gobierno y Justicia.  \r\nARTICULO 6° Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial, y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646820/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2957-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31345,
+    "numero_aviso": 276502,
+    "edicion": "Número 31.345 del viernes, 18 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646820",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-18T18:16:38+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646820.html.gz",
+    "sha256": "b3924337631df526757623859a3a18dd1f3281187f0ce1af1d9224a56163cf7e",
+    "bytes": 7029
+  },
+  "texto_sha256": "70db2746f63a536adb45931f945568daed16fd5b1f7bae53f4c22119363c641d",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2957/14 (SERIE): Autorízase a la señora Secretaria de Estado de Relaciones Internacionales y Empresariales, Lic. María Virginia Avila, a trasladarse en misión oficial, a la Ciu…"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352021",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 561/2026 - INSTITUTO NACIONAL DE SEMILLAS",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352021/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 561/2026",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "RESOL-2026-561-APN-INASE#MEC",
+  "texto": "Ciudad de Buenos Aires, 06/10/2026\nVISTO el Expediente N° EX-2021-126044813- -APN-DRV#INASE, y\nCONSIDERANDO:\nQue la empresa MOUNTAIN BLUE ORCHARDS PTY. LTD., representada en la REPÚBLICA ARGENTINA por la firma CLARKE, MODET Y CIA. (ARGENTINA) S.A., ha solicitado la inscripción de la creación fitogenética de arándano (Vaccinium hybrid (Vaccinium corymbosum L. x Vaccinium darrowii Camp.)) de denominación RIDLEY 1702, en el Registro Nacional de la Propiedad de Cultivares, creado por el artículo 19 de la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247.\nQue la DIRECCIÓN NACIONAL DE REGISTRO DE VARIEDADES de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita de la SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA del MINISTERIO DE ECONOMÍA, ha informado que se han cumplido los requisitos exigidos por los artículos 20 y 21 de la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, el artículo 6º del Convenio Internacional para la Protección de las Obtenciones Vegetales, aprobado por la Ley Nº 24.376 y los artículos 26, 27, 29 y 31 del Decreto Nº 2.183 de fecha 21 de octubre de 1991, reglamentario de la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, para la inscripción en el Registro Nacional de la Propiedad de Cultivares y el otorgamiento del respectivo título de propiedad.\nQue la COMISIÓN NACIONAL DE SEMILLAS, creada por la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, en su reunión de fecha 14 de julio de 2026, según Acta Nº 535, ha tomado la intervención de su competencia.\nQue la Dirección de Asuntos Jurídicos de este INSTITUTO NACIONAL DE SEMILLAS, ha dictaminado al respecto.\nQue el suscripto es competente para dictar el presente acto, en virtud de lo establecido en los artículos 8° y 9º del Decreto Nº 2.817 de fecha 30 de diciembre de 1991, ratificado por la Ley Nº 25.845, y el Decreto Nº 684 de fecha 22 de septiembre de 2025.\nPor ello,\nEL PRESIDENTE DEL DIRECTORIO DEL INSTITUTO NACIONAL DE SEMILLAS\nRESUELVE:\nARTÍCULO 1º.- Ordénase la inscripción en el Registro Nacional de la Propiedad de Cultivares, de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita de la SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA del MINISTERIO DE ECONOMÍA, creado por la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, de la creación fitogenética de arándano (Vaccinium hybrid (Vaccinium corymbosum L. x Vaccinium darrowii Camp.)) de denominación RIDLEY 1702, solicitada por la empresa MOUNTAIN BLUE ORCHARDS PTY. LTD., representada en la REPÚBLICA ARGENTINA por la firma CLARKE, MODET Y CIA. (ARGENTINA) S.A.\nARTÍCULO 2º.- Por la DIRECCIÓN NACIONAL DE REGISTRO DE VARIEDADES, expídase el respectivo título de propiedad, una vez cumplido el artículo 3°.\nARTÍCULO 3º.- Comuníquese, publíquese a cargo del interesado en la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMartin Famulari\ne. 18/12/2026 N° 94675/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-561-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352021",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:10:05+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352021.html.gz",
+    "sha256": "8cf061a6b58cf90f219e69a28db6c3c23d0f2f0a60de4b5f5b33c3a87a7241e4",
+    "bytes": 55275
+  },
+  "texto_sha256": "b0f4b77d391b56e2719211a0bfd9c7dda600c1b3e424a3e34b320ebae5c29a6a",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución 561/2026 (INSTITUTO NACIONAL DE SEMILLAS): Ordénase la inscripción en el Registro Nacional de la Propiedad de Cultivares, de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita d…",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

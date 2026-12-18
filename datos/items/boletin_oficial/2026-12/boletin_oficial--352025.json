@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352025",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1134/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352025/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1134/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1134-APN-ENACOM#JGM FECHA 17/12/2026\nEX-2026-92325848- -APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- INSCRIBIR a la firma CASILDA DIGITAL S.A. en el Registro de Servicios TIC , el servicio de Valor Agregado - Acceso Internet. 2.- Establecer que el presente registro no presupone la obligación del ESTADO NACIONAL de garantizar la disponibilidad de frecuencias del espectro radioeléctrico para la prestación del servicio registrado, debiendo la autorización y/o el permiso de uso de frecuencias del espectro radioeléctrico tramitarse ante este ENACOM. 3.- Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y cumplido, archívese.- Firmado: Andres Michelazzo, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas\nSergio Gabriel Macia, Subdirector, Subdirección de Gestión Documental y Despacho.\ne. 18/12/2026 N° 95327/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1134-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352025",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:10:27+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352025.html.gz",
+    "sha256": "812ed7ff7c7221067e1b2435dc2e1b2d89407c91adc6769d572e86eee8c08b2e",
+    "bytes": 53207
+  },
+  "texto_sha256": "41b33a10a0a8a943cf5f1756801db256a40abba102f490d711bf2fb8e8cc0989",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1134/2026 (ENTE NACIONAL DE COMUNICACIONES): INSCRIBIR a la firma CASILDA DIGITAL S.A. en el Registro de Servicios TIC , el servicio de Valor Agregado - Acceso Internet.",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

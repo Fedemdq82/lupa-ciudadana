@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352023",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1132/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352023/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1132/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1132-APN-ENACOM#JGM FECHA 17/12/2026\nEX-2026-97998433-APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Otorgar a la firma LINK ARGENTINA S.A.S, Licencia para la prestación de Servicios TIC, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacionales, con o sin infraestructura propia. 2.- Inscribir a la firma LINK ARGENTINA S.A.S en el Registro de Servicios TIC, el Servicio de Valor Agregado - Acceso a Internet. 3.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL, de garantizar la disponibilidad de frecuencias del espectro radioeléctrico, para la prestación del servicio registrado, debiendo la autorización, y/o el permiso de uso de frecuencias del espectro radioeléctrico, tramitarse ante este ENACOM. 4.- Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL.- Firmado: Andres MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas\nSergio Gabriel Macia, Subdirector, Subdirección de Gestión Documental y Despacho.\ne. 18/12/2026 N° 95325/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1132-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352023",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:10:18+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352023.html.gz",
+    "sha256": "6e487fb31a990d8a2f52d8c04a7eb9b65bbc5f4e60e28d1690a189702ce82be5",
+    "bytes": 53395
+  },
+  "texto_sha256": "e96f80c3a83feee513dc71e1375df0782144bea8d3cd0ead016edadd89da25e6",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1132/2026 (ENTE NACIONAL DE COMUNICACIONES): Otorgar a la firma LINK ARGENTINA S.A.S, Licencia para la prestación de Servicios TIC, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacio…",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

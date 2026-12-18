@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352022",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1128/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352022/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1128/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1128-APN-ENACOM#JGM FECHA 16/12/2026\nEX-2025-23992151-APN-REYS#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Rectificar el artículo 2° de la Resolución ENACOM N° 1.067 del 30 de noviembre de 2026, el que quedará redactado de la siguiente manera: “ARTÍCULO 2°. - Autorizar la transferencia del espectro radioeléctrico que se detalla en los documentos identificados como IF-2026-119808008-APN-ALYAT#ENACOM e IF-2026-119808514-APN-ALYAT#ENACOM que integran la presente resolución, a favor de C.P.S. COMUNICACIONES S.A. (30-69685097-2).” 2. - Notifíquese, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL, comuníquese a las Direcciones competentes del Ente, y cumplido archíves. - Firmado: Andrés MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\nNOTA: El/los Anexo/s que integra/n este(a) Resolución Sintetizada se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 18/12/2026 N° 95137/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1128-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352022",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:10:12+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352022.html.gz",
+    "sha256": "57f2e043219bb59ca73c3f8599cfb80e33e743ef3e7c797446d9701d6193a339",
+    "bytes": 55811
+  },
+  "texto_sha256": "6c0b331bde4194f8422bdfeb44605a087d79deb35d25c56f957f05547ff8a2bf",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Corrección de un error",
+    "regla": "rectificase|rectificanse|rectificar\\b|rectificacion",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1128/2026 (ENTE NACIONAL DE COMUNICACIONES): Rectificar el artículo 2° de la Resolución ENACOM N° 1.067 del 30 de noviembre de 2026, el que quedará redactado de la siguiente manera: “ARTÍCULO 2°. - Autori…",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352032",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición 548/2026 - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA MENDOZA",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352032/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición 548/2026",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA MENDOZA",
+  "sumario_oficial": "DI-2026-548-E-ARCA-ADMEND#SDGOAI",
+  "texto": "1A. Sección, Mendoza, 15/12/2026\nVISTO, la disposición DI-2026-438-E-ARCA-ADMEND#SDGOAI; y\nCONSIDERANDO:\nQue, mediante la Disposición del Visto, se autorizó a la venta de las mercaderías a través del mecanismo de subasta electrónica por intermedio del Banco Ciudad de Buenos Aires.\nQue, dicho acto se llevó a cabo el día 19 de noviembre de 2026, bajo la modalidad electrónica, a través de la página web del Banco Ciudad de Buenos Aires http://subastas.bancociudad.com.ar/ mediante la Subasta N.º 3.978.\nQue dicha subasta fue realizada por el Banco Ciudad de Buenos Aires, por cuenta, orden y nombre de la AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO, con base y resultado sujetos a la aprobación de la misma.\nQue, el Banco informa que se ha vendido los lotes detallados en el anexo IF-2026-03936373-ARCA-OMSRSSUMMEND#SDGOAI.\nQue la presente se dicta conforme la Ley 25.603, Ley 22.4415, el decreto N.º 618/97 (AFIP) y Disposición N.º DI-2025-55-E-AFIP-ARCA-\nPor ello,\nEL JEFE DEL DEPARTAMENTO ADUANA DE MENDOZA\nDISPONE:\nARTÍCULO 1º.- APROBAR la venta de los LOTES detallados en el Anexo IF-2026-03936373-ARCA-OMSRSSUMMEND#SDGOAI, comercializados en subasta pública electrónica N.º 3.978.\nARTICULO 2°.- AUTORIZAR al/los respectivos comprador/es al retiro de la mercadería subastada, luego que el/los mismo/s haya/n abonado los saldos pendientes y los impuestos correspondientes en su caso. Todo de conformidad a las cláusulas del Convenio y a las generales de la venta suscriptas con el BANCO CIUDAD DE BUENOS AIRES.\nARTICULO 3°.- TOME conocimiento e intervención la Oficina de Mercaderías de Secuestros y Rezagos dependientes de la Sección Sumarios.\nARTICULO 4°.- Publicar en el Boletín Oficial de la República Argentina la presente, por el plazo de UN (1) día.\nARTICULO 5°.- Regístrese. Pase a la Dirección Regional Aduanera Cuyo para intervención de su competencia. Cumplido, archívese.\nJuan Daniel Sergio Tapia\nNOTA: El/los Anexo/s que integra/n este(a) Disposición se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 18/12/2026 N° 94993/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-548-2026",
+    "rubro": "DISPOSICIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352032",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:11:00+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352032.html.gz",
+    "sha256": "f0ad081929ef8c13bd29135a3cb2e246170d76903f36f80e02f6ff33aa6643d0",
+    "bytes": 56352
+  },
+  "texto_sha256": "ad3327eec7399d2b19bb784c92aa1612221a5a12b075bcc4cbe2dd026ae9182e",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: impuestos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "impuestos"
+    ],
+    "resumen": "Disposición 548/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA MENDOZA): APROBAR la venta de los LOTES detallados en el Anexo IF-2026-03936373-ARCA-OMSRSSUMMEND#SDGOAI, comercializados en subasta pública electrónica N.º 3.978. ARTIC…"
+  }
+}

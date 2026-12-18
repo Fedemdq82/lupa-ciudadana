@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "594-OV-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Comunica resolucion n° 227/26 que aprueba el informe referido al fondo de integracion socio urbana (fisu), actualmente en el ambito del ministerio de economia, sobre el \"articulo 12 de la ley 27.453 - ejecucion presupuestaria e implementacion de los proyectos de inte",
+  "fecha": "2026-12-17",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/594.26/OV/CA",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 594-OV-2026 (CA)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "AUDITORIA GENERAL DE LA NACION: COMUNICA RESOLUCION N° 227/26 QUE APRUEBA EL INFORME REFERIDO AL FONDO DE INTEGRACION SOCIO URBANA (FISU), ACTUALMENTE EN EL AMBITO DEL MINISTERIO DE ECONOMIA, SOBRE EL \"ARTICULO 12 DE LA LEY 27.453 - EJECUCION PRESUPUESTARIA E IMPLEMENTACION DE LOS PROYECTOS DE INTE",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "594-OV-2026",
+    "tipo_proyecto": "CA",
+    "autor": "AUDITORIA GENERAL DE LA NACION",
+    "exp_hcd": null
+  },
+  "id": "senado--594-ov-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:16:08+00:00",
+  "estado": "descargado"
+}

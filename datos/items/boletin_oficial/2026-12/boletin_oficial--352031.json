@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352031",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1141/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352031/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1141/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1141-APN-ENACOM#JGM FECHA 17/12/2026\nEX-2026-90142561- -APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Otorgar al señor Vicente Mauricio SODERQUVIST Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sea fijo o móvil, alámbrico o inalámbrico, nacional o internacional, con o sin infraestructura propia. 2.- Inscribir al señor Vicente Mauricio SODERQUVIST en el Registro de Servicios TIC, el Servicio de Valor Agregado – Acceso a Internet. 3.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL, de garantizar la disponibilidad de frecuencias del espectro radioeléctrico, para la prestación del servicio registrado, debiendo la autorización, y/o el permiso de uso de frecuencias del espectro radioeléctrico, tramitarse ante este ENACOM. 4. - Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y cumplido, archívese. - Firmado: Andrés MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas\nSergio Gabriel Macia, Subdirector, Subdirección de Gestión Documental y Despacho.\ne. 18/12/2026 N° 95314/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1141-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352031",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:10:57+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352031.html.gz",
+    "sha256": "7fa4aec194553925545db6166955560012cc27e7fe178f89cdd8daca9c9ba42f",
+    "bytes": 53480
+  },
+  "texto_sha256": "dc4d1810a51763f6ed172aa41466d00d86658f3aa77e28d0071cdc55794b68a8",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1141/2026 (ENTE NACIONAL DE COMUNICACIONES): Otorgar al señor Vicente Mauricio SODERQUVIST Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sea fijo o móvil,…",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

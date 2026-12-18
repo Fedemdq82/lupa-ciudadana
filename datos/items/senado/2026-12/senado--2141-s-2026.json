@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2141-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de ley que aprueba el tratado de singapur sobre el derecho de marcas, adoptado en singapur - república de singapur- el 27 de marzo de 2006.",
+  "fecha": "2026-12-18",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2141.26/S/PL",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2141-S-2026 (ley)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA EL TRATADO DE SINGAPUR SOBRE EL DERECHO DE MARCAS, ADOPTADO EN SINGAPUR - REPÚBLICA DE SINGAPUR- EL 27 DE MARZO DE 2006.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2141-S-2026",
+    "tipo_proyecto": "PL",
+    "autor": "SENADO DE LA NACION",
+    "exp_hcd": null
+  },
+  "id": "senado--2141-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:16:06+00:00",
+  "estado": "descargado"
+}

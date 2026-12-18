@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352037",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición Sintetizada 12536/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352037/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición Sintetizada 12536/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "DI-2026-12536-APN-DNLAYR#ENACOM FECHA 4/12/2026\nEX-2026-92528134- APN-DNLAYR#ENACOM\nLA DIRECCIÓN NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES ha dispuesto; 1.- Inscribir a la firma INTREPID LOGISTICS S.R.L, bajo el número de prestador postal P.P. 1.466 para la oferta y prestación del siguiente servicio: ENVÍO COURIER con cobertura total en el ámbito nacional e internacional. 2- Notifíquese, comuníquese a la ARCA, publíquese en extracto y cumplido, archívese. Firmado: Sofia Angelica Fariña. Directora Nacional de la DIRECCION NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 18/12/2026 N° 95298/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-sintetizada-12536-2026",
+    "rubro": "DISPOSICIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352037",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:11:32+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352037.html.gz",
+    "sha256": "41b7d7d2f4f904904e55e738b6d3ec325b15b1f5ac22df2a4e85c7b61b4ed9b3",
+    "bytes": 52902
+  },
+  "texto_sha256": "6303a2f43ceba5fd978e3297cd8395ace1a85ad412800b0e4997c1306f731214",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición Sintetizada 12536/2026 (ENTE NACIONAL DE COMUNICACIONES): Disposición Sintetizada 12536/2026 - ENTE NACIONAL DE COMUNICACIONES",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "592-OV-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Comunica resolucion n° 225/26 que aprueba el informe referido a los estados financieros correspondientes al \"proyecto de valorizacion y consolidacion regional de las casas de la historia y la cultura del bicentenario\", de la secretaria de cultura de la presidencia de",
+  "fecha": "2026-12-17",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/592.26/OV/CA",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 592-OV-2026 (CA)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "AUDITORIA GENERAL DE LA NACION: COMUNICA RESOLUCION N° 225/26 QUE APRUEBA EL INFORME REFERIDO A LOS ESTADOS FINANCIEROS CORRESPONDIENTES AL \"PROYECTO DE VALORIZACION Y CONSOLIDACION REGIONAL DE LAS CASAS DE LA HISTORIA Y LA CULTURA DEL BICENTENARIO\", DE LA SECRETARIA DE CULTURA DE LA PRESIDENCIA DE",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "592-OV-2026",
+    "tipo_proyecto": "CA",
+    "autor": "AUDITORIA GENERAL DE LA NACION",
+    "exp_hcd": null
+  },
+  "id": "senado--592-ov-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:16:08+00:00",
+  "estado": "descargado"
+}

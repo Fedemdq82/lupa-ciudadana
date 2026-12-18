@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352030",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1140/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352030/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1140/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1140-APN-ENACOM#JGM FECHA 17/12/2026\nEX-2026-91351285- -APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- OTORGAR al señor Marcelo GENTILEL SILVA, Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacionales, con o sin infraestructura propia. 2.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL, de garantizar la disponibilidad de frecuencias del espectro radioeléctrico para la prestación del servicio registrado, debiendo la autorización y/o el permiso de uso de frecuencias del espectro radioeléctrico tramitarse ante este ENACOM. 3.- Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL. - Firmado: Andrés MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas\nSergio Gabriel Macia, Subdirector, Subdirección de Gestión Documental y Despacho.\ne. 18/12/2026 N° 95329/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1140-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352030",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:10:54+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352030.html.gz",
+    "sha256": "0e9bd7a7095d4b4a2bd0d047fb543c2dcccee8ddd2acac39e32251918659d68d",
+    "bytes": 53319
+  },
+  "texto_sha256": "94033e8a8e53c897eb6ed222df1e602289454c884ded5b89731f540ea4218537",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1140/2026 (ENTE NACIONAL DE COMUNICACIONES): OTORGAR al señor Marcelo GENTILEL SILVA, Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sean fijos o móviles,…",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

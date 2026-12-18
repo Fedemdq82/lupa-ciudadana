@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352029",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1138/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352029/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1138/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1138-APN-ENACOM#JGM FECHA 17/12/2026\nEX-2026-94935033- -APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- OTORGAR a la firma UPNET INTERNET S.R.L, Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacionales, con o sin infraestructura propia, en los términos del Anexo I, de la Resolución del ex MINISTERIO DE MODERNIZACIÓN N° 697/17 y modificatoria. 2.- INSCRIBIR a la firma UPNET INTERNET S.R.L, en el Registro de Servicios TIC, el Servicio de Valor Agregado - Acceso a Internet, Servicio de Reventa de Servicios de Telecomunicaciones y el Servicio de Radiodifusión por Suscripción. 3.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL, de garantizar la disponibilidad de frecuencias del espectro radioeléctrico, para la prestación del servicio registrado, debiendo la autorización, y/o el permiso de uso de frecuencias del espectro radioeléctrico, tramitarse ante este ENACOM 4. - Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL. Firmado: Andres Michelazzo, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas\nSergio Gabriel Macia, Subdirector, Subdirección de Gestión Documental y Despacho.\ne. 18/12/2026 N° 95301/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1138-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352029",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:10:50+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352029.html.gz",
+    "sha256": "6451fd44f5d221bcfbc09ec666081ab6f11d4a04e29ae1d92d33991dfd92e1ff",
+    "bytes": 53667
+  },
+  "texto_sha256": "fc84dd9d9a4bf869c3dcee2861a85e0a3cabfd5bb4d6957a1804a4a694173020",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Licencia de una empresa (radio, TV, internet)",
+    "regla": "tener por cancelad|tengase por cancelad|cancelase la licencia|cancelar la licencia|otorgase (a|al|a la) .*licencia|otorgar (a|al|a la) .*licencia|adjudicase (a|al|a la) .*licencia",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1138/2026 (ENTE NACIONAL DE COMUNICACIONES): OTORGAR a la firma UPNET INTERNET S.R.L, Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sean fijos o móviles,…",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

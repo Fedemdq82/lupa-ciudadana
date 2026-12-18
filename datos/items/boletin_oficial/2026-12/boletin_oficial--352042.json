@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352042",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA QUIACA",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352042/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA QUIACA",
+  "sumario_oficial": "",
+  "texto": "La División Aduana La Quiaca, en los términos del inciso i) del artículo 1013º del Código Aduanero, NOTIFICA a los responsables detallados seguidamente que, en el marco de los Sumarios Contenciosos que se tramitan por ante esta División Aduana se han dictado Resoluciones Fallos condenando a los responsables de las infracciones previstas y penadas en el Código Aduanero al pago de la multa correspondiente y al comiso de las mercaderías involucradas, haciéndose saber a la parte interesada que contra el presente acto podrá interponer recurso de apelación ante el Tribunal Fiscal de la Nación, o demanda contenciosa ante el Juzgado Federal de Jujuy, dentro del plazo de QUINCE (15) días hábiles contados a partir de su notificación; bajo apercibimiento de quedar firme y pasada en autoridad de cosa juzgada, conforme Art. 1122 C.A. Firme y consentido Infórmese al Registro Gral. de Infractores de la DGA. y prosíganse los trámites pertinentes, de corresponder ARCHIVESE.-\nNRO DE SIGEA\nSUMARIO CONTENCIOSO\nINFRACTOR\nTIPO\nN.º DE DOCUMENTO\nINFRACCION (ART. C.A.)\nMULTA MÍNIMA\nTRIBUTOS\n17690-49-2017\n034-SC-527-2021/3\nGARCIA SUPAYABE, Pedro Clemente\nC.I.Bol.\n8.865.516\n866\n$3.729.331,84\n-\n17690-49-2017\n034-SC-527-2021/3\nLAZARTE CHOQUE, Alfredo\nC.I.Bol.\n13.110.414\n866\n$3.729.331,84\n-\n17695-2-2020\n034-SC-71-2021/0\nMARCOS FERRUFINO, Dania\nC.I.Bol.\n8.842.835\n866\n$3.729.331,84\n-\nJavier Antonio Herrera, Empleado Administrativo.\ne. 18/12/2026 N° 95391/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352042",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:12:28+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352042.html.gz",
+    "sha256": "d826a6e6755c04d6fc1cc5c9b0a64ef65a1da4d799605057aaa0f6a854a30b87",
+    "bytes": 53811
+  },
+  "texto_sha256": "b0d72d781d8eb95917e9006f9eccc81cd208fd07aac6d8b4e6031b4a6e439611",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA QUIACA): del Código Aduanero, NOTIFICA a los responsables detallados seguidamente que, en el marco de los Sumarios Contenciosos que se tramitan por ante esta División A…",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

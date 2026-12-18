@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646815",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2972/14 (MGyJ) del 27/11/2026",
+  "fecha": "2026-12-18",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646815/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2972/14",
+  "organismo": "MGyJ",
+  "sumario_oficial": "DECRETO N° 2.972/14 (MGyJ), del 27/11/2026.  \r\nEXPEDIENTE N° 1737/110-E-2026.- \r\nVISTO el Decreto N° 2.831/14(MGyJ) de fecha 13 de noviembre de 2026; y \r\nCONSIDERANDO: \r\nQue por el citado instrumento legal se otorga un subsidio, con cargo de oportuna rendición de cuentas, por la suma total de $18.924.400, para los gastos derivados del viaje que realizarán los alumnos de 6to grado de la Escuela N° 2 \"Provincia de San Luis\", ubicada en la localidad de Ranchillos, Departamento de Cruz Alta, a la ciudad de San Pedro de Colalao, a fines de noviembre del presente año, quedando autorizados a cobrar el subsidio los padres indicados en el Anexo Único del mencionado Decreto. \r\nQue, uno de los padres citados en el Anexo Único, Señora María F. Moyano, DNI N° 36.510.691, solicita modificar los datos bancarios ya que los presentados oportunamente se encuentran dados de baja en la Entidad bancaria (fs. 53/54); siendo necesario dictar un nuevo acto administrativo \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PR",
+  "texto": "DECRETO N° 2972/14 (MGyJ) del 27/11/2026\nBoletin n°: 31.345 - Aviso n°: 276.497 - Fecha Boletín: 18/12/2026\nDECRETO N° 2.972/14 (MGyJ), del 27/11/2026.  \r\nEXPEDIENTE N° 1737/110-E-2026.- \r\nVISTO el Decreto N° 2.831/14(MGyJ) de fecha 13 de noviembre de 2026; y \r\nCONSIDERANDO: \r\nQue por el citado instrumento legal se otorga un subsidio, con cargo de oportuna rendición de cuentas, por la suma total de $18.924.400, para los gastos derivados del viaje que realizarán los alumnos de 6to grado de la Escuela N° 2 \"Provincia de San Luis\", ubicada en la localidad de Ranchillos, Departamento de Cruz Alta, a la ciudad de San Pedro de Colalao, a fines de noviembre del presente año, quedando autorizados a cobrar el subsidio los padres indicados en el Anexo Único del mencionado Decreto. \r\nQue, uno de los padres citados en el Anexo Único, Señora María F. Moyano, DNI N° 36.510.691, solicita modificar los datos bancarios ya que los presentados oportunamente se encuentran dados de baja en la Entidad bancaria (fs. 53/54); siendo necesario dictar un nuevo acto administrativo \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Rectifícase el Anexo Único del Decreto N° 2.831/14(MGyJ) de fecha 13 de noviembre de 2026, en el único sentido de dejar establecido que, donde dice: \"0110481730048130029897\", debe decir: \"0110481730048179183901\", conforme a lo considerado precedentemente.  \r\nARTICULO 2°.- El presente Decreto será refrendado por el señor Ministro de Gobierno y Justicia.\r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646815/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2972-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31345,
+    "numero_aviso": 276497,
+    "edicion": "Número 31.345 del viernes, 18 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646815",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-18T18:16:33+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646815.html.gz",
+    "sha256": "e16a2b5109d31b41c17fe71bb3087c42562b203c7a130012c3f094483c77e370",
+    "bytes": 6122
+  },
+  "texto_sha256": "0f15145f50f1cdac48d698257a43010a00123f5214e5478a9576d196dfe2f082",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Corrección de un error",
+    "regla": "rectificase|rectificanse|rectificar\\b|rectificacion",
+    "decidio": "reglas",
+    "resumen": "Decreto 2972/14 (MGyJ): Rectifícase el Anexo Único del Decreto N° 2.831/14(MGyJ) de fecha 13 de noviembre de 2026, en el único sentido de dejar establecido que, donde dice: \"011048173…",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

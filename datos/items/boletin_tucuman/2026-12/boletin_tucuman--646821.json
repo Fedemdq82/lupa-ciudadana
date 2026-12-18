@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646821",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2882/1 (SEGPYP) del 18/11/2026",
+  "fecha": "2026-12-18",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646821/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2882/1",
+  "organismo": "SEGPYP",
+  "sumario_oficial": "DECRETO N° 2.882/1 (SEGPyP), del 18/11/2026.  \r\nExpte. N° 1256/130-P-2026 \r\nVISTO, las presentes actuaciones mediante las cuales la señora Subsecretaria de Gestión Pública de la Secretaría de Estado de Gestión Pública y Planeamiento Dra. Mónica María Fernanda Molina Gistas - DNI N° 24.503.841, solicita autorización para trasladarse en misión oficial, vía aérea, a la Ciudad Autónoma de Buenos Aires, el día 18 de noviembre del corriente año con regreso el día 20 del mismo mes y año: y \r\nCONSIDERANDO: \r\nQue el mencionado viaje se efectuará a fines de participar en la Semana de Integración Federal (SIF) 2026, dicha instancia representa el cierre presencial del Programa Federal de Formación \"Gestión para el Desarrollo\" (GPD) y reúne a participantes de todo el país con el propósito de compartir experiencias, fortalecer vínculos y debatir en torno a desafíos del desarrollo federal. \r\nQue los gastos de pasajes y el alojamiento correspondientes al presente viaje serán cubiertos por el Consejo F",
+  "texto": "DECRETO N° 2882/1 (SEGPYP) del 18/11/2026\nBoletin n°: 31.345 - Aviso n°: 276.503 - Fecha Boletín: 18/12/2026\nDECRETO N° 2.882/1 (SEGPyP), del 18/11/2026.  \r\nExpte. N° 1256/130-P-2026 \r\nVISTO, las presentes actuaciones mediante las cuales la señora Subsecretaria de Gestión Pública de la Secretaría de Estado de Gestión Pública y Planeamiento Dra. Mónica María Fernanda Molina Gistas - DNI N° 24.503.841, solicita autorización para trasladarse en misión oficial, vía aérea, a la Ciudad Autónoma de Buenos Aires, el día 18 de noviembre del corriente año con regreso el día 20 del mismo mes y año: y \r\nCONSIDERANDO: \r\nQue el mencionado viaje se efectuará a fines de participar en la Semana de Integración Federal (SIF) 2026, dicha instancia representa el cierre presencial del Programa Federal de Formación \"Gestión para el Desarrollo\" (GPD) y reúne a participantes de todo el país con el propósito de compartir experiencias, fortalecer vínculos y debatir en torno a desafíos del desarrollo federal. \r\nQue los gastos de pasajes y el alojamiento correspondientes al presente viaje serán cubiertos por el Consejo Federal de Inversiones (CFI), por lo que restaría sólo reconocer el gasto en concepto de viáticos. \r\nQue atento ello, corresponde se emita el instrumento legal respectivo que autorice la misión oficial. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorízase a trasladarse -vía aérea- en misión oficial a la Ciudad Autónoma de Buenos Aires, a la señora Subsecretaria de Gestión Pública - Dra. Mónica María Fernanda Molina Gistas - DNI N° 24.503.841 - el día 18 de noviembre del corriente año con regreso el día 20 del mismo mes y año, de acuerdo a lo considerado precedentemente. \r\nARTICULO 2°.- El gasto que demande lo dispuesto en el presente instrumento legal deberá imputarse a: Jurisdicción 04 SAF GSGG Dirección de Administración y Despacho de la Secretaría de Estado de Gestión Pública y Planeamiento, Finalidad/Función 347, Programa 11 - Unidad de Organización N° 160 - Subprograma 00, Proyecto 00, Actividad 01, Partida Presupuestaria 372, Fuente de Financiamiento 10, del Presupuesto General 2026. \r\nARTICULO 3°.- El presente Decreto será refrendado por el señor Ministro de Economía y Producción y firmado por el señor Secretario de Estado de Gestión Pública y Planeamiento.\r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646821/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2882-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31345,
+    "numero_aviso": 276503,
+    "edicion": "Número 31.345 del viernes, 18 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646821",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-18T18:16:40+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646821.html.gz",
+    "sha256": "3c4af9b16650d984d787ceada15aaaedcc58362442c7b608ce4045e7f16f2b59",
+    "bytes": 7186
+  },
+  "texto_sha256": "5192c796ac4f3243b2ff3fd83174ca5f58752dc84e4d739995554b0dcc82dff5",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2882/1 (SEGPYP): Autorízase a trasladarse -vía aérea- en misión oficial a la Ciudad Autónoma de Buenos Aires, a la señora Subsecretaria de Gestión Pública - Dra. Mónica María F…"
+  }
+}

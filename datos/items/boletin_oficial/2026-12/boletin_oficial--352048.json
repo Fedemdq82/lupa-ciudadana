@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352048",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL ADUANERA NORESTE",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352048/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL ADUANERA NORESTE",
+  "sumario_oficial": "",
+  "texto": "EDICTO NOTIFICACIÓN APERTURA DE ENCOMIENDAS INTERDICTAS - DIRECCIÓN REGIONAL ADUANERA NORESTE (DGA-ARCA)\nLa Agencia de Recaudación y Control Aduanero hace saber a los interesados, cuya nómina se indica al pie, que se los convoca a participar del acto de apertura de bultos/encomiendas interdictadas por el Servicio Aduanero, en el marco de los controles establecidos en el Art. 123 del C.A., en los cuales resultó ser identificado como remitente del envío, y considerando que pretendida la notificación formal al domicilio la misma ha resultado infructuosa, razón por la cual sirva el presente como formal notificación en los términos del Art. 1013 inciso h) de la Ley 22.415.-\nEl acto de apertura de los bultos se llevará a cabo en las instalaciones del Depósito de Secuestros de la Aduana de Puerto Iguazú, sito en Intersección de Salto Unión y Avenida Juan Bautista Alberdi, de Puerto Iguazú, Misiones el día 22/12/2026, en el horario indicado para cada caso.\nQuedan por el presente debidamente notificados\nHORA\nACTA (DV IRNE)\nNOMBRE\nDOCUMENTO\n09:00\n302/2026 (DV IRNE)\nGONZALEZ FREDY ALAN\n39.526.728\n09:05\n303/2026 (DV IRNE)\nLAGO MOYA JORGE NELSON\n95.495.141\n09:10\n304/2026 (DV IRNE)\nMENDEZ ADRIAN GERMAN\n42.615.348\n09:15\n306/2026 (DV IRNE)\nQUIÑONEZ JONATHAN ALEJANDRO\n41.155.905\n09:20\n307/2026 (DV IRNE)\nSEILER ROSANA MABEL\n28.553.073\n09:25\n308/2026 (DV IRNE)\nZARATE MATIAS EMANUEL\n41.615.920\n09:30\n328/2026 (DV IRNE)\nACOSTA RUBEN\n19.005.533\nCesar Eduardo Aquino Alarcon, Empleado Administrativo, Sección Procedimientos Regionales.\ne. 18/12/2026 N° 95287/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352048",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:13:07+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352048.html.gz",
+    "sha256": "fe2755850eab3449fb4a18808d59175924492b1a4ea1c587f2532abc1473ee7e",
+    "bytes": 54136
+  },
+  "texto_sha256": "ba2ea02449c5f983fccf39604f411088e8b4dd4ed10c29fdbb92c406657fd535",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL ADUANERA NORESTE): inciso h) de la Ley 22.415.- El acto de apertura de los bultos se llevará a cabo en las instalaciones del Depósito de Secuestros de la Aduana de Puerto Iguazú,…",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352026",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1135/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352026/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1135/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1135-APN-ENACOM#JGM FECHA 17/12/2026\nEX-2026-95794304-APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Inscribir a STYLUS S.A. en el Registro de Servicios TIC, el Servicio Fijo y Móvil por Satélite. 2.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL, de garantizar la disponibilidad de frecuencias del espectro radioeléctrico, para la prestación de los servicios registrados, debiendo la autorización, y/o el permiso de uso de frecuencias del espectro radioeléctrico, tramitarse ante este ENACOM. 3.- Comunicar a STYLUS S.A. que con relación al Registro para la prestación del Servicio Fijo y Móvil por Satélite se informa que resulta de aceptación la documentación aportada a fojas precedentes, no obstante, al momento de hacer uso del registro en cuestión, el titular del presente deberá utilizar un sistema satelital provisto por un operador satelital que se encuentre inscripto en el registro de proveedor de facilidades satelitales según la normativa vigente. 4.- Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL.- Firmado: Andres MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas\nSergio Gabriel Macia, Subdirector, Subdirección de Gestión Documental y Despacho.\ne. 18/12/2026 N° 95353/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1135-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:10:36+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352026.html.gz",
+    "sha256": "c459a9e9a431d91ccc58a943fa38aaedefdb1e5c07cda1b0def94aa31c28f230",
+    "bytes": 53641
+  },
+  "texto_sha256": "49a0bbd78571b74bf722217f82ee6c1dd2535a939b9035a578cbd5127a223ca6",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1135/2026 (ENTE NACIONAL DE COMUNICACIONES): Inscribir a STYLUS S.A. en el Registro de Servicios TIC, el Servicio Fijo y Móvil por Satélite.",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

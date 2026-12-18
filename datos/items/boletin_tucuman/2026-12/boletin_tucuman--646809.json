@@ -1,0 +1,48 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646809",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO ACUERDO N° 42/8 (MOIyTP) del 11/12/2026",
+  "fecha": "2026-12-18",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646809/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto Acuerdo 42/8",
+  "organismo": "MOIyTP",
+  "sumario_oficial": "DECRETO ACUERDO N° 42/8 (MOIyTP), del 11/12/2026.  \r\nEXPEDIENTE N° 6298/323-Q-2026.- \r\nVISTO, el Decreto Acuerdo N° 60/1-1988, sus modificatorios y ampliatorios, por los cuales se establece el beneficio de Extensión Horaria a empleados y funcionarios de la Administración Pública Provincial, y \r\nCONSIDERANDO: \r\nQue, en el ámbito de la Dirección General de Transporte, existen tareas que indispensablemente requieren la prolongación horaria de personal y funcionarios que posibiliten el normal desenvolvimiento del sector. \r\nQue a los fines expresados se debe dictar la pertinente medida administrativa. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA EN ACUERDO DE MINISTROS \r\nDECRETA: \r\n\r\nARTICULO 1°.- Inclúyese en el Régimen de Extensión Horaria, establecido por el Decreto Acuerdo N° 60/1-1988, el 75%, sus modificatorios y ampliatorios al Sr. Emilio Andrés Quinteros, D.N.I. N° 33.542.300, Personal Planta Permanente, Categoría 20 de la Dirección General de Transporte, a partir de la fecha del p",
+  "texto": "DECRETO ACUERDO N° 42/8 (MOIyTP) del 11/12/2026\nBoletin n°: 31.345 - Aviso n°: 276.492 - Fecha Boletín: 18/12/2026\nDECRETO ACUERDO N° 42/8 (MOIyTP), del 11/12/2026.  \r\nEXPEDIENTE N° 6298/323-Q-2026.- \r\nVISTO, el Decreto Acuerdo N° 60/1-1988, sus modificatorios y ampliatorios, por los cuales se establece el beneficio de Extensión Horaria a empleados y funcionarios de la Administración Pública Provincial, y \r\nCONSIDERANDO: \r\nQue, en el ámbito de la Dirección General de Transporte, existen tareas que indispensablemente requieren la prolongación horaria de personal y funcionarios que posibiliten el normal desenvolvimiento del sector. \r\nQue a los fines expresados se debe dictar la pertinente medida administrativa. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA EN ACUERDO DE MINISTROS \r\nDECRETA: \r\n\r\nARTICULO 1°.- Inclúyese en el Régimen de Extensión Horaria, establecido por el Decreto Acuerdo N° 60/1-1988, el 75%, sus modificatorios y ampliatorios al Sr. Emilio Andrés Quinteros, D.N.I. N° 33.542.300, Personal Planta Permanente, Categoría 20 de la Dirección General de Transporte, a partir de la fecha del presente Decreto Acuerdo. \r\nARTICULO 2°.- Impútese la erogación resultante de lo dispuesto en el presente Decreto Acuerdo, a las Partidas Presupuestarias especificas con que al efecto cuentan la Unidad de Organización N° 248: Dirección General de Transporte, del Presupuesto General en Vigencia. \r\nARTICULO 3º.- El presente Decreto Acuerdo será refrendado por los señores Ministros de Gobierno y Justicia, de Seguridad, de Economía y Producción, de Salud Pública, de Desarrollo Social, de Educación, de Interior y de Obras, Infraestructura y Transporte Público. \r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646809/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-acuerdo-42-2026",
+    "rubro": "DECRETO ACUERDO",
+    "seccion": "normas",
+    "numero_boletin": 31345,
+    "numero_aviso": 276492,
+    "edicion": "Número 31.345 del viernes, 18 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646809",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-18T18:16:41+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646809.html.gz",
+    "sha256": "cfe2bfb3af15248c044d50d30262ac673d2026b5841bf9988ba81d4d5b5daeb1",
+    "bytes": 6336
+  },
+  "texto_sha256": "3108bb862fc5cea0c9fe91cbb3abd47e501b19de9365fd2e7f4af796dc1c8165",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, derechos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Decreto Acuerdo 42/8 (MOIyTP): Inclúyese en el Régimen de Extensión Horaria, establecido por el Decreto Acuerdo N° 60/1-1988, el 75%, sus modificatorios y ampliatorios al Sr. Emilio Andrés Q…"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "589-OV-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Comunica resolucion n° 222/26 que aprueba el examen especial sobre la situacion economica y financiera de corredores viales s.a., por el periodo comprendido entre el 01/01/24 y el 31/12/25.",
+  "fecha": "2026-12-17",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/589.26/OV/CA",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 589-OV-2026 (CA)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "AUDITORIA GENERAL DE LA NACION: COMUNICA RESOLUCION N° 222/26 QUE APRUEBA EL EXAMEN ESPECIAL SOBRE LA SITUACION ECONOMICA Y FINANCIERA DE CORREDORES VIALES S.A., POR EL PERIODO COMPRENDIDO ENTRE EL 01/01/24 Y EL 31/12/25.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "589-OV-2026",
+    "tipo_proyecto": "CA",
+    "autor": "AUDITORIA GENERAL DE LA NACION",
+    "exp_hcd": null
+  },
+  "id": "senado--589-ov-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:16:08+00:00",
+  "estado": "descargado"
+}

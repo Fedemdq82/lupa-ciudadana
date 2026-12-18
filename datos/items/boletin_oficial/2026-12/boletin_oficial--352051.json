@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352051",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352051/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+  "sumario_oficial": "",
+  "texto": "El INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL (INAES), con domicilio en Av. Belgrano Nº 1656, (CABA) informa que por Resolución RESFC-2026-2266-APN-DI#INAES, obrante en el EX-2026-105919795-APN-CSCYM#INAES, se ordenó suspender la operatoria del servicio de crédito a la COOPERATIVA DE CRÉDITO PROYECTAR LTDA., matrícula Nº 21.226, CUIT: 33-70092501-9, de conformidad a lo normado en el artículo 1º, incisos c) y d) de la Resolución INAES 1659/16 (T.O. Resol. Nº 3916/18). Asimismo, se dispuso la instrucción de sumario, en los términos contemplados en el Anexo I la Resolución 1659/16 (TO Res. 3916/18). Se notifica además que he sido designada instructora sumariante. Fdo: Dra Melina Guassardo.\nMelina Guassardo, Instructora Sumariante, Coordinación de Sumarios a Cooperativas y Mutuales.\ne. 18/12/2026 N° 95256/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352051",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:13:24+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352051.html.gz",
+    "sha256": "55ba34291388aeacaa97c6692fc83ba8d33ba01dd380dbe8cbe808d6f4df28eb",
+    "bytes": 52742
+  },
+  "texto_sha256": "3863fb3c8b8014160cbfaf91383aaa4493c3c5180060546f8a81a98b2b940245",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL): incisos c) y d) de la Resolución INAES 1659/16 (T.O. Resol.",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

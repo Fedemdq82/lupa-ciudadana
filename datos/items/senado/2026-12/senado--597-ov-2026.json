@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "597-OV-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Comunica resolucion nº 230/26, que aprueba el informe realizado en el ambito de la secretaria de transporte dependiente del ministerio de economia, referido a evaluar la \"gestion de las compensaciones tarifarias al transporte automotor de pasajeros de jurisdiccion na",
+  "fecha": "2026-12-17",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/597.26/OV/CA",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 597-OV-2026 (CA)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "AUDITORIA GENERAL DE LA NACION: COMUNICA RESOLUCION Nº 230/26, QUE APRUEBA EL INFORME REALIZADO EN EL AMBITO DE LA SECRETARIA DE TRANSPORTE DEPENDIENTE DEL MINISTERIO DE ECONOMIA, REFERIDO A EVALUAR LA \"GESTION DE LAS COMPENSACIONES TARIFARIAS AL TRANSPORTE AUTOMOTOR DE PASAJEROS DE JURISDICCION NA",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "597-OV-2026",
+    "tipo_proyecto": "CA",
+    "autor": "AUDITORIA GENERAL DE LA NACION",
+    "exp_hcd": null
+  },
+  "id": "senado--597-ov-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:16:08+00:00",
+  "estado": "descargado"
+}

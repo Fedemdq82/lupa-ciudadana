@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2142-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de ley que aprueba el protocolo concerniente al arreglo de madrid relativo al registro internacional de marcas, adoptado en madrid -reino de españa- el 27 de junio de 1989 y modificado el 3 de octubre de 2006 y el 12 de noviembre de 2007.",
+  "fecha": "2026-12-18",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2142.26/S/PL",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2142-S-2026 (ley)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA EL PROTOCOLO CONCERNIENTE AL ARREGLO DE MADRID RELATIVO AL REGISTRO INTERNACIONAL DE MARCAS, ADOPTADO EN MADRID -REINO DE ESPAÑA- EL 27 DE JUNIO DE 1989 Y MODIFICADO EL 3 DE OCTUBRE DE 2006 Y EL 12 DE NOVIEMBRE DE 2007.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2142-S-2026",
+    "tipo_proyecto": "PL",
+    "autor": "SENADO DE LA NACION",
+    "exp_hcd": null
+  },
+  "id": "senado--2142-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:16:06+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352054",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352054/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+  "sumario_oficial": "",
+  "texto": "Se informa a los agentes del Mercado Eléctrico Mayorista (MEM) que la firma PARQUE SOLAR FITOVID SOCIEDAD POR ACCIONES SIMPLIFICADAS solicitó el cambio de titularidad a su favor del Parque Solar Fotovoltaico FITOVID. Esta solicitud se realiza conforme al Anexo 17 de la Resolución ex SE N° 137/92, sus modificatorias y complementarias.\nLa presente solicitud se tramita bajo el expediente EX-2026-97373439- -APN-DGDA#MEC. El plazo para la presentación de objeciones u oposiciones es de diez (10) días corridos a partir de la fecha de la presente publicación.\nMarcelo Daniel Positino, Director Nacional, Dirección Nacional de Regulación y Desarrollo del Sector Eléctrico.\ne. 18/12/2026 N° 95371/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352054",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:13:47+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352054.html.gz",
+    "sha256": "433014b0e76f557565de2be4ef9e6bb72f69e537f1d695b8728ad617c2bf2d7c",
+    "bytes": 52680
+  },
+  "texto_sha256": "0790842c8e3a31f474519412e198da6a29a420c99b2bc3789df724811ec4bc40",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA): Aviso Oficial - MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

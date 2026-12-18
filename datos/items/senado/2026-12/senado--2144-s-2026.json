@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2144-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de ley que aprueba el acta de ginebra del arreglo de la haya relativo al registro internacional de dibujos y modelos industriales, adoptada en la ciudad de ginebra -confederación suiza- el 2 de julio de 1999.",
+  "fecha": "2026-12-18",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2144.26/S/PL",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2144-S-2026 (ley)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA EL ACTA DE GINEBRA DEL ARREGLO DE LA HAYA RELATIVO AL REGISTRO INTERNACIONAL DE DIBUJOS Y MODELOS INDUSTRIALES, ADOPTADA EN LA CIUDAD DE GINEBRA -CONFEDERACIÓN SUIZA- EL 2 DE JULIO DE 1999.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2144-S-2026",
+    "tipo_proyecto": "PL",
+    "autor": "SENADO DE LA NACION",
+    "exp_hcd": null
+  },
+  "id": "senado--2144-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:16:06+00:00",
+  "estado": "descargado"
+}

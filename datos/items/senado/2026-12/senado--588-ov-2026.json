@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "588-OV-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Comunica resolucion n° 221/26 que aprueba el informe referido  a la auditoria practicada sobre los estados contables por el ejercicio finalizado el 31 de diciembre de 2024, correspondiente a la comision mixta argentino paraguaya del rio parana (comip).",
+  "fecha": "2026-12-17",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/588.26/OV/CA",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 588-OV-2026 (CA)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "AUDITORIA GENERAL DE LA NACION: COMUNICA RESOLUCION N° 221/26 QUE APRUEBA EL INFORME REFERIDO  A LA AUDITORIA PRACTICADA SOBRE LOS ESTADOS CONTABLES POR EL EJERCICIO FINALIZADO EL 31 DE DICIEMBRE DE 2024, CORRESPONDIENTE A LA COMISION MIXTA ARGENTINO PARAGUAYA DEL RIO PARANA (COMIP).",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "588-OV-2026",
+    "tipo_proyecto": "CA",
+    "autor": "AUDITORIA GENERAL DE LA NACION",
+    "exp_hcd": null
+  },
+  "id": "senado--588-ov-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:16:18+00:00",
+  "estado": "descargado"
+}

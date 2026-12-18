@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352039",
+  "tipo": "norma_vigente",
+  "titulo": "Comunicación \"A\" 8523/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352039/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Comunicación \"A\" 8523/2026",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "15/12/2026\nA LAS ENTIDADES FINANCIERAS,\nA LOS FIDUCIARIOS DE FIDEICOMISOS FINANCIEROS COMPRENDIDOS EN LA LEY DE ENTIDADES FINANCIERAS,\nA LOS OPERADORES DE CAMBIO,\nA LAS EMPRESAS NO FINANCIERAS EMISORAS DE TARJETAS DE CRÉDITO,\nA LAS EMPRESAS NO FINANCIERAS EMISORAS DE TARJETAS DE COMPRA,\nA LOS OTROS PROVEEDORES NO FINANCIEROS DE CRÉDITO,\nA LOS PROVEEDORES DE SERVICIOS DE PAGO QUE OFRECEN CUENTAS DE PAGO,\nA LOS PROVEEDORES DE SERVICIOS DE PAGO QUE CUMPLEN LA FUNCIÓN DE INICIACIÓN:\nRef.: OPRAC 1-1330, RUNOR 1-1990. Comunicación A 8513. Actualización de textos ordenados.\nNos dirigimos a Uds. para hacerles llegar en anexo las hojas que, en reemplazo de las oportunamente provistas, corresponde incorporar en los textos ordenados sobre Proveedores no Financieros de Crédito, Tasas de Interés en las Operaciones de Crédito, Protección de los Usuarios de Servicios Financieros, Comunicación por Medios Electrónicos para el Cuidado del Medio Ambiente, Cesión de Cartera de Créditos y Gestión Crediticia, en función de las disposiciones divulgadas por la Comunicación A 8513.\nAsimismo, les señalamos que se incorpora una aclaración normativa en el punto 2.1.4. del texto ordenado sobre Tasas de Interés en las Operaciones de Crédito.\nSe recuerda que en la página de esta Institución www.bcra.gob.ar, accediendo a “Secciones - Sistema Financiero - MARCO LEGAL Y NORMATIVO - Ordenamientos y resúmenes – Textos ordenados de normativa general”, se encontrarán las modificaciones realizadas con textos resaltados en caracteres especiales (tachado y negrita).\nSaludamos a Uds. atentamente.\nBANCO CENTRAL DE LA REPÚBLICA ARGENTINA\nMaría N. Prieto Mazzucco, Subgerenta de Regulaciones Monetarias y Operaciones Activas - Pablo D. Montero, Gerente de Emisión de Normas.\nANEXO\nEl/Los Anexo/s no se publican: La documentación no publicada puede ser consultada en la Biblioteca Prebisch del Banco Central de la República Argentina (Reconquista 250 - Ciudad Autónoma de Buenos Aires) o en el sitio www.bcra.gob.ar (Solapa “Sistema Financiero” – MARCO LEGAL Y NORMATIVO”).\ne. 18/12/2026 N° 95005/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "comunicacion-a-8523-2026",
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352039",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:12:05+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352039.html.gz",
+    "sha256": "cac8f89f6c8d28c69cf8cbf84d159400362e7ec3cf411232330c89623c5b22cc",
+    "bytes": 54386
+  },
+  "texto_sha256": "e28d958ed4dcc9fe184f48d9c63af6eeab4a267adf92595c2726eb892b9eb2df",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Comunicación \"A\" 8523/2026 (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): Comunicación \"A\" 8523/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

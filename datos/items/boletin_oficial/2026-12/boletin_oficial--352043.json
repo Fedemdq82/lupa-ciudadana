@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352043",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA QUIACA",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352043/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA QUIACA",
+  "sumario_oficial": "",
+  "texto": "La DIRECCION GENERAL DE ADUANAS, en virtud de lo dispuesto en el Art. 1º de la Ley 25.603, para las mercaderías que se encuentren en la situación prevista en el Art. 417 de la Ley 22.415, comunica por única vez a aquellos que acrediten su derecho a disponer de las mercaderías cuya identificación se indica a continuación, que podrán dentro del plazo de TREINTA (30) días corridos, solicitar alguna destinación autorizada, previo pago de las multas que por derecho correspondieren. Transcurrido el plazo mencionado, el SERVICIO ADUANERO, procederá de acuerdo a lo dispuesto en los Arts. 2º, 3º, 4º y 5º de la Ley 25.603 y hasta tanto los titulares conserven su derecho a disponer de las mercaderías, a efectos de solicitar alguna destinación aduanera para las mismas, presentarse en DIVISION ADUANA DE LA QUIACA, AV. LAMADRID N.º 555, PROVINCIA DE JUJUY.\nDENUNCIA\nNRO SIGEA\nCANTIDAD\nUNIDAD\nMERCADERIA\n034-DN-307-2026/K\n17696-262-2026\n21,55\nKG\nHOJA DE COCA\n034-DN-405-2026/1\n17696-327-2026\n121,5\nKG\nHOJA DE COCA\n034-DN-407-2026/8\n17696-329-2026\n281\nKG\nHOJA DE COCA\n034-DN-409-2026/K\n17696-330-2026\n100,9\nKG\nHOJA DE COCA\n034-DN-410-2026/9\n17696-331-2026\n209,8\nKG\nHOJA DE COCA\n034-DN-410-2026/9\n17696-331-2026\n250\nPAQUETE\nCIGARRILLOS\n034-DN-303-2026/7\n17696-259-2026\n5\nKG\nHOJA DE COCA\n034-DN-325-2026/K\n17696-279-2026\n5\nPAQUETE\nCIGARRILLOS\n034-DN-326-2026/8\n17696-280-2026\n5\nPAQUETE\nCIGARRILLOS\n034-DN-327-2026/6\n17696-281-2026\n5\nKG\nHOJA DE COCA\n034-DN-278-2026/2\n17696-235-2026\n10\nKG\nHOJA DE COCA\n034-DN-293-2026/8\n17696-250-2026\n5\nKG\nHOJA DE COCA\nJavier Antonio Herrera, Empleado Administrativo.\ne. 18/12/2026 N° 95405/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352043",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:12:34+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352043.html.gz",
+    "sha256": "2341d8a8b160bf5d3bf6296827af99c609395fea98ba50ddf680bc2a770e0169",
+    "bytes": 54325
+  },
+  "texto_sha256": "4880247dbe3a3db2d3c6a3537665e897831fe15c98d7a757dd7effaeb41c3cd1",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA QUIACA): de la Ley 25.603, para las mercaderías que se encuentren en la situación prevista en el Art. 417 de la Ley 22.415, comunica por única vez a aquellos que acredi…",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "593-OV-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Comunica resolucion n° 226/26 que aprueba el informe referido a los estados contables correspondientes a optar operador mayorista de servicios turisticos sau por el ejercicio finalizado el 31/12/25.",
+  "fecha": "2026-12-17",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/593.26/OV/CA",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 593-OV-2026 (CA)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "AUDITORIA GENERAL DE LA NACION: COMUNICA RESOLUCION N° 226/26 QUE APRUEBA EL INFORME REFERIDO A LOS ESTADOS CONTABLES CORRESPONDIENTES A OPTAR OPERADOR MAYORISTA DE SERVICIOS TURISTICOS SAU POR EL EJERCICIO FINALIZADO EL 31/12/25.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "593-OV-2026",
+    "tipo_proyecto": "CA",
+    "autor": "AUDITORIA GENERAL DE LA NACION",
+    "exp_hcd": null
+  },
+  "id": "senado--593-ov-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:16:08+00:00",
+  "estado": "descargado"
+}

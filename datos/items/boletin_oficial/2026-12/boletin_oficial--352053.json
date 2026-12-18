@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352053",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352053/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+  "sumario_oficial": "",
+  "texto": "El INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL (INAES), con domicilio en Av. Belgrano Nº 1656, (CABA) informa que por Resolución RESFC-2025-2523 -APN-DI#INAES, se ordenó suspender la operatoria de la COOPERATIVA DE TRABAJO ZONA NORTE LTDA matrícula 44192 EX 2026-116828328 APN CSCYM#INAES, de conformidad a lo normado en el artículo 1 incisos b) de la Resolución INAES 1659/16 (T.O. 3916/18). Asimismo, se ordenó la instrucción de sumario en los términos contemplados en la Resolución 1659/16 (TO Res. 3916/18), conforme el anexo 1 de esa Resolución. Se notifica además que he sido designada instructora sumariante FDO: DRA ANDREA DELBONO.\nAndrea Delbono, Instructor Sumariante, Coordinación de Sumarios a Cooperativas y Mutuales.\ne. 18/12/2026 N° 95260/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352053",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:13:41+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352053.html.gz",
+    "sha256": "e7cb86f707808ccb451e53cd5dcbf45b746c6e002f9bba9c37198dde6148eaf1",
+    "bytes": 52677
+  },
+  "texto_sha256": "f2aacf498b92c82c661caf95470ebac568c5f157cf74b06b1380f670631d8046",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL): incisos b) de la Resolución INAES 1659/16 (T.O. 3916/18).",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}

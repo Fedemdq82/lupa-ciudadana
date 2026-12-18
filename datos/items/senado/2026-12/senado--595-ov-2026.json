@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "595-OV-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Comunica resolucion nº 228/26, que aprueba el informe referido en el ambito de la subsecretaria de politicas universitarias de la secretaria de educacion del ministerio de capital humano, al \"programa 26 - procesos administrativos, presupuestarios, contables y financ",
+  "fecha": "2026-12-17",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/595.26/OV/CA",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 595-OV-2026 (CA)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "AUDITORIA GENERAL DE LA NACION: COMUNICA RESOLUCION Nº 228/26, QUE APRUEBA EL INFORME REFERIDO EN EL AMBITO DE LA SUBSECRETARIA DE POLITICAS UNIVERSITARIAS DE LA SECRETARIA DE EDUCACION DEL MINISTERIO DE CAPITAL HUMANO, AL \"PROGRAMA 26 - PROCESOS ADMINISTRATIVOS, PRESUPUESTARIOS, CONTABLES Y FINANC",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "595-OV-2026",
+    "tipo_proyecto": "CA",
+    "autor": "AUDITORIA GENERAL DE LA NACION",
+    "exp_hcd": null
+  },
+  "id": "senado--595-ov-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:16:08+00:00",
+  "estado": "descargado"
+}

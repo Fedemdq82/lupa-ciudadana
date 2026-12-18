@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "598-OV-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Rechaza toda iniciativa de reforma previsional que implique la pérdida de derechos adquiridos por los trabajadores docentes y estatales de la prov. de buenos aires.",
+  "fecha": "2026-12-17",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/598.26/OV/CV",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 598-OV-2026 (CV)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "CONSEJO DELIBERANTE DE RAUCH, PROV. DE BS. AS.: RECHAZA TODA INICIATIVA DE REFORMA PREVISIONAL QUE IMPLIQUE LA PÉRDIDA DE DERECHOS ADQUIRIDOS POR LOS TRABAJADORES DOCENTES Y ESTATALES DE LA PROV. DE BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "598-OV-2026",
+    "tipo_proyecto": "CV",
+    "autor": "CONSEJO DELIBERANTE DE RAUCH, PROV. DE BS. AS.",
+    "exp_hcd": null
+  },
+  "id": "senado--598-ov-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:16:08+00:00",
+  "estado": "descargado"
+}

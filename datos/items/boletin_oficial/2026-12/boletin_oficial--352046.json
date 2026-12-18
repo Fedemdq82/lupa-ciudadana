@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352046",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA ROSARIO",
+  "fecha": "2026-12-18",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352046/20261218",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA ROSARIO",
+  "sumario_oficial": "",
+  "texto": "En las actuaciones que al pie se detallan, se hace saber a los imputados que por las Resoluciones que se detallan se ha resulto ORDENAR EL ARCHIVO provisorio de las actuaciones en los términos de la Instrucción General 2/2023 DGA por no superar el monto de la multa mínima el tope establecido en dicha instrucción, informando asimismo que la mercadería secuestrada se encuentra disponible para su retiro por el plazo de Quince (15) días hábiles, previo pago de los tributos y cumplimiento de las obligaciones establecidas por cada tipo de mercadería.\nACTUACIÓN SIGEA\nIMPUTADO\nDNI\nMONTO\nTributos\n17541-128-2022\nJONATAN LERA\n43220477\n$ 19.433,99\nUSD 36,02\n18734-14-2024\nFERNANDEZ VIÑA MATIAS CRISTIAN\n34452264\n$ 296.258,48\nUSD 70,32\nFernando Adolfo Vasconcelos, Administrador de Aduana.\ne. 18/12/2026 N° 95138/26 v. 18/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352046",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-18T18:12:54+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352046.html.gz",
+    "sha256": "06da8743aaee7bbda82e51cd10b1f402279da13a0612fd4cc810ee2f8d30fd25",
+    "bytes": 53003
+  },
+  "texto_sha256": "e87adcdfb80b407f7226eca6e881ac8aeb84ae23f32540a2710a0e857b472ffe",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA ROSARIO): Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA ROSARIO",
+    "fecha": "2026-12-18T18:17:15+00:00"
+  }
+}
