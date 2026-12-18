@@ -2667,6 +2667,40 @@
   "url": "https://www.senado.gob.ar/votaciones/detalleActa/2912"
  },
  {
+  "id": "s2933",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "18",
+  "titulo": ".",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2933"
+ },
+ {
+  "id": "s2941",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "26",
+  "titulo": ".",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 135/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/135"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2941"
+ },
+ {
   "id": "s2806",
   "camara": "Senado",
   "fecha": "2026-09-17",
@@ -2999,6 +3033,93 @@
    }
   ],
   "url": "https://www.senado.gob.ar/votaciones/detalleActa/2915"
+ },
+ {
+  "id": "s2917",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "2",
+  "titulo": "Presupuesto 2027.",
+  "tipo": "En general",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2917"
+ },
+ {
+  "id": "s2938",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "23",
+  "titulo": ".",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2938"
+ },
+ {
+  "id": "s2939",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "24",
+  "titulo": ".",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2939"
+ },
+ {
+  "id": "s2942",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "27",
+  "titulo": ".",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2942"
+ },
+ {
+  "id": "s2943",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "28",
+  "titulo": ".",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2943"
+ },
+ {
+  "id": "s2944",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "29",
+  "titulo": ".",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2944"
  },
  {
   "id": "s2790",
@@ -3434,6 +3555,23 @@
   "url": "https://www.senado.gob.ar/votaciones/detalleActa/2901"
  },
  {
+  "id": "s2936",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "21",
+  "titulo": ".",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2936"
+ },
+ {
   "id": "s2789",
   "camara": "Senado",
   "fecha": "2026-07-16",
@@ -3833,6 +3971,137 @@
    }
   ],
   "url": "https://www.senado.gob.ar/votaciones/detalleActa/2905"
+ },
+ {
+  "id": "s2922",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "7",
+  "titulo": "Presupuesto 2027. Título I. Capítulo III. Artículos 12 al 17.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2922"
+ },
+ {
+  "id": "s2925",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "10",
+  "titulo": "Presupuesto 2027. Título I. Capítulo IV. Artículos 19 y 20.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2925"
+ },
+ {
+  "id": "s2926",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "11",
+  "titulo": "Presupuesto 2027. Título I. Capítulo IV. Artículo 21.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2926"
+ },
+ {
+  "id": "s2928",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "13",
+  "titulo": "Presupuesto 2027. Título I. Capítulo V.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2928"
+ },
+ {
+  "id": "s2929",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "14",
+  "titulo": "Presupuesto 2027. Título I. Capítulo VI.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2929"
+ },
+ {
+  "id": "s2932",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "17",
+  "titulo": ".",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2932"
+ },
+ {
+  "id": "s2934",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "19",
+  "titulo": ".",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2934"
+ },
+ {
+  "id": "s2945",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "30",
+  "titulo": ".",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2945"
  },
  {
   "id": "s2791",
@@ -4313,6 +4582,57 @@
   "url": "https://www.senado.gob.ar/votaciones/detalleActa/2909"
  },
  {
+  "id": "s2924",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "9",
+  "titulo": "Presupuesto 2027. Título I. Capítulo IV. Artículo 18.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2924"
+ },
+ {
+  "id": "s2931",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "16",
+  "titulo": "Presupuesto 2027. Título I. Capítulo VII. Artículo 35.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2931"
+ },
+ {
+  "id": "s2935",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "20",
+  "titulo": ".",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2935"
+ },
+ {
   "id": "s2811",
   "camara": "Senado",
   "fecha": "2026-09-17",
@@ -4663,6 +4983,91 @@
    }
   ],
   "url": "https://www.senado.gob.ar/votaciones/detalleActa/2911"
+ },
+ {
+  "id": "s2919",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "4",
+  "titulo": "Presupuesto 2027. Título I. Capítulo I. Artículo 1.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2919"
+ },
+ {
+  "id": "s2927",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "12",
+  "titulo": "Presupuesto 2027. Título I. Capítulo IV. Artículos 22 y 23.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2927"
+ },
+ {
+  "id": "s2930",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "15",
+  "titulo": "Presupuesto 2027. Título I. Capítulo VII. Artículos 33 y 34.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2930"
+ },
+ {
+  "id": "s2937",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "22",
+  "titulo": ".",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2937"
+ },
+ {
+  "id": "s2940",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "25",
+  "titulo": ".",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 530/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/530"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2940"
  },
  {
   "id": "s2801",
@@ -5253,7 +5658,7 @@
   "titulo": "(.",
   "tipo": "En general y en particular",
   "resultado": "AFIRMATIVO",
-  "mayoria": "",
+  "mayoria": "Simple",
   "expedientes": [
    {
     "texto": "O.D. 578/2026",
@@ -5273,5 +5678,85 @@
    }
   ],
   "url": "https://www.senado.gob.ar/votaciones/detalleActa/2916"
+ },
+ {
+  "id": "s2918",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "3",
+  "titulo": "Presupuesto 2027. Nueva votación.",
+  "tipo": "En general",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2918"
+ },
+ {
+  "id": "s2920",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "5",
+  "titulo": "Presupuesto 2027. Título I. Capítulo I. Artículos 2 al 10.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2920"
+ },
+ {
+  "id": "s2921",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "6",
+  "titulo": "Presupuesto 2027. Título I. Capítulo II.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2921"
+ },
+ {
+  "id": "s2923",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "8",
+  "titulo": "Presupuesto 2027. Título I. Capítulo III. Artículo 17 Bis.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 577/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2923"
+ },
+ {
+  "id": "s2946",
+  "camara": "Senado",
+  "fecha": "2026-12-17",
+  "numero": "31",
+  "titulo": ".",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2946"
  }
 ]
