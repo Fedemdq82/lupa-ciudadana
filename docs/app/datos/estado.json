@@ -1,14 +1,10 @@
 {
   "version": 1,
-  "estado": "problema",
+  "estado": "aviso",
   "fecha_datos": "2026-12-18",
   "ultima_ingesta": "2026-12-18T18:17:12+00:00",
   "proxima_programada": "2026-12-21T11:43:00+00:00",
   "problemas": [
-    {
-      "nivel": "problema",
-      "texto": "La última corrida de «Qué hace cada legislador» (18/12 17:08) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
-    },
     {
       "nivel": "aviso",
       "texto": "infoleg: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
@@ -22,7 +18,7 @@
       "texto": "Enlace roto en la app (404): https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
     }
   ],
-  "issue": "https://github.com/Fedemdq82/lupa-ciudadana/issues/80",
+  "issue": null,
   "robots": [
     {
       "id": "ingesta",
@@ -53,12 +49,12 @@
       "nombre": "Qué hace cada legislador",
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 10:37 (respaldos 12:51 y 16:23)",
-      "estado": "problema",
-      "ultima": "2026-12-18T20:08:56Z",
-      "resultado": "failure",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50378641798",
+      "estado": "ok",
+      "ultima": "2026-12-18T22:55:44Z",
+      "resultado": "success",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50405841967",
       "proxima": "2026-12-21T13:37:00+00:00",
-      "detalle": "La última corrida de «Qué hace cada legislador» (18/12 17:08) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
+      "detalle": null
     },
     {
       "id": "guardian",
@@ -66,12 +62,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-18T21:20:32Z",
+      "ultima": "2026-12-18T22:23:41Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50390789744",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50401039863",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-18T22:24:10+00:00"
+  "generado": "2026-12-19T01:38:05+00:00"
 }
