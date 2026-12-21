@@ -4,9 +4,9 @@
  "anio": 2026,
  "fuente": "https://www.boletinoficial.gob.ar/seccion/tercera",
  "desde": "2026-11-02",
- "buscado": "2026-12-18",
+ "buscado": "2026-12-21",
  "pareto": 0.8,
- "total_ars": 3880550736.07,
+ "total_ars": 4460175507.9,
  "por_rubro": [
   {
    "clave": "obras",
@@ -14,7 +14,7 @@
    "icono": "🏗️",
    "total": 981539124.89,
    "compras": 4,
-   "participacion": 25.3
+   "participacion": 22.0
   },
   {
    "clave": "limpieza",
@@ -22,7 +22,15 @@
    "icono": "🧹",
    "total": 958762239.21,
    "compras": 6,
-   "participacion": 24.7
+   "participacion": 21.5
+  },
+  {
+   "clave": "otros",
+   "nombre": "Otras compras",
+   "icono": "📦",
+   "total": 863557648.14,
+   "compras": 9,
+   "participacion": 19.4
   },
   {
    "clave": "alquileres",
@@ -30,15 +38,7 @@
    "icono": "🏢",
    "total": 579600000.0,
    "compras": 1,
-   "participacion": 14.9
-  },
-  {
-   "clave": "otros",
-   "nombre": "Otras compras",
-   "icono": "📦",
-   "total": 396739119.31,
-   "compras": 8,
-   "participacion": 10.2
+   "participacion": 13.0
   },
   {
    "clave": "oficina",
@@ -46,7 +46,7 @@
    "icono": "🖨️",
    "total": 346565140.0,
    "compras": 3,
-   "participacion": 8.9
+   "participacion": 7.8
   },
   {
    "clave": "comida",
@@ -54,7 +54,7 @@
    "icono": "🍞",
    "total": 327315000.0,
    "compras": 3,
-   "participacion": 8.4
+   "participacion": 7.3
   },
   {
    "clave": "vehiculos",
@@ -62,7 +62,15 @@
    "icono": "🚗",
    "total": 145296300.01,
    "compras": 3,
-   "participacion": 3.7
+   "participacion": 3.3
+  },
+  {
+   "clave": "seguridad",
+   "nombre": "Policía y seguridad",
+   "icono": "🚓",
+   "total": 112806243.0,
+   "compras": 1,
+   "participacion": 2.5
   },
   {
    "clave": "ropa",
@@ -70,7 +78,7 @@
    "icono": "👕",
    "total": 108185288.0,
    "compras": 1,
-   "participacion": 2.8
+   "participacion": 2.4
   },
   {
    "clave": "campo",
@@ -78,7 +86,7 @@
    "icono": "🌱",
    "total": 23858124.65,
    "compras": 1,
-   "participacion": 0.6
+   "participacion": 0.5
   },
   {
    "clave": "escuelas",
@@ -108,7 +116,7 @@
    "decreto": "Licitación Pública 1/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 15.4,
+   "participacion": 13.4,
    "rubro": "limpieza",
    "rubro_por": "palabras"
   },
@@ -130,9 +138,31 @@
    "decreto": "Licitación Pública 11/26",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 14.9,
+   "participacion": 13.0,
    "rubro": "alquileres",
    "rubro_por": "palabras"
+  },
+  {
+   "id": "bo3-2422566",
+   "organismo": "MINISTERIO PÚBLICO FISCAL - PROCURACIÓN GENERAL DE LA NACIÓN",
+   "procedimiento": "Licitación Pública 22/26",
+   "objeto": "Sin descripción en el aviso",
+   "fecha_boletin": "21/12/2026",
+   "fecha": "2026-12-21",
+   "aviso": "2422566",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422566/20261221",
+   "adjudicatarios": [
+    "CONSULPER S.A."
+   ],
+   "monto": 466818528.83,
+   "moneda": "ARS",
+   "cita": "por la suma de pesos cuatrocientos sesenta y seis millones ochocientos dieciocho mil quinientos veintiocho con 83/100 ($ 466.818.528,83)",
+   "decreto": "Licitación Pública 22/26",
+   "boletin": "",
+   "en_pareto": true,
+   "participacion": 10.5,
+   "rubro": "otros",
+   "rubro_por": "otros"
   },
   {
    "id": "bo3-2421366",
@@ -152,7 +182,7 @@
    "decreto": "Licitación Pública 693/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 9.0,
+   "participacion": 7.8,
    "rubro": "obras",
    "rubro_por": "palabras"
   },
@@ -175,7 +205,7 @@
    "decreto": "Licitación Pública 33/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 8.9,
+   "participacion": 7.7,
    "rubro": "obras",
    "rubro_por": "palabras"
   },
@@ -197,7 +227,7 @@
    "decreto": "Licitación Pública A0KJ000000-0021-LPU24",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 7.6,
+   "participacion": 6.7,
    "rubro": "comida",
    "rubro_por": "palabras"
   },
@@ -219,7 +249,7 @@
    "decreto": "Licitación Pública 20/26",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 7.2,
+   "participacion": 6.2,
    "rubro": "obras",
    "rubro_por": "palabras"
   },
@@ -241,7 +271,7 @@
    "decreto": "Licitación Pública de Etapa Única Nacional 31-0043-LPU24",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 6.7,
+   "participacion": 5.8,
    "rubro": "oficina",
    "rubro_por": "palabras"
   },
@@ -263,7 +293,7 @@
    "decreto": "Licitación Pública 0000013/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 5.3,
+   "participacion": 4.6,
    "rubro": "limpieza",
    "rubro_por": "palabras"
   },
@@ -285,7 +315,7 @@
    "decreto": "Contratación Directa Interadministrativa 23/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 5.0,
+   "participacion": 4.4,
    "rubro": "otros",
    "rubro_por": "otros"
   },
@@ -307,8 +337,30 @@
    "decreto": "Licitación Pública 181/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 3.3,
+   "participacion": 2.9,
    "rubro": "vehiculos",
+   "rubro_por": "palabras"
+  },
+  {
+   "id": "bo3-2422563",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL JUNÍN",
+   "procedimiento": "Licitación Pública 0000019/2026",
+   "objeto": "Servicio de seguridad y vigilancia para la agencia santa rosa de esta agencia de recaudacion y control aduanero – dirección regional junín",
+   "fecha_boletin": "21/12/2026",
+   "fecha": "2026-12-21",
+   "aviso": "2422563",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422563/20261221",
+   "adjudicatarios": [
+    "COOP"
+   ],
+   "monto": 112806243.0,
+   "moneda": "ARS",
+   "cita": "IMPORTE ADJUDICADO: $ 112.806.243,00",
+   "decreto": "Licitación Pública 0000019/2026",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 2.5,
+   "rubro": "seguridad",
    "rubro_por": "palabras"
   },
   {
@@ -332,7 +384,7 @@
    "decreto": "Licitación Pública 12/26",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 2.8,
+   "participacion": 2.4,
    "rubro": "ropa",
    "rubro_por": "palabras"
   },
@@ -354,7 +406,7 @@
    "decreto": "Licitación Pública 20/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 2.7,
+   "participacion": 2.3,
    "rubro": "limpieza",
    "rubro_por": "palabras"
   },
@@ -376,7 +428,7 @@
    "decreto": "Contratación Directa Por exclusividad 25/26",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 2.3,
+   "participacion": 2.0,
    "rubro": "otros",
    "rubro_por": "otros"
   },
@@ -398,7 +450,7 @@
    "decreto": "Licitación Pública 24/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 1.8,
+   "participacion": 1.6,
    "rubro": "oficina",
    "rubro_por": "palabras"
   },
@@ -420,7 +472,7 @@
    "decreto": "Contratación Directa Interadministrativa 21/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 1.8,
+   "participacion": 1.6,
    "rubro": "otros",
    "rubro_por": "otros"
   },
@@ -442,7 +494,7 @@
    "decreto": "Licitación Pública A0PC000000-0017-LPU25",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 1.2,
+   "participacion": 1.0,
    "rubro": "limpieza",
    "rubro_por": "palabras"
   },
@@ -465,7 +517,7 @@
    "decreto": "Licitación Pública PROCESO COMPRAR 63-0021-LPU26",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.7,
+   "participacion": 0.6,
    "rubro": "comida",
    "rubro_por": "palabras"
   },
@@ -487,7 +539,7 @@
    "decreto": "Contrataciones Varias",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.6,
+   "participacion": 0.5,
    "rubro": "campo",
    "rubro_por": "palabras"
   },
@@ -597,7 +649,7 @@
    "decreto": "Contratación Directa 12/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.3,
+   "participacion": 0.2,
    "rubro": "otros",
    "rubro_por": "otros"
   },
@@ -1248,6 +1300,62 @@
    "objeto": "Indispensable contar con dichos kit constituyendo un requisito excluyente para la ejecución de tareas de Special Depot Level Maintenance (SDLM) en Helicóptero UH-3H matrí-cula 2-H-242 BuNo 149902",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422503/20261218",
    "fecha_boletin": "18/12/2026"
+  },
+  {
+   "id": "bo3-2422562",
+   "organismo": "EMPRESA ARGENTINA DE NAVEGACIÓN AÉREA S.E.",
+   "procedimiento": "Contratación Directa (Modo V) 05/2026",
+   "objeto": "Sin descripción en el aviso",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422562/20261221",
+   "fecha_boletin": "21/12/2026"
+  },
+  {
+   "id": "bo3-2422564",
+   "organismo": "ADMINISTRACIÓN NACIONAL DE ESTABLECIMIENTOS DE SALUD",
+   "procedimiento": "Licitación Pública 12/2026",
+   "objeto": "Verduras frescas, envasadas y frutas de estación",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422564/20261221",
+   "fecha_boletin": "21/12/2026"
+  },
+  {
+   "id": "bo3-2422565",
+   "organismo": "ADMINISTRACIÓN NACIONAL DE ESTABLECIMIENTOS DE SALUD",
+   "procedimiento": "Licitación Pública 22/2026",
+   "objeto": "Víveres secos",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422565/20261221",
+   "fecha_boletin": "21/12/2026"
+  },
+  {
+   "id": "bo3-2422567",
+   "organismo": "ARMADA ARGENTINA",
+   "procedimiento": "Licitación Pública 380/2026",
+   "objeto": "La presente adquisición tiene por objeto asegurar el abastecimiento regular, oportuno y continuo de productos frescos de frutas y verduras (acopio JEAB) destinados a la Intendencia Naval Mar del Plata, para su posterior aprovisionamiento a las Unidades Navales con asiento en las Zonas 69 (Mar del Pl",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422567/20261221",
+   "fecha_boletin": "21/12/2026"
+  },
+  {
+   "id": "bo3-2422570",
+   "organismo": "ARMADA ARGENTINA",
+   "procedimiento": "Licitación Pública 608/2026",
+   "objeto": "Concesión onerosa del servicio de cantina de playa de la base naval mar del plata",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422570/20261221",
+   "fecha_boletin": "21/12/2026"
+  },
+  {
+   "id": "bo3-2422571",
+   "organismo": "ADMINISTRACIÓN NACIONAL DE ESTABLECIMIENTOS DE SALUD",
+   "procedimiento": "Licitación Pública 7/2026",
+   "objeto": "Insumos para el servicio de cirugía cardiovascular adulto e infantil con aparatología a préstamo",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422571/20261221",
+   "fecha_boletin": "21/12/2026"
+  },
+  {
+   "id": "bo3-2422572",
+   "organismo": "MINISTERIO PÚBLICO FISCAL - PROCURACIÓN GENERAL DE LA NACIÓN",
+   "procedimiento": "Contratación Directa por Exclusividad 14/2026",
+   "objeto": "Sin descripción en el aviso",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422572/20261221",
+   "fecha_boletin": "21/12/2026"
   }
  ]
 }
