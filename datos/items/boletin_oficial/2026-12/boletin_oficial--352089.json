@@ -1,0 +1,45 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352089",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1505/2026 - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352089/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1505/2026",
+  "organismo": "MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+  "sumario_oficial": "DECTO-2026-1505-APN-PTE - Promociones.",
+  "texto": "Ciudad de Buenos Aires, 18/12/2026\nVISTO el Expediente Nº EX-2026-116311745-APN-DGRRHH#MRE, lo propuesto por el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO, el Acuerdo prestado por el H. SENADO DE LA NACIÓN en su sesión de fecha 26 de noviembre de 2026 y lo dispuesto por el artículo 99, inciso 7 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1º.- Promuévese en el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO a la Categoría “A” Embajador Extraordinario y Plenipotenciario a los funcionarios de la Categoría “B” Ministro Plenipotenciario de Primera Clase:\n1. GOWLAND, Máximo Eduardo (D.N.I. N° 18.041.408)\n2. ARBILLA, José María (D.N.I. N° 22.097.747)\n3. JORDAN, Jorge Mariano (D.N.I. N° 22.201.075)\n4. BERARDI HUEDA, Atilio (D.N.I. N° 23.581.700)\n5. BARDONESCHI, Rodrigo Carlos (D.N.I. N° 25.683.253)\n6. PEREZ COLMAN, María Carolina (D.N.I. N° 21.668.345)\n7. CACHAZA, Ana Laura (D.N.I. N° 22.756.546)\n8. MARTINIC, Gabriela (D.N.I. N° 20.206.218)\n9. MERCADO, Julio César (D.N.I. N° 20.613.418)\n10. GUNSKI, Natalia Soledad (D.N.I. N° 26.610.009).\nARTÍCULO 2º.- Las promociones dispuestas en el orden establecido en el artículo precedente deberán considerarse a todos los efectos a partir del 1º de enero de 2027.\nARTÍCULO 3º.- El gasto que demande el cumplimiento del presente decreto se imputará a las partidas específicas de la Jurisdicción 35 - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO.\nARTÍCULO 4º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Pablo Quirno Magrane\ne. 21/12/2026 N° 96018/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1505-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352089",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:30:10+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352089.html.gz",
+    "sha256": "e80166cee835fdca3a21121345aa6723db1dd80b034eabcd8c67569d9553c5e4",
+    "bytes": 54353
+  },
+  "texto_sha256": "3d31938e0a93bc01a3b179abb65e42d96c975d73726ff5c14c8fa0f80c6f3139",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, derechos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 1505/2026 (MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO): Promuévese en el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO a la Categoría “A” Embajador Extraordinario y Plenipotenciario a los funci…"
+  }
+}

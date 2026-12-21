@@ -1,0 +1,27 @@
+{
+  "fuente": "infoleg",
+  "id_externo": "432565",
+  "tipo": "norma_vigente",
+  "titulo": "PARQUE EOLICO - SOLICITUD DE AUMENTO DE POTENCIA",
+  "fecha": "2026-11-25",
+  "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=432565",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 977",
+  "organismo": "ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
+  "sumario_oficial": "AUTORICESE LA SOLICITUD DE AUMENTO DE POTENCIA DE ACCESO A LA CAPACIDAD DE TRANSPORTE EXISTENTE DEL PARQUE EOLICO (PE) VIENTOS DEL ATLANTICO I FASE II DE 108,3 MW, UBICADO EN EL PARTIDO DE MAR CHIQUITA, PROVINCIA DE BUENOS AIRES, CONECTANDOSE AL SISTEMA ARGENTINO DE INTERCONEXION (SADI) EN EL NIVEL DE 132 KV DE LA ACTUAL ESTACION TRANSFORMADORA (ET) LA ARMONIA, JURISDICCION DE EMPRESA DE TRANSPORTE DE ENERGIA ELECTRICA POR DISTRIBUCION TRONCAL DE LA PROVINCIA DE BUENOS AIRES S.A. (TRANSBA S.A.), A FIN DE INCREMENTAR LA OFERTA DE GENERACION DE 102,6 MW (PE VIENTOS DEL ATLANTICO I FASE I) A 210,9 MW (PE VIENTOS DEL ATLANTICO I FASE I Y II).",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-977-2026",
+    "modificada_por": "0",
+    "modifica_a": null
+  },
+  "id": "infoleg--432565",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T21:04:36+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,28 @@
+{
+  "fuente": "infoleg",
+  "id_externo": "432679",
+  "tipo": "norma_vigente",
+  "titulo": "DESIGNACION - PRORROGA",
+  "fecha": "2026-11-27",
+  "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=432679",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 74",
+  "organismo": "SECRETARIA DE COMUNICACION Y MEDIOS",
+  "sumario_oficial": "DASE POR PRORROGADA LA DESIGNACION TRANSITORIA DEL SEÑOR WALTER EMMANUEL WEIMANN, D.N.I. Nº 35.231.658, A PARTIR DEL 20 DE JUNIO DE 2026 Y POR EL PLAZO DE CIENTO OCHENTA (180) DIAS HABILES EN LOS TERMINOS DEL ARTICULO 6° DEL DECRETO N° 958/24, EN EL CARGO DE COORDINADOR DE ARTICULACION CON MEDIOS PROVINCIALES DE LA DIRECCION NACIONAL DE PRENSA DE LA SUBSECRETARIA DE PRENSA Y ACTOS DE GOBIERNO DEPENDIENTE DE LA SECRETARIA DE COMUNICACION Y MEDIOS DE LA PRESIDENCIA DE LA NACION, NIVEL B - GRADO 0, AUTORIZANDOSE EL CORRESPONDIENTE PAGO DE LA FUNCION EJECUTIVA NIVEL IV DEL CONVENIO COLECTIVO DE TRABAJO SECTORIAL DEL PERSONAL DEL SISTEMA NACIONAL DE EMPLEO PUBLICO (SINEP), HOMOLOGADO POR EL DECRETO N° 2098/08, SUS MODIFICATORIOS Y COMPLEMENTARIOS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-74-2026",
+    "modificada_por": "0",
+    "modifica_a": "1"
+  },
+  "id": "infoleg--432679",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T21:04:36+00:00",
+  "estado": "duplicado",
+  "duplicado_de": "boletin_oficial--351729"
+}

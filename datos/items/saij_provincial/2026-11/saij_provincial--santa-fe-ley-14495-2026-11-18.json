@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "santa-fe-ley-14495-2026-11-18",
+  "tipo": "norma_vigente",
+  "titulo": "LEY 14.495",
+  "fecha": "2026-11-18",
+  "url": "www.saij.gob.ar/LPS0014495",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Santa Fe",
+    "municipio": null
+  },
+  "norma": "Ley 14495",
+  "organismo": null,
+  "sumario_oficial": "Establecieron un sistema provincial de intervención de los mercados ilícitos de dispositivos tecnológicos",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPS0014495",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "santa-fe/ley-14495-2026"
+  },
+  "id": "saij_provincial--santa-fe-ley-14495-2026-11-18",
+  "jurisdiccion_clave": "provincial/santa-fe",
+  "descargado": "2026-12-21T21:51:48+00:00",
+  "estado": "descargado"
+}

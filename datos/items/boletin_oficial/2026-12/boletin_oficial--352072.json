@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352072",
+  "tipo": "norma_vigente",
+  "titulo": "Ley 27837 - CÓDIGO PENAL DE LA NACIÓN",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352072/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Ley 27837",
+  "organismo": "CÓDIGO PENAL DE LA NACIÓN",
+  "sumario_oficial": "Modificación.",
+  "texto": "El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de Ley:\nArtículo 1°- Incorpórase como artículo 150 bis del Código Penal de la Nación, el siguiente:\nArtículo 150 bis: Será reprimido con prisión de un (1) mes a un (1) año, el que entrare en establecimiento rural o sus dependencias, contra la voluntad expresa o presunta de quien tenga derecho de excluirlo. Se presume la voluntad de exclusión por la sola existencia de cerramientos, vallas, muros, alambrados o señales que indiquen la prohibición de ingreso. No se configurará el delito cuando el ingreso responda a una necesidad justificada, razones de auxilio o cuando la configuración del lugar no permita distinguir claramente el límite con la vía pública.\nEl máximo de la pena se elevará a 2 (dos) años cuando el ingreso obstaculizare sustancialmente el desarrollo de la actividad productiva rural o creare un peligro concreto para la vida o la integridad física de las personas que se encuentran en el establecimiento, o para la sanidad de los animales o cultivos de la explotación, siempre que el hecho no constituyere un delito más severamente penado.\nArtículo 2°- Incorpórase como artículo 184 bis al título VI, capítulo VII, del Código Penal de la Nación, el siguiente:\nArtículo 184 bis: Será reprimido con prisión de dos (2) a ocho (8) años y multa de tres (3) a doce (12) veces el valor del daño causado quien, afectando de manera directa el ciclo productivo, las existencias de materias primas o la infraestructura de un establecimiento rural, destruyere, inutilizare, suprimiere o de cualquier otro modo dañare alguno de los elementos enumerados en el párrafo siguiente, siempre que el hecho no constituya delito contra la seguridad pública.\nSe consideran protegidos:\na) Cereales u oleaginosas todavía no cosechadas, o que luego de recolectados se conserven o guarden en parvas, gavillas, bolsas, silobolsas, tolvas u otros sitios o unidades de almacenamiento;\nb) Bosques, viñas, olivares, cañaverales, algodonales, yerbatales o cualquier otra plantación de árboles o arbustos en explotación, ya sea con sus frutos en pie o cosechados;\nc) Ganado de cualquier especie, aves de corral, animales de granja, o los productos derivados de cualquiera de ellos, ya sea que se encuentren amontonados en el campo o depositados;\nd) Leña o carbón de leña, apilados o amontonados en los campos de su explotación;\ne) Alfalfares o cualquier otro cultivo de forrajes, ya sea en pie o emparvados, engavillados, ensilados o enfardados;\nf) Los productos mencionados en los incisos anteriores durante su transporte.\nEn idéntica pena incurrirá quien destruyere, inutilizare, hiciere desaparecer o de cualquier modo dañare instalaciones tecnológicas destinadas a la provisión de energía o extracción de agua, tales como paneles solares, bombas sumergibles, generadores o sistemas de riego; o cualquier otra instalación empleada para la cadena productiva en cuestión, instalaciones rurales, alambrados, tranqueras, silos, corrales o reservas hídricas.\nLa pena mínima se elevará al doble si el autor o quien hubiere determinado a otro a cometer el hecho fuere funcionario público o se dedicare habitualmente a la actividad agropecuaria.\nEl monto máximo de la pena se elevará a diez (10) años, cuando:\n1. El hecho fuere cometido por tres (3) o más personas que actuaren de manera coordinada;\n2. Se produjere la pérdida total de la producción en curso o se impidiere la continuidad del ciclo productivo, su transporte o comercialización.\n3. Se ejecutare con violencia o amenaza contra las personas, siempre que no constituyere un delito más severamente penado.\nArtículo 3°- Comuníquese al Poder Ejecutivo Nacional.\nDADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS VEINTISIETE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTISÉIS.\nREGISTRADA BAJO EL N° 27837\nBARTOLOMÉ ESTEBAN ABDALA - MARTIN ALEXIS MENEM - Agustín Wenceslao Giustinian - Adrián Francisco Pagán\nCiudad de Buenos Aires, 18/12/2026\nEn virtud de lo prescripto en el artículo 80 de la Constitución Nacional, certifico que la Ley Nº 27.837 (IF-2026-115992422-APN-DSGA#SLYT), sancionada por el H. CONGRESO DE LA NACIÓN el 27 de noviembre de 2026, ha quedado promulgada de hecho el día 18 de diciembre de 2026.\nDese para su publicación a la Dirección Nacional del Registro Oficial, gírese copia al H. CONGRESO DE LA NACIÓN y, para su conocimiento y demás efectos, remítase al MINISTERIO DE JUSTICIA. Cumplido, archívese.\nMaría Ibarzabal Murphy\ne. 21/12/2026 N° 95944/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "LEYES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352072",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:28:53+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352072.html.gz",
+    "sha256": "e7b107cb63e4c55baa4135fc6ad445059bbda77deedaabe366bb0064c5b5da29",
+    "bytes": 56845
+  },
+  "texto_sha256": "a6530410811380f7a2f850b76fbce0a6871e16ac9be0341b4b02c53d8b47b277",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: leyes",
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Ley 27837 (CÓDIGO PENAL DE LA NACIÓN): Incorpórase como artículo 150 bis del Código Penal de la Nación, el siguiente: Artículo 150 bis: Será reprimido con prisión de un (1) mes a un (1) año, el que…"
+  }
+}

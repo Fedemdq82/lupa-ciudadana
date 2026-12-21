@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "chaco-ley-4258-2026-11-20",
+  "tipo": "norma_vigente",
+  "titulo": "LEY 4.258-A",
+  "fecha": "2026-11-20",
+  "url": "www.saij.gob.ar/LPH0104258",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Chaco",
+    "municipio": null
+  },
+  "norma": "Ley 4258",
+  "organismo": null,
+  "sumario_oficial": "Régimen de Protección de Solvencia y Prevención del Sobreendeudamiento por Consumos Problemáticos.",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPH0104258",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "chaco/ley-4258-2026"
+  },
+  "id": "saij_provincial--chaco-ley-4258-2026-11-20",
+  "jurisdiccion_clave": "provincial/chaco",
+  "descargado": "2026-12-21T21:51:46+00:00",
+  "estado": "descargado"
+}

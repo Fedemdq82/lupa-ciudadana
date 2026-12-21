@@ -1,0 +1,45 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352092",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1507/2026 - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352092/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1507/2026",
+  "organismo": "MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+  "sumario_oficial": "DECTO-2026-1507-APN-PTE - Promociones.",
+  "texto": "Ciudad de Buenos Aires, 18/12/2026\nVISTO el Expediente Nº EX-2026-116312216-APN-DGRRHH#MRE, lo propuesto por el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO, el Acuerdo prestado por el H. SENADO DE LA NACIÓN en su sesión de fecha 26 de noviembre de 2026 y lo dispuesto por el artículo 99, inciso 7 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1º.- Promuévese en el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO a la Categoría “C” Ministro Plenipotenciario de Segunda Clase a los siguientes funcionarios de la Categoría “D” Consejero de Embajada y Cónsul General:\n1. CARGNEL, Lucía (D.N.I. N° 23.474.003)\n2. COPERTARI, Alejandro (D.N.I. N° 25.770.876)\n3. ARANGUREN, Mariano Daniel (D.N.I. N° 25.024.257)\n4. MONTANI CAZABAT, Nazareno Cruz (D.N.I. N° 29.676.529)\n5. GRAZIANO, Pablo Andrés (D.N.I. N° 27.087.836)\n6. DAVICINO, Carola (D.N.I. N° 27.620.829)\n7. MASSUH, Ana Carolina (D.N.I. N° 23.116.359)\n8. SOTO, Martin Federico (D.N.I. N° 25.666.068)\n9. VIOLINI, Patricio (D.N.I. N° 30.650.964)\n10. BOROJOVICH, Dana Sabrina (D.N.I. N° 28.433.915)\n11. SCHTREMEL, Sandro (D.N.I. N° 29.169.374)\n12. PRONATO, Carlos Esteban (D.N.I. N° 25.594.643)\n13. MORENO, Carlos Miguel (D.N.I. N° 27.098.715)\n14. BELLAVIGNA, María Soledad (D.N.I. N° 28.386.215)\n15. LORENZO, María Julia (D.N.I. N° 27.827.576)\n16. GUTIÉRREZ TELLERÍA, Juan Francisco (D.N.I. N° 28.204.709)\n17. MAHIQUES, Esteban (D.N.I. N° 29.343.727)\n18. VILAS, Paula (D.N.I. N° 29.454.401)\n19. MONNER SANS, Alejo Ramón (D.N.I. N° 24.042.214)\n20. MITRI, María Eugenia (D.N.I. N° 27.746.133)\n21. ROMERO, Héctor Félix (D.N.I. N° 31.850.043)\n22. LUCERO, Rodolfo (D.N.I. N° 31.747.235)\n23. CUÑA, Miguel Ángel (D.N.I. N° 29.888.198)\n24. SÁNCHEZ ACOSTA, Sofía (D.N.I. N° 31.529.487)\n25. DIESER, Martín (D.N.I. N° 32.017.376).\nARTÍCULO 2º.- Las promociones dispuestas en el orden establecido en el artículo precedente deberán considerarse a todos los efectos a partir del 1º de enero de 2027.\nARTÍCULO 3º.- El gasto que demande el cumplimiento del presente decreto se imputará a las partidas específicas de la Jurisdicción 35 - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO.\nARTÍCULO 4º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Pablo Quirno Magrane\ne. 21/12/2026 N° 96024/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1507-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352092",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:30:15+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352092.html.gz",
+    "sha256": "054fdcb4c712eced4ff456bb14eae1cc3963d3458de9b9fbaea8e7b18a113798",
+    "bytes": 55202
+  },
+  "texto_sha256": "bf4f52a3e29eceb5e5b3a6cdf892f0a629c917c729197065f2cd56a24e41f309",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, derechos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 1507/2026 (MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO): Promuévese en el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO a la Categoría “C” Ministro Plenipotenciario de Segunda Clase a los siguie…"
+  }
+}

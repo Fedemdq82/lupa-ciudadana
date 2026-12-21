@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646852",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2922/3 (MEyP) del 18/11/2026",
+  "fecha": "2026-12-21",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646852/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2922/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 2.922/3 (MEyP), del 18/11/2026. \r\nEXPEDIENTE N° 855/369-D-2026 \r\nVISTO que se hace necesario, autorizar el traslado en misión oficial a la Ciudad Autónoma de Buenos Aires, el día 10 de diciembre de 2026 del C.P.N. Jorge Luis Miranda -categoría 23- planta permanente, subdirector de la Dirección General de Auditoría del Ministerio de Economía y Producción, y \r\nCONSIDERANDO: \r\nQue dicho viaje es a los efectos de que el mencionado profesional pueda asistir a la reunión del Comité de Auditoría Federal de la Red Federal de Control Público, a realizarse el día 11 de diciembre. \r\nQue en consecuencia, resulta menester otorgar la autorización correspondiente, dictando para ello la pertinente medida administrativa. \r\nPor ello, y teniendo en cuenta las disposiciones del Decreto-Acuerdo N° 9/3 (MH) de fecha 09 de noviembre de 1999 y modificatorios, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°: Autorízase al C.P.N. Jorge Luis Miranda -categoría 23- planta permanente, subdi",
+  "texto": "DECRETO N° 2922/3 (MEyP) del 18/11/2026\nBoletin n°: 31.346 - Aviso n°: 276.506 - Fecha Boletín: 21/12/2026\nDECRETO N° 2.922/3 (MEyP), del 18/11/2026. \r\nEXPEDIENTE N° 855/369-D-2026 \r\nVISTO que se hace necesario, autorizar el traslado en misión oficial a la Ciudad Autónoma de Buenos Aires, el día 10 de diciembre de 2026 del C.P.N. Jorge Luis Miranda -categoría 23- planta permanente, subdirector de la Dirección General de Auditoría del Ministerio de Economía y Producción, y \r\nCONSIDERANDO: \r\nQue dicho viaje es a los efectos de que el mencionado profesional pueda asistir a la reunión del Comité de Auditoría Federal de la Red Federal de Control Público, a realizarse el día 11 de diciembre. \r\nQue en consecuencia, resulta menester otorgar la autorización correspondiente, dictando para ello la pertinente medida administrativa. \r\nPor ello, y teniendo en cuenta las disposiciones del Decreto-Acuerdo N° 9/3 (MH) de fecha 09 de noviembre de 1999 y modificatorios, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°: Autorízase al C.P.N. Jorge Luis Miranda -categoría 23- planta permanente, subdirector de la Dirección General de Auditoría del Ministerio de Economía y Producción, a trasladarse en misión oficial el día 10 de diciembre del 2026 -usando la vía aérea- a la Ciudad Autónoma de Buenos Aires, a fin de asistir a dicha reunión, regresando a nuestra provincia el día 11/12/2026, por la misma vía. \r\nARTICULO 2°: El gasto que demande el cumplimiento de lo dispuesto en el Artículo anterior será atendido con las partidas específicas, con que cuenta a tales fines, la Unidad de Organización N° 420 -Ministerio de Economía y Producción-, en el Presupuesto General 2026. \r\nARTICULO 3°: El presente Decreto será refrendado por el señor Ministro de Economía y Producción. \r\nARTICULO 4°: Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646852/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2922-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31346,
+    "numero_aviso": 276506,
+    "edicion": "Número 31.346 del lunes, 21 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646852",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-21T21:51:54+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646852.html.gz",
+    "sha256": "486c948382e22b5d7ebf87bdbc5fb99319d90eca75b7a8c1207032684ff4f8cb",
+    "bytes": 6516
+  },
+  "texto_sha256": "d848491ea8afb875d0f1b03d03966d102ce2c381afc583c47276f1c22c81fa13",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2922/3 (MEyP): Autorízase al C.P.N. Jorge Luis Miranda -categoría 23- planta permanente, subdirector de la Dirección General de Auditoría del Ministerio de Economía y Producc…"
+  }
+}

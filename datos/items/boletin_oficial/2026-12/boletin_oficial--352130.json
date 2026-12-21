@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352130",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352130/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "",
+  "texto": "En cumplimiento del Art. 32 del Decreto N° 2183/91, se comunica a terceros interesados la solicitud de inscripción en el Registro Nacional de la Propiedad de Cultivares, de la creación fitogenética de Maíz (Zea mays L.) de nombre PH1MVN obtenida por Pioneer Overseas Corporation, Inc..\nSolicitante: Pioneer Overseas Corporation, Inc.\nRepresentante legal: Corteva Seeds Argentina S.R.L.\nIng. Agr. Patrocinante: Abelardo Jorge de la Vega\nFundamentación de novedad: La variedad PH1MVN presenta una altura de planta de 160 cm y una altura de inserción de espiga de 95 cm. En cuanto a la panoja, posee una longitud de la parte ramificada de 6 cm, anteras de color amarillo y estigmas de color verde. En cuanto a su ciclo y porte, la planta presenta un porte erecta, alcanzando el 50% de antesis a los 94 días y el 50% de floración femenina a los 93 días.\nFecha de verificación de estabilidad: 01/04/2013\nSe recibirán las impugnaciones que se presenten dentro de los TREINTA (30) días de aparecido este aviso.\nMariano Alejandro Mangieri, a cargo de Despacho, Dirección Nacional de Registro de Variedades.\ne. 21/12/2026 N° 95580/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352130",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:32:29+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352130.html.gz",
+    "sha256": "adb1b4dfeb29bbe1f56ece2dd0bd268f1909b550634896aaadd500c2cf672d25",
+    "bytes": 52890
+  },
+  "texto_sha256": "2384cee9e6cd18cf1034f7bea9eb66a1e857589200084e99786d3f65ffd93565",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE SEMILLAS): Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}

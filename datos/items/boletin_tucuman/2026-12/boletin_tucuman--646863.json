@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646863",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2958/14 (SERIE) del 25/11/2026",
+  "fecha": "2026-12-21",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646863/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2958/14",
+  "organismo": "SERIE",
+  "sumario_oficial": "DECRETO N° 2.958/14 (SERIE), del 25/11/2026.  \r\nEXPEDIENTE N° 198/810-RI-2026 \r\nVISTO, que resulta necesario autorizar a la señora Secretaria de Estado de Relaciones Internacionales y Empresariales, Lic. María Virginia Avila, a trasladarse en misión oficial a la Ciudad de San Fernando del Valle de Catamarca, el día 27 de noviembre del corriente año; y, \r\nCONSIDERANDO: \r\nQue, durante el día 27 de noviembre la funcionaria participará de la X Sesión Plenaria del Consejo Federal de Relaciones Exteriores y Comercio Internacional, que tendrá lugar en la Ciudad de San Fernando del Valle de Catamarca, entre los días 26 y 27 de noviembre. \r\nQue, la presente misión no implicará gasto alguno en concepto de viáticos para el Estado Provincial. \r\nQue se estima procedente el dictado del pertinente instrumento legal. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorizase a la señora Secretaria de Estado de Relaciones Internacionales y Empresariales, Lic. María Virginia A",
+  "texto": "DECRETO N° 2958/14 (SERIE) del 25/11/2026\nBoletin n°: 31.346 - Aviso n°: 276.517 - Fecha Boletín: 21/12/2026\nDECRETO N° 2.958/14 (SERIE), del 25/11/2026.  \r\nEXPEDIENTE N° 198/810-RI-2026 \r\nVISTO, que resulta necesario autorizar a la señora Secretaria de Estado de Relaciones Internacionales y Empresariales, Lic. María Virginia Avila, a trasladarse en misión oficial a la Ciudad de San Fernando del Valle de Catamarca, el día 27 de noviembre del corriente año; y, \r\nCONSIDERANDO: \r\nQue, durante el día 27 de noviembre la funcionaria participará de la X Sesión Plenaria del Consejo Federal de Relaciones Exteriores y Comercio Internacional, que tendrá lugar en la Ciudad de San Fernando del Valle de Catamarca, entre los días 26 y 27 de noviembre. \r\nQue, la presente misión no implicará gasto alguno en concepto de viáticos para el Estado Provincial. \r\nQue se estima procedente el dictado del pertinente instrumento legal. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorizase a la señora Secretaria de Estado de Relaciones Internacionales y Empresariales, Lic. María Virginia Avila, a trasladarse en misión oficial, vía terrestre, a la Ciudad de San Fernando del Valle de Catamarca, el día 27 de noviembre del corriente año, con regreso a nuestra Provincia, el mismo día, por la misma vía, conforme los considerando precedentes. \r\nARTICULO 2°.- Autorízase a la Subdirección de Administración y Despacho de la Secretaría de Estado de Relaciones Internacionales y Empresariales, a proveer a la funcionaria, de los fondos correspondientes para los pasajes terrestres: Tucumán - Catamarca y Catamarca - Tucumán. \r\nARTICULO 3°.- Impútese el gasto que demande el cumplimiento de lo dispuesto en el presente Decreto, a las partidas específicas con que al efecto cuenta la Unidad de Organización N° 095 - Secretaría de Estado de Relaciones Internacionales y Empresariales, del presupuesto general vigente. \r\nARTICULO 4°.- Encárguese la atención de la Secretaría de Estado de Relaciones Internacionales y Empresariales a la Subsecretaria de Relaciones Internacionales. \r\nARTICULO 5°.- El presente decreto será refrendado por señor Ministro de Gobierno y Justicia. \r\nARTICULO 6°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial, y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646863/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2958-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31346,
+    "numero_aviso": 276517,
+    "edicion": "Número 31.346 del lunes, 21 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646863",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-21T21:52:05+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646863.html.gz",
+    "sha256": "52653541440db09c746699f2dbc7c550787bb1056f97e8fdbbccb680e20044b7",
+    "bytes": 6932
+  },
+  "texto_sha256": "6d2fb183923ecd7d78de08f85945a52b33580a81c982056d229a6d90f05c769a",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2958/14 (SERIE): Autorizase a la señora Secretaria de Estado de Relaciones Internacionales y Empresariales, Lic. María Virginia Avila, a trasladarse en misión oficial, vía terr…"
+  }
+}

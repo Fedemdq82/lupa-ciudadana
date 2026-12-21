@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352097",
+  "tipo": "norma_vigente",
+  "titulo": "Decisión Administrativa 31/2026 - PRESUPUESTO",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352097/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decisión Administrativa 31/2026",
+  "organismo": "PRESUPUESTO",
+  "sumario_oficial": "DA-2026-31-APN-JGM - Modificación.",
+  "texto": "Ciudad de Buenos Aires, 18/12/2026\nVISTO el Expediente N° EX-2026-114758732-APN-DGDA#MEC, la Ley N° 24.156 de Administración Financiera y de los Sistemas de Control del Sector Público Nacional y sus modificatorias, la Ley N° 27.798 de Presupuesto General de la Administración Nacional para el Ejercicio 2026 y la Decisión Administrativa N° 1 del 19 de enero de 2026, y\nCONSIDERANDO:\nQue corresponde adecuar el presupuesto vigente de algunas Jurisdicciones y Entidades de la Administración Nacional con el objeto de afrontar gastos que hacen al cumplimiento de su cometido.\nQue es preciso incrementar los créditos vigentes de la OFICINA DE PRESUPUESTO DEL CONGRESO, organismo actuante en el ámbito del PODER LEGISLATIVO NACIONAL, a efectos de posibilitar su normal funcionamiento.\nQue es necesario reforzar el presupuesto vigente de la PROCURACIÓN GENERAL DE LA NACIÓN, organismo actuante en el ámbito del MINISTERIO PÚBLICO FISCAL, y de la DEFENSORÍA GENERAL DE LA NACIÓN, organismo actuante en el ámbito del MINISTERIO PÚBLICO DE LA DEFENSA, con el fin de atender mayores gastos salariales.\nQue corresponde adecuar el presupuesto de la DIRECCIÓN NACIONAL DE VIALIDAD, organismo descentralizado actuante en el ámbito de la SECRETARÍA DE TRANSPORTE del MINISTERIO DE ECONOMÍA, para atender gastos en materia salarial y obligaciones existentes en materia de obras de infraestructura vial.\nQue es menester efectuar una compensación de créditos rebajando los correspondientes a la JEFATURA DE GABINETE DE MINISTROS e incrementando los de la Jurisdicción 91 - OBLIGACIONES A CARGO DEL TESORO, con el fin de atender las transferencias al ENTE NACIONAL DE ALTO RENDIMIENTO DEPORTIVO (ENARD), ente del Sector Público Nacional actuante en el ámbito de la SECRETARÍA DE TURISMO, AMBIENTE Y DEPORTES de la VICEJEFATURA DE GABINETE de la JEFATURA DE GABINETE DE MINISTROS.\nQue, atento a que distintas normas legales durante el Ejercicio 2026 modificaron la naturaleza jurídica de algunos organismos de la Administración Pública Nacional, resulta necesario determinar su reflejo presupuestario, hasta tanto se efectúen las adecuaciones presupuestarias pertinentes.\nQue el servicio jurídico permanente del MINISTERIO DE ECONOMÍA ha tomado la intervención que le compete.\nQue la presente medida se dicta en uso de las atribuciones conferidas por el artículo 37 de la Ley Nº 24.156 de Administración Financiera y de los Sistemas de Control del Sector Público Nacional y sus modificatorias y por el artículo 9° de la Ley N° 27.798 de Presupuesto General de la Administración Nacional para el Ejercicio 2026.\nPor ello,\nEL JEFE DE GABINETE DE MINISTROS\nDECIDE:\nARTÍCULO 1°.- Modifícase el Presupuesto General de la Administración Nacional para el Ejercicio 2026, de acuerdo con el detalle obrante en las PLANILLAS ANEXAS (IF-2026-118438996-APN-SSP#MEC) al presente artículo, que forman parte integrante de esta medida.\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nDiego César Santilli - Luis Andres Caputo\nNOTA: El/los Anexo/s que integra/n este(a) Decisión Administrativa se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 21/12/2026 N° 96029/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decision-administrativa-31-2026",
+    "rubro": "DECISIONES ADMINISTRATIVAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352097",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:30:36+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352097.html.gz",
+    "sha256": "afc04553124d341a8be6e576c5757371c017d562b98fa6f01fe8f265aedd801e",
+    "bytes": 57275
+  },
+  "texto_sha256": "906c43d60e4c1ff28924d30fd4ef1909aeea9b60441d70b4a1f5ee5c98e81bef",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Modifica una norma",
+    "regla": "modificase la ley|modificase el (decreto|articulo)|modificanse|modificase\\b|modificar\\b",
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decisión Administrativa 31/2026 (PRESUPUESTO): Modifícase el Presupuesto General de la Administración Nacional para el Ejercicio 2026, de acuerdo con el detalle obrante en las PLANILLAS ANEXAS (IF-2026-1184…"
+  }
+}

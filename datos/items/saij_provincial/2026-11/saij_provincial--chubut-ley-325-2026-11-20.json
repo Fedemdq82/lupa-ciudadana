@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "chubut-ley-325-2026-11-20",
+  "tipo": "norma_vigente",
+  "titulo": "LEY II 325",
+  "fecha": "2026-11-20",
+  "url": "www.saij.gob.ar/LPU0200325",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Chubut",
+    "municipio": null
+  },
+  "norma": "Ley 325",
+  "organismo": null,
+  "sumario_oficial": "Modificaron el Presupuesto General de la Administración Provincial, Ejercicio 2026",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPU0200325",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "chubut/ley-325-2026"
+  },
+  "id": "saij_provincial--chubut-ley-325-2026-11-20",
+  "jurisdiccion_clave": "provincial/chubut",
+  "descargado": "2026-12-21T21:51:46+00:00",
+  "estado": "descargado"
+}

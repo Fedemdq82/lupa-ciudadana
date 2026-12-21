@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "misiones-ley-126-2026-11-19",
+  "tipo": "norma_vigente",
+  "titulo": "LEY VIII-126",
+  "fecha": "2026-11-19",
+  "url": "www.saij.gob.ar/LPN0800126",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Misiones",
+    "municipio": null
+  },
+  "norma": "Ley 126",
+  "organismo": null,
+  "sumario_oficial": "Creación del Registro Provincial de Ingreso de Productos Alimenticios de Origen Extraprovincial.",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPN0800126",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "misiones/ley-126-2026"
+  },
+  "id": "saij_provincial--misiones-ley-126-2026-11-19",
+  "jurisdiccion_clave": "provincial/misiones",
+  "descargado": "2026-12-21T21:51:47+00:00",
+  "estado": "descargado"
+}

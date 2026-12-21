@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352131",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352131/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "",
+  "texto": "En cumplimiento del Art. 32 del Decreto Nº 2183/91, se comunica a terceros interesados la solicitud de inscripción en el Registro Nacional de la Propiedad de Cultivares, de la creación fitogenética de soja ( Glycine max (L.) Merr.) de nombre C2575E obtenida por Pioneer Overseas Corporation, Inc\nSolicitante: Pioneer Overseas Corporation, Inc.\nRepresentante legal: Corteva Seeds Argentina S.R.L.\nIng. Agr. Patrocinante: Abelardo Jorge de la Vega Fundamentación de novedad: C2575E, es un cultivar transgénico ya que contiene el evento de transformación DAS-44406-6 que le confiere tolerancia a los herbicidas glifosato, glufosinato de amonio y 2,4 D. Pertenece al grupo de madurez V. Se asemeja al cultivar DM 50E22 SE en su tipo de crecimiento, color de pubescencia, color de flor, color del hilo de la semilla y reacción al test de peroxidasa del tegumento de la semilla. C2575E se diferencia de DM 50E22 SE en el color de vaina. C2575E tiene color de vaina tostada mientras que DM 50E22 SE presenta color de vaina castaña.\nFecha de verificación de estabilidad: 30/05/2023\nSe recibirán las impugnaciones que se presenten dentro de los TREINTA (30) días de aparecido este aviso.\nMariano Alejandro Mangieri, a cargo de Despacho, Dirección Nacional de Registro de Variedades.\ne. 21/12/2026 N° 95581/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352131",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:32:31+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352131.html.gz",
+    "sha256": "37757154511ea6a7702871d310c50d16efe2c7eaee1c7524ff4c3d430382352e",
+    "bytes": 53058
+  },
+  "texto_sha256": "8e70735dc26db94d98d08c529ce65f464c6ba745733c078120a4ee1f61160914",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE SEMILLAS): Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}

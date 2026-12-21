@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2148-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de ley que establece el régimen de procedimientos sobre restitución internacional y visitas internacionales o contacto transfronterizo de niñas, niños y adolescentes.",
+  "fecha": "2026-12-18",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2148.26/S/PL",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2148-S-2026 (ley)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SENADO DE LA NACION: PROYECTO DE LEY QUE ESTABLECE EL RÉGIMEN DE PROCEDIMIENTOS SOBRE RESTITUCIÓN INTERNACIONAL Y VISITAS INTERNACIONALES O CONTACTO TRANSFRONTERIZO DE NIÑAS, NIÑOS Y ADOLESCENTES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2148-S-2026",
+    "tipo_proyecto": "PL",
+    "autor": "SENADO DE LA NACION",
+    "exp_hcd": null
+  },
+  "id": "senado--2148-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:34:32+00:00",
+  "estado": "descargado"
+}

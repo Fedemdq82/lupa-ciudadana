@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "chaco-ley-4272-2026-11-20",
+  "tipo": "norma_vigente",
+  "titulo": "LEY 4.272-C",
+  "fecha": "2026-11-20",
+  "url": "www.saij.gob.ar/LPH0304272",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Chaco",
+    "municipio": null
+  },
+  "norma": "Ley 4272",
+  "organismo": null,
+  "sumario_oficial": "Modificación de la ley 2088-C que regula el sistema de Bomberos Voluntarios.",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPH0304272",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "chaco/ley-4272-2026"
+  },
+  "id": "saij_provincial--chaco-ley-4272-2026-11-20",
+  "jurisdiccion_clave": "provincial/chaco",
+  "descargado": "2026-12-21T21:51:46+00:00",
+  "estado": "descargado"
+}

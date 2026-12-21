@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "corrientes-ley-6769-2026-11-20",
+  "tipo": "norma_vigente",
+  "titulo": "LEY 6.769",
+  "fecha": "2026-11-20",
+  "url": "www.saij.gob.ar/LPW0006769",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Corrientes",
+    "municipio": null
+  },
+  "norma": "Ley 6769",
+  "organismo": null,
+  "sumario_oficial": "Declara el estado de emergencia climática e hídrica en todo el territorio de la provincia por el término de 180 días, prorrogable por igual período de mantenerse los eventos críticos climáticos e hídricos derivados de la corriente de El Niño",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPW0006769",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "corrientes/ley-6769-2026"
+  },
+  "id": "saij_provincial--corrientes-ley-6769-2026-11-20",
+  "jurisdiccion_clave": "provincial/corrientes",
+  "descargado": "2026-12-21T21:51:47+00:00",
+  "estado": "descargado"
+}

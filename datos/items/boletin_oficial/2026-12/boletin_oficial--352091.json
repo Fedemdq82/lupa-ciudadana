@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352091",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1498/2026 - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352091/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1498/2026",
+  "organismo": "MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+  "sumario_oficial": "DECTO-2026-1498-APN-PTE - Promociones.",
+  "texto": "Ciudad de Buenos Aires, 18/12/2026\nVISTO el Expediente N° EX-2026-116119039-APN-DGD#MRE, lo propuesto por el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO, el Acuerdo prestado por el H. SENADO DE LA NACIÓN en su sesión de fecha 26 de noviembre de 2026 y lo dispuesto por el artículo 99, inciso 7 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1º.- Promuévese en el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO a la Categoría “B” Ministro Plenipotenciario de Primera Clase a los siguientes funcionarios de la Categoría “C” Ministro Plenipotenciario de Segunda Clase:\n1. BORIOSI, Diego Hernán (D.N.I. N° 24.155.436)\n2. DE ANGELIS, Pablo Antonio (D.N.I. N° 20.035.983).\nARTÍCULO 2º.- Las promociones dispuestas en el orden establecido en el artículo precedente deben considerarse a los efectos de la antigüedad a partir del 1º de enero de 2024 y a todos los demás efectos, a partir de la fecha de la presente medida.\nARTÍCULO 3º.- El gasto que demande el cumplimiento del presente decreto se imputará a las partidas específicas de la Jurisdicción 35 - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO.\nARTÍCULO 4º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Pablo Quirno Magrane\ne. 21/12/2026 N° 96014/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1498-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352091",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:30:14+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352091.html.gz",
+    "sha256": "a1d7f681e7bda7c855e180c9bf4950df64572feee7bb8b6d0a8a5313e7029fab",
+    "bytes": 52426
+  },
+  "texto_sha256": "5e31cfdc161ffb5a55770f257d8b6aeb2c7a56038b590fb09c82bfe8e68d55ac",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 1498/2026 (MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO): Promuévese en el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO a la Categoría “B” Ministro Plenipotenciario de Primera Clase a los siguie…"
+  }
+}

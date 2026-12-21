@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "catamarca-ley-5973-2026-11-20",
+  "tipo": "norma_vigente",
+  "titulo": "LEY 5.973",
+  "fecha": "2026-11-20",
+  "url": "www.saij.gob.ar/LPK0005973",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Catamarca",
+    "municipio": null
+  },
+  "norma": "Ley 5973",
+  "organismo": null,
+  "sumario_oficial": "Son declarados de utilidad pública y sujeto a expropiación diversos inmuebles ubicados en las localidades de la Merced y Balcozna, Departamento Paclín",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPK0005973",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "catamarca/ley-5973-2026"
+  },
+  "id": "saij_provincial--catamarca-ley-5973-2026-11-20",
+  "jurisdiccion_clave": "provincial/catamarca",
+  "descargado": "2026-12-21T21:51:46+00:00",
+  "estado": "descargado"
+}

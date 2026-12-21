@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "tierra-del-fuego-ley-1639-2026-11-20",
+  "tipo": "norma_vigente",
+  "titulo": "LEY 1.639",
+  "fecha": "2026-11-20",
+  "url": "www.saij.gob.ar/LPV0002135",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tierra Del Fuego",
+    "municipio": null
+  },
+  "norma": "Ley 1639",
+  "organismo": null,
+  "sumario_oficial": "Régimen de Financiamiento Integral del Sistema Educativo Provincial.",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPV0002135",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "tierra-del-fuego/ley-1639-2026"
+  },
+  "id": "saij_provincial--tierra-del-fuego-ley-1639-2026-11-20",
+  "jurisdiccion_clave": "provincial/tierra-del-fuego",
+  "descargado": "2026-12-21T21:51:48+00:00",
+  "estado": "descargado"
+}

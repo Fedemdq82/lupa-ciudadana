@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352082",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1496/2026 - MINISTERIO DE DEFENSA",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352082/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1496/2026",
+  "organismo": "MINISTERIO DE DEFENSA",
+  "sumario_oficial": "DECTO-2026-1496-APN-PTE - Desígnase Jefe del Estado Mayor General de la Fuerza Aérea Argentina.",
+  "texto": "Ciudad de Buenos Aires, 18/12/2026\nVISTO el Expediente N° EX-2026-119478862-APN-DGAMPD#MD, el Decreto N° 1044 del 25 de noviembre de 2024 y lo propuesto por el señor Ministro de Defensa, y\nCONSIDERANDO:\nQue mediante el citado Decreto N° 1044/24 se designó Jefe del ESTADO MAYOR GENERAL DE LA FUERZA AÉREA ARGENTINA al entonces Brigadier, actual Brigadier General, Gustavo Javier VALVERDE.\nQue se ha resuelto proceder al cese de dicha designación.\nQue, atento ello, resulta oportuno designar al Brigadier Ricardo Gabriel CAPPABIANCA como Jefe del ESTADO MAYOR GENERAL DE LA FUERZA AÉREA ARGENTINA.\nQue el Oficial Superior seleccionado cuenta con los requisitos de formación e idoneidad profesionales necesarios para el ejercicio del cargo para el cual se lo designa.\nQue el servicio de asesoramiento jurídico permanente del MINISTERIO DE DEFENSA ha tomado la intervención que le compete.\nQue el PODER EJECUTIVO NACIONAL se halla facultado para el dictado de la presente medida en virtud de lo establecido en el artículo 99, incisos 1 y 12 de la CONSTITUCIÓN NACIONAL y en el artículo 23 de la Ley N° 23.554 y su modificatoria.\nPor ello,\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Dispónese el cese del Brigadier General Gustavo Javier VALVERDE (D.N.I. N° 18.081.569) en el cargo de Jefe del ESTADO MAYOR GENERAL DE LA FUERZA AÉREA ARGENTINA.\nARTÍCULO 2°.- Desígnase Jefe del ESTADO MAYOR GENERAL DE LA FUERZA AÉREA ARGENTINA al Brigadier Ricardo Gabriel CAPPABIANCA (D.N.I. N° 20.237.465).\nARTÍCULO 3°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - TG Carlos Alberto Presti\ne. 21/12/2026 N° 96015/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1496-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352082",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:29:34+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352082.html.gz",
+    "sha256": "dc011860460d881409978b59574b1cf962108b00ae12c53790953dee9e7cfb3a",
+    "bytes": 54190
+  },
+  "texto_sha256": "f59aae8dc53eee2aca9b0d6f1e613b1e46b291a44368a407e495aaf5d60bdfd1",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "designase|designanse|designese|designar\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1496/2026 (MINISTERIO DE DEFENSA): Dispónese el cese del Brigadier General Gustavo Javier VALVERDE (D.N.I. N° 18.081.569) en el cargo de Jefe del ESTADO MAYOR GENERAL DE LA FUERZA AÉREA ARGENTIN…",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}

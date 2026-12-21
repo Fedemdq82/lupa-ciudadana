@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2147-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de ley que aprueba el acuerdo entre la republica argentina y los estados unidos de america sobre comercio e inversion reciprocos, suscripto en la cdad. de washington d.c.- estados unidos de america- el 5 de febrero de 2026, y el protocolo de enmienda al acuerdo entre la",
+  "fecha": "2026-12-18",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2147.26/S/PL",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2147-S-2026 (ley)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA EL ACUERDO ENTRE LA REPUBLICA ARGENTINA Y LOS ESTADOS UNIDOS DE AMERICA SOBRE COMERCIO E INVERSION RECIPROCOS, SUSCRIPTO EN LA CDAD. DE WASHINGTON D.C.- ESTADOS UNIDOS DE AMERICA- EL 5 DE FEBRERO DE 2026, Y EL PROTOCOLO DE ENMIENDA AL ACUERDO ENTRE LA",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2147-S-2026",
+    "tipo_proyecto": "PL",
+    "autor": "SENADO DE LA NACION",
+    "exp_hcd": null
+  },
+  "id": "senado--2147-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:34:32+00:00",
+  "estado": "descargado"
+}

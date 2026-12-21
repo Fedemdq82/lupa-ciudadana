@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646853",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2983/3 (MEyP) del 27/11/2026",
+  "fecha": "2026-12-21",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646853/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2983/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 2.983/3 (MEyP), del 27/11/2026.  \r\nEXPEDIENTE N° 2318/110-I-2026 \r\nVISTO las presentes actuaciones mediante las cuales la Dirección de la Estación Experimental Agropecuaria Famaillá del Instituto Nacional de Tecnología Agropecuaria (I.N.T.A.) solicita que se declare de Interés Provincial el 70° aniversario de la creación de dicho organismo; y \r\nCONSIDERANDO: \r\nQue el Instituto Nacional de Tecnología Agropecuaria (I.N.T.A.) fue creado el 4 de diciembre de 1956, por lo que el próximo 4 de diciembre de 2026 se conmemora el 70° aniversario de su creación. \r\nQue dicho organismo realiza una valiosa contribución al desarrollo productivo provincial, particularmente a través de la investigación científica, el mejoramiento genético, la innovación tecnológica y la extensión rural. \r\nQue sus aportes han contribuido al fortalecimiento de la competitividad y sostenibilidad de actividades estratégicas para la economía provincial, tales como las cadenas sucroalcoholera, citrícola, frutihort",
+  "texto": "DECRETO N° 2983/3 (MEyP) del 27/11/2026\nBoletin n°: 31.346 - Aviso n°: 276.507 - Fecha Boletín: 21/12/2026\nDECRETO N° 2.983/3 (MEyP), del 27/11/2026.  \r\nEXPEDIENTE N° 2318/110-I-2026 \r\nVISTO las presentes actuaciones mediante las cuales la Dirección de la Estación Experimental Agropecuaria Famaillá del Instituto Nacional de Tecnología Agropecuaria (I.N.T.A.) solicita que se declare de Interés Provincial el 70° aniversario de la creación de dicho organismo; y \r\nCONSIDERANDO: \r\nQue el Instituto Nacional de Tecnología Agropecuaria (I.N.T.A.) fue creado el 4 de diciembre de 1956, por lo que el próximo 4 de diciembre de 2026 se conmemora el 70° aniversario de su creación. \r\nQue dicho organismo realiza una valiosa contribución al desarrollo productivo provincial, particularmente a través de la investigación científica, el mejoramiento genético, la innovación tecnológica y la extensión rural. \r\nQue sus aportes han contribuido al fortalecimiento de la competitividad y sostenibilidad de actividades estratégicas para la economía provincial, tales como las cadenas sucroalcoholera, citrícola, frutihortícola, granaria y ganadera. \r\nQue, en virtud de la relevancia institucional y de la trayectoria del mencionado organismo, corresponde acceder a lo solicitado, dictando para ello la pertinente medida administrativa. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Declárase de Interés Provincial el 70° aniversario de la creación del Instituto Nacional de Tecnología Agropecuaria (I.N.T.A.), a conmemorarse el día 4 de diciembre de 2026. \r\nARTICULO 2°: Déjase establecido que lo dispuesto precedentemente no ocasionará erogación alguna al Estado Provincial. \r\nARTICULO 3°: El presente Decreto será refrendado por el señor Ministro de Economía y Producción. \r\nARTICULO 4°: Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646853/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2983-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31346,
+    "numero_aviso": 276507,
+    "edicion": "Número 31.346 del lunes, 21 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646853",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-21T21:51:55+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646853.html.gz",
+    "sha256": "5b33910ef0c6ede4bc5d53539d26b6090005e84300379b9756dc7e1821bab075",
+    "bytes": 6510
+  },
+  "texto_sha256": "defd7ecf17fef82edd9658fda3511b48d386ff59b42df547e4c72fecc7886675",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 2983/3 (MEyP): Declárase de Interés Provincial el 70° aniversario de la creación del Instituto Nacional de Tecnología Agropecuaria (I.N.T.A.), a conmemorarse el día 4 de dici…",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}

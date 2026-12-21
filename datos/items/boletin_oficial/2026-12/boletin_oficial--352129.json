@@ -1,0 +1,45 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352129",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352129/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
+  "sumario_oficial": "",
+  "texto": "AUDIENCIA PÚBLICA\nRESFC-2026-971-APN-DIRECTORIO#ENREGE – Obra “AMBA I”\nDe conformidad con lo dispuesto en el artículo 36 del Anexo I del Decreto Nº 1172 de fecha 3 de diciembre de 2003, en relación a la Audiencia Pública convocada por la Resolución del ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD (ENReGE) Nº 971 de fecha 19 de noviembre de 2026, se hace saber lo siguiente: a) El objeto de la audiencia fue poner en conocimiento y escuchar opiniones sobre la Tarifa de Concesión de Obra Pública (COP) Máxima y la Tarifa de Transportista Independiente (TI) de Referencia de la Ampliación del Sistema de Transporte de Energía Eléctrica denominada “AMBA I”, calculadas por el ENReGE conforme lo dispuesto por la Resolución de la SECRETARÍA DE ENERGÍA Nº 83 de fecha 1 de abril de 2026 y lo instruido por dicha Secretaría mediante Nota de fecha 6 de noviembre de 2026, con carácter previo a la aprobación por parte de la SECRETARÍA DE ENERGÍA de la Tarifa COP Máxima final que integrará el pliego de la licitación pública nacional e internacional de la obra; b) La misma se llevó a cabo el día 16 de diciembre de 2026, entre las DIEZ HORAS QUINCE MINUTOS (10:15 h) y las DOCE HORAS CUARENTA Y CINCO MINUTOS (12:45 h); c) La Audiencia Pública fue presidida por la Licenciada María Cristina TONNELIER y, en forma alternada, por el Doctor Juan Martín ARRECHEA, quienes fueron asistidos legalmente por el Doctor Sergio Enrique BERGOGLIO y su alterna la Doctora Liliana GORZELANY y, como Instructor de la Audiencia, por la Unidad de Secretaría de Directorio, representada por la Doctora Laura ALFONSO; d) Se inscribieron NUEVE (9) participantes, de los cuales expusieron SIETE (7); e) El Expediente Nº EX-2026-109583212-APN-USDE#ENREGE se encuentra a disposición en la página web del ENReGE, www.argentina.gob.ar/enrege y; f) De acuerdo a lo que prescribe el artículo 38 del Anexo I del Decreto Nº 1172/2003, en un plazo no mayor de TREINTA (30) días de recibido el Informe Final aludido en el artículo 36 de la misma normativa, que obra en el expediente precitado, el Directorio del ENReGE emitirá la correspondiente resolución final y dispondrá su publicación en el Boletín Oficial de la República Argentina.\nMaria Laura Alfonso, Responsable, Unidad Secretaria de Directorio - Electricidad.\ne. 21/12/2026 N° 95505/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352129",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:32:25+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352129.html.gz",
+    "sha256": "1fc78d8d83e7977c9ac137e94c7a1b63eb506723a8755fecdde9af1a8c54c90d",
+    "bytes": 54255
+  },
+  "texto_sha256": "c911906a3ac48d3c56226dbd630f1564fbcb6a21a7f9e68cbcee4ce80a775932",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Aviso oficial (notificación o trámite puntual), pero menciona \"audiencia publica\": no se descarta por regla",
+    "regla": "rubro: avisos oficiales",
+    "puntaje": 2,
+    "senales": [
+      "precios",
+      "servicios"
+    ],
+    "resumen": "Aviso Oficial (ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD): Aviso Oficial - ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD"
+  }
+}

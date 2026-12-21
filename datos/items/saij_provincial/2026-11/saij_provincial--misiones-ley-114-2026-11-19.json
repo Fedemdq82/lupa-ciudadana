@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "misiones-ley-114-2026-11-19",
+  "tipo": "norma_vigente",
+  "titulo": "LEY VI-114",
+  "fecha": "2026-11-19",
+  "url": "www.saij.gob.ar/LPN0700114",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Misiones",
+    "municipio": null
+  },
+  "norma": "Ley 114",
+  "organismo": null,
+  "sumario_oficial": "Régimen Misionero Complementario de Inversiones Estratégicas, Invertí Misiones",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPN0700114",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "misiones/ley-114-2026"
+  },
+  "id": "saij_provincial--misiones-ley-114-2026-11-19",
+  "jurisdiccion_clave": "provincial/misiones",
+  "descargado": "2026-12-21T21:51:47+00:00",
+  "estado": "descargado"
+}

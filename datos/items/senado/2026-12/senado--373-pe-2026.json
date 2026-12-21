@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "373-PE-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Remite mensaje nº 53/26 que comunica el dictado del dnu nº 1443/26, que autoriza la salida del territorio nacional del personal de fuerzas nacionales para la participacion en el ejercicio \"passex\", a realizarse en el espacio aereo sobre aguas jurisdiccionales de los ee.uu. de",
+  "fecha": "2026-12-21",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/373.26/PE/DC",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 373-PE-2026 (DC)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "JEFATURA DE GABINETE: REMITE MENSAJE Nº 53/26 QUE COMUNICA EL DICTADO DEL DNU Nº 1443/26, QUE AUTORIZA LA SALIDA DEL TERRITORIO NACIONAL DEL PERSONAL DE FUERZAS NACIONALES PARA LA PARTICIPACION EN EL EJERCICIO \"PASSEX\", A REALIZARSE EN EL ESPACIO AEREO SOBRE AGUAS JURISDICCIONALES DE LOS EE.UU. DE",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "373-PE-2026",
+    "tipo_proyecto": "DC",
+    "autor": "JEFATURA DE GABINETE",
+    "exp_hcd": null
+  },
+  "id": "senado--373-pe-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:34:35+00:00",
+  "estado": "descargado"
+}

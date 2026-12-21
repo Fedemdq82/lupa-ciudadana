@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352156",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352156/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "EDICTO\nEl Banco Central de la República Argentina, cita y emplaza por el término de 17 (diecisiete) días hábiles bancarios a Group Imp/Exp Internacional S.A.S. (CUIT 30-71621884-4) y a la señora Natalia Macarena Clavijo (D.N.I Nº 39.534.869), para que comparezcan en la Gerencia de Asuntos Contenciosos en lo Cambiario, sita en Reconquista 266, Edificio Reconquista 250, Piso 6°, Oficina “8602”, Ciudad Autónoma de Buenos Aires, a estar a derecho en el Expediente N° 172165/2024, EX – 2024-00172165-GDEBCRAGFC#BCRA, Sumario N° 8715, que se sustancia en esta Institución de acuerdo con el artículo 8° de la Ley del Régimen Penal Cambiario N° 19.359 (t.o. por Decreto N° 480/95), bajo apercibimiento de declarar sus rebeldías. Publíquese por 5 (cinco) días en el Boletín Oficial.\nMariana Berta Bernetich, Jefa, Gerencia de Asuntos Contenciosos en lo Cambiario - María Andrea Hernandez Rossi, Analista Sr., Gerencia de Asuntos Contenciosos en lo Cambiario.\ne. 18/12/2026 N° 94962/26 v. 24/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES  - ANTERIOR",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352156",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:34:05+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352156.html.gz",
+    "sha256": "3e6d07fb3718ac39124e620185c5b70563aaff2a8a4b06aa44deab336771b7ed",
+    "bytes": 52814
+  },
+  "texto_sha256": "7d3f4abbdba5aff12bbcddf4f0f0f06ec15f7506ac78ee9414ecf7b148300106",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): Aviso Oficial - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}

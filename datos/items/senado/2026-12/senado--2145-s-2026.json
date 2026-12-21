@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2145-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de ley que aprueba el tratado sobre el derecho de patentes, celebrado en la ciudad de ginebra,-confederación suiza-, el 1 de junio de 2000.",
+  "fecha": "2026-12-18",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2145.26/S/PL",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2145-S-2026 (ley)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA EL TRATADO SOBRE EL DERECHO DE PATENTES, CELEBRADO EN LA CIUDAD DE GINEBRA,-CONFEDERACIÓN SUIZA-, EL 1 DE JUNIO DE 2000.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2145-S-2026",
+    "tipo_proyecto": "PL",
+    "autor": "SENADO DE LA NACION",
+    "exp_hcd": null
+  },
+  "id": "senado--2145-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:34:32+00:00",
+  "estado": "descargado"
+}

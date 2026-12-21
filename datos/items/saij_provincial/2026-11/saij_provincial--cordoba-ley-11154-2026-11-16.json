@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "cordoba-ley-11154-2026-11-16",
+  "tipo": "norma_vigente",
+  "titulo": "LEY 11.154",
+  "fecha": "2026-11-16",
+  "url": "www.saij.gob.ar/LPO0011154",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Córdoba",
+    "municipio": null
+  },
+  "norma": "Ley 11154",
+  "organismo": null,
+  "sumario_oficial": "Determinan la modificación del radio comunal de la localidad de San Roque, ubicada en el Departamento Punilla",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPO0011154",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "cordoba/ley-11154-2026"
+  },
+  "id": "saij_provincial--cordoba-ley-11154-2026-11-16",
+  "jurisdiccion_clave": "provincial/cordoba",
+  "descargado": "2026-12-21T21:51:47+00:00",
+  "estado": "descargado"
+}

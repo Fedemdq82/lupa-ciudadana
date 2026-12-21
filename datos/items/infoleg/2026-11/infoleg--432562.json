@@ -1,0 +1,27 @@
+{
+  "fuente": "infoleg",
+  "id_externo": "432562",
+  "tipo": "norma_vigente",
+  "titulo": "TRIGO PAN",
+  "fecha": "2026-11-25",
+  "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=432562",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 615",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "ORDENASE LA INSCRIPCION EN EL REGISTRO NACIONAL DE LA PROPIEDAD DE CULTIVARES, DE ESTE INSTITUTO NACIONAL DE SEMILLAS, ORGANISMO DESCENTRALIZADO EN LA ORBITA DE LA SECRETARIA DE AGRICULTURA, GANADERIA Y PESCA DEL MINISTERIO DE ECONOMIA, CREADO POR LA LEY DE SEMILLAS Y CREACIONES FITOGENETICAS Nº 20.247, DE LA CREACION FITOGENETICA DE TRIGO PAN (TRITICUM AESTIVUM (L.) EMEND. FIORI ET PAOL.) DE DENOMINACION KLEIN ESTAÑO, SOLICITADA POR LA EMPRESA CRIADERO KLEIN S.A.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-615-2026",
+    "modificada_por": "0",
+    "modifica_a": "1"
+  },
+  "id": "infoleg--432562",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T21:04:36+00:00",
+  "estado": "descargado"
+}

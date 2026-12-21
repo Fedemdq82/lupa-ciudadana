@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352074",
+  "tipo": "norma_vigente",
+  "titulo": "Ley 27839 - PROTOCOLOS",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352074/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Ley 27839",
+  "organismo": "PROTOCOLOS",
+  "sumario_oficial": "Aprobación.",
+  "texto": "El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de Ley:\nArtículo 1°- Apruébase la ENMIENDA AL PROTOCOLO DE MONTEVIDEO SOBRE EL COMERCIO DE SERVICIOS DEL MERCOSUR – LISTAS DE COMPROMISOS ESPECÍFICOS, suscripta en la Ciudad de Río de Janeiro -República Federativa del Brasil- el 7 de diciembre de 2023, que consta de dos (2) artículos y un (1) ANEXO, en los idiomas español y portugués, que forma parte de la presente ley.\nArtículo 2°- Comuníquese al Poder Ejecutivo nacional.\nDADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS VEINTISÉIS DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTISÉIS.\nREGISTRADO BAJO EL N° 27839\nBARTOLOMÉ ESTEBAN ABDALA - MARTIN ALEXIS MENEM - Agustín Wenceslao Giustinian - Adrián Francisco Pagán\nCiudad de Buenos Aires, 18/12/2026\nEn virtud de lo prescripto en el artículo 80 de la Constitución Nacional, certifico que la Ley Nº 27.839 (IF-2026-115497197-APN-DSGA#SLYT) con Anexo (IF-2026-115497653-APN-DSGA#SLYT), sancionada por el H. CONGRESO DE LA NACIÓN el 26 de noviembre de 2026, ha quedado promulgada de hecho el día 17 de diciembre de 2026.\nDese para su publicación a la Dirección Nacional del Registro Oficial, gírese copia al H. CONGRESO DE LA NACIÓN y, para su conocimiento y demás efectos, remítase al MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO. Cumplido, archívese.\nMaría Ibarzabal Murphy\nNOTA: El/los Anexo/s que integra/n este(a) Ley se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 21/12/2026 N° 95794/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "LEYES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352074",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:28:59+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352074.html.gz",
+    "sha256": "957e3c53f09da26d2c52494ec4386822755479500108588a44b7ef744cd6aab9",
+    "bytes": 55272
+  },
+  "texto_sha256": "764f6dee950eada3640a987efc15f012ffce1cc7de8efc5d7bb2d45784bd29c0",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: leyes",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Ley 27839 (PROTOCOLOS): Apruébase la ENMIENDA AL PROTOCOLO DE MONTEVIDEO SOBRE EL COMERCIO DE SERVICIOS DEL MERCOSUR – LISTAS DE COMPROMISOS ESPECÍFICOS, suscripta en la Ciudad de Río…"
+  }
+}

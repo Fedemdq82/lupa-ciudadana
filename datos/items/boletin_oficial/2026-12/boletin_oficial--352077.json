@@ -1,0 +1,45 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352077",
+  "tipo": "norma_vigente",
+  "titulo": "Ley 27842 - CONMEMORACIONES",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352077/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Ley 27842",
+  "organismo": "CONMEMORACIONES",
+  "sumario_oficial": "Día Nacional en Honor al Almirante Guillermo Brown.",
+  "texto": "El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de Ley:\nArtículo 1°- Institúyese el día 3 de marzo de cada año como “Día Nacional en Honor al Almirante Guillermo Brown”, en reconocimiento a quien fue creador, fundador y comandante de la Escuadra Naval de las Provincias Unidas del Río de la Plata.\nArtículo 2°- La presente ley tiene por objeto honrar la figura del Almirante Guillermo Brown y destacar la importancia histórica de su rol en la fundación y conducción de la Escuadra Naval Revolucionaria, cuyo accionar permitió el control del Río de la Plata en 1814, resultando decisivo para el desarrollo y el triunfo final de la causa de la independencia de las Provincias Unidas del Río de la Plata.\nArtículo 3°- El Poder Ejecutivo nacional, a través de la autoridad de aplicación que determine, y en coordinación con el Consejo Federal de Educación, incorporará la efeméride al calendario escolar y promoverá la realización de actividades conmemorativas en los establecimientos educativos de todos los niveles.\nArtículo 4°- El Poder Ejecutivo nacional, a través de los organismos competentes, en particular la Armada Argentina, desarrollará actividades oficiales de conmemoración y difusión de la figura del Almirante Guillermo Brown y de su legado histórico.\nArtículo 5°- Comuníquese al Poder Ejecutivo nacional.\nDADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS VEINTISÉIS DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTISÉIS.\nREGISTRADO BAJO EL N° 27842\nBARTOLOMÉ ESTEBAN ABDALA - MARTIN ALEXIS MENEM - Agustín Wenceslao Giustinian - Adrián Francisco Pagán\nCiudad de Buenos Aires, 18/12/2026\nEn virtud de lo prescripto en el artículo 80 de la Constitución Nacional, certifico que la Ley Nº 27.842 (IF-2026-115495384-APN-DSGA#SLYT), sancionada por el H. CONGRESO DE LA NACIÓN el 26 de noviembre de 2026, ha quedado promulgada de hecho el día 17 de diciembre de 2026.\nDese para su publicación a la Dirección Nacional del Registro Oficial, gírese copia al H. CONGRESO DE LA NACIÓN y, para su conocimiento y demás efectos, remítase al MINISTERIO DE DEFENSA. Cumplido, archívese.\nMaría Ibarzabal Murphy\ne. 21/12/2026 N° 95825/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "LEYES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352077",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:29:12+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352077.html.gz",
+    "sha256": "35fcb52883bb0eace6fa21b590e3db11aabc2ef84141e2aa6ae028870f6274cd",
+    "bytes": 54446
+  },
+  "texto_sha256": "0e3fe755f8fa48c0a121b379821faf4ad5c038d4b7ccffb7cc0b1ad437fdbd5a",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: leyes",
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Ley 27842 (CONMEMORACIONES): Institúyese el día 3 de marzo de cada año como “Día Nacional en Honor al Almirante Guillermo Brown”, en reconocimiento a quien fue creador, fundador y comandan…"
+  }
+}

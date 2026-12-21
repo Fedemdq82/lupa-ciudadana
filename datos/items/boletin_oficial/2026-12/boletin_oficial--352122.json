@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352122",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1084/2026 - ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352122/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1084/2026",
+  "organismo": "ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
+  "sumario_oficial": "",
+  "texto": "Resolución RESFC-2026-1084-APN-DIRECTORIO#ENREGE\nExpediente EX-2025-105817649-APN-SD#ENRE\nBuenos Aires, 16 de DICIEMBRE de 2026\nEl Directorio del ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD ha resuelto ha resuelto: 1°. - Dese a publicidad la solicitud de Ampliación del Sistema de Transporte de Energía Eléctrica, presentada por la COMPAÑÍA DE TRANSPORTE DE ENERGÍA ELÉCTRICA EN ALTA TENSIÓN TRANSENER SOCIEDAD ANÓNIMA (TRANSENER S.A.), a requerimiento de la DIRECCIÓN GENERAL DE ENERGÍA DE LA PROVINCIA DE SANTIAGO DEL ESTERO (DEPSE), para el otorgamiento del Certificado de Conveniencia y Necesidad Pública (CCyNP), de las obras de Ampliación consistente en: a) Provisión e instalación de un segundo banco de TRES (3) transformadores monofásicos, denominados T2SES, de 500/138/34,5 kV - 150/150/33,34 MVA cada uno en la Estación Transformadora (ET) Santiago del Estero, jurisdicción de TRANSENER S.A.; b) Adecuación de la playa de 500 kV, con nuevos interruptores en los campos 01 y 02, y extensión de una de sus barras de 500 kV; c) Adecuación en el nivel de 132 kV del Campo 02 para la vinculación del nuevo banco de transformadores y construcción de TRES (3) nuevos campos en 132 kV para la acometida de TRES (3) nuevas líneas hacia las Estaciones Transformadoras (EETT) Santiago Sur, La Fandet y Parque del Río (Campos 03, 07 y 08), en jurisdicción de la EMPRESA DE TRANSPORTE DE ENERGÍA ELÉCTRICA POR DISTRIBUCIÓN TRONCAL DEL NOROESTE ARGENTINO SOCIEDAD ANÓNIMA (TRANSNOA S.A.); d) Reconfiguración de las conexiones en el nivel de 33 kV para que el nuevo banco de transformación esté vinculado directamente al uso exclusivo de los servicios auxiliares de la ET; e) Adecuación y actualización de todos los Sistemas de Protecciones, Control y Comunicaciones de forma de adaptar las instalaciones para el nuevo transformador; y, f) Ampliación de PLC de la Desconexión Automática de Generación (DAG) y otros automatismos. 2°. - Establécese que, la publicación ordenada en el artículo 1 de este Acto se realizará mediante un AVISO en la página web del ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD (ENReGE) y solicitar a la COMPAÑÍA ADMINISTRADORA DEL MERCADO MAYORISTA ELÉCTRICO SOCIEDAD ANÓNIMA (CAMMESA) que haga lo propio en la suya, ambas publicaciones por el plazo de CINCO (5) días hábiles administrativos, y por DOS (2) días consecutivos en un diario de amplia difusión del lugar en donde se construirá la obra proyectada o en donde pueda afectar eléctricamente, otorgando un plazo de DIEZ (10) días hábiles administrativos desde la última publicación efectuada, para que quien considere que la solicitud en cuestión pudiera afectarlo en cuanto a las prestaciones eléctricas recibidas o sus intereses económicos, plantee oposición fundada por escrito ante el ENReGE. 3°. - Establécese que, en caso de que existan presentaciones fundadas comunes a otros usuarios, se convocará a Audiencia Pública para recibir las mismas y permitir al solicitante contestarlas y exponer sus argumentos. 4°. - Dispóngase que, operado el vencimiento de los plazos indicados sin que se registren presentaciones de oposición fundadas en los términos descriptos, se considerará emitido el CCyNP y el ENReGE procederá a indicar esta condición en el Registro Informativo de Ampliaciones del Sistema de Transporte y Distribución en su página web e informar a las partes. 5°. - Ordénese a DEPSE que, una vez otorgado el CCyNP deberá dar cumplimiento a las indicaciones y requerimientos técnicos efectuados por TRANSENER S.A., TRANSNOA S.A., CAMMESA, la UNIDAD DE SEGURIDAD PÚBLICA Y MEDIO AMBIENTE (USPYMA) del ENReGE. 6°. - Notifíquese a TRANSENER S.A., a TRANSNOA S.A., a DEPSE y a CAMMESA en los términos previstos en el artículo 41 del Decreto N° 1759/72 - T.O. 2017. 7°. - Regístrese, comuníquese, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. Firmado: Héctor Sergio Falzone - Griselda Lambertini - Marcelo Alejandro Nachon - Vicente Serra. -\nLohana Arturo, Asistente Administrativo, Unidad Secretaría de Directorio - Electricidad.\ne. 21/12/2026 N° 95755/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1084-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352122",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:32:06+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352122.html.gz",
+    "sha256": "0bb7912b2a7b3635c472529a83b39aad604ae5ba297d87f7e5af23934cab0ab6",
+    "bytes": 56489
+  },
+  "texto_sha256": "1fd35ae3eee04be2b01af27f3b34b76ff5a4c893f5afb2b5c24eab402391d868",
+  "estado": "duplicado",
+  "duplicado_de": "boletin_oficial--351614"
+}

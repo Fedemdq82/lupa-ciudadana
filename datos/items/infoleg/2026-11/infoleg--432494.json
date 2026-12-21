@@ -1,0 +1,27 @@
+{
+  "fuente": "infoleg",
+  "id_externo": "432494",
+  "tipo": "norma_vigente",
+  "titulo": "PRODUCTOS - PROHIBESE USO, COMERCIALIZACION Y DISTRIBUCION",
+  "fecha": "2026-11-24",
+  "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=432494",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición 7476",
+  "organismo": "ADM.NAC.DE MEDICAMENTOS, ALIMENTOS Y TEC. MEDICA",
+  "sumario_oficial": "PROHIBESE EL USO, COMERCIALIZACION Y DISTRIBUCION EN TODO EL TERRITORIO NACIONAL DE LOS PRODUCTOS MEDICOS 'TORNILLO INTERFERENCIAL ROMO CON GRABADO QUE INDICA 10 X 30. ROTULADO COMO: 9 MM L 30 MM - B90-000-02-030 / LOTE B145A2 - MATERIAL TITANIO - NO ESTERIL - PM 1358-14 / METAL GAUSS SA - SEGUNDO ROTULO: ESTERIL EO 25/8/2025' Y 'TORNILLO KUROSAKA ROTULADO COMO: 7 X 20 MM / T04.270.020 / CAN: 1 UNID / LOTE. 31104 / IMECO - SEGUNDO ROTULO: ESTERIL EO 14/5/2025'.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-7476-2026",
+    "modificada_por": "0",
+    "modifica_a": null
+  },
+  "id": "infoleg--432494",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T21:04:36+00:00",
+  "estado": "descargado"
+}

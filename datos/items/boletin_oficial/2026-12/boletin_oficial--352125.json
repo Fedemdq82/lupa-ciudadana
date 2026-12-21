@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352125",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PARANÁ",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352125/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PARANÁ",
+  "sumario_oficial": "",
+  "texto": "La DIVISION ADUANA DE PARANA, en los términos del inciso i) del artículo 1013º del Código Aduanero, NOTIFICA a los responsables detallados seguidamente que, en el marco de los sumarios contenciosos aduaneros referenciados en el cuadro, que tramitan por ante esta División Aduana de Paraná, se ha dictado Resolución Definitiva (FALLO) CONDENA, haciéndose saber que, además del comiso de la mercadería secuestrada, el importe de la multa impuesta por infracción al artículo 987 del Código Aduanero asciende al importe consignado en la última columna del cuadro respecto a cada uno de los sumarios indicados, el cual deberá efectivizarse en el perentorio término de quince (15) días hábiles bajo apercibimiento del artículo 1122 C.A., haciéndose saber que las resoluciones referenciadas en el cuadro agotan la vía administrativa, pudiendo interponer -cada imputado- apelación ante el Tribunal Fiscal o demanda contenciosa ante Juez competente (arts. 1132 y 1133 del Código Aduanero) dentro del plazo de quince (15) días antes indicado, debiendo comunicar su presentación a esta Aduana de Paraná dentro del plazo indicado y por escrito, vencido el cual la resolución quedará firme y pasará en autoridad de cosa juzgada, ello sin perjuicio de la prosecución de la Causa Judicial que se encuentre en trámite (art. 914 CA):\nNombre del imputado\nDNI\nNº Sumario Contencioso\nInfracción artículo CA\nResolución AD PARA 2026 N.º\nImporte de la multa\nECHEVERRIA JOSE MARIA\n28358768\n14-2025/2\n987\n172\n1.951.194,63\nALVAREZ QUISPE WENDY MABEL\n95310114\n40-2025/4\n987\n206\n1.532.160,00\nQUISPE CANAVIRI DEYMA\n96001579\n39-2025/K\n987\n207\n919.296,58\nSUAREZ ARIEL HECTOR ANTONIO\n39472154\n59-2025/5\n987\n197\n10.963.233,54\nROMERO ANALIA GABRIELA\n282771927\n59-2025/5\n987\n197\n10.963.233,54\nDIAZ ALVARO ADRIAN\n30798551\n59-2025/5\n987\n197\n10.963.233,54\nSANCHEA SANDRA NOEMI\n20998259\n59-2025/5\n987\n197\n10.963.233,54\nJuan Agustin Silio, Administrador de Aduana.\ne. 21/12/2026 N° 95683/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352125",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:32:11+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352125.html.gz",
+    "sha256": "8a19bae94b8078a642d3f49581761a37e63387c790f06e2781135c3fdc2f95e6",
+    "bytes": 54488
+  },
+  "texto_sha256": "3441876efd82ebf52cf5ab6f6745b016ec2e6652dac057bee2991beced2984b0",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PARANÁ): del Código Aduanero, NOTIFICA a los responsables detallados seguidamente que, en el marco de los sumarios contenciosos aduaneros referenciados en el cuadro, qu…",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}

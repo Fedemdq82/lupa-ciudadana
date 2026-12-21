@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "mendoza-ley-9734-2026-11-24",
+  "tipo": "norma_vigente",
+  "titulo": "LEY 9.734",
+  "fecha": "2026-11-24",
+  "url": "www.saij.gob.ar/LPM0009734",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Mendoza",
+    "municipio": null
+  },
+  "norma": "Ley 9734",
+  "organismo": null,
+  "sumario_oficial": "ESTUDIANTES CARRERAS DE ESPECIALIZACION PROCESO LABORAL INSTITUCIONES EDUCATIVAS",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPM0009734",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "mendoza/ley-9734-2026"
+  },
+  "id": "saij_provincial--mendoza-ley-9734-2026-11-24",
+  "jurisdiccion_clave": "provincial/mendoza",
+  "descargado": "2026-12-21T21:51:47+00:00",
+  "estado": "descargado"
+}

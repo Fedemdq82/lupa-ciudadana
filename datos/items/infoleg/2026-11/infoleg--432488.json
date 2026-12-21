@@ -1,0 +1,27 @@
+{
+  "fuente": "infoleg",
+  "id_externo": "432488",
+  "tipo": "norma_vigente",
+  "titulo": "VID",
+  "fecha": "2026-11-24",
+  "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=432488",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 488",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "ORDENASE LA INSCRIPCION EN EL REGISTRO NACIONAL DE LA PROPIEDAD DE CULTIVARES, DE ESTE INSTITUTO NACIONAL DE SEMILLAS, ORGANISMO DESCENTRALIZADO EN LA ORBITA DE LA SECRETARIA DE AGRICULTURA, GANADERIA Y PESCA DEL MINISTERIO DE ECONOMIA, CREADOS POR LA LEY DE SEMILLAS Y CREACIONES FITOGENETICAS Nº 20.247, DE LA CREACION FITOGENETICA DE VID (VITIS L.) DE DENOMINACION IFG THIRTY-SIX, SOLICITADA POR LA FIRMA BLOOM FRESH INTERNATIONAL LIMITED, REPRESENTADA EN LA REPUBLICA ARGENTINA POR LA EMPRESA CLARKE, MODET Y CIA. (ARGENTINA) S.A.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-488-2026",
+    "modificada_por": "0",
+    "modifica_a": "1"
+  },
+  "id": "infoleg--432488",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T21:04:36+00:00",
+  "estado": "descargado"
+}

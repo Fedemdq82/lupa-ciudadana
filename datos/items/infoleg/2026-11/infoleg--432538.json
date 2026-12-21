@@ -1,0 +1,27 @@
+{
+  "fuente": "infoleg",
+  "id_externo": "432538",
+  "tipo": "norma_vigente",
+  "titulo": "EOLICA DEL SUR 3 S.A.",
+  "fecha": "2026-11-25",
+  "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=432538",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 321",
+  "organismo": "SECRETARIA DE ENERGIA",
+  "sumario_oficial": "AUTORIZASE EL INGRESO COMO AGENTE GENERADOR DE ALMACENAMIENTO DEL MERCADO ELECTRICO MAYORISTA (MEM) A LA EMPRESA EOLICA DEL SUR 3 S.A. PARA SU PARQUE DE ALMACENAMIENTO BESS PILAR EDS3 CON UNA POTENCIA DE CINCUENTA MEGAVATIOS (50 MW), UBICADO EN EL PARTIDO DE PILAR, PROVINCIA DE BUENOS AIRES, A VINCULARSE AL SISTEMA ARGENTINO DE INTERCONEXION (SADI) EN INSTALACIONES DE TREINTA Y TRES KILOVOLTIOS (33 KV) DE LA E.T. PILAR, JURISDICCION DE LA EMPRESA DISTRIBUIDORA Y COMERCIALIZADORA NORTE SOCIEDAD ANONIMA (EDENOR S.A.).",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-321-2026",
+    "modificada_por": "0",
+    "modifica_a": null
+  },
+  "id": "infoleg--432538",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T21:04:36+00:00",
+  "estado": "descargado"
+}

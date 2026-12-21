@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352093",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1500/2026 - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352093/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1500/2026",
+  "organismo": "MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+  "sumario_oficial": "DECTO-2026-1500-APN-PTE - Promociones.",
+  "texto": "Ciudad de Buenos Aires, 18/12/2026\nVISTO el Expediente Nº EX-2026-116141504-APN-DGRRHH#MRE, lo propuesto por el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO, el Acuerdo prestado por el H. SENADO DE LA NACIÓN en su sesión de fecha 26 de noviembre de 2026 y lo dispuesto por el artículo 99, inciso 7 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1º.- Promuévese en el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO a la Categoría “B” Ministro Plenipotenciario de Primera Clase a los siguientes funcionarios de la Categoría “C” Ministro Plenipotenciario de Segunda Clase:\n1. BANDURA, Débora Adriana (D.N.I. N° 21.850.106)\n2. HERRERA, Gabriel (D.N.I. N° 24.425.438)\n3. ETCHEVERRY, Pablo Ignacio (D.N.I. N° 25.385.578)\n4. GONZALEZ ALEMÁN, Rafael Enrique (D.N.I. N° 13.562.149).\nARTÍCULO 2º.- Las promociones dispuestas en el orden establecido en el artículo precedente deben considerarse a los efectos de la antigüedad a partir del 1º de enero de 2025 y a todos los demás efectos, a partir de la fecha de la presente medida.\nARTÍCULO 3º.- El gasto que demande el cumplimiento del presente decreto se imputará a las partidas específicas de la Jurisdicción 35 - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO.\nARTÍCULO 4º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Pablo Quirno Magrane\ne. 21/12/2026 N° 96017/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1500-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352093",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:30:16+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352093.html.gz",
+    "sha256": "668ca20fd1b177ecd5d86fd7df572ee39c7ba3fb0ccf3bbe9fcc9cc4c4cd7585",
+    "bytes": 54108
+  },
+  "texto_sha256": "43557c85d65f23ebfddb9e65a085c7b5fea808ca97ffbb15c98b746774f9ca20",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 1500/2026 (MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO): Promuévese en el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO a la Categoría “B” Ministro Plenipotenciario de Primera Clase a los siguie…"
+  }
+}

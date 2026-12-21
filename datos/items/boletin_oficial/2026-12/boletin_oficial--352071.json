@@ -1,0 +1,45 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352071",
+  "tipo": "norma_vigente",
+  "titulo": "Ley 27836 - INMUEBLES",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352071/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Ley 27836",
+  "organismo": "INMUEBLES",
+  "sumario_oficial": "Transferencia.",
+  "texto": "El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de Ley:\nArtículo 1°- Cesión. Transfiérase a título gratuito a la provincia del Chaco el inmueble propiedad del Estado nacional argentino del Centro de Acopio y Embarque Barranqueras –CAEB–, ex Junta Nacional de Granos, ubicado en la localidad de Barranqueras, departamento San Fernando, provincia del Chaco, identificado con la siguiente nomenclatura catastral: circunscripción 2, sección D, chacra 264, parcela 2, inscripción dominial: registro de la propiedad inmueble del Chaco, bajo tomo 178, folio 162, finca 16.707. Superficie total: 6 ha 22 AS. 62 Cas 0 dm 2, con todo lo allí adherido, plantado y enclavado.\nArtículo 2°- Cargo. La transferencia dispuesta en el artículo anterior se efectúa con el cargo de que la provincia beneficiaria destine el inmueble exclusivamente a la modernización y explotación del Centro de Logística, Acopio y Embarque Multimodal constituido en el área del Puerto de Barranqueras.\nArtículo 3°- Acreditación de cargo. El cumplimiento definitivo del cargo y la plena operatividad del proyecto deberá acreditarse en un plazo máximo de diez (10) años, contados a partir de la firma de la escritura traslativa de dominio, lo que habilitará la cancelación de la condición resolutoria en el registro correspondiente.\nArtículo 4°- Cláusula de reversión. El incumplimiento del cargo impuesto, su desnaturalización o el abandono del inmueble, producirá la reversión del dominio a favor del Estado nacional. Esta condición resolutoria deberá constar expresamente en la escritura traslativa de dominio.\nArtículo 5°- Gastos. Los gastos de mensura, subdivisión y escrituración ante la Escribanía General del Gobierno de la Nación serán a cargo de la beneficiaria.\nArtículo 6°- Plazo. El Poder Ejecutivo nacional adoptará las medidas necesarias para concluir los trámites de transferencia en el plazo de ciento ochenta (180) días de sancionada la presente.\nArtículo 7°- Comuníquese al Poder Ejecutivo nacional.\nDADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS VEINTISIETE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTISÉIS.\nREGISTRADA BAJO EL N° 27836\nBARTOLOMÉ ESTEBAN ABDALA - MARTIN ALEXIS MENEM - Agustín Wenceslao Giustinian - Adrián Francisco Pagán\nCiudad de Buenos Aires, 18/12/2026\nEn virtud de lo prescripto en el artículo 80 de la Constitución Nacional, certifico que la Ley Nº 27.836 (IF-2026-115992151-APN-DSGA#SLYT), sancionada por el H. CONGRESO DE LA NACIÓN el 27 de noviembre de 2026, ha quedado promulgada de hecho el día 18 de diciembre de 2026.\nDese para su publicación a la Dirección Nacional del Registro Oficial, gírese copia al H. CONGRESO DE LA NACIÓN y, para su conocimiento y demás efectos, remítase a la JEFATURA DE GABINETE DE MINISTROS. Cumplido, archívese.\nMaría Ibarzabal Murphy\ne. 21/12/2026 N° 95943/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "LEYES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352071",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:28:52+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352071.html.gz",
+    "sha256": "e7334e388c15b2efde8fef4ba28403bd3483f2afc5c0b0658b7255040164ef1b",
+    "bytes": 54950
+  },
+  "texto_sha256": "5c2abc9ee95edd5418cd25cd435437d57fba4eac9b218a6d60bef363c917aa2b",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: leyes",
+    "puntaje": 2,
+    "senales": [
+      "impuestos",
+      "derechos"
+    ],
+    "resumen": "Ley 27836 (INMUEBLES): Cesión."
+  }
+}

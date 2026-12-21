@@ -1,0 +1,28 @@
+{
+  "fuente": "infoleg",
+  "id_externo": "432743",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCION 606/1975 - MODIFICACION",
+  "fecha": "2026-11-30",
+  "url": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/430000-434999/432743/norma.htm",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 90",
+  "organismo": "SECRETARIA DE TRANSPORTE",
+  "sumario_oficial": "INCORPORASE COMO PUNTO 7  'VEHICULOS DESTINADOS AL TRASLADO DE PERSONAL A ZONAS PRODUCTIVAS, MINERAS E HIDROCARBURIFERAS' DEL CAPITULO VII 'DISPOSICIONES PARTICULARES' DE LA SECCION SEGUNDA 'EL VEHICULO' DEL 'MANUAL DE ESPECIFICACIONES TECNICAS PARA VEHICULOS DE TRANSPORTE POR AUTOMOTOR DE PASAJEROS', APROBADO POR LA RESOLUCION 606 DEL 18 DE DICIEMBRE DE 1975 DE LA ENTONCES SECRETARIA DE ESTADO DE TRANSPORTE Y OBRAS PUBLICAS Y SUS MODIFICATORIAS",
+  "texto": null,
+  "url_texto": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/430000-434999/432743/norma.htm",
+  "extra": {
+    "clave_norma": "resolucion-90-2026",
+    "modificada_por": "0",
+    "modifica_a": "1"
+  },
+  "id": "infoleg--432743",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T21:04:36+00:00",
+  "estado": "duplicado",
+  "duplicado_de": "boletin_oficial--351895"
+}

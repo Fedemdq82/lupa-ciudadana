@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "misiones-ley-113-2026-11-19",
+  "tipo": "norma_vigente",
+  "titulo": "LEY VII-113",
+  "fecha": "2026-11-19",
+  "url": "www.saij.gob.ar/LPN0700113",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Misiones",
+    "municipio": null
+  },
+  "norma": "Ley 113",
+  "organismo": null,
+  "sumario_oficial": "Ley de Mecenazgo Integral para el fomento de la educación, el deporte, la ciencia, la cultura y el talento Misionero.",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPN0700113",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "misiones/ley-113-2026"
+  },
+  "id": "saij_provincial--misiones-ley-113-2026-11-19",
+  "jurisdiccion_clave": "provincial/misiones",
+  "descargado": "2026-12-21T21:51:47+00:00",
+  "estado": "descargado"
+}

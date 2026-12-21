@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "salta-ley-8564-2026-11-24",
+  "tipo": "norma_vigente",
+  "titulo": "LEY 8.564",
+  "fecha": "2026-11-24",
+  "url": "www.saij.gob.ar/LPA0008564",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Salta",
+    "municipio": null
+  },
+  "norma": "Ley 8564",
+  "organismo": null,
+  "sumario_oficial": "Obligatoriedad para el organizador disponer de puestos de hidratación para la provisión de agua potable en todo espectáculo musical, recital o reunión bailable de carácter masivo, que se realicen en lugares cerrados o al aire libre.",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPA0008564",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "salta/ley-8564-2026"
+  },
+  "id": "saij_provincial--salta-ley-8564-2026-11-24",
+  "jurisdiccion_clave": "provincial/salta",
+  "descargado": "2026-12-21T21:51:47+00:00",
+  "estado": "descargado"
+}

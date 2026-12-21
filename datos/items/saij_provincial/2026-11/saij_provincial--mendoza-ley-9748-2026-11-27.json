@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "mendoza-ley-9748-2026-11-27",
+  "tipo": "norma_vigente",
+  "titulo": "LEY 9.748",
+  "fecha": "2026-11-27",
+  "url": "www.saij.gob.ar/LPM0009748",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Mendoza",
+    "municipio": null
+  },
+  "norma": "Ley 9748",
+  "organismo": null,
+  "sumario_oficial": "RECAUDACION FISCAL CONTRIBUYENTES EMBARGO INHIBICION GENERAL DE BIENES FACILIDADES DE PAGO DEUDA FISCAL",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPM0009748",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "mendoza/ley-9748-2026"
+  },
+  "id": "saij_provincial--mendoza-ley-9748-2026-11-27",
+  "jurisdiccion_clave": "provincial/mendoza",
+  "descargado": "2026-12-21T21:51:47+00:00",
+  "estado": "descargado"
+}

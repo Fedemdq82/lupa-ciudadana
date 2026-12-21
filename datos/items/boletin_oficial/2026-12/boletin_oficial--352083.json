@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352083",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1512/2026 - ASUETO",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352083/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1512/2026",
+  "organismo": "ASUETO",
+  "sumario_oficial": "DECTO-2026-1512-APN-PTE - Otórgase asueto al personal de la Administración Pública Nacional.",
+  "texto": "Ciudad de Buenos Aires, 18/12/2026\nVISTO el Expediente Nº EX-2026-119090681-APN-DGDYL#MI y la Ley N° 27.399, y\nCONSIDERANDO:\nQue la Ley N° 27.399 otorga carácter de feriados nacionales inamovibles a los días 25 de diciembre y 1° de enero de cada año, correspondientes a las festividades de NAVIDAD y AÑO NUEVO, respectivamente.\nQue tales fechas poseen un arraigado significado cultural, social y familiar para la población argentina y para quienes habitan en el territorio de la REPÚBLICA ARGENTINA, constituyendo tradicionalmente motivo de reunión, celebración y acercamiento entre familiares y seres queridos.\nQue los días 24 y 31 de diciembre representan las vísperas de las mencionadas festividades y se encuentran habitualmente destinados a la realización de los preparativos propios de tales celebraciones, así como a los desplazamientos necesarios para posibilitar el encuentro familiar.\nQue, en este marco, resulta oportuno facilitar la organización, descanso y disfrute de las festividades, permitiendo que las personas puedan disponer de un tiempo razonable para concretar los preparativos, desplazamientos y actividades vinculadas a dichas conmemoraciones.\nQue, asimismo, la medida repercutirá de manera beneficiosa en el sector turístico de la REPÚBLICA ARGENTINA.\nQue la presente no implica erogación presupuestaria alguna para el ESTADO NACIONAL y garantizará que todos los argentinos puedan disfrutar de las fiestas en un marco de libertad.\nQue razones de conveniencia, oportunidad y buena administración justifican el otorgamiento de asueto administrativo para los días 24 y 31 de diciembre del corriente año, sin afectar la prestación de los servicios esenciales.\nQue ha tomado la intervención que le compete el servicio de asesoramiento jurídico pertinente.\nQue la presente medida se dicta en ejercicio de las atribuciones emergentes del artículo 99, inciso 1 de la CONSTITUCIÓN NACIONAL.\nPor ello,\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Otórgase asueto al personal de la ADMINISTRACIÓN PÚBLICA NACIONAL los días 24 y 31 de diciembre de 2026.\nARTÍCULO 2°.- Instrúyese a los distintos organismos para que implementen las medidas necesarias a efectos de mantener la continuidad de los servicios esenciales.\nARTÍCULO 3°.- Aclárase que la presente medida no alcanza a las instituciones bancarias y entidades financieras.\nARTÍCULO 4°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Diego César Santilli\ne. 21/12/2026 N° 96032/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1512-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352083",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:29:37+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352083.html.gz",
+    "sha256": "bbdf05fb1d3ace012e989493b49b1652004d1cd43c03da0046f7d0d4f5ab5fa2",
+    "bytes": 54947
+  },
+  "texto_sha256": "76fdfd3c53a5738bd743c275758dd844bc78a641d01f193aea08fb38902b75a7",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 1512/2026 (ASUETO): Otórgase asueto al personal de la ADMINISTRACIÓN PÚBLICA NACIONAL los días 24 y 31 de diciembre de 2026. ARTÍCULO 2°.- Instrúyese a los distintos organismos pa…",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}

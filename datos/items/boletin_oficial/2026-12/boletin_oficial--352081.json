@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352081",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1511/2026 - PROCURACIÓN DEL TESORO DE LA NACIÓN",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352081/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1511/2026",
+  "organismo": "PROCURACIÓN DEL TESORO DE LA NACIÓN",
+  "sumario_oficial": "DECTO-2026-1511-APN-PTE - Desígnase Subprocurador.",
+  "texto": "Ciudad de Buenos Aires, 18/12/2026\nVISTO el artículo 99, inciso 7 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Desígnase en el cargo de Subprocurador del Tesoro de la Nación al magíster Alejandro Juan Rodolfo KRÜEGER FRENCH ISLA (D.N.I. N° 27.386.864).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 21/12/2026 N° 96031/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1511-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352081",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:29:31+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352081.html.gz",
+    "sha256": "de45b8b28340ae2c757371cb445b27ed7836966a474b5dbd0cc97dd875ae8e8c",
+    "bytes": 52847
+  },
+  "texto_sha256": "f8561b6c278619d6cc223ff42f35bef1ae24c74c480b97713c4abc054477ae96",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "designase|designanse|designese|designar\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1511/2026 (PROCURACIÓN DEL TESORO DE LA NACIÓN): Desígnase en el cargo de Subprocurador del Tesoro de la Nación al magíster Alejandro Juan Rodolfo KRÜEGER FRENCH ISLA (D.N.I. N° 27.386.864).",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}

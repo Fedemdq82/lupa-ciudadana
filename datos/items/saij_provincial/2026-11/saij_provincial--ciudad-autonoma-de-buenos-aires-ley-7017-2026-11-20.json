@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "ciudad-autonoma-de-buenos-aires-ley-7017-2026-11-20",
+  "tipo": "norma_vigente",
+  "titulo": "LEY 7.017",
+  "fecha": "2026-11-20",
+  "url": "www.saij.gob.ar/LPX0007017",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Ciudad Autónoma De Buenos Aires",
+    "municipio": null
+  },
+  "norma": "Ley 7017",
+  "organismo": null,
+  "sumario_oficial": "Modificación del Código de Tránsito y Transporte en referencia al sistema de descuento de puntos de la licencia de conducir.",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPX0007017",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "ciudad-autonoma-de-buenos-aires/ley-7017-2026"
+  },
+  "id": "saij_provincial--ciudad-autonoma-de-buenos-aires-ley-7017-2026-11-20",
+  "jurisdiccion_clave": "provincial/ciudad-autonoma-de-buenos-aires",
+  "descargado": "2026-12-21T21:51:47+00:00",
+  "estado": "descargado"
+}

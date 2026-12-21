@@ -1,0 +1,45 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352099",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 14/2026 - COMISIÓN TÉCNICA MIXTA DEL FRENTE MARÍTIMO",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352099/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 14/2026",
+  "organismo": "COMISIÓN TÉCNICA MIXTA DEL FRENTE MARÍTIMO",
+  "sumario_oficial": "",
+  "texto": "Montevideo, 16/12/2026\nVisto:\nLa necesidad de contribuir a la conservación y racional explotación de la especie merluza (Merluccius hubbsi) mediante el establecimiento de áreas de veda que protejan las concentraciones de juveniles de dicha especie en la Zona Común de Pesca.\nResultando:\n1) Que, sobre la base de las investigaciones y análisis conjuntos realizados de conformidad a lo dispuesto en el artículo 82 inciso d) del Tratado del Río de la Plata y su Frente Marítimo, se ha comprobado la presencia en la Zona Común de Pesca de un área de concentración de ejemplares juveniles de la especie merluza (Merluccius hubbsi).\n2) Que es necesario proteger dicha concentración para contribuir a la debida conservación y explotación del recurso.\n3) Que la Subcomisión de Recursos Vivos ha sugerido establecer un área de veda a los efectos antes señalados.\nAtento:\nA lo dispuesto en los artículos 80 y 82 inciso d) del Tratado del Río de la Plata y su Frente Marítimo y a la Resolución 2/93 de esta Comisión,\nLA COMISIÓN TÉCNICA MIXTA DEL FRENTE MARÍTIMO\nRESUELVE:\nArtículo 1º) Prohíbese, desde el 1 de enero al 31 de marzo de 2027 inclusive, la pesca de la especie merluza (Merluccius hubbsi), así como la utilización de artes de pesca de fondo en el sector de la Zona Común de Pesca delimitado por los siguientes puntos geográficos:\na) 35°38’S - 53°20’W\nb) 35°46’S - 52°51’W\nc) 36°50’S - 54°35’W\nd) 36°40’S - 54°42’W\nArtículo 2º) Permítese en dicho sector la pesca de especies pelágicas empleando exclusivamente redes de media agua y en horario diurno, asimismo, queda excluida del alcance de la presente norma la utilización de artes de pesca exclusivamente dirigidas a la captura de invertebrados bentónicos.\nArtículo 3º) Considérese la transgresión de la presente Resolución como un incumplimiento grave.\nArtículo 4°) Comuníquese al Ministerio de Relaciones Exteriores y Culto de la República Argentina y al Ministerio de Relaciones Exteriores de la República Oriental del Uruguay.\nArtículo 5º) Publíquese en el Boletín Oficial de la República Argentina y en el Diario Oficial de la República Oriental del Uruguay.\nLuis Eugenio Bellando - Alvaro Fernández González\ne. 21/12/2026 N° 95791/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-14-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352099",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:30:41+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352099.html.gz",
+    "sha256": "f3701a2938ff3ee2f089826b1b62b09b89664c40ab3318e7e853760900f7428b",
+    "bytes": 54494
+  },
+  "texto_sha256": "7ad5a0e3387c3dc14a4ba97e126ae57ba0e7cce8792214be26ff83369aae2071",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: derechos, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Resolución 14/2026 (COMISIÓN TÉCNICA MIXTA DEL FRENTE MARÍTIMO): ) Prohíbese, desde el 1 de enero al 31 de marzo de 2027 inclusive, la pesca de la especie merluza (Merluccius hubbsi), así como la utilización de artes de pesc…"
+  }
+}

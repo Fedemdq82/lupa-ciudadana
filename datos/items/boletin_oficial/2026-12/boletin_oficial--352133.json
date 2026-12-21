@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352133",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352133/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+  "sumario_oficial": "",
+  "texto": "Se comunica a todos los agentes del MERCADO ELÉCTRICO MAYORISTA (MEM) que la empresa PALERMO GENERACIÓN DE ENERGÍA S.A. solicita su ingreso al MEM como Agente Generador para su Proyecto Solar Fotovoltaico Quebracho Blanco, con una potencia de 15 MW, ubicado en el Departamento de Juan Martín de Pueyrredón, Provincia de SAN LUIS, a vincularse al Sistema Argentino de Interconexión (SADI) en barras de 33 kV de la E.T. San Luis a través del alimentador denominado SL2.11 de dicha E.T., jurisdicción de la EMPRESA DISTRIBUIDORA DE ELECTRICIDAD DE SAN LUIS S.A. (EDESAL).\nLa presente solicitud se tramita bajo el expediente EX-2023-03623387- -APN-SE#MEC. El plazo para la presentación de objeciones u oposiciones es de dos (2) días hábiles a partir de la fecha de la presente publicación.\nMarcelo Daniel Positino, Director Nacional, Dirección Nacional de Regulación y Desarrollo del Sector Eléctrico.\ne. 21/12/2026 N° 95449/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352133",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:32:37+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352133.html.gz",
+    "sha256": "881a3e60b7f115ceea9b61c207b1ff5bf37fd2d03c3d9b9d7b6b65f2dd843796",
+    "bytes": 52923
+  },
+  "texto_sha256": "9d5d5fcb566225677b066c5074a0a122245a01cf98aa6da4efbc0dbfbff126a5",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA): Aviso Oficial - MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}

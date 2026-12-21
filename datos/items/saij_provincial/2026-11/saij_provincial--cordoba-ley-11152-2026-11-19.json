@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "cordoba-ley-11152-2026-11-19",
+  "tipo": "norma_vigente",
+  "titulo": "LEY 11.152",
+  "fecha": "2026-11-19",
+  "url": "www.saij.gob.ar/LPO0011152",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Córdoba",
+    "municipio": null
+  },
+  "norma": "Ley 11152",
+  "organismo": null,
+  "sumario_oficial": "Es autorizado el Gobierno de la provincia a transferir a título de donación a favor de la Municipalidad de la ciudad de Deán Funes, un inmueble de propiedad provincial",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPO0011152",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "cordoba/ley-11152-2026"
+  },
+  "id": "saij_provincial--cordoba-ley-11152-2026-11-19",
+  "jurisdiccion_clave": "provincial/cordoba",
+  "descargado": "2026-12-21T21:51:47+00:00",
+  "estado": "descargado"
+}

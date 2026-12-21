@@ -1,0 +1,27 @@
+{
+  "fuente": "infoleg",
+  "id_externo": "432756",
+  "tipo": "norma_vigente",
+  "titulo": "INSCRIPCION",
+  "fecha": "2026-11-30",
+  "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=432756",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición 12175",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "INSCRIBIR A LA SEÑORA MARIANA SOLEDAD SOSA, BAJO EL NUMERO DE PRESTADOR POSTAL DE MENSAJERIA DOSCIENTOS DIEZ (NRO. P.P.M. 210) PARA LA OFERTA Y PRESTACION DEL SIGUIENTE SERVICIO: MENSAJERIA URBANA CON COBERTURA EN LA CIUDAD AUTONOMA DE BUENOS AIRES Y EN EL AREA METROPOLITANA DE BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-12175-2026",
+    "modificada_por": "0",
+    "modifica_a": null
+  },
+  "id": "infoleg--432756",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T21:04:36+00:00",
+  "estado": "descargado"
+}

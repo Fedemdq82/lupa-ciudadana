@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2146-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de ley que aprueba la charter of the board of peace (carta del consejo de paz), suscripta por la republica argentina en davos, -confederación suiza- el 22 de enero de 2026.",
+  "fecha": "2026-12-18",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2146.26/S/PL",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2146-S-2026 (ley)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SENADO DE LA NACION: PROYECTO DE LEY QUE APRUEBA LA CHARTER OF THE BOARD OF PEACE (CARTA DEL CONSEJO DE PAZ), SUSCRIPTA POR LA REPUBLICA ARGENTINA EN DAVOS, -CONFEDERACIÓN SUIZA- EL 22 DE ENERO DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2146-S-2026",
+    "tipo_proyecto": "PL",
+    "autor": "SENADO DE LA NACION",
+    "exp_hcd": null
+  },
+  "id": "senado--2146-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:34:32+00:00",
+  "estado": "descargado"
+}

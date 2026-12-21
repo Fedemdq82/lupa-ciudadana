@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352124",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PARANÁ",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352124/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PARANÁ",
+  "sumario_oficial": "",
+  "texto": "La DIVISION ADUANA DE PARANA, en los términos del inciso i) del artículo 1013º del Código Aduanero, NOTIFICA a los imputados seguidamente referenciados que, en el marco de los sumarios contenciosos aduaneros indicados, se ha resuelto CORRER VISTA en los términos del artículo 1101º del Código Aduanero por el término de diez (10) días hábiles, para que presenten sus defensas ante las oficinas de esta División Aduana de Paraná sita en calle Güemes s/nro. Puerto Nuevo, Paraná, Entre Ríos, siendo aplicables las disposiciones de los artículos 1001º, 1004º, 1030º y siguientes, artículo 1034º, bajo apercibimiento de rebeldía del artículo 1105º, todos del Código Aduanero; haciéndoles saber que haciendo abandono de la mercadería involucrada en favor del estado y abonando el monto mínimo de la multa por la infracción aduanera que se les imputa (art. 987 CA), dentro del plazo antes indicado, se producirá la extinción de la acción penal aduanera y el antecedente no será registrado (artículos 931º y 932º C.A.), ello sin perjuicio de la prosecución de la Causa Judicial que se encontrare en trámite -en su caso-, aclarando que con respecto a la mercadería secuestrada, eventualmente podrán aplicar el procedimiento previsto en el artículo 12º de la Ley Nº 25.603:\nIMPUTADO\nDNI/CI\nDENUNCIA\nARTICULO C.A.\nRESOLUCION\nFECHA\nGOMEZ OSVALDO LUIS MARIA\n34335585\n26-2026/3\n987\n236/2026\n29/10/2026\nBENITEZ MANUEL\n1181029\n10-2026/0\n987\n231/2026\n20/10/2026\nAZCONA JESICA ELIZABETH\n29260967\n142-2025/0\n987\n230/2026\n20/10/2026\nVELAZCO ZAYAS EDGAR RAUL\n94593659\n1-2026/6\n987\n227/2026\n20/10/2026\nJuan Agustin Silio, Administrador de Aduana.\ne. 21/12/2026 N° 95671/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352124",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:32:08+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352124.html.gz",
+    "sha256": "d2b59a997a8b94b9f4e87ca36db009bffd768dc5ae17a2daca7e78dc3757b786",
+    "bytes": 54026
+  },
+  "texto_sha256": "aef7cdf2b5afae9d5bd272edf85678512436cb4e8feceba87f88a15eb5d2dfc6",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PARANÁ): del Código Aduanero, NOTIFICA a los imputados seguidamente referenciados que, en el marco de los sumarios contenciosos aduaneros indicados, se ha resuelto CORR…",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}

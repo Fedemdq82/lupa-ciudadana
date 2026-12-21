@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352070",
+  "tipo": "norma_vigente",
+  "titulo": "Ley 27835 - LEY DE IMPUESTO AL VALOR AGREGADO",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352070/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Ley 27835",
+  "organismo": "LEY DE IMPUESTO AL VALOR AGREGADO",
+  "sumario_oficial": "Modificación.",
+  "texto": "El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de Ley:\nArtículo 1°- Incorpórase como punto 10 del inciso a) del cuarto párrafo del artículo 28 de la Ley de Impuesto al Valor Agregado, texto ordenado en 1997 y sus modificaciones, el siguiente:\n‘10. Fécula de mandioca (yuca), comprendida en la Partida 1108.14.00 de la Nomenclatura Común del Mercosur (NCM); Harina de mandioca (yuca) y Fariña de mandioca (yuca), ambas comprendidas en la Partida 1106.20.00 de la Nomenclatura Común del Mercosur (NCM); y demás farináceos de mandioca (yuca), productos de panadería, pastelería, galletería, y todo otro producto alimenticio, elaborados total o parcialmente a base de farináceos de mandioca (yuca)’.\nArtículo 2º- Las disposiciones de la presente ley surtirán efectos para los hechos imponibles que se perfeccionen a partir del primer día del segundo mes inmediato siguiente al de su publicación en el Boletín Oficial, inclusive.\nArtículo 3°- Comuníquese al Poder Ejecutivo nacional.”\nDADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS VEINTISIETE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTISÉIS.\nREGISTRADA BAJO EL N° 27835\nBARTOLOMÉ ESTEBAN ABDALA - MARTIN ALEXIS MENEM - Agustín Wenceslao Giustinian - Adrián Francisco Pagán\nCiudad de Buenos Aires, 18/12/2026\nEn virtud de lo prescripto en el artículo 80 de la Constitución Nacional, certifico que la Ley Nº 27.835 (IF-2026-115991843-APN-DSGA#SLYT), sancionada por el H. CONGRESO DE LA NACIÓN el 27 de noviembre de 2026, ha quedado promulgada de hecho el día 18 de diciembre de 2026.\nDese para su publicación a la Dirección Nacional del Registro Oficial, gírese copia al H. CONGRESO DE LA NACIÓN y, para su conocimiento y demás efectos, remítase al MINISTERIO DE ECONOMÍA. Cumplido, archívese.\nMaría Ibarzabal Murphy\ne. 21/12/2026 N° 95942/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "LEYES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352070",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:28:49+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352070.html.gz",
+    "sha256": "d2c81e55ed8bc36413735bfe85fad7cb69c9f3ce63c06edd2a171fdf8f02f6b9",
+    "bytes": 54097
+  },
+  "texto_sha256": "67d3fa55e123dc6ea60bfe1d73f6c29f671442949bbcefac43fe863183d3074d",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: leyes",
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "impuestos",
+      "derechos"
+    ],
+    "resumen": "Ley 27835 (LEY DE IMPUESTO AL VALOR AGREGADO): Incorpórase como punto 10 del inciso a) del cuarto párrafo del artículo 28 de la Ley de Impuesto al Valor Agregado, texto ordenado en 1997 y sus modificaciones…"
+  }
+}

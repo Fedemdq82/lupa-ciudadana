@@ -1,0 +1,42 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352100",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 22/2026 - CONSEJO FEDERAL PESQUERO",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352100/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 22/2026",
+  "organismo": "CONSEJO FEDERAL PESQUERO",
+  "sumario_oficial": "RESFC-2026-22-E-CFP-CFP",
+  "texto": "Ciudad de Buenos Aires, 17/12/2026\nVISTO lo dispuesto por el inciso c) del artículo 9° de la Ley N° 24.922, y\nCONSIDERANDO:\nQue a los fines de la conservación, protección y administración de los recursos vivos marinos debe establecerse anualmente la Captura Máxima Permisible (CMP) para las distintas especies de conformidad con lo establecido en los artículos 9º inciso c) y 18 de la Ley Nº 24.922.\nQue las especies sometidas al régimen de administración por Cuotas Individuales Transferibles de Captura (CITC) requieren contar con valores de CMP de las mismas a fin de que la Autoridad de Aplicación proceda a realizar los cálculos de volumen de las CITC correspondientes a cada período.\nQue el INSTITUTO NACIONAL DE INVESTIGACION Y DESARROLLO PESQUERO (INIDEP) ha remitido el Informe Técnico Oficial N° 29/2026: “Sugerencias de manejo para la pesquería de centolla (Lithodes santolla) del Área Sur, temporada de pesca 2026-2027.” de fecha 5 de octubre de 2026.\nQue el CONSEJO FEDERAL PESQUERO es competente para el dictado de la presente de conformidad con el artículo 9° incisos c) y f) y artículo 18 de la Ley N° 24.922 y el artículo 9° del Decreto N° 748 de fecha 14 de julio de 1999.\nPor ello,\nEL CONSEJO FEDERAL PESQUERO\nRESUELVE:\nARTICULO 1°.- Establécese la Captura Máxima Permisible (CMP) de centolla (Lithodes santolla) del Área Sur, para la temporada de pesca 2026-2027, conforme el siguiente detalle:\n- NOVECIENTAS NOVENTA (990) toneladas para la Zona S I, y\n- CIENTO SETENTA Y UNA (171) toneladas para la Zona S II.\nARTÍCULO 2°.- Comunícanse a las Provincias de Santa Cruz y Tierra del Fuego, Antártida e Islas del Atlántico Sur la Captura Máxima Permisible (CMP) de centolla (Lithodes santolla) del Área Sur para las jurisdicciones provinciales:\n- CIENTO DIEZ (110) toneladas para la Zona S III, y\n- VEINTICUATRO (24) toneladas para la Zona S IV.\nARTÍCULO 3°.- El Área Sur de manejo de centolla (Lithodes santolla) y las Zonas mencionadas en los artículos anteriores, como así también las fechas de las temporadas de pesca y de veda de la especie, se encuentran definidas en la Resolución N° 12 del CONSEJO FEDERAL PESQUERO, de fecha 6 de septiembre de 2018 y sus modificatorias.\nARTÍCULO 4°.- Comuníquese, publíquese, dese a la Dirección Nacional del Registro Oficial y archívese.\nCarlos Damian Liberman - Paola Andrea Gucioni - Arturo Idoyaga Molina - María Silvia Giangiobbe - Sergio Edgardo Paleo - José Gabriel Aguilar - Nadia Ricci - Juan Ignacio Penco\ne. 21/12/2026 N° 95497/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-22-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352100",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:30:44+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352100.html.gz",
+    "sha256": "d6442df38f05f4897d2f158ba7530011e2d0380553642b6f670ce99f62319efe",
+    "bytes": 54819
+  },
+  "texto_sha256": "566246de5105a65916180e3f14f7bc36ae834b631e97400195247550c4a84a48",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 22/2026 (CONSEJO FEDERAL PESQUERO): Establécese la Captura Máxima Permisible (CMP) de centolla (Lithodes santolla) del Área Sur, para la temporada de pesca 2026-2027, conforme el siguiente detall…"
+  }
+}

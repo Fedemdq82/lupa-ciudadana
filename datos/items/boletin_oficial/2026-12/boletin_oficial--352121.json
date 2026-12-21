@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352121",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1139/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352121/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1139/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1139-APN-ENACOM#JGM FECHA 17/12/2026\nEX-2026-83873915- -APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- INSCRIBIR a MM COMUNICACIONES S.A. en el Registro de Servicios TIC, los servicios de Reventa de Servicio de Telecomunicaciones, Telefonía Local y Telefonía de Larga Distancia Nacional e Internacional. 2.- Establecer que el presente registro no presupone la obligación del ESTADO NACIONAL de garantizar la disponibilidad de frecuencias del espectro radioeléctrico para la prestación del servicio registrado, debiendo la autorización y/o el permiso de uso de frecuencias del espectro radioeléctrico tramitarse ante este ENACOM. 3.- Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y cumplido, archívese.. - Firmado: Andrés MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas.\nSergio Gabriel Macia, Subdirector, Subdirección de Gestión Documental y Despacho.\ne. 21/12/2026 N° 95452/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1139-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352121",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:32:01+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352121.html.gz",
+    "sha256": "d26280fdf04a0e71e958474d6b9637f5fe234abfe8a592bcdfb26b0e5db97342",
+    "bytes": 53300
+  },
+  "texto_sha256": "0fae4a23dcdf0ebe8d4bbfe88006bed76b3644fb7acad9cb8c907674a35b6d1c",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución Sintetizada 1139/2026 (ENTE NACIONAL DE COMUNICACIONES): INSCRIBIR a MM COMUNICACIONES S.A. en el Registro de Servicios TIC, los servicios de Reventa de Servicio de Telecomunicaciones, Telefonía Local y Telefonía de…",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}

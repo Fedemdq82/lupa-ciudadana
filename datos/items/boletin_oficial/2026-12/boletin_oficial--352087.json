@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352087",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1502/2026 - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352087/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1502/2026",
+  "organismo": "MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+  "sumario_oficial": "DECTO-2026-1502-APN-PTE - Promociones.",
+  "texto": "Ciudad de Buenos Aires, 18/12/2026\nVISTO el Expediente Nº EX-2026-116215619-APN-DGRRHH#MRE, lo propuesto por el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO, el Acuerdo prestado por el H. SENADO DE LA NACIÓN en su sesión de fecha 26 de noviembre de 2026 y lo dispuesto por el artículo 99, inciso 7 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1º.- Promuévese en el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO a la Categoría “A” Embajador Extraordinario y Plenipotenciario a los funcionarios de la Categoría “B” Ministro Plenipotenciario de Primera Clase:\n1. NAVARRO, Juan Manuel (D.N.I. N° 24.695.412)\n2. PLAZA, Mariana Edith (D.N.I. N° 24.785.001)\n3. TROPEPI, Francisco Fabián (D.N.I. N° 24.267.702)\n4. del SOLAR DORREGO, Luis Fernando (D.N.I. N° 14.900.506)\n5. ORTIZ BASUALDO, Samuel (D.N.I. N° 14.015.368)\n6. QUINTEROS, María Gabriela (D.N.I. N° 16.937.682)\n7. SIMON PADROS, Mariano (D.N.I. N° 16.667.292)\n8. HERRERO, Alejandro Miguel Francisco (D.N.I. N° 14.863.706)\n9. TITO, Ana De La Paz (D.N.I. N° 22.402.146)\n10. DÍAZ BARTOLOMÉ, Gerardo Abel (D.N.I. N° 21.054.234)\n11. PITTA, Sandra Rosana (D.N.I. N° 22.159.208).\nARTÍCULO 2º.- Las promociones dispuestas en el orden establecido en el artículo precedente deben considerarse a los efectos de la antigüedad a partir del 1º de enero de 2026 y a todos los demás efectos, a partir de la fecha de la presente medida.\nARTÍCULO 3º.- El gasto que demande el cumplimiento del presente decreto se imputará a las partidas específicas de la Jurisdicción 35 - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO.\nARTÍCULO 4º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Pablo Quirno Magrane\ne. 21/12/2026 N° 96025/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1502-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352087",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:29:46+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352087.html.gz",
+    "sha256": "4a16958418df927e2a24031080dcbccb0e718fb16462a821c35bc9db64da3df4",
+    "bytes": 54519
+  },
+  "texto_sha256": "77884e2c3a355abf159676855f7f8d24b789a4f19d2a37266eb1d35734198be6",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 1502/2026 (MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO): Promuévese en el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO a la Categoría “A” Embajador Extraordinario y Plenipotenciario a los funci…"
+  }
+}

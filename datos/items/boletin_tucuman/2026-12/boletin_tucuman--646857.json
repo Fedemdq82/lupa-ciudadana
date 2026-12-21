@@ -1,0 +1,47 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646857",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2993/3 (SH) del 30/11/2026",
+  "fecha": "2026-12-21",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646857/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2993/3",
+  "organismo": "SH",
+  "sumario_oficial": "DECRETO N° 2.993/3 (SH), del 30/11/2026.  \r\nEXPEDIENTE N° 421/ 385-I-2026 \r\nVISTO las presentes actuaciones mediante las cuales el Instituto de Desarrollo Productivo solicita un Aporte Financiero No Reintegrable, y \r\nCONSIDERANDO: \r\nQue los fondos solicitados serán destinados al normal desarrollo de las actividades del organismo, durante los meses de septiembre y octubre de 2026. \r\nQue, en el marco de la Ley N° 9942 -Presupuesto General 2026-, resultar menester autorizar a la Dirección de Administración del Ministerio de Económica y Producción a emitir la correspondiente Orden de Pago. \r\nPor ello, y atento a lo informado por la Dirección de Programación Económica del Ministerio de Economía y Producción a fs. 5, Contaduría General de la Provincia a foja 6, Dirección General de Presupuesto a foja 7, Tesorería General de la Provincia a foja 8, la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a foja 9 y al Dictamen Fiscal N° 2122 del 25 de noviembre de 2026, adjunto",
+  "texto": "DECRETO N° 2993/3 (SH) del 30/11/2026\nBoletin n°: 31.346 - Aviso n°: 276.511 - Fecha Boletín: 21/12/2026\nDECRETO N° 2.993/3 (SH), del 30/11/2026.  \r\nEXPEDIENTE N° 421/ 385-I-2026 \r\nVISTO las presentes actuaciones mediante las cuales el Instituto de Desarrollo Productivo solicita un Aporte Financiero No Reintegrable, y \r\nCONSIDERANDO: \r\nQue los fondos solicitados serán destinados al normal desarrollo de las actividades del organismo, durante los meses de septiembre y octubre de 2026. \r\nQue, en el marco de la Ley N° 9942 -Presupuesto General 2026-, resultar menester autorizar a la Dirección de Administración del Ministerio de Económica y Producción a emitir la correspondiente Orden de Pago. \r\nPor ello, y atento a lo informado por la Dirección de Programación Económica del Ministerio de Economía y Producción a fs. 5, Contaduría General de la Provincia a foja 6, Dirección General de Presupuesto a foja 7, Tesorería General de la Provincia a foja 8, la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a foja 9 y al Dictamen Fiscal N° 2122 del 25 de noviembre de 2026, adjunto a foja 11 de estos actuados, \r\n\r\nEL VICEGOBERNADOR DE LA PROVINCIA EN EJERCICIO DEL PODER EJECUTIVO \r\nDECRETA: \r\n\r\nARTICULO 1°.- Otórgase -de conformidad al considerando que antecede- al Instituto de Desarrollo Productivo un Aporte Financiero No Reintegrable por la suma de PESOS OCHO MILLONES ($ 8.000.000.-) que serán destinados al normal desarrollo de las actividades del organismo, para los meses de septiembre y octubre de 2026. \r\nARTICULO 2°.- Autorízase a la Dirección de Administración del Ministerio de Economía y Producción, a emitir la correspondiente orden de pago a favor del INSTITUTO DE DESARROLLO PRODUCTIVO, con imputación a la Jurisdicción 50: SAF Obligaciones a Cargo del Tesoro, Programa 97: Transferencias a Organismos Descentralizados y Aut. Consolidan, Finalidad/Función 199, Subprograma 00, Proyecto 00, Actividad 12: Transferencias Figurativas al IDEP, Partida Sub-parcial 912: Contribuciones a Inst. Desc. y Autárq. que Consolidan, Financiamiento 10: Recursos Tesoro General de la Provincia, del Presupuesto General 2026. \r\nARTICULO 3°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción y firmado por el señor Secretario de Estado de Hacienda. \r\nARTICULO 4°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646857/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2993-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31346,
+    "numero_aviso": 276511,
+    "edicion": "Número 31.346 del lunes, 21 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646857",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-21T21:51:59+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646857.html.gz",
+    "sha256": "ab863b847d7d5877df700134e00d684f797a70f0247381b26eb32c644b26b2d3",
+    "bytes": 7000
+  },
+  "texto_sha256": "9c6a6297c136684d3cc4674a24226ec6fd9d0d1dc98dc49a077170fecef238f1",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, impuestos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "impuestos"
+    ],
+    "resumen": "Decreto 2993/3 (SH): Otórgase -de conformidad al considerando que antecede- al Instituto de Desarrollo Productivo un Aporte Financiero No Reintegrable por la suma de PESOS OCHO MIL…"
+  }
+}

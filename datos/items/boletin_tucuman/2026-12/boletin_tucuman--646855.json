@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646855",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2986/3 (SH) del 27/11/2026",
+  "fecha": "2026-12-21",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646855/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2986/3",
+  "organismo": "SH",
+  "sumario_oficial": "DECRETO N° 2.986/3 (SH), del 27/11/2026.  \r\nEXPEDIENTE Nº 765/370- C-2026, \r\nVISTO la Resolución N° 1770, de fecha 27 de noviembre de 2026, emitida por la Secretaría de Estado de Hacienda, mediante la cual se concede Vacación Anual Ordinaria al señor Walter Roque Tula, agente de Planta Permanente, Categoría 21, quien se desempeña como Jefe de la División Mesa de Entradas y Salidas de dicho organismo, por el período comprendido entre el 30 de noviembre de 2026 y el 8 de enero de 2027; y \r\nCONSIDERANDO: \r\nQue, a fin de garantizar la continuidad de las tareas propias del área y evitar que la ausencia de su titular afecte el normal funcionamiento de la dependencia, resulta necesario encomendar transitoriamente el ejercicio de las funciones inherentes a la Jefatura de la División Mesa de Entradas y Salidas al señor Cristian Darío Jerez, agente de Planta Permanente, Categoría 20, cuya Foja de Servicios se adjunta desde fs. 7 a 10, del expediente de referencia. \r\nQue, en consecuencia, corresp",
+  "texto": "DECRETO N° 2986/3 (SH) del 27/11/2026\nBoletin n°: 31.346 - Aviso n°: 276.509 - Fecha Boletín: 21/12/2026\nDECRETO N° 2.986/3 (SH), del 27/11/2026.  \r\nEXPEDIENTE Nº 765/370- C-2026, \r\nVISTO la Resolución N° 1770, de fecha 27 de noviembre de 2026, emitida por la Secretaría de Estado de Hacienda, mediante la cual se concede Vacación Anual Ordinaria al señor Walter Roque Tula, agente de Planta Permanente, Categoría 21, quien se desempeña como Jefe de la División Mesa de Entradas y Salidas de dicho organismo, por el período comprendido entre el 30 de noviembre de 2026 y el 8 de enero de 2027; y \r\nCONSIDERANDO: \r\nQue, a fin de garantizar la continuidad de las tareas propias del área y evitar que la ausencia de su titular afecte el normal funcionamiento de la dependencia, resulta necesario encomendar transitoriamente el ejercicio de las funciones inherentes a la Jefatura de la División Mesa de Entradas y Salidas al señor Cristian Darío Jerez, agente de Planta Permanente, Categoría 20, cuya Foja de Servicios se adjunta desde fs. 7 a 10, del expediente de referencia. \r\nQue, en consecuencia, corresponde dictar el instrumento legal pertinente, de conformidad con las facultades previstas en el artículo 11, inciso 1), de la ley N° 5.473 -Estatuto para el Personal de la Administración Pública Provincial- y las disposiciones del artículo 3° del Decreto Reglamentario Nº 646/1-83; \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Asígnase, por los motivos expuestos en el Considerando que antecede, las funciones inherentes a Jefe de la División Mesa de Entradas y Salidas de la Secretaría de Estado de Hacienda, al señor Cristian Darío Jerez, agente de Planta Permanente, Categoría 20, dependiente del organismo, a partir del 30 de noviembre de 2026 y mientras dure la ausencia de su titular. \r\nARTICULO 2°.- Facúltase a la DIRECCIÓN DE ADMINISTRACIÓN DEL MINISTERIO DE ECONOMÍA Y PRODUCCIÓN a efectuar las liquidaciones y a abonar las diferencias que surjan como consecuencia de lo dispuesto precedentemente, con imputación a las partidas específicas con que al efecto cuenta la Unidad de Organización N° 440 - Secretaría de Estado de Hacienda. \r\nARTICULO 3°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción, y firmado por el señor Secretario de Estado de Hacienda. \r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646855/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2986-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31346,
+    "numero_aviso": 276509,
+    "edicion": "Número 31.346 del lunes, 21 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646855",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-21T21:51:57+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646855.html.gz",
+    "sha256": "862bbd45b9006d43a44a1d034fe5f158a6077547daa5dc32817acdf5db52e31e",
+    "bytes": 7070
+  },
+  "texto_sha256": "790f7af9c2f9568f26e8b08da79b8be0054557979827b2f58192197085ccf528",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2986/3 (SH): Asígnase, por los motivos expuestos en el Considerando que antecede, las funciones inherentes a Jefe de la División Mesa de Entradas y Salidas de la Secretaría…"
+  }
+}

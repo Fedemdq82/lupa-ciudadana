@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352126",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PARANÁ",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352126/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PARANÁ",
+  "sumario_oficial": "",
+  "texto": "La DIVISION ADUANA DE PARANA, en los términos del inciso i) del artículo 1013º del Código Aduanero, NOTIFICA a los imputados detallados seguidamente que, en el marco de los procedimientos contenciosos aduaneros referenciadas en el cuadro, que tramitan ante esta División Aduana de Paraná, se ha dictado resolución en la que se dispone el ARCHIVO de las actuaciones en el marco de lo dispuesto en la Instrucción General Nº 2/2023 (DGA) y del artículo 1112º del Código Aduanero, haciéndose saber -con respecto a la mercadería- que -eventualmente- podrán seguir el procedimiento previsto en el artículo 12º de la Ley 25.603:\nIMPUTADO\nDNI/CI\nDENUNCIA\nARTICULO C.A.\nRESOLUCION\nFECHA\nGOMEZ OSVALDO LUIS MARIA\n34335585\n26-2026/3\n987\n236/2026\n29/10/2026\nBENITEZ MANUEL\n1181029\n10-2026/0\n987\n231/2026\n20/10/2026\nAZCONA JESICA ELIZABETH\n29260967\n142-2025/0\n987\n230/2026\n20/10/2026\nVELAZCO ZAYAS EDGAR RAUL\n94593659\n1-2026/6\n987\n227/2026\n20/10/2026\nJuan Agustin Silio, Administrador de Aduana.\ne. 21/12/2026 N° 95691/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352126",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:32:16+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352126.html.gz",
+    "sha256": "cfc74ba2cad30c61c30a5a59fd06a068ae450dd45b822eb91610876f0d40ad18",
+    "bytes": 53356
+  },
+  "texto_sha256": "268bf7a5b7590be4b39d634698743230c1e9aefc843f89cd17693f130047232d",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PARANÁ): del Código Aduanero, NOTIFICA a los imputados detallados seguidamente que, en el marco de los procedimientos contenciosos aduaneros referenciadas en el cuadro,…",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}

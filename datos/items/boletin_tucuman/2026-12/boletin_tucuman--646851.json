@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646851",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2989/1 del 27/11/2026",
+  "fecha": "2026-12-21",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646851/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2989/1",
+  "organismo": null,
+  "sumario_oficial": "DECRETO N° 2.989/1, del 27/11/2026.  \r\nVISTO, que el Titular del Poder Ejecutivo debe ausentarse de la Provincia, en misión oficial, el día 29 de noviembre del corriente año, y \r\nCONSIDERANDO: \r\nQue corresponde dar cumplimiento con lo dispuesto por el Artículo 91º de la Constitución de la Provincia. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Queda interinamente en ejercicio del Poder Ejecutivo de la Provincia el señor Vice-Gobernador de la Provincia, C.P.N. Miguel Ángel Acevedo, a partir del día 29 de noviembre del corriente año. \r\nARTICULO 2°.- El presente decreto será refrendado por el señor Ministro de Gobierno y Justicia, y firmado por el señor Secretario General de la Gobernación. \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "texto": "DECRETO N° 2989/1 del 27/11/2026\nBoletin n°: 31.346 - Aviso n°: 276.505 - Fecha Boletín: 21/12/2026\nDECRETO N° 2.989/1, del 27/11/2026.  \r\nVISTO, que el Titular del Poder Ejecutivo debe ausentarse de la Provincia, en misión oficial, el día 29 de noviembre del corriente año, y \r\nCONSIDERANDO: \r\nQue corresponde dar cumplimiento con lo dispuesto por el Artículo 91º de la Constitución de la Provincia. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Queda interinamente en ejercicio del Poder Ejecutivo de la Provincia el señor Vice-Gobernador de la Provincia, C.P.N. Miguel Ángel Acevedo, a partir del día 29 de noviembre del corriente año. \r\nARTICULO 2°.- El presente decreto será refrendado por el señor Ministro de Gobierno y Justicia, y firmado por el señor Secretario General de la Gobernación. \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646851/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2989-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31346,
+    "numero_aviso": 276505,
+    "edicion": "Número 31.346 del lunes, 21 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646851",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-21T21:51:53+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646851.html.gz",
+    "sha256": "217c39c0713faf6e4c23d19a8447c2b5056f25b493bf0af452bb75a8754bc925",
+    "bytes": 5388
+  },
+  "texto_sha256": "46f73d0db20f009dfb906ee3effb511a3b82b7cd4e8c7735a221979c51e1637f",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 2989/1: Queda interinamente en ejercicio del Poder Ejecutivo de la Provincia el señor Vice-Gobernador de la Provincia, C.P.N. Miguel Ángel Acevedo, a partir del día 29…",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}

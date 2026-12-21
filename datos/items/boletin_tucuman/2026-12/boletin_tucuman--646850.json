@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646850",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2985/1 del 27/11/2026",
+  "fecha": "2026-12-21",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646850/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2985/1",
+  "organismo": null,
+  "sumario_oficial": "DECRETO N° 2.985/1, del 27/11/2026.  \r\nVISTO, el Decreto N° 1.207/1 de fecha 1 de Junio de 2026, y\r\nCONSIDERANDO: \r\nQue por el citado instrumento legal se dispuso la Comisión de Servicios del señor Julio Oscar Gómez, empleado Planta Permanente Categoría 20 de la Secretaría General de la Gobernación, en el Honorable Concejo Deliberante de la Municipalidad de Famaillá por el término de 3 (tres), con una prórroga automática por 3 (tres) meses más. \r\nQue el citado agente continuará cumpliendo funciones en las oficinas del citado Concejo, debiendo dictarse para el ello el pertinente acto administrativo. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Dispónese la prórroga de la Comisión de Servicios del Sr. Julio Oscar Gómez, D.N.I. N° 16.617.218 empleado Planta Permanente categoría 20 de la Secretaría General de la Gobernación, por el término de 3 (tres) meses, en el Honorable Concejo Deliberante de la Municipalidad de Famaillá, a partir 01 de Diciembre de 2026, ",
+  "texto": "DECRETO N° 2985/1 del 27/11/2026\nBoletin n°: 31.346 - Aviso n°: 276.504 - Fecha Boletín: 21/12/2026\nDECRETO N° 2.985/1, del 27/11/2026.  \r\nVISTO, el Decreto N° 1.207/1 de fecha 1 de Junio de 2026, y\r\nCONSIDERANDO: \r\nQue por el citado instrumento legal se dispuso la Comisión de Servicios del señor Julio Oscar Gómez, empleado Planta Permanente Categoría 20 de la Secretaría General de la Gobernación, en el Honorable Concejo Deliberante de la Municipalidad de Famaillá por el término de 3 (tres), con una prórroga automática por 3 (tres) meses más. \r\nQue el citado agente continuará cumpliendo funciones en las oficinas del citado Concejo, debiendo dictarse para el ello el pertinente acto administrativo. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Dispónese la prórroga de la Comisión de Servicios del Sr. Julio Oscar Gómez, D.N.I. N° 16.617.218 empleado Planta Permanente categoría 20 de la Secretaría General de la Gobernación, por el término de 3 (tres) meses, en el Honorable Concejo Deliberante de la Municipalidad de Famaillá, a partir 01 de Diciembre de 2026, en virtud de lo considerado precedentemente. \r\nARTICULO 2°.- Déjase establecido que la Comisión de Servicios dispuesta en el artículo anterior se prorrogará automáticamente por el término de 3 (tres) meses. \r\nARTICULO 3°.- El presente Decreto será refrendado por el señor Ministro de Gobierno y Justicia, y firmado por el señor Secretario General de la Gobernación. \r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646850/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2985-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31346,
+    "numero_aviso": 276504,
+    "edicion": "Número 31.346 del lunes, 21 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646850",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-21T21:51:52+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646850.html.gz",
+    "sha256": "a99bd8018638ab4cf3bdaaf11196e6e944039286a79fee662dca36e3247c110b",
+    "bytes": 6143
+  },
+  "texto_sha256": "e68ed199f9153650d37bdb46ecdc752be406c8a4694721341bd38036c7989db3",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 2985/1: Dispónese la prórroga de la Comisión de Servicios del Sr. Julio Oscar Gómez, D.N.I. N° 16.617.218 empleado Planta Permanente categoría 20 de la Secretaría Gene…",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}

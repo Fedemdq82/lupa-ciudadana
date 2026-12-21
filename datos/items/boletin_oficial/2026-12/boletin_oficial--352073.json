@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352073",
+  "tipo": "norma_vigente",
+  "titulo": "Ley 27838 - ACUERDOS",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352073/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Ley 27838",
+  "organismo": "ACUERDOS",
+  "sumario_oficial": "Aprobación.",
+  "texto": "El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de Ley:\nArtículo 1°- Apruébase el Acuerdo de Libre Comercio entre los Estados de la AELC y el Mercosur, celebrado en la ciudad de Río de Janeiro -República Federativa del Brasil- el 16 de septiembre de 2025, que consta de dieciséis (16) Capítulos y diecinueve (19) Anexos, el que como ANEXO, en idioma español, forma parte de la presente ley.\nArtículo 2°- Comuníquese al Poder Ejecutivo nacional.\nDADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS VEINTISÉIS DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTISÉIS.\nREGISTRADO BAJO EL N° 27838\nBARTOLOMÉ ESTEBAN ABDALA - MARTIN ALEXIS MENEM - Agustín Wenceslao Giustinian - Adrián Francisco Pagán\nCiudad de Buenos Aires, 18/12/2026\nEn virtud de lo prescripto en el artículo 80 de la Constitución Nacional, certifico que la Ley Nº 27.838 (IF-2026-115495872-APN-DSGA#SLYT) con Anexos (IF-2026-115496267-APN-DSGA#SLYT), (IF-2026-115496379-APN-DSGA#SLYT), (IF-2026-115496483-APN-DSGA#SLYT) y (IF-2026-115496577-APN-DSGA#SLYT), sancionada por el H. CONGRESO DE LA NACIÓN el 26 de noviembre de 2026, ha quedado promulgada de hecho el día 17 de diciembre de 2026.\nDese para su publicación a la Dirección Nacional del Registro Oficial, gírese copia al H. CONGRESO DE LA NACIÓN y, para su conocimiento y demás efectos, remítase al MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO. Cumplido, archívese.\nMaría Ibarzabal Murphy\nNOTA: El/los Anexo/s que integra/n este(a) Ley se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 21/12/2026 N° 95935/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "LEYES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352073",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:28:55+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352073.html.gz",
+    "sha256": "cabca9de47ebcb1775bb67292ab5a1ebf0bc3bce04fe3bdf480a96db25e95ac1",
+    "bytes": 60825
+  },
+  "texto_sha256": "f278bc975bca194c97d5b786f792ec26b4bdede0f4e44e1224ba3d17ef92a017",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: leyes",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Ley 27838 (ACUERDOS): Apruébase el Acuerdo de Libre Comercio entre los Estados de la AELC y el Mercosur, celebrado en la ciudad de Río de Janeiro -República Federativa del Brasil- e…"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "chubut-ley-326-2026-11-20",
+  "tipo": "norma_vigente",
+  "titulo": "LEY II 326",
+  "fecha": "2026-11-20",
+  "url": "www.saij.gob.ar/LPU0200326",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Chubut",
+    "municipio": null
+  },
+  "norma": "Ley 326",
+  "organismo": null,
+  "sumario_oficial": "Autorizan al Poder Ejecutivo, a través del Ministerio de Economía, a emitir durante el ejercicio 2027 letras del tesoro en los términos de la Ley II-76",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPU0200326",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "chubut/ley-326-2026"
+  },
+  "id": "saij_provincial--chubut-ley-326-2026-11-20",
+  "jurisdiccion_clave": "provincial/chubut",
+  "descargado": "2026-12-21T21:51:46+00:00",
+  "estado": "descargado"
+}

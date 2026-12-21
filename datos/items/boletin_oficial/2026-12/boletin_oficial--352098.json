@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352098",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 13/2026 - COMISIÓN TÉCNICA MIXTA DEL FRENTE MARÍTIMO",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352098/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 13/2026",
+  "organismo": "COMISIÓN TÉCNICA MIXTA DEL FRENTE MARÍTIMO",
+  "sumario_oficial": "",
+  "texto": "Montevideo, 16/12/2026\nVisto:\nEl estado del recurso merluza común (Merluccius hubbsi) y la necesidad de adoptar medidas relativas a su conservación y racional explotación en la Zona Común de Pesca.\nResultando:\n1) Que, el Grupo de Trabajo creado para monitorear la evolución del Plan de Manejo para la Recuperación de la Pesquería de Merluza (Merluccius hubbsi) en la Zona Común de Pesca ha analizado en forma continua la información científica disponible sobre este recurso.\n2) Que se ha llevado a cabo recientemente una actualización de la evaluación de la abundancia del recurso mediante la aplicación de diferentes modelos para la obtención de la captura biológicamente aceptable.\n3) Que el mencionado Grupo de Trabajo ha analizado los resultados del Plan de Manejo, así como sus proyecciones a futuro en relación con los objetivos de recuperación fijados para este recurso.\n4) Que, en el marco de las actividades del Plan de Manejo, la Comisión Técnica Mixta acordó establecer un Programa de Observadores a bordo de la flota comercial que opera sobre este recurso, a fin de recabar información que permita profundizar el conocimiento sobre su estado actual y adoptar las consiguientes medidas de ordenación.\n5) Que, de acuerdo con el mencionado Plan de Manejo, las medidas deben adoptarse con un criterio precautorio, de manera gradual y en función del impacto biológico, económico y social de las mismas sobre las pesquerías.\n6) Que ante eventos de carácter fortuito que pudieran impactar sobre el desarrollo de la pesquería, es menester prever una reserva administrativa.\n7) Que en virtud de los bajos niveles de abundancia estimados en las últimas evaluaciones, el Grupo de Trabajo ha recomendado que se habilite para este recurso en la Zona Común de Pesca, para el año 2027, una captura de 25.000 toneladas acompañada de una reserva administrativa de 10.000 toneladas.\nAtento:\nLo establecido en los artículos 80 y 82 del Tratado del Río de la Plata y su Frente Marítimo.\nLA COMISIÓN TÉCNICA MIXTA DEL FRENTE MARÍTIMO\nRESUELVE:\nArtículo 1°) Establécese en 35.000 toneladas la captura total permisible de la especie merluza común (Merluccius hubbsi) en la Zona Común de Pesca para el año 2027.\nArtículo 2°) De la captura total permisible establecida en el Artículo 1°, habilítense para la pesca 25.000 toneladas y fíjese una reserva administrativa de hasta 10.000 toneladas, que la Comisión podrá habilitar mediante Resolución fundada.\nArtículo 3º) Comuníquese al Ministerio de Relaciones Exteriores y Culto de la República Argentina y al Ministerio de Relaciones Exteriores de la República Oriental del Uruguay.\nArtículo 4º) Publíquese en el Boletín Oficial de la República Argentina y en el Diario Oficial de la República Oriental del Uruguay y archívese.\nLuis Eugenio Bellando - Alvaro Fernández González\ne. 21/12/2026 N° 95780/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-13-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352098",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:30:39+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352098.html.gz",
+    "sha256": "496ad2e5733406e97f85c8bfc65d9eacb3f7a6d1b07bc97758cd16a0c159cc03",
+    "bytes": 55123
+  },
+  "texto_sha256": "41c62ecbe5a39e55118b0ec7eaaf15b5115ccee21ad5e7f5454417c015b27531",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Resolución 13/2026 (COMISIÓN TÉCNICA MIXTA DEL FRENTE MARÍTIMO): ) Establécese en 35.000 toneladas la captura total permisible de la especie merluza común (Merluccius hubbsi) en la Zona Común de Pesca para el año 2027. Artíc…"
+  }
+}

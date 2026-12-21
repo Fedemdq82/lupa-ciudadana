@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352075",
+  "tipo": "norma_vigente",
+  "titulo": "Ley 27840 - ACUERDOS",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352075/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Ley 27840",
+  "organismo": "ACUERDOS",
+  "sumario_oficial": "Aprobación.",
+  "texto": "El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de Ley:\nArtículo 1°- Apruébase el ACUERDO DE TRANSFERENCIA DE LA FUNCIÓN JUDICIAL EN MATERIA CRIMINAL Y CORRECCIONAL DE MENORES DEL ÁMBITO NACIONAL A LA JUSTICIA DE LA CIUDAD AUTÓNOMA DE BUENOS AIRES, suscripto con fecha 3 de julio de 2026 por el señor Ministro de Justicia de la Nación, Dr. Juan Bautista Mahiques, en representación del Estado nacional, y el señor Ministro de Justicia de la Ciudad Autónoma de Buenos Aires, Dr. Gabino Tapia, en representación de la Ciudad Autónoma de Buenos Aires, el cual forma parte integrante de la presente ley como ANEXO I.\nArtículo 2°- Comuníquese al Poder Ejecutivo nacional.\nDADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS VEINTISÉIS DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTISÉIS.\nREGISTRADO BAJO EL N° 27840\nBARTOLOMÉ ESTEBAN ABDALA - MARTIN ALEXIS MENEM - Agustín Wenceslao Giustinian - Adrián Francisco Pagán\nCiudad de Buenos Aires, 18/12/2026\nEn virtud de lo prescripto en el artículo 80 de la Constitución Nacional, certifico que la Ley Nº 27.840 (IF-2026-115494323-APN-DSGA#SLYT) con Anexo (IF-2026-115494373-APN-DSGA#SLYT), sancionada por el H. CONGRESO DE LA NACIÓN el 26 de noviembre de 2026, ha quedado promulgada de hecho el día 17 de diciembre de 2026.\nDese para su publicación a la Dirección Nacional del Registro Oficial, gírese copia al H. CONGRESO DE LA NACIÓN y, para su conocimiento y demás efectos, remítase al MINISTERIO DE JUSTICIA. Cumplido, archívese.\nMaría Ibarzabal Murphy\nNOTA: El/los Anexo/s que integra/n este(a) Ley se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 21/12/2026 N° 95814/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "LEYES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352075",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:29:04+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352075.html.gz",
+    "sha256": "7104f783fee7c6440df70df12b05059b9ec544c3771b9e2ac5a1090ab90ed848",
+    "bytes": 55405
+  },
+  "texto_sha256": "79ea49a881dae3c2f709b63d4b3dabc32d80840f9ef205ec3edb97a2cbcd2471",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: leyes",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Ley 27840 (ACUERDOS): Apruébase el ACUERDO DE TRANSFERENCIA DE LA FUNCIÓN JUDICIAL EN MATERIA CRIMINAL Y CORRECCIONAL DE MENORES DEL ÁMBITO NACIONAL A LA JUSTICIA DE LA CIUDAD AUTÓN…"
+  }
+}

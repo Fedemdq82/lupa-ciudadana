@@ -1,0 +1,27 @@
+{
+  "fuente": "infoleg",
+  "id_externo": "432479",
+  "tipo": "norma_vigente",
+  "titulo": "VENTA DE MERCADERIAS",
+  "fecha": "2026-11-24",
+  "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=432479",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 207",
+  "organismo": "ADUANA OBERA",
+  "sumario_oficial": "APROBAR LA VENTA DE LOS LOTES DETALLADOS EN EL ANEXO IF-2026-03696154-ARCA OMSRSITOOBER#SDGOAI QUE FORMAN PARTE INTEGRANTE DEL PRESENTE ACTO, COMERCIALIZADOS EN SUBASTA ELECTRONICA Nº 3973.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-207-2026",
+    "modificada_por": "0",
+    "modifica_a": null
+  },
+  "id": "infoleg--432479",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T21:04:36+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,45 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352086",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1506/2026 - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352086/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1506/2026",
+  "organismo": "MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+  "sumario_oficial": "DECTO-2026-1506-APN-PTE - Promociones.",
+  "texto": "Ciudad de Buenos Aires, 18/12/2026\nVISTO el Expediente Nº EX-2026-116311966-APN-DGRRHH#MRE, lo propuesto por el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO, el Acuerdo prestado por el H. SENADO DE LA NACIÓN en su sesión de fecha 26 de noviembre de 2026 y lo dispuesto por el artículo 99, inciso 7 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1º.- Promuévese en el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO a la Categoría “B” Ministro Plenipotenciario de Primera Clase a los siguientes funcionarios de la Categoría “C” Ministro Plenipotenciario de Segunda Clase:\n1. APPELHANS, Raimundo Marcelo (D.N.I. N° 16.166.565)\n2. MÉNDEZ, Gustavo Héctor (D.N.I. N° 17.265.570)\n3. MOLINA, Azul Ximena (D.N.I. N° 24.365.092)\n4. MAC LOUGHLIN, María Paula (D.N.I. N° 24.412.330)\n5. MABRAGAÑA, Juan Martín (D.N.I. N° 20.202.188)\n6. PATRIGNANI, Rafael Alberto (D.N.I. N° 22.561.078)\n7. PERAZZO NAÓN, Nicolás María (D.N.I. N° 18.609.114)\n8. SAISSAC, Eliana Ester (D.N.I. N° 23.695.232)\n9. LOS ARCOS, María Cecilia (D.N.I. N° 25.449.657)\n10. FERNÁNDEZ BRIOZZO, Gustavo Javier (D.N.I. N° 28.641.418)\n11. NERVEGNA, Alejandro Gabriel (D.N.I. N° 28.691.044)\n12. GONZÁLEZ MASSENIO, Diego Horacio (D.N.I. N° 24.127.578)\n13. ZERILLO, Silvia Laura (D.N.I. N° 22.473.460)\n14. DUTREY, Noelia (D.N.I. N° 23.649.505)\n15. RANTICA, Nicolás (D.N.I. N° 25.610.188)\n16. LUPPINO, Alejandro Horacio (D.N.I. N° 24.449.722)\n17. BARRETO, Juan Antonio (D.N.I. N° 26.069.300)\n18. AYALA, Carlos Nazareno (D.N.I. N° 24.687.981)\n19. ESCOBAR, Luciano Hernán (D.N.I. N° 27.020.655)\n20. LOPEZ GILLI, Verónica Gabriela (D.N.I. N° 22.223.535)\n21. GUZIK, Juan (D.N.I. N° 28.169.161)\n22. GOBBI, Victoria (D.N.I. N° 27.279.117)\n23. TABARES, Julieta Natalia (D.N.I. N° 27.859.673)\n24. LAINO, José Sebastián (D.N.I. N° 26.150.365)\n25. PICO, Tomás (D.N.I. N° 29.285.038).\nARTÍCULO 2º.- Las promociones dispuestas en el orden establecido en el artículo precedente deberán considerarse a todos los efectos a partir del 1º de enero de 2027.\nARTÍCULO 3º.- El gasto que demande el cumplimiento del presente decreto se imputará a las partidas específicas de la Jurisdicción 35 - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO.\nARTÍCULO 4º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Pablo Quirno Magrane\ne. 21/12/2026 N° 96023/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1506-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352086",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:29:43+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352086.html.gz",
+    "sha256": "a824fb1b9d3a6ec7e60a92efe573969832635afa8eefc2d46089af9fa632f9c8",
+    "bytes": 55257
+  },
+  "texto_sha256": "f8e64b84e61d0c1a5f428dc6dbff072057c544f5837b29ab5b4d34f36f182151",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, derechos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Decreto 1506/2026 (MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO): Promuévese en el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO a la Categoría “B” Ministro Plenipotenciario de Primera Clase a los siguie…"
+  }
+}

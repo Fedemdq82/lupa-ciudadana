@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2149-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de ley que modifica la ley argentina digital n° 27.078 y sus modificatorias.",
+  "fecha": "2026-12-18",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2149.26/S/PL",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2149-S-2026 (ley)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SENADO DE LA NACION: PROYECTO DE LEY QUE MODIFICA LA LEY ARGENTINA DIGITAL N° 27.078 Y SUS MODIFICATORIAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2149-S-2026",
+    "tipo_proyecto": "PL",
+    "autor": "SENADO DE LA NACION",
+    "exp_hcd": null
+  },
+  "id": "senado--2149-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:34:32+00:00",
+  "estado": "descargado"
+}

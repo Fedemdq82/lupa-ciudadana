@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352085",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1503/2026 - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352085/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1503/2026",
+  "organismo": "MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+  "sumario_oficial": "DECTO-2026-1503-APN-PTE - Promociones.",
+  "texto": "Ciudad de Buenos Aires, 18/12/2026\nVISTO el Expediente Nº EX-2026-116210506-APN-DGRRHH#MRE, lo propuesto por el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO, el Acuerdo prestado por el H. SENADO DE LA NACIÓN en su sesión de fecha 26 de noviembre de 2026 y lo dispuesto por el artículo 99, inciso 7 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1º.- Promuévese en el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO a la Categoría “B” Ministro Plenipotenciario de Primera Clase a los siguientes funcionarios de la Categoría “C” Ministro Plenipotenciario de Segunda Clase:\n1. STEVENS, Jorge Francisco (D.N.I. N° 23.738.387)\n2. MANTECON FUMADO, Marina Nuria (D.N.I. N° 22.992.947)\n3. ZARAZAGA, Mariano (D.N.I. N° 20.621.847)\n4. MELON, María Luz (D.N.I. N° 18.522.328)\n5. SADOFSCHI, Diego Emilio (D.N.I. N° 25.188.036)\n6. DALÓ, Rafael Héctor (D.N.I. N° 20.070.053)\n7. COMELLI, Raúl Eugenio (D.N.I. N° 18.398.907)\n8. WAISMAN, Leandro (D.N.I. N° 24.292.595)\n9. BARONE, Alicia Silvana (D.N.I. N° 20.948.290)\n10. GHIGGINO, Ana Carolina (D.N.I. N° 23.887.181)\n11. DI VICO, Alejandra Elena (D.N.I. N° 20.346.400)\n12. ÁLVAREZ RODRÍGUEZ, Mariana (D.N.I. N° 25.631.172)\n13. JORQUERA, Gabriel Alejandro (D.N.I. N° 18.167.862)\n14. BALBI CALVO, Marcelo Ángel (D.N.I. N° 21.730.319)\n15. GARCÍA ALCAT, María Belén (D.N.I. N° 26.694.792)\n16. AM, Alexis Damián Elías (D.N.I. N° 26.481.969)\n17. HOTTON, Christian Federico (D.N.I. N° 30.783.236)\n18. BOCACHE, Romina Paola (D.N.I. N° 24.228.560)\n19. MONTENEGRO, Silvina Isabel (D.N.I. N° 18.321.023)\n20. JORDÁN, Gonzalo Martín (D.N.I. N° 23.124.150)\n21. SILVA, Ivanna Jazmín (D.N.I. N° 22.774.829)\n22. LASCANO, Ramiro Ignacio (D.N.I. N° 23.823.239)\n23. CAPRA, María Lorena (D.N.I. N° 24.372.181)\n24. PAEZ, Ezequiel (D.N.I. N° 25.914.221)\n25. BUSTOS, María Carolina (D.N.I. N° 25.794.046).\nARTÍCULO 2º.- Las promociones dispuestas en el orden establecido en el artículo precedente deben considerarse a los efectos de la antigüedad a partir del 1º de enero de 2026 y a todos los demás efectos, a partir de la firma de la presente medida.\nARTÍCULO 3º.- El gasto que demande el cumplimiento del presente decreto se imputará a las partidas específicas de la Jurisdicción 35 - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO.\nARTÍCULO 4º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Pablo Quirno Magrane\ne. 21/12/2026 N° 96022/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1503-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352085",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:29:40+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352085.html.gz",
+    "sha256": "b0d0c26ed5450c52f75807508e515975ebf7f97491d65c7875cf2b7801155820",
+    "bytes": 55332
+  },
+  "texto_sha256": "0e3d47b76f41010e2d8739cd72eed6d0d27e17e3ebc356563dfb27afcb04887b",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 1503/2026 (MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO): Promuévese en el MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO a la Categoría “B” Ministro Plenipotenciario de Primera Clase a los siguie…"
+  }
+}

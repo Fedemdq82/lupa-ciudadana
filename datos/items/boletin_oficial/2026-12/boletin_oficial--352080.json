@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352080",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1513/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352080/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1513/2026",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "DECTO-2026-1513-APN-PTE - Designación.",
+  "texto": "Ciudad de Buenos Aires, 18/12/2026\nVISTO el Expediente N° EX-2026-118683383-APN-DGDA#MEC, la Carta Orgánica del BANCO CENTRAL DE LA REPÚBLICA ARGENTINA aprobada por la Ley Nº 24.144 y sus modificatorias y el Decreto N° 20 del 11 de diciembre de 2023, y\nCONSIDERANDO:\nQue mediante el Decreto N° 20/23 se efectuó la designación en comisión del doctor Juan Ernesto CURUTCHET como Director del BANCO CENTRAL DE LA REPÚBLICA ARGENTINA, cuyo mandato vence el 23 de septiembre de 2028.\nQue el artículo 45 de la Carta Orgánica del BANCO CENTRAL DE LA REPÚBLICA ARGENTINA, aprobada por la Ley N° 24.144 y sus modificatorias, establece que el Superintendente y el Vicesuperintendente serán designados por el PODER EJECUTIVO NACIONAL y durarán en sus funciones TRES (3) años o hasta la conclusión de su mandato como Director, si este último fuera menor.\nQue, en virtud de la propuesta efectuada por el señor Presidente del BANCO CENTRAL DE LA REPÚBLICA ARGENTINA, procede designar al mencionado funcionario en el cargo de Superintendente de Entidades Financieras y Cambiarias.\nQue la presente medida se dicta en virtud de las facultades conferidas por el artículo 45 de la Carta Orgánica del BANCO CENTRAL DE LA REPÚBLICA ARGENTINA, aprobada por la Ley N° 24.144 y sus modificatorias.\nPor ello,\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Desígnase, a partir del 14 de diciembre de 2026, Superintendente de Entidades Financieras y Cambiarias del BANCO CENTRAL DE LA REPÚBLICA ARGENTINA al doctor Juan Ernesto CURUTCHET (D.N.I. N° 17.331.664).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Luis Andres Caputo\ne. 21/12/2026 N° 96030/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1513-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352080",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:29:21+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352080.html.gz",
+    "sha256": "4055d92dd4f920fd236f321f1278e57cb9c5f2f6d6c510f72b0071299e373b35",
+    "bytes": 54134
+  },
+  "texto_sha256": "0fa9f330162f5a0a9e8f366f96110970cab9c4b28af5036cf79c52dfb1fd7f09",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "designase|designanse|designese|designar\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1513/2026 (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): Desígnase, a partir del 14 de diciembre de 2026, Superintendente de Entidades Financieras y Cambiarias del BANCO CENTRAL DE LA REPÚBLICA ARGENTINA al doctor Ju…",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}

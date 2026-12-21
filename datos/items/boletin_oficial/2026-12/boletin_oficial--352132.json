@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352132",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - MINISTERIO DE ECONOMÍA - SECRETARÍA DE TRANSPORTE",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352132/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "MINISTERIO DE ECONOMÍA - SECRETARÍA DE TRANSPORTE",
+  "sumario_oficial": "",
+  "texto": "EDICTO\nEn cumplimiento de lo dispuesto en la Resolución N° 55 del 7 de agosto de 2026 de la SECRETARÍA DE TRANSPORTE del MINISTERIO DE ECONOMÍA se hace saber a los interesados que la propuesta de modificación del servicio, conjuntamente con sus antecedentes y demás documentación pertinente, se encuentra disponible para su consulta en el sitio web oficial de la Secretaría de Transporte (https:// www.argentina.gob.ar/transporte).\nAsimismo, se informa que toda persona humana o jurídica, pública o privada, podrá presentar sus opiniones, observaciones y/o sugerencias respecto de la presente propuesta, las cuales tendrán carácter no vinculante en el plazo de CINCO (5) días hábiles administrativos contados a partir del día siguiente al de la publicación del presente edicto, mediante presentación ingresada únicamente a través del sitio web oficial de la Secretaría de Transporte (https://www.argentina.gob.ar/transporte).\nEXPEDIENTE N°: EX-2026-81957136- -APN-DGDA#MEC\nIDENTIFICACIÓN DEL SOLICITANTE: SECRETARÍA DE TRANSPORTE (Autoridad de Aplicación)\nEMPRESA INVOLUCRADA: TRANSPORTE IDEAL SAN JUSTO S.A.\nLÍNEAS INVOLUCRADAS: 96 y 185\nDESCRIPCIÓN SINTÉTICA DE LA MODIFICACIÓN: supresión total de los recorridos C, D, E, F, G, H, I, J, K, L, M, N, Q, S, V, W, X, Y, Z, AB, AF, AG, AH de la línea 96 y del recorrido A de la línea 185; fusión de los recorridos B y C de la línea 185 (proyectados I y J) con el recorrido A de la línea 96 (quedando como línea 96); supresión parcial de recorridos B, Ñ (proyectado C), O (proyectado D), P (proyectado E); internación de cabecera de los recorridos A, B, Ñ (proyectado C), R (proyectado F), U (proyectado H), AA (proyectado K), AC (proyectado L), AD (proyectado M) y AE (proyectado N) de la línea 96, y recorridos B (proyectado I) y C (proyectado J) de la línea 185; cambio de recorrido A, B, Ñ (proyectado C), O (proyectado D), P (proyectado E), R (proyectado F), T (proyectado G), U (proyectado H), AA (proyectado K), AC (proyectado L), AD (proyectado M) y AE (proyectado N); cambio del recorrido B (proyectado I) y C (proyectado J) de la línea 185; variación de parque móvil.\nMODIFICACIONES:\nLink al proyecto de trazado de las líneas N° 96 y 185: https://www.google.com/maps/d/edit?\nhl=es&mid=1gVJwOYUc3KaU2LS1maeKZaM8aH2PppQ&ll=-34.733319310570806%2C-58.542707499 99999&z=11\nVARIACIÓN DE PARQUE MÓVIL:\nPARQUE MÓVIL MÁXIMO PROYECTADO: CIENTO SETENTA Y OCHO (178) vehículos.\nPARQUE MÓVIL MÍNIMO PROYECTADO: CIENTO VEINTICINCO (125) vehículos.\nEl aviso comprendido en el recuadro, sin omisión alguna que lo invalidaría, se publicará por UN (1) día en el BOLETÍN OFICIAL.\nMariano Ignacio Plencovich, Secretario.\ne. 21/12/2026 N° 95492/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352132",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:32:35+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352132.html.gz",
+    "sha256": "d4b3978bf74ec21726981f13dac9abe3a62c9c83b7ef8ff46b34b7a0c398b21b",
+    "bytes": 54713
+  },
+  "texto_sha256": "e744c1b342ac903be5c0e42466848703d5909156c1b55226019d2fae1cbf7718",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (MINISTERIO DE ECONOMÍA - SECRETARÍA DE TRANSPORTE): Aviso Oficial - MINISTERIO DE ECONOMÍA - SECRETARÍA DE TRANSPORTE",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}

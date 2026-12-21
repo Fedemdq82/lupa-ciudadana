@@ -1,0 +1,27 @@
+{
+  "fuente": "infoleg",
+  "id_externo": "432683",
+  "tipo": "norma_vigente",
+  "titulo": "EDESAL S.A.",
+  "fecha": "2026-11-27",
+  "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=432683",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 991",
+  "organismo": "ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
+  "sumario_oficial": "DASE A PUBLICIDAD EL PEDIDO DE ACCESO A LA CAPACIDAD DE TRANSPORTE EXISTENTE PRESENTADO POR LA EMPRESA DISTRIBUIDORA DE ELECTRICIDAD DE SAN LUIS SOCIEDAD ANONIMA (EDESAL S.A.), A REQUERIMIENTO DE LA EMPRESA CALICANTO SOLAR SOCIEDAD ANONIMA (CALICANTO SOLAR S.A.), PARA LA VINCULACION DEL PARQUE SOLAR FOTOVOLTAICO (PSFV) CALICANTO DE CUARENTA Y DOS MEGAVATIOS (42 MW) DE POTENCIA, A VINCULARSE EN LA ESTACION TRANSFORMADORA (ET) NOGOLI, JURISDICCION DE EDESAL S.A., QUIEN ACTUARA EN CALIDAD DE PRESTADOR ADICIONAL DE LA FUNCION TECNICA DE TRANSPORTE (PAFTT).",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-991-2026",
+    "modificada_por": "0",
+    "modifica_a": null
+  },
+  "id": "infoleg--432683",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T21:04:36+00:00",
+  "estado": "descargado"
+}

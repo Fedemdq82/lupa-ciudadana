@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "misiones-ley-90-2026-11-19",
+  "tipo": "norma_vigente",
+  "titulo": "LEY XXIV-90",
+  "fecha": "2026-11-19",
+  "url": "www.saij.gob.ar/LPN2400090",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Misiones",
+    "municipio": null
+  },
+  "norma": "Ley 90",
+  "organismo": null,
+  "sumario_oficial": "Autorización al Consejo General de Educación a donar inmuebles a favor de la Municipalidad de Loreto.",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPN2400090",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "misiones/ley-90-2026"
+  },
+  "id": "saij_provincial--misiones-ley-90-2026-11-19",
+  "jurisdiccion_clave": "provincial/misiones",
+  "descargado": "2026-12-21T21:51:47+00:00",
+  "estado": "descargado"
+}

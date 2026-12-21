@@ -1,0 +1,27 @@
+{
+  "fuente": "infoleg",
+  "id_externo": "432604",
+  "tipo": "norma_vigente",
+  "titulo": "SUMARIO ADMINISTRATIVO - DASE POR CONCLUIDO",
+  "fecha": "2026-11-26",
+  "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=432604",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 570",
+  "organismo": "MINISTERIO DE JUSTICIA",
+  "sumario_oficial": "DASE POR CONCLUIDO EL SUMARIO ADMINISTRATIVO ORDENADO POR LA RESOLUCION N° 295/2025 DEL MINISTERIO DE JUSTICIA, CONFORME LOS MOTIVOS EXPUESTOS EN LOS CONSIDERANDOS DE LA PRESENTE RESOLUCION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-570-2026",
+    "modificada_por": "0",
+    "modifica_a": null
+  },
+  "id": "infoleg--432604",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T21:04:36+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,26 @@
+{
+  "fuente": "saij_provincial",
+  "id_externo": "tierra-del-fuego-ley-1638-2026-11-20",
+  "tipo": "norma_vigente",
+  "titulo": "LEY 1.638",
+  "fecha": "2026-11-20",
+  "url": "www.saij.gob.ar/LPV0002134",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tierra Del Fuego",
+    "municipio": null
+  },
+  "norma": "Ley 1638",
+  "organismo": null,
+  "sumario_oficial": "Aprobación de un Convenio referente a reconocer obligaciones recíprocas entre el Estado Nacional y la Provincia para su compensación a fin de contribuir al saneamiento de las cuentas públicas",
+  "texto": null,
+  "url_texto": "www.saij.gob.ar/LPV0002134",
+  "extra": {
+    "estado_vigencia": "Vigente, de alcance general",
+    "clave_norma": "tierra-del-fuego/ley-1638-2026"
+  },
+  "id": "saij_provincial--tierra-del-fuego-ley-1638-2026-11-20",
+  "jurisdiccion_clave": "provincial/tierra-del-fuego",
+  "descargado": "2026-12-21T21:51:48+00:00",
+  "estado": "descargado"
+}

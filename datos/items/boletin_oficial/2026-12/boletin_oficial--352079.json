@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352079",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1514/2026 - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+  "fecha": "2026-12-21",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352079/20261221",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1514/2026",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+  "sumario_oficial": "DECTO-2026-1514-APN-PTE - Desígnase Director General de la Dirección General Impositiva.",
+  "texto": "Ciudad de Buenos Aires, 20/12/2026\nVISTO el artículo 99, inciso 7 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1º.- Acéptase la renuncia del contador público Mariano MENGOCHEA (D.N.I. N° 21.953.734), al cargo de Director General de la DIRECCIÓN GENERAL IMPOSITIVA de la AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO (ARCA), ente autárquico actuante en la órbita del MINISTERIO DE ECONOMÍA.\nARTÍCULO 2°.- Agradécense al funcionario renunciante los servicios prestados en el desempeño de dicho cargo.\nARTÍCULO 3°.- Desígnase al contador público Ricardo Salomón SATALOVSKY (D.N.I. N° 25.567.256), en el cargo de Director General de la DIRECCIÓN GENERAL IMPOSITIVA de la AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO (ARCA), ente autárquico actuante en la órbita del MINISTERIO DE ECONOMÍA.\nARTÍCULO 4º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Luis Andres Caputo\ne. 21/12/2026 N° 96056/26 v. 21/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1514-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352079",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-21T19:29:20+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352079.html.gz",
+    "sha256": "95038c1240d8dd82df5cd8b66f884c0afc0282eb99143e2f6ddd78018c4d5cac",
+    "bytes": 53591
+  },
+  "texto_sha256": "a0aa02e313c53dbeddfbb7fdab708675c44548564b75241e1180df47cd7082e1",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Renuncia",
+    "regla": "aceptase la renuncia|aceptanse las renuncias|aceptase,? a partir|aceptar la renuncia|renuncia\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1514/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO): Acéptase la renuncia del contador público Mariano MENGOCHEA (D.N.I. N° 21.953.734), al cargo de Director General de la DIRECCIÓN GENERAL IMPOSITIVA de la AGENC…",
+    "fecha": "2026-12-21T21:53:06+00:00"
+  }
+}
