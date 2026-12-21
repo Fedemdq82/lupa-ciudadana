@@ -7,6 +7,10 @@
   "problemas": [
     {
       "nivel": "problema",
+      "texto": "La última corrida de la ingesta (21/12 17:26) terminó con resultado «cancelled». Abrí el enlace y mirá el paso en rojo."
+    },
+    {
+      "nivel": "problema",
       "texto": "La última corrida de «Qué hace cada legislador» (21/12 16:25) terminó con resultado «cancelled». Abrí el enlace y mirá el paso en rojo."
     },
     {
@@ -29,12 +33,12 @@
       "nombre": "Lectura diaria de boletines y Congreso",
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
-      "estado": "ok",
-      "ultima": "2026-12-18T20:39:32Z",
-      "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50383838029",
+      "estado": "problema",
+      "ultima": "2026-12-21T20:26:14Z",
+      "resultado": "cancelled",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50891492593",
       "proxima": "2026-12-22T11:43:00+00:00",
-      "detalle": "infoleg: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
+      "detalle": "La última corrida de la ingesta (21/12 17:26) terminó con resultado «cancelled». Abrí el enlace y mirá el paso en rojo."
     },
     {
       "id": "compras_nacion",
@@ -66,12 +70,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-21T19:25:24Z",
+      "ultima": "2026-12-21T21:18:42Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50880169242",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50901481332",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-21T21:19:15+00:00"
+  "generado": "2026-12-21T21:39:27+00:00"
 }
