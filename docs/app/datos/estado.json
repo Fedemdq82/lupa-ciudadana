@@ -1,36 +1,28 @@
 {
   "version": 1,
-  "estado": "problema",
+  "estado": "aviso",
   "fecha_datos": "2026-12-21",
   "ultima_ingesta": "2026-12-21T21:53:01+00:00",
   "proxima_programada": "2026-12-22T11:43:00+00:00",
   "problemas": [
     {
-      "nivel": "problema",
-      "texto": "La última corrida de la ingesta (21/12 18:38) terminó con resultado «cancelled». Abrí el enlace y mirá el paso en rojo."
-    },
-    {
-      "nivel": "problema",
-      "texto": "La última corrida de «Qué hace cada legislador» (21/12 16:25) terminó con resultado «cancelled». Abrí el enlace y mirá el paso en rojo."
-    },
-    {
       "nivel": "aviso",
       "texto": "Enlace roto en la app (404): https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
     }
   ],
-  "issue": "https://github.com/Fedemdq82/lupa-ciudadana/issues/81",
+  "issue": null,
   "robots": [
     {
       "id": "ingesta",
       "nombre": "Lectura diaria de boletines y Congreso",
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
-      "estado": "problema",
-      "ultima": "2026-12-21T21:38:51Z",
-      "resultado": "cancelled",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50905328429",
+      "estado": "ok",
+      "ultima": "2026-12-21T23:09:49Z",
+      "resultado": "success",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50922035873",
       "proxima": "2026-12-22T11:43:00+00:00",
-      "detalle": "La última corrida de la ingesta (21/12 18:38) terminó con resultado «cancelled». Abrí el enlace y mirá el paso en rojo."
+      "detalle": null
     },
     {
       "id": "compras_nacion",
@@ -49,12 +41,12 @@
       "nombre": "Qué hace cada legislador",
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 10:37 (respaldos 12:51 y 16:23)",
-      "estado": "problema",
-      "ultima": "2026-12-21T19:25:46Z",
-      "resultado": "cancelled",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50880240335",
+      "estado": "ok",
+      "ultima": "2026-12-21T22:45:32Z",
+      "resultado": "success",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50917733165",
       "proxima": "2026-12-22T13:37:00+00:00",
-      "detalle": "La última corrida de «Qué hace cada legislador» (21/12 16:25) terminó con resultado «cancelled». Abrí el enlace y mirá el paso en rojo."
+      "detalle": null
     },
     {
       "id": "guardian",
@@ -62,12 +54,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-21T21:50:10Z",
+      "ultima": "2026-12-21T22:05:35Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50907468876",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50910333979",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-21T22:06:10+00:00"
+  "generado": "2026-12-21T23:11:10+00:00"
 }
