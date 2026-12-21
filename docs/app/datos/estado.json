@@ -7,7 +7,7 @@
   "problemas": [
     {
       "nivel": "problema",
-      "texto": "La última corrida de la ingesta (21/12 17:26) terminó con resultado «cancelled». Abrí el enlace y mirá el paso en rojo."
+      "texto": "La última corrida de la ingesta (21/12 18:38) terminó con resultado «cancelled». Abrí el enlace y mirá el paso en rojo."
     },
     {
       "nivel": "problema",
@@ -34,11 +34,11 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
       "estado": "problema",
-      "ultima": "2026-12-21T20:26:14Z",
+      "ultima": "2026-12-21T21:38:51Z",
       "resultado": "cancelled",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50891492593",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50905328429",
       "proxima": "2026-12-22T11:43:00+00:00",
-      "detalle": "La última corrida de la ingesta (21/12 17:26) terminó con resultado «cancelled». Abrí el enlace y mirá el paso en rojo."
+      "detalle": "La última corrida de la ingesta (21/12 18:38) terminó con resultado «cancelled». Abrí el enlace y mirá el paso en rojo."
     },
     {
       "id": "compras_nacion",
@@ -70,12 +70,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-21T21:18:42Z",
+      "ultima": "2026-12-21T21:38:55Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50901481332",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50905340472",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-21T21:39:27+00:00"
+  "generado": "2026-12-21T21:50:44+00:00"
 }
