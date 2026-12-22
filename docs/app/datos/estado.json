@@ -7,7 +7,7 @@
   "problemas": [
     {
       "nivel": "problema",
-      "texto": "Hay una corrida de la ingesta esperando en la cola desde hace 3 h (desde el 22/12 14:10). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
+      "texto": "Hay una corrida de la ingesta esperando en la cola desde hace 5 h (desde el 22/12 14:10). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
     },
     {
       "nivel": "aviso",
@@ -30,7 +30,7 @@
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51151585777",
       "proxima": "2026-12-23T11:43:00+00:00",
-      "detalle": "Hay una corrida de la ingesta esperando en la cola desde hace 3 h (desde el 22/12 14:10). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
+      "detalle": "Hay una corrida de la ingesta esperando en la cola desde hace 5 h (desde el 22/12 14:10). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
     },
     {
       "id": "compras_nacion",
@@ -62,12 +62,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-22T20:00:07Z",
+      "ultima": "2026-12-22T20:27:09Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51155895199",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51161671568",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-22T20:27:38+00:00"
+  "generado": "2026-12-22T22:23:42+00:00"
 }
