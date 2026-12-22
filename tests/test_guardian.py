@@ -166,3 +166,17 @@ def test_plan_b_si_la_pc_no_responde():
     assert not hace_falta_plan_b([b, en_cola], ahora, CFG, INGESTA_PC)
     # Robots sin plan B (Congreso, compras) nunca.
     assert not hace_falta_plan_b([en_cola], ahora, CFG, {"id": "congreso", "en_pc": True})
+
+
+def test_cancelada_por_turno_no_es_falla():
+    # 21/12: una corrida que esperaba turno fue reemplazada por otra más nueva.
+    ahora = utc(2026, 12, 21, 22, 0)
+    runs = [run(3, utc(2026, 12, 21, 21, 38), conclusion="cancelled"),
+            run(2, utc(2026, 12, 21, 19, 25), status="in_progress", conclusion=None),
+            run(1, utc(2026, 12, 18, 18, 4))]
+    h, _ = revisar_corridas(runs, None, ahora, CFG, INGESTA_PC)
+    assert not [x for x in h if "fallo" in x.clave]
+    assert estado_robot(INGESTA_PC, runs, h, None)["estado"] == "ok"
+    # Una falla de verdad se sigue avisando.
+    h, _ = revisar_corridas([run(4, ahora, conclusion="failure")] + runs, None, ahora, CFG, INGESTA_PC)
+    assert [x for x in h if "fallo" in x.clave]
