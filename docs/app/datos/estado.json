@@ -1,14 +1,10 @@
 {
   "version": 1,
-  "estado": "problema",
+  "estado": "aviso",
   "fecha_datos": "2026-12-22",
   "ultima_ingesta": "2026-12-22T19:42:18+00:00",
   "proxima_programada": "2026-12-23T11:43:00+00:00",
   "problemas": [
-    {
-      "nivel": "problema",
-      "texto": "Hay una corrida de la ingesta esperando en la cola desde hace 5 h (desde el 22/12 14:10). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
-    },
     {
       "nivel": "aviso",
       "texto": "hcdn: omitida. https://www.hcdn.gob.ar/proyectos/buscador/api/v1/proyectos?pagina=1&fecha_desde=2026-12-06&fecha_hasta=2026-12-22 solo acepta conexiones desde Argentina. Correr la ingesta desde una máquina en Argentina; si la PC tiene una VPN prendida, apagarla (con VPN el sitio también rechaza)."
@@ -18,19 +14,19 @@
       "texto": "Enlace roto en la app (404): https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
     }
   ],
-  "issue": "https://github.com/Fedemdq82/lupa-ciudadana/issues/83",
+  "issue": null,
   "robots": [
     {
       "id": "ingesta",
       "nombre": "Lectura diaria de boletines y Congreso",
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
-      "estado": "problema",
+      "estado": "ok",
       "ultima": "2026-12-22T19:39:27Z",
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51151585777",
       "proxima": "2026-12-23T11:43:00+00:00",
-      "detalle": "Hay una corrida de la ingesta esperando en la cola desde hace 5 h (desde el 22/12 14:10). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
+      "detalle": "hcdn: omitida. https://www.hcdn.gob.ar/proyectos/buscador/api/v1/proyectos?pagina=1&fecha_desde=2026-12-06&fecha_hasta=2026-12-22 solo acepta conexiones desde Argentina. Correr la ingesta desde una máquina en Argentina; si la PC tiene una VPN prendida, apagarla (con VPN el sitio también rechaza)."
     },
     {
       "id": "compras_nacion",
@@ -62,12 +58,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-22T22:23:10Z",
+      "ultima": "2026-12-22T22:32:14Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51185532063",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51187283130",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-22T22:32:44+00:00"
+  "generado": "2026-12-22T23:54:53+00:00"
 }
