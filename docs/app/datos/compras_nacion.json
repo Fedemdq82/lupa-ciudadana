@@ -4,7 +4,7 @@
  "anio": 2026,
  "fuente": "https://www.boletinoficial.gob.ar/seccion/tercera",
  "desde": "2026-11-02",
- "buscado": "2026-12-21",
+ "buscado": "2026-12-22",
  "pareto": 0.8,
  "total_ars": 4460175507.9,
  "por_rubro": [
@@ -1356,6 +1356,14 @@
    "objeto": "Sin descripción en el aviso",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422572/20261221",
    "fecha_boletin": "21/12/2026"
+  },
+  {
+   "id": "bo3-2422683",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL ADUANERA RÍO COLORADO",
+   "procedimiento": "Licitación Pública 28/26",
+   "objeto": "Tareas de demolición de la antigua casa habitación y ejecución de estacionamiento con cocheras para la guarda de vehículos oficiales en el predio del edificio histórico, sede de la Aduana de Bahía Blanca – DI RARC. Adjudicada: GALAK WASSERMAN S.A. CUIT 30-62326922-8",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422683/20261222",
+   "fecha_boletin": "22/12/2026"
   }
  ]
 }
