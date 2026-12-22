@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352231",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:41:12+00:00",
+  "descargado": "2026-12-22T23:52:40+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352231.html.gz",
-    "sha256": "ae2d556a5d20f01c262089295b38ea7376548e411f0f105a3a1454d6f1882d37",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352231.html.gz",
+    "sha256": "8d951d24e1b06a70ea28e03b47161ce58be8fd77f88464db3809659a7bfd8aaa",
     "bytes": 60878
   },
   "texto_sha256": "3cf5718fead69c319fa0f47ac976a69c3002e5089e68b99bf9544e4b824b283b",
@@ -36,6 +36,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "Disposición 1206/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárese homologado el acuerdo obrante en el documento N° IF-2024-132904620-APN-DGDTEYSS#MCH del Expediente N° EX-2024-132898060- -APN-DGDTEYSS#MCH celebrado…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

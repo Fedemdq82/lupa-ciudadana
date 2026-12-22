@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2133-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de declaración que expresa beneplacito por el 149° aniversario de la fundacion de resistencia, capital de la prov. del chaco, el 2 de febrero de 2027.",
+  "fecha": "2026-12-17",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2133.26/S/PD",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2133-S-2026 (declaración)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SCHNEIDER: PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLACITO POR EL 149° ANIVERSARIO DE LA FUNDACION DE RESISTENCIA, CAPITAL DE LA PROV. DEL CHACO, EL 2 DE FEBRERO DE 2027.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2133-S-2026",
+    "tipo_proyecto": "PD",
+    "autor": "SCHNEIDER",
+    "exp_hcd": null
+  },
+  "id": "senado--2133-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T23:53:29+00:00",
+  "estado": "descargado"
+}

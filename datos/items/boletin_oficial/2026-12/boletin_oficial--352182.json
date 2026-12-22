@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352182",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:23+00:00",
+  "descargado": "2026-12-22T23:51:10+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352182.html.gz",
-    "sha256": "23934d32d681044f622e9c0a7d36756e488ad7b7aeaf3e8c2bc5c50d3d1eb615",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352182.html.gz",
+    "sha256": "774349c89421cb00f0e9ba70149b79d9a2ae90ce23a8cfa6ed790ae9b3107cfe",
     "bytes": 59979
   },
   "texto_sha256": "7a0d8b9a2a19cf32ded41246bf5a780de6b2186e6823c3deb0bd0b7733d3c424",
@@ -36,6 +36,6 @@
     "regla": "prorrogase.*designaci|prorroganse.*designaci|prorrogar.*designaci",
     "decidio": "reglas",
     "resumen": "Resolución 1295/2026 (MINISTERIO DE SEGURIDAD NACIONAL): Prorrógase con carácter transitorio, a partir del 1° de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles desde el dictado de la presente…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

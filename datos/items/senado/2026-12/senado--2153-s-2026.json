@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2153-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de comunicación que solicita intervencion en la articulacion con el gobierno de la prov. del chaco y municipios afectados a fin de atender la emergencia hidrica.",
+  "fecha": "2026-12-22",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2153.26/S/PC",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2153-S-2026 (comunicación)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "CAPITANICH: PROYECTO DE COMUNICACIÓN QUE SOLICITA INTERVENCION EN LA ARTICULACION CON EL GOBIERNO DE LA PROV. DEL CHACO Y MUNICIPIOS AFECTADOS A FIN DE ATENDER LA EMERGENCIA HIDRICA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2153-S-2026",
+    "tipo_proyecto": "PC",
+    "autor": "CAPITANICH",
+    "exp_hcd": null
+  },
+  "id": "senado--2153-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T23:53:26+00:00",
+  "estado": "descargado"
+}

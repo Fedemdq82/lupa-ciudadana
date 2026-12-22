@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352166",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:07+00:00",
+  "descargado": "2026-12-22T23:50:52+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352166.html.gz",
-    "sha256": "7226eb79d151cfa73cba9d39d0878eeb136da6169f3041f23ba5a05f10a4e993",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352166.html.gz",
+    "sha256": "5b7b2d7522e06e7d93755a941c9d79983e12686c1f5a73ae643a8d6af758c9cb",
     "bytes": 58932
   },
   "texto_sha256": "066b158180acdd5a548ff9eef535aca100a53db1e7406ddd4b24c8416e6db86b",
@@ -36,6 +36,6 @@
     "regla": "prorrogase.*designaci|prorroganse.*designaci|prorrogar.*designaci",
     "decidio": "reglas",
     "resumen": "Resolución 488/2026 (MINISTERIO DE CAPITAL HUMANO): Prorrógase, a partir del 23 de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria del Abogado Cristian Emanuel…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352211",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:52+00:00",
+  "descargado": "2026-12-22T23:51:46+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352211.html.gz",
-    "sha256": "5a30b70082def3b0566bdbeaa045d6b33a98074df4e4077687a84bb545a981d5",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352211.html.gz",
+    "sha256": "b9841cef5a01dbbfd39f6bd4c3a6b61d9cd6478ce793b133f4d455ad06407e15",
     "bytes": 55140
   },
   "texto_sha256": "6a1f2efe1e7374ce6c60ea932155585e14056561a82d87115d63d3c755dcf947",
@@ -36,6 +36,6 @@
     "regla": "rubro: avisos oficiales",
     "decidio": "reglas",
     "resumen": "Comunicación \"B\" 13277/2026 (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): Comunicación \"B\" 13277/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

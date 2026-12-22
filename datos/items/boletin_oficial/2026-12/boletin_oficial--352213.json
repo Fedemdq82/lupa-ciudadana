@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352213",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:54+00:00",
+  "descargado": "2026-12-22T23:51:50+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352213.html.gz",
-    "sha256": "4e2736ccda7171ada75c56f640249eec5a02f696a718a0f046eb0949a4d25f52",
-    "bytes": 54819
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352213.html.gz",
+    "sha256": "20d970970642ec904a3396ba21baa5cd6a26a02dfc0131f3e0b99c99852f244e",
+    "bytes": 53260
   },
   "texto_sha256": "2815e17bd8132be7f24940a5f8433d705a4d36b3f89dfa339b9375ccd898feee",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "rubro: avisos oficiales",
     "decidio": "reglas",
     "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA JUJUY): Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA JUJUY",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

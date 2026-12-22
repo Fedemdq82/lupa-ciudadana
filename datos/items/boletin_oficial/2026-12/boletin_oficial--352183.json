@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352183",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:24+00:00",
+  "descargado": "2026-12-22T23:51:11+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352183.html.gz",
-    "sha256": "7394e80278cfa254208ccbaee067e7ea346bcba34d840c949ab5de48d33b0069",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352183.html.gz",
+    "sha256": "00e8bba4a04b4bfdf3268a11fe6c2e4c4b97c4d5e85a94ab4b9b8d7337974c44",
     "bytes": 58029
   },
   "texto_sha256": "7404b8cf6c7f465ec5218394ca807f2a75d37193c7c83b3f5468a0b1e6a2d660",
@@ -36,6 +36,6 @@
     "regla": "dase por prorrogad.*designaci|danse por prorrogad.*designaci",
     "decidio": "reglas",
     "resumen": "Resolución 1303/2026 (MINISTERIO DE SEGURIDAD NACIONAL): Dase por prorrogada, a partir del 4 de abril de 2025 y hasta el 31 de julio de 2025, la designación con carácter transitorio en la Planta Permanente de la DIRE…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

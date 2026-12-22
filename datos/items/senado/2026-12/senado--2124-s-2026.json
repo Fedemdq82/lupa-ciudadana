@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2124-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de ley de derecho a la consulta en materia ambiental.",
+  "fecha": "2026-12-16",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2124.26/S/PL",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2124-S-2026 (ley)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "MARKS: PROYECTO DE LEY DE DERECHO A LA CONSULTA EN MATERIA AMBIENTAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2124-S-2026",
+    "tipo_proyecto": "PL",
+    "autor": "MARKS",
+    "exp_hcd": null
+  },
+  "id": "senado--2124-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T23:53:30+00:00",
+  "estado": "descargado"
+}

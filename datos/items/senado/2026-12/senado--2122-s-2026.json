@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2122-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de comunicación que solicita en articulacion con el bcra, impulsar mecanismos de alivio y renegociacion de deudas de consumo para personas y familias sobreendeudadas y otras cuestiones conexas.",
+  "fecha": "2026-12-16",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2122.26/S/PC",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2122-S-2026 (comunicación)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "BAHL: PROYECTO DE COMUNICACIÓN QUE SOLICITA EN ARTICULACION CON EL BCRA, IMPULSAR MECANISMOS DE ALIVIO Y RENEGOCIACION DE DEUDAS DE CONSUMO PARA PERSONAS Y FAMILIAS SOBREENDEUDADAS Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2122-S-2026",
+    "tipo_proyecto": "PC",
+    "autor": "BAHL",
+    "exp_hcd": null
+  },
+  "id": "senado--2122-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T23:53:30+00:00",
+  "estado": "descargado"
+}

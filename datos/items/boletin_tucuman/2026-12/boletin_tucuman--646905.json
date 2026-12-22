@@ -25,9 +25,9 @@
   },
   "id": "boletin_tucuman--646905",
   "jurisdiccion_clave": "provincial/tucuman",
-  "descargado": "2026-12-22T19:41:47+00:00",
+  "descargado": "2026-12-22T23:53:56+00:00",
   "original": {
-    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646905.html.gz",
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646905.html.gz",
     "sha256": "a8a05d251d2a559b2638fcf338cfae3e695ab4ea6af2ad2f4743849d2c82f302",
     "bytes": 6067
   },
@@ -38,6 +38,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "ACUERDO N° 31/ (TFA) del 15/12/2026: inciso 7 de la Ley 5121 (t.v.), el Presidente del Tribunal Fiscal de Apelación cuenta con facultades para fijar las ferias en concordancia con las del Poder Ju…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:50+00:00"
   }
 }

@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2151-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de comunicación que solicita informe sobre el procedimiento de adquisicion de la aeronave embraer erj-140lr, adjudicada a regional one inc, en el marco de una licitacion publica en el exterior.",
+  "fecha": "2026-12-22",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2151.26/S/PC",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2151-S-2026 (comunicación)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "CAPITANICH: PROYECTO DE COMUNICACIÓN QUE SOLICITA INFORME SOBRE EL PROCEDIMIENTO DE ADQUISICION DE LA AERONAVE EMBRAER ERJ-140LR, ADJUDICADA A REGIONAL ONE INC, EN EL MARCO DE UNA LICITACION PUBLICA EN EL EXTERIOR.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2151-S-2026",
+    "tipo_proyecto": "PC",
+    "autor": "CAPITANICH",
+    "exp_hcd": null
+  },
+  "id": "senado--2151-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T23:53:26+00:00",
+  "estado": "descargado"
+}

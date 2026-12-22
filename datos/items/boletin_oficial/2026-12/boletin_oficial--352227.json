@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352227",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:41:08+00:00",
+  "descargado": "2026-12-22T23:52:28+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352227.html.gz",
-    "sha256": "770d0915fb9f2625192919e1a4fa078cbf731dfcc46d9f4f1087c189a6fab36c",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352227.html.gz",
+    "sha256": "32690fd25810243c14e916b8a2a3ca872a1cb41aca2817850f7a9320be9765eb",
     "bytes": 59479
   },
   "texto_sha256": "f3a63f1d0a487821206461723b329a50656c91264c7303fdd671b91a9094bc80",
@@ -36,6 +36,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "Disposición 1210/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Decláranse homologados el acuerdo y la adenda del mismo celebrados entre la empresa ACRILAB SOCIEDAD ANONIMA, por la parte empleadora, y el SINDICATO DE TRABAJ…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

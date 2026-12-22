@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352168",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:09+00:00",
+  "descargado": "2026-12-22T23:50:55+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352168.html.gz",
-    "sha256": "675078cdd41670e37b4767a5f911b507748a047bacf47b27974ab05a76d26537",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352168.html.gz",
+    "sha256": "8bdf6987359e30557d33de0b9ff7692f27a1f5ebfe74b8f73bd29186d69a981f",
     "bytes": 60809
   },
   "texto_sha256": "3416e616b96eb4e082e06032b8cbe7f1ea0036843e9df9cd0655f787531dcafd",
@@ -36,6 +36,6 @@
     "regla": "prorrogase.*designaci|prorroganse.*designaci|prorrogar.*designaci",
     "decidio": "reglas",
     "resumen": "Resolución 490/2026 (MINISTERIO DE CAPITAL HUMANO): Prorróganse, a partir de las fechas que en cada caso se indican y por el término de CIENTO OCHENTA (180) días hábiles, las designaciones transitorias de las pe…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

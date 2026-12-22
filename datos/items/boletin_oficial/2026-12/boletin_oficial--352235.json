@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352235",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:41:16+00:00",
+  "descargado": "2026-12-22T23:52:53+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352235.html.gz",
-    "sha256": "7562ba83027358895de035ea582fc77474795ee5c736eb9dcba1ea14603246e3",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352235.html.gz",
+    "sha256": "99c247c91eb89d6e2496b749108e2254802e489051b93284c204e58d2c507a99",
     "bytes": 59580
   },
   "texto_sha256": "bca1caa536e701c782edf01999d8912fc50b6312774241cd1c8c90effe121966",
@@ -36,6 +36,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "Disposición 1204/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárense homologados el acuerdo y anexos, celebrados entre la UNION ARGENTINA DE TRABAJADORES RURALES Y ESTIBADORES, por la parte sindical, y la CONFEDERACIO…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

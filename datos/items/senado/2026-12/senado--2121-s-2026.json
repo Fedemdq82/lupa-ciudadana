@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2121-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de comunicación que solicita informe sobre la operación de transferencia del control accionario de las firmas sociedad minera argentina s.a. y luncay s.a. y otras cuestiones conexas.",
+  "fecha": "2026-12-16",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2121.26/S/PC",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2121-S-2026 (comunicación)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "FERNANDEZ SAGASTI: PROYECTO DE COMUNICACIÓN QUE SOLICITA INFORME SOBRE LA OPERACIÓN DE TRANSFERENCIA DEL CONTROL ACCIONARIO DE LAS FIRMAS SOCIEDAD MINERA ARGENTINA S.A. Y LUNCAY S.A. Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2121-S-2026",
+    "tipo_proyecto": "PC",
+    "autor": "FERNANDEZ SAGASTI",
+    "exp_hcd": null
+  },
+  "id": "senado--2121-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T23:53:30+00:00",
+  "estado": "descargado"
+}

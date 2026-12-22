@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352173",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:14+00:00",
+  "descargado": "2026-12-22T23:50:59+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352173.html.gz",
-    "sha256": "74e1b4ef9309a1bbb28ae0a841082f2c83a218f0adc59c0dcbeb0f20f3a15a0c",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352173.html.gz",
+    "sha256": "cc4c2a68bc9ffb5eb81bc751081fa9cac84c9b49746353ecee72874743d60fb4",
     "bytes": 60940
   },
   "texto_sha256": "1bdd318968394e3317b70b69d9bf4d6ead268fb35afc2beeee3dd983f3748e76",
@@ -36,6 +36,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "Resolución 270/2026 (MINISTERIO DE ECONOMÍA - SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA): Autorízase la comercialización para el uso propuesto del virus recombinante vHVT522 presente en la vacuna Vaxxitek ® HVT+IBD+H5, desarrollado para producir una…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

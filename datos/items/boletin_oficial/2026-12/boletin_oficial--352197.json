@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352197",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:38+00:00",
+  "descargado": "2026-12-22T23:51:28+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352197.html.gz",
-    "sha256": "26a4e7774cb45745ba8eebcb97b4e9d984f017b81ce926d66702c85cb4c6bd3b",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352197.html.gz",
+    "sha256": "9320309b272fe4b4945589aa18fcce662c2a9b1b32758cf174a49a6dd83ef0b9",
     "bytes": 60456
   },
   "texto_sha256": "12f6bde11b0feb3a8ea025d6b7d08d47a7fd802dfc21dae1234774d393532f30",
@@ -36,6 +36,6 @@
     "regla": "dase por designad|danse por designad|dese por designad",
     "decidio": "reglas",
     "resumen": "Disposición 552/2026 (MINISTERIO DE JUSTICIA - SUBSECRETARÍA DE GESTIÓN ADMINISTRATIVA): Dase por designada transitoriamente, a partir del 1 de julio de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, a la señora Lucía Ayelén SOLDANI (D…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352239",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:41:20+00:00",
+  "descargado": "2026-12-22T23:53:03+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352239.html.gz",
-    "sha256": "78ad4e12ffc0da6f4158e4688cc463c6760300b784ec40fee4600e3f96e279ab",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352239.html.gz",
+    "sha256": "94d18cc7dbe036a1dad4a16f8a72bbcc25cc52f9b3e10f0dc3be71d495107ce1",
     "bytes": 54298
   },
   "texto_sha256": "31fed32dd8bad76277d4be45cbb6539d17acba21dbdf642746e4ae2947ad52ec",
@@ -36,6 +36,6 @@
     "regla": "rubro: avisos oficiales",
     "decidio": "reglas",
     "resumen": "Aviso Oficial (SUPERINTENDENCIA DE RIESGOS DEL TRABAJO): Aviso Oficial - SUPERINTENDENCIA DE RIESGOS DEL TRABAJO",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:50+00:00"
   }
 }

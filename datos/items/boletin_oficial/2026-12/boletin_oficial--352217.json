@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352217",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:58+00:00",
+  "descargado": "2026-12-22T23:51:57+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352217.html.gz",
-    "sha256": "3703bbc0a3863ba9c956c91e7d2853ed5f28a38910ab870dd72088af10f784e5",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352217.html.gz",
+    "sha256": "ac75ba351875215813a36828eeb918326500de7c6a846a81ce46acafd6d25389",
     "bytes": 55166
   },
   "texto_sha256": "92332f83d86ae22ab2b8c5211b40db25a0e4ef9585af6c5aa074a7fef14c49c7",
@@ -36,6 +36,6 @@
     "regla": "rubro: avisos oficiales",
     "decidio": "reglas",
     "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PARANÁ): del Código Aduanero, NOTIFICA a los imputados seguidamente referenciados que, en el marco de los sumarios contenciosos aduaneros indicados, se ha resuelto CORR…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

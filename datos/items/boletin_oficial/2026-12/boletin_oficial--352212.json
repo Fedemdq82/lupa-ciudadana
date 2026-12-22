@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352212",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:53+00:00",
+  "descargado": "2026-12-22T23:51:48+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352212.html.gz",
-    "sha256": "b65e61a8708ae625103b4c504c05efe3c45a4f0d2a0d2cab3a1519bd00fd41d0",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352212.html.gz",
+    "sha256": "73fd05438c945d0b826a46f723811cdddb847d295e94135509d9d46e31cf6fc5",
     "bytes": 54571
   },
   "texto_sha256": "0f71191b83d97dccee6439fa5eed7edc1f1510387671fdca302d4082ddb6fcb5",
@@ -36,6 +36,6 @@
     "regla": "rubro: avisos oficiales",
     "decidio": "reglas",
     "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA JUJUY): del Código Aduanero, se procede a NOTIFICAR a las personas seguidamente indicadas, que en el marco de las denuncias que se tramitan ante esta División Aduana p…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

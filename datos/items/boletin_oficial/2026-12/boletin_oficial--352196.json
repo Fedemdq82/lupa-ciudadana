@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352196",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:37+00:00",
+  "descargado": "2026-12-22T23:51:27+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352196.html.gz",
-    "sha256": "8eff0fc0dfe016ff8bc93c681e530abfeade58a012babdd676aca53484bae091",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352196.html.gz",
+    "sha256": "e7d8065ab1b9f328831ec9b53b2b2d346cae812473fdf05c35618fb2b6030915",
     "bytes": 61612
   },
   "texto_sha256": "581200589bc873d284e91fd9b4dbc0327a9065629d4241dbd57ec45713a2ce0f",
@@ -36,6 +36,6 @@
     "regla": "dase por prorrogad.*designaci|danse por prorrogad.*designaci",
     "decidio": "reglas",
     "resumen": "Disposición 551/2026 (MINISTERIO DE JUSTICIA - SUBSECRETARÍA DE GESTIÓN ADMINISTRATIVA): Danse por prorrogadas las designaciones transitorias de los agentes que se detallan en el Anexo I (IF-2026-108422124-APN-DARRHH#MJ) que forma parte integrante…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

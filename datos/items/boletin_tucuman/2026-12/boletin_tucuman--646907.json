@@ -25,9 +25,9 @@
   },
   "id": "boletin_tucuman--646907",
   "jurisdiccion_clave": "provincial/tucuman",
-  "descargado": "2026-12-22T19:41:58+00:00",
+  "descargado": "2026-12-22T23:54:09+00:00",
   "original": {
-    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646907.html.gz",
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646907.html.gz",
     "sha256": "991b2d61f69535b95b03986040b5823ec46b96d2b4dde19713eb74dfc6c90ce7",
     "bytes": 11589
   },
@@ -38,6 +38,6 @@
     "regla": "declarase clausurada|archivense las actuaciones|archivese|sobreseese|sobreseer",
     "decidio": "reglas",
     "resumen": "Decreto 3049/7 (SES): Declárase clausurada la investigación administrativa llevada adelante al Suboficial Mayor Raúl Andrés Brizuela, DNI N° 17.452.870, por las causales señaladas e…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:50+00:00"
   }
 }

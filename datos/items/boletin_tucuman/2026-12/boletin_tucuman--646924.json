@@ -25,9 +25,9 @@
   },
   "id": "boletin_tucuman--646924",
   "jurisdiccion_clave": "provincial/tucuman",
-  "descargado": "2026-12-22T19:42:14+00:00",
+  "descargado": "2026-12-22T23:54:29+00:00",
   "original": {
-    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646924.html.gz",
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646924.html.gz",
     "sha256": "097c420b082dfadbc56623d021ac5c142929cb1daee64aa3f1977b731b56477b",
     "bytes": 6452
   },
@@ -38,6 +38,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "Decreto 3207/1: Declárase asueto administrativo los días 23 y 30 de diciembre de 2026, a partir de las 12:00 horas, para la Administración Pública Provincial Centralizada y Co…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:50+00:00"
   }
 }

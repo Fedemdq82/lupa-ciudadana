@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2129-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de declaración que expresa beneplácito y reconoce a la municipalidad de 25 de mayo, prov. de la pampa, por el proceso de formacion y fortalecimiento institucional en el marco del programa de entretenimiento para una gestion eficiente de la red de innovacion local (ril), y otras cue",
+  "fecha": "2026-12-16",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2129.26/S/PD",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2129-S-2026 (declaración)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "HUALA: PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLÁCITO Y RECONOCE A LA MUNICIPALIDAD DE 25 DE MAYO, PROV. DE LA PAMPA, POR EL PROCESO DE FORMACION Y FORTALECIMIENTO INSTITUCIONAL EN EL MARCO DEL PROGRAMA DE ENTRETENIMIENTO PARA UNA GESTION EFICIENTE DE LA RED DE INNOVACION LOCAL (RIL), Y OTRAS CUE",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2129-S-2026",
+    "tipo_proyecto": "PD",
+    "autor": "HUALA",
+    "exp_hcd": null
+  },
+  "id": "senado--2129-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T23:53:30+00:00",
+  "estado": "descargado"
+}

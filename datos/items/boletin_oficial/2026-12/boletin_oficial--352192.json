@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352192",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:33+00:00",
+  "descargado": "2026-12-22T23:51:22+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352192.html.gz",
-    "sha256": "486a012a1e24d5ab5e66070bd69e358d49638c4c291cf44089de95c9acae484e",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352192.html.gz",
+    "sha256": "131302d71a3a80ac0bbfe57c53c2f42ced97f5f98824fadace574dab9416b8f2",
     "bytes": 55063
   },
   "texto_sha256": "f7cc0abcd016884f0cbf2026492102189a5249373a1687ad2afa1aba6841e612",
@@ -36,6 +36,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "Disposición 172/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO): Dar por finalizadas y asignadas las funciones de la persona que a continuación se detalla, en el carácter y en la Unidad de Estructura que se indica: NOMBRES Y…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

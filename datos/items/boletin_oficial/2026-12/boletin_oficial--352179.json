@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352179",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:20+00:00",
+  "descargado": "2026-12-22T23:51:05+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352179.html.gz",
-    "sha256": "750548af2be654b7c826382b45583faf4ac0a4d7d7fc663cc122a6300d091c4c",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352179.html.gz",
+    "sha256": "a0ee9a34acfedff93753988d751669e8bbfafdda14d4681eee8aadfb9ec5755c",
     "bytes": 56951
   },
   "texto_sha256": "0f86b70afe22b710449251f31a758b0fdf6466672f66754c75528e304eb326b4",
@@ -36,6 +36,6 @@
     "regla": "dase por designad|danse por designad|dese por designad",
     "decidio": "reglas",
     "resumen": "Resolución 1916/2026 (MINISTERIO DE SALUD): Dase por designada con carácter transitorio, a partir 1° de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, a la doctora Roxana Andrea…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

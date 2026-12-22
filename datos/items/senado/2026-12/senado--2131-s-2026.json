@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2131-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de declaración que repudia la condena a prisión del ciudadano argentino germán darío giuliani, en la rep. bolivariana de venezuela, y otras cuestiones conexas.",
+  "fecha": "2026-12-16",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2131.26/S/PD",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2131-S-2026 (declaración)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "BULLRICH Y OTROS: PROYECTO DE DECLARACIÓN QUE REPUDIA LA CONDENA A PRISIÓN DEL CIUDADANO ARGENTINO GERMÁN DARÍO GIULIANI, EN LA REP. BOLIVARIANA DE VENEZUELA, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2131-S-2026",
+    "tipo_proyecto": "PD",
+    "autor": "BULLRICH Y OTROS",
+    "exp_hcd": null
+  },
+  "id": "senado--2131-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T23:53:29+00:00",
+  "estado": "descargado"
+}

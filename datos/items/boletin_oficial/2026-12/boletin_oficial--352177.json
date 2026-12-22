@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352177",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:18+00:00",
+  "descargado": "2026-12-22T23:51:03+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352177.html.gz",
-    "sha256": "4b6bdea0ed91cd0427ba83d1f40d245e1d285d25b525f0ca2481bc11c2e4668d",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352177.html.gz",
+    "sha256": "332131513d963b264f6badf7d2082edec6d469d78aff9abbdc33cc193761c4e6",
     "bytes": 58705
   },
   "texto_sha256": "62ac48f5d2562933525d7fbabfe4c4fcef27c36c7d4d0634d4e98b3cb3a5fa77",
@@ -36,6 +36,6 @@
     "regla": "prorrogase.*designaci|prorroganse.*designaci|prorrogar.*designaci",
     "decidio": "reglas",
     "resumen": "Resolución 1911/2026 (MINISTERIO DE SALUD): Prorrógase a partir del 22 de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria de la licenciada Andrea Paula…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

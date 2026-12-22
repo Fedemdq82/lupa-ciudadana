@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352226",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:41:07+00:00",
+  "descargado": "2026-12-22T23:52:25+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352226.html.gz",
-    "sha256": "e9bcb9e48988dad90de9618ee9bda27be4ffaf05af2b5a654c027f4ddd045846",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352226.html.gz",
+    "sha256": "d819d20e1cf7c398e84400e545088adaedee267896a042ba0c545d1abc939509",
     "bytes": 58728
   },
   "texto_sha256": "72da171270e511d03115b9f95b83b1f3fb0f30bcad4131ff3d062814075d4fb8",
@@ -36,6 +36,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "Disposición 1211/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Procédase al registro del acuerdo obrante en el documento Nº RE-2026-79701724-APN-CGDTEYS#MCH del Expediente Nº EX-2026-79701881- -APN-CGDTEYS#MCH celebrado en…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

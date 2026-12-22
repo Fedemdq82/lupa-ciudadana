@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352180",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:21+00:00",
+  "descargado": "2026-12-22T23:51:06+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352180.html.gz",
-    "sha256": "2db7ac228d765e60364a89c67c7bf3d4d8fe285ff856e3bcfaf0fa71fab28d9f",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352180.html.gz",
+    "sha256": "734ffae23b884ac556585068ecf771f2e5186ed433b75409d379ffab3dc72d5e",
     "bytes": 56821
   },
   "texto_sha256": "7f5aedea0cf7a907a97a80c1b43a9d4e33fd876ea287493c7316d3e398d8bd41",
@@ -36,6 +36,6 @@
     "regla": "designase|designanse|designese|designar\\b",
     "decidio": "reglas",
     "resumen": "Resolución 1917/2026 (MINISTERIO DE SALUD): Desígnase con carácter transitorio, a partir del 1° de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, a la Mg. Paula Vanesa SANZ (D.N…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352232",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:41:13+00:00",
+  "descargado": "2026-12-22T23:52:46+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352232.html.gz",
-    "sha256": "d7346b94392a68fbf3db5d4e06ed94de0922a368ed0ae676d493e5d21442ce25",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352232.html.gz",
+    "sha256": "3a3d6df423b18b654dad44e1bc470a1c4b292f14e81b76b1ddbdcee83f6a389b",
     "bytes": 59773
   },
   "texto_sha256": "125617e18a4b054ed60aa31c3c7bc76530251b9356274cb148735dfd6cd7d9b4",
@@ -36,6 +36,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "Disposición 1201/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárense homologados el acuerdo y escalas salariales obrantes en el documento Nº RE-2025-116331873-APN-DGDTEYSS#MCH del Expediente Nº EX-2025-116334343- -APN…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352221",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:41:02+00:00",
+  "descargado": "2026-12-22T23:52:05+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352221.html.gz",
-    "sha256": "199fd4b922c901507339dc31c15450f0437af7d527bc77811357f53c758c0506",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352221.html.gz",
+    "sha256": "780ccb7d55befa06c04a0c692c15888e6762d4bdbbdec37a06e8166f23e3f130",
     "bytes": 53994
   },
   "texto_sha256": "a23357d87093ab845f8f4f7f25ffc5cbf7cfe009e23c6247fc392df6474c1d2a",
@@ -36,6 +36,6 @@
     "regla": "rubro: avisos oficiales",
     "decidio": "reglas",
     "resumen": "Aviso Oficial (GENDARMERÍA NACIONAL ARGENTINA): del Anexo IV, de la Ley 26.394 por la siguiente causal: “HABERSE ACREDITADO EN EL MARCO DE LA INSTRUCCIÓN DISCIPLINARIA NRO. 01/26, EXPEDIENTE ELECTRÓNICO EX-2…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

@@ -25,9 +25,9 @@
   },
   "id": "boletin_tucuman--646895",
   "jurisdiccion_clave": "provincial/tucuman",
-  "descargado": "2026-12-22T19:41:51+00:00",
+  "descargado": "2026-12-22T23:54:01+00:00",
   "original": {
-    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646895.html.gz",
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646895.html.gz",
     "sha256": "1f32aceae00325dd0bdb144dd82ac35b120177b4bad9c5c05923b2f6131e12ec",
     "bytes": 5274
   },
@@ -38,6 +38,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "Decreto 2999/1: Queda nuevamente en posesión del Poder Ejecutivo de la Provincia, su Titular, C.P.N. Osvaldo Francisco Jaldo.",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:50+00:00"
   }
 }

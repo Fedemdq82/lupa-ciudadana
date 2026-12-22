@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2130-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de declaración que expresa beneplácito y reconoce al patinador pampeano ignacio gutierrez, por la obtención del noveno puesto mundial en la disciplina de patinaje artistico, en la cdad. de asunción, rep. del paraguay, entre el 2 y 18 de octubre de 2026.",
+  "fecha": "2026-12-16",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2130.26/S/PD",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2130-S-2026 (declaración)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "HUALA: PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLÁCITO Y RECONOCE AL PATINADOR PAMPEANO IGNACIO GUTIERREZ, POR LA OBTENCIÓN DEL NOVENO PUESTO MUNDIAL EN LA DISCIPLINA DE PATINAJE ARTISTICO, EN LA CDAD. DE ASUNCIÓN, REP. DEL PARAGUAY, ENTRE EL 2 Y 18 DE OCTUBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2130-S-2026",
+    "tipo_proyecto": "PD",
+    "autor": "HUALA",
+    "exp_hcd": null
+  },
+  "id": "senado--2130-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T23:53:29+00:00",
+  "estado": "descargado"
+}

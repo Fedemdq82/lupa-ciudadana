@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2118-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de declaración que expresa beneplácito por la selección de los docentes gabriela büttner y sebastian muñoz entre los 50 finalistas del global teacher prize 2027, otorgado por la fundación varkey y la unesco.",
+  "fecha": "2026-12-14",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2118.26/S/PD",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2118-S-2026 (declaración)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "ROJAS DECUT: PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLÁCITO POR LA SELECCIÓN DE LOS DOCENTES GABRIELA BÜTTNER Y SEBASTIAN MUÑOZ ENTRE LOS 50 FINALISTAS DEL GLOBAL TEACHER PRIZE 2027, OTORGADO POR LA FUNDACIÓN VARKEY Y LA UNESCO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2118-S-2026",
+    "tipo_proyecto": "PD",
+    "autor": "ROJAS DECUT",
+    "exp_hcd": null
+  },
+  "id": "senado--2118-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T23:53:31+00:00",
+  "estado": "descargado"
+}

@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352172",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:13+00:00",
+  "descargado": "2026-12-22T23:50:58+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352172.html.gz",
-    "sha256": "82e3e5cf6fe39a294c258b5662207aa822e6f102fa490220ec511cf8fcdac939",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352172.html.gz",
+    "sha256": "a579c2be8dc64b4db1ab81988e0209754540346a4fbc1f041850214211308a63",
     "bytes": 59165
   },
   "texto_sha256": "78bef64853c168a0f6800e3c370915e54739392580c290af1d68ff0855e5c531",
@@ -36,6 +36,6 @@
     "regla": "dase por designad|danse por designad|dese por designad",
     "decidio": "reglas",
     "resumen": "Resolución 134/2026 (MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO): Dase por designada transitoriamente, a partir del 1° de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, a la contadora LUGONES, Marina…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

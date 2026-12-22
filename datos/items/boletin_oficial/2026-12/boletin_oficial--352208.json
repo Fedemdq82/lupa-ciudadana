@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352208",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:49+00:00",
+  "descargado": "2026-12-22T23:51:42+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352208.html.gz",
-    "sha256": "2764f45bd7ab2b709c0156c8f9039d381965d63596d3edd7a161556aba889670",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352208.html.gz",
+    "sha256": "bffa7afdaf7d486199554231cc62b2ae5649acec152861680a25eafbd843908c",
     "bytes": 53709
   },
   "texto_sha256": "29fdd35b7f83bed65200b5e62b3b8cf579e437c98492e778adebb898e398e823",
@@ -36,6 +36,6 @@
     "regla": "rubro: concursos oficiales",
     "decidio": "reglas",
     "resumen": "Concurso Oficial (UNIVERSIDAD NACIONAL DE LA PAMPA - FACULTAD DE CIENCIAS HUMANAS): Concurso Oficial - UNIVERSIDAD NACIONAL DE LA PAMPA - FACULTAD DE CIENCIAS HUMANAS",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

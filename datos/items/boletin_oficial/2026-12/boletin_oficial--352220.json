@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352220",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:41:01+00:00",
+  "descargado": "2026-12-22T23:52:02+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352220.html.gz",
-    "sha256": "7b2fd15dfaee21e06d9388a3a6c298884dd567a13f9e7d3f91084d29f0ed0f28",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352220.html.gz",
+    "sha256": "9b292a1025e8a67b750d1c5d47de3a30ee054fc257f2e273ea1d9c77cb08ac8f",
     "bytes": 52691
   },
   "texto_sha256": "d597f7e13082c57c787e78fae7d9504714654ef2f4f55390eeeacff3fd4dcbc6",
@@ -36,6 +36,6 @@
     "regla": "rechazase|rechazanse|rechazar\\b|recurso\\b",
     "decidio": "reglas",
     "resumen": "Aviso Oficial (GENDARMERÍA NACIONAL ARGENTINA): Rechazar el pedido de revisión interpuesto por el Sargento (GRL-AAD) Leonardo Ariel Salvatierra (DNI: 28.695.757 – CE: 69842), de conformidad a los lineamiento…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

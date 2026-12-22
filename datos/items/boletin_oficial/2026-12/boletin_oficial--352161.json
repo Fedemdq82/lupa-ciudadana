@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352161",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:02+00:00",
+  "descargado": "2026-12-22T23:50:46+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352161.html.gz",
-    "sha256": "9ad8c014f34808072877dde1864342446cb776b07706a5284211e55e5a112050",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352161.html.gz",
+    "sha256": "132e2faf6f143f3527465065a424a1f666bfb76b4a840e004f46aaf57336f3da",
     "bytes": 56438
   },
   "texto_sha256": "3ac710ff338e1339672a4672ec398e45fcb9c015b9441df1061a3a3ef23b972f",
@@ -36,6 +36,6 @@
     "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
     "decidio": "reglas",
     "resumen": "Decreto 1517/2026 (PERSONAL MILITAR): Nómbrase en Misión Permanente al Capitán de Navío Ramón Gustavo BRAVO (D.N.I. N° 23.813.099) para desempeñarse como Agregado Naval a la Embajada de la REPÚBLIC…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

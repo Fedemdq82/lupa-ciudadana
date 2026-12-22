@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352224",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:41:05+00:00",
+  "descargado": "2026-12-22T23:52:22+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352224.html.gz",
-    "sha256": "15710e4466fc906c9101dfcb3f0353939d413176dfec2a9c86d829f30b592c33",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352224.html.gz",
+    "sha256": "774db474a000d4dbc36acf1638945a2c839593c1935a8ba812fef3b5c9f590a2",
     "bytes": 61456
   },
   "texto_sha256": "3fa6a75e519ad78a1dca1c6fc33dc44379d170e90f481580294a1d83923cd232",
@@ -36,6 +36,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "Disposición 1200/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárense homologados el acuerdo, escalas salariales y acta complementaria obrantes en los documentos Nros.",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

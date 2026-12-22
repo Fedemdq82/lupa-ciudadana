@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352203",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:44+00:00",
+  "descargado": "2026-12-22T23:51:36+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352203.html.gz",
-    "sha256": "22f25d547b73a970ff78b51bc8fac45179b23a13df0731e0cb7fb454ac547da5",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352203.html.gz",
+    "sha256": "30ff32f5f8a607e199db252b9da26ce0d5bfa80ac6f37e89f282e3938a26d9ef",
     "bytes": 53340
   },
   "texto_sha256": "6b0cadfbb7622c598950d5daf87f1c348a62dd6f8d6e179cfe8b5b3b763b4f90",
@@ -36,6 +36,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "Disposición Sintetizada 12708/2026 (ENTE NACIONAL DE COMUNICACIONES): Registrar que la firma LOGINTER S.A., inscripta bajo el Nro. PP 1040 como prestadora de servicios postales, ha declarado extender en forma total la cobertura g…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

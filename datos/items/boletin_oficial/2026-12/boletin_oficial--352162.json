@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352162",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:03+00:00",
+  "descargado": "2026-12-22T23:50:47+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352162.html.gz",
-    "sha256": "16e5bf88bb4f5a2d6c3d036ab5e8c3356143de868d1018f91f7c600f7bb80303",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352162.html.gz",
+    "sha256": "b941bd8c12ef87a4b1584bfd108eb1c695c1d37b61e9829bcabcc72dde05daf8",
     "bytes": 57593
   },
   "texto_sha256": "4fe4ff8cdf8d2e2280108b2aef80a345712a79298ccc7e0eae152e6b491b270b",
@@ -36,6 +36,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "Resolución 638/2026 (INSTITUTO NACIONAL DE LA PROPIEDAD INDUSTRIAL): Adóptese la Decimosexta (16) Edición de la Clasificación Internacional de Dibujos y Modelos Industriales, proveniente del Arreglo de Locarno, la que como ANEXO…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

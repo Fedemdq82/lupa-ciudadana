@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352204",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:45+00:00",
+  "descargado": "2026-12-22T23:51:38+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352204.html.gz",
-    "sha256": "d0fc4c87bd2c1a0b864d411f31ab6178b565d830b0df5e862180c7147d7606b2",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352204.html.gz",
+    "sha256": "c75b4e4a50e9abebb91ef888680c65763706cf20b061bda16b55ccc096a71350",
     "bytes": 53086
   },
   "texto_sha256": "1185e8e252740f690e2d7f15df13d66c8ad24a3c63f02730f1dedc4a2ea9cf14",
@@ -36,6 +36,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "Disposición Sintetizada 12714/2026 (ENTE NACIONAL DE COMUNICACIONES): Disposición Sintetizada 12714/2026 - ENTE NACIONAL DE COMUNICACIONES",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

@@ -25,9 +25,9 @@
   },
   "id": "boletin_tucuman--646923",
   "jurisdiccion_clave": "provincial/tucuman",
-  "descargado": "2026-12-22T19:42:13+00:00",
+  "descargado": "2026-12-22T23:54:27+00:00",
   "original": {
-    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646923.html.gz",
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646923.html.gz",
     "sha256": "2361edc10f9d026fe0bebf5c7e65fe9ed68f823da6428df9c398f01321e4c1bb",
     "bytes": 6570
   },

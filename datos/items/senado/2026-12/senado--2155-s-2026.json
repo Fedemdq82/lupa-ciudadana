@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2155-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de resolucion que dispone la colocación de una placa conmemorativa en la sede del diario la gaceta de la cdad. de san miguel de tucuman.",
+  "fecha": "2026-12-22",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2155.26/S/PR",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2155-S-2026 (resolución)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "AVILA: PROYECTO DE RESOLUCION QUE DISPONE LA COLOCACIÓN DE UNA PLACA CONMEMORATIVA EN LA SEDE DEL DIARIO LA GACETA DE LA CDAD. DE SAN MIGUEL DE TUCUMAN.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2155-S-2026",
+    "tipo_proyecto": "PR",
+    "autor": "AVILA",
+    "exp_hcd": null
+  },
+  "id": "senado--2155-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T23:53:26+00:00",
+  "estado": "descargado"
+}

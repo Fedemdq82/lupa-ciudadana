@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352207",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:48+00:00",
+  "descargado": "2026-12-22T23:51:41+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352207.html.gz",
-    "sha256": "5695caf4a7a0432404166c9126f1cdbcd1c88bc2058d68a4220113ff98865a21",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352207.html.gz",
+    "sha256": "8b41d182aa93b29d30e620b53e77dacabc85f0c368f1b16f3680792e43be44d9",
     "bytes": 57632
   },
   "texto_sha256": "3ed6fe63853a0b10abac5070d64f6693444c244b754cc9053f6714be0db6d902",
@@ -36,6 +36,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "Tratados y Convenios Internacionales (MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO): Tratados y Convenios Internacionales - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2156-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de declaración que expresa beneplacito y adhiere a la conmemoracion del 115° aniversario de la fundacion del diario la gaceta de la cdad. de san miguel de tucuman, provincia homonima, en agosto de 2027",
+  "fecha": "2026-12-22",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2156.26/S/PD",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2156-S-2026 (declaración)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "AVILA: PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLACITO Y ADHIERE A LA CONMEMORACION DEL 115° ANIVERSARIO DE LA FUNDACION DEL DIARIO LA GACETA DE LA CDAD. DE SAN MIGUEL DE TUCUMAN, PROVINCIA HOMONIMA, EN AGOSTO DE 2027",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2156-S-2026",
+    "tipo_proyecto": "PD",
+    "autor": "AVILA",
+    "exp_hcd": null
+  },
+  "id": "senado--2156-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T23:53:26+00:00",
+  "estado": "descargado"
+}

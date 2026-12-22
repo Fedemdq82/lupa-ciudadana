@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2154-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de declaración que expresa pesar por el fallecimiento de luis landriscina, reconocido humorista, actor y narrador popular chaqueño, el 19 de diciembre de 2026.",
+  "fecha": "2026-12-22",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2154.26/S/PD",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2154-S-2026 (declaración)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "CAPITANICH: PROYECTO DE DECLARACIÓN QUE EXPRESA PESAR POR EL FALLECIMIENTO DE LUIS LANDRISCINA, RECONOCIDO HUMORISTA, ACTOR Y NARRADOR POPULAR CHAQUEÑO, EL 19 DE DICIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2154-S-2026",
+    "tipo_proyecto": "PD",
+    "autor": "CAPITANICH",
+    "exp_hcd": null
+  },
+  "id": "senado--2154-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T23:53:26+00:00",
+  "estado": "descargado"
+}

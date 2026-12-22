@@ -23,10 +23,10 @@
   },
   "id": "boletin_oficial--352234",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:41:15+00:00",
+  "descargado": "2026-12-22T23:52:50+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352234.html.gz",
-    "sha256": "9053f367a0f100207954743338adce867a07e0aeea30a89dbd62ecbbe7320cf7",
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352234.html.gz",
+    "sha256": "557ea083c895468f64a22726effa2160299555b2a1282acc9b2c9491924de3db",
     "bytes": 60517
   },
   "texto_sha256": "7f72ce9ef4d2485f238c00f96eecc47df8abbcb96dc83dcccc7c3fed692c4c4f",
@@ -36,6 +36,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "Disposición 1203/2026 (MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO): Declárese homologado el acuerdo obrante en las páginas 2/6 del documento N° RE-2026-66954789-APN-CGDTEYS#MCH del Expediente Nº EX-2026-66954977- -APN-CGDTEYS#M…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

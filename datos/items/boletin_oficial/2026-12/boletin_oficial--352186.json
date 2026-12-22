@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352186",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:27+00:00",
+  "descargado": "2026-12-22T23:51:14+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352186.html.gz",
-    "sha256": "5f693fccbbbb1e8c104c6310358f1e8a64f295edfd093451d813bd9475982941",
-    "bytes": 53578
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352186.html.gz",
+    "sha256": "44d58796b16575c4c02c452fbe1dbf9222fc67c5758913d0d1631a21399b061d",
+    "bytes": 55137
   },
   "texto_sha256": "be6bc3d643e89bcbe52a3370461505fccb08f88497b7ca1c22dfe4d77fd6fa7c",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
     "decidio": "reglas",
     "resumen": "Resolución 580/2026 (INSTITUTO NACIONAL DE SEMILLAS): Ordénase la inscripción en el Registro Nacional de la Propiedad de Cultivares, de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita d…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

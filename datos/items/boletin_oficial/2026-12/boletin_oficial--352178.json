@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352178",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:19+00:00",
+  "descargado": "2026-12-22T23:51:05+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352178.html.gz",
-    "sha256": "2452a7742ed6508c85930eb155f8d6762349b2033073e0f35eca7f65b4e13d1b",
-    "bytes": 58368
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352178.html.gz",
+    "sha256": "86c22942653259ba34331b3050a10046395f2231a0f8f42f35de5b1e37ee1274",
+    "bytes": 56809
   },
   "texto_sha256": "8a34bdc2f44923605425d4d7ff99a4ada17c559397e9f1cf8245327dcf03184e",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "prorrogase.*designaci|prorroganse.*designaci|prorrogar.*designaci",
     "decidio": "reglas",
     "resumen": "Resolución 1915/2026 (MINISTERIO DE SALUD): Prorrógase a partir del 19 de diciembre de 2026, y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria de la Dra. Cintia Marcela FA…",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }

@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352218",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-22T19:40:59+00:00",
+  "descargado": "2026-12-22T23:51:59+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352218.html.gz",
-    "sha256": "f3480a5ab5ab432dc25e1687a11fbac6a37e9ce8098a45b0f1a8e9276c4999a1",
-    "bytes": 58467
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352218.html.gz",
+    "sha256": "251324e49aa42570240b13872a53293dbc7413ba26b9c052e5d844eb80df34d6",
+    "bytes": 60026
   },
   "texto_sha256": "6bb5aa0a80e14c1673eb618538cf03bc60de99a77161fc61d25350a7ee15c3bc",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "rubro: avisos oficiales",
     "decidio": "reglas",
     "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS): y sgtes.",
-    "fecha": "2026-12-22T19:42:18+00:00"
+    "fecha": "2026-12-22T23:54:49+00:00"
   }
 }
