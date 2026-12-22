@@ -34,6 +34,15 @@ ACTIVAS = EN_COLA | {"in_progress"}
 BIEN = {"success", "skipped", "neutral"}
 
 
+def terminadas(runs: list[dict]) -> list[dict]:
+    """Corridas terminadas, sin las canceladas. Casi siempre una cancelada es
+    una corrida que esperaba turno y fue reemplazada por otra más nueva del
+    mismo grupo (GitHub deja una sola esperando por grupo): no es una falla.
+    Si de verdad faltan datos, lo detectan el control de atraso y el de datos
+    viejos."""
+    return [r for r in runs if r["status"] == "completed" and r.get("conclusion") != "cancelled"]
+
+
 @dataclass
 class Hallazgo:
     clave: str      # estable entre corridas, para saber si un problema es nuevo
@@ -154,9 +163,9 @@ def revisar_corridas(runs: list[dict], ultimo_horario: datetime | None, ahora: d
             f"La corrida programada {de} del {hora_ar(ultimo_horario)} no arrancó: GitHub la "
             f"lleva atrasada {horas} h.{accion}", None, rid))
 
-    terminadas = [r for r in runs if r["status"] == "completed"]
-    if terminadas and terminadas[0].get("conclusion") not in BIEN:
-        r = terminadas[0]
+    hechas = terminadas(runs)
+    if hechas and hechas[0].get("conclusion") not in BIEN:
+        r = hechas[0]
         hallazgos.append(Hallazgo(
             f"{pre}fallo:{r['id']}", "problema",
             f"La última corrida {de} ({hora_ar(parse_iso(r['created_at']))}) terminó "
@@ -191,8 +200,8 @@ def hace_falta_plan_b(runs: list[dict], ahora: datetime, cfg: dict, robot: dict)
 def estado_robot(robot: dict, runs: list[dict], hallazgos: list[Hallazgo],
                  proximo: datetime | None) -> dict:
     """Una fila de la tabla de robots que muestra la app: verde o rojo."""
-    terminadas = [r for r in runs if r["status"] == "completed"]
-    ultima = terminadas[0] if terminadas else None
+    hechas = terminadas(runs)
+    ultima = hechas[0] if hechas else None
     propios = [h for h in hallazgos if h.robot == robot["id"]]
     problemas = [h for h in propios if h.nivel == "problema"]
     return {
