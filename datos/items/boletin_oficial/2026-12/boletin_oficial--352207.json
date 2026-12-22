@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352207",
+  "tipo": "norma_vigente",
+  "titulo": "Tratados y Convenios Internacionales - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352207/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Tratados y Convenios Internacionales",
+  "organismo": "MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+  "sumario_oficial": "",
+  "texto": "PUBLICACIÓN BOLETÍN OFICIAL LEY Nº 24.080\nFECHA DE ENTRADA EN VIGOR PARA LA REPÚBLICA DE INSTRUMENTOS MULTILATERALES QUE NO REQUIRIERON APROBACIÓN LEGISLATIVA\n- Acuerdo de Complementación Económica N° 18 celebrado entre Argentina, Brasil, Paraguay y Uruguay (AAP.CE/18.190.223) - Centésimo Nonagésimo Protocolo Adicional - Apéndice 223.\nCelebración: 6 de noviembre de 2026.\nVigor: 18 de diciembre de 2026.\n- Acuerdo de Complementación Económica N° 18 celebrado entre Argentina, Brasil, Paraguay y Uruguay (AAP.CE/18.190.224) - Centésimo Nonagésimo Protocolo Adicional - Apéndice 224.\nCelebración: 6 de noviembre de 2026.\nVigor: 18 de diciembre de 2026.\n- Acuerdo de Complementación Económica N° 18 celebrado entre Argentina, Brasil, Paraguay y Uruguay (AAP.CE/18.190.225) - Centésimo Nonagésimo Protocolo Adicional - Apéndice 225.\nCelebración: 6 de noviembre de 2026.\nVigor: 18 de diciembre de 2026.\n- Acuerdo de Complementación Económica N° 18 celebrado entre Argentina, Brasil, Paraguay y Uruguay (AAP.CE/18.190.226) - Centésimo Nonagésimo Protocolo Adicional - Apéndice 226.\nCelebración: 6 de noviembre de 2026.\nVigor: 18 de diciembre de 2026.\nSe adjuntan copias de sus textos\nJuan Pablo Paniego, Director, Dirección de Tratados.\nNOTA: El/los Anexo/s que integra/n este(a) Tratados y Convenios Internacionales se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 22/12/2026 N° 95905/26 v. 22/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "TRATADOS Y CONVENIOS INTERNACIONALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352207",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:40:48+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352207.html.gz",
+    "sha256": "5695caf4a7a0432404166c9126f1cdbcd1c88bc2058d68a4220113ff98865a21",
+    "bytes": 57632
+  },
+  "texto_sha256": "3ed6fe63853a0b10abac5070d64f6693444c244b754cc9053f6714be0db6d902",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Tratados y Convenios Internacionales (MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO): Tratados y Convenios Internacionales - MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

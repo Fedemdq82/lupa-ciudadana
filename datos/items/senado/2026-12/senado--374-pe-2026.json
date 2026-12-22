@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "374-PE-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Remite mensaje nº 54/26 que comunica el dictado del decreto de necesidad y urgencia nº 1483/26, que sustituye el artículo 97 de la ley de educación nacional n° 26.206 y s/m.",
+  "fecha": "2026-12-22",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/374.26/PE/DC",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 374-PE-2026 (DC)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "JEFATURA DE GABINETE: REMITE MENSAJE Nº 54/26 QUE COMUNICA EL DICTADO DEL DECRETO DE NECESIDAD Y URGENCIA Nº 1483/26, QUE SUSTITUYE EL ARTÍCULO 97 DE LA LEY DE EDUCACIÓN NACIONAL N° 26.206 Y S/M.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "374-PE-2026",
+    "tipo_proyecto": "DC",
+    "autor": "JEFATURA DE GABINETE",
+    "exp_hcd": null
+  },
+  "id": "senado--374-pe-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:41:27+00:00",
+  "estado": "descargado"
+}

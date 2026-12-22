@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352186",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 580/2026 - INSTITUTO NACIONAL DE SEMILLAS",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352186/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 580/2026",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "RESOL-2026-580-APN-INASE#MEC",
+  "texto": "Ciudad de Buenos Aires, 06/10/2026\nVISTO el Expediente N° EX-2019-75759981- -APN-DRV#INASE y su agregado sin acumular EX-201979825038- -APN-DRV#INASE, y\nCONSIDERANDO:\nQue la empresa MONSANTO TECHNOLOGY LLC ha solicitado la inscripción de las creaciones fitogenéticas genéticamente modificadas de soja (Glycine max (L.) Merr.) de denominaciones 5122IPRO y 6122IPRO, en el Registro Nacional de la Propiedad de Cultivares, creado por el artículo 19 de la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247.\nQue la DIRECCIÓN NACIONAL DE REGISTRO DE VARIEDADES de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita de la SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA del MINISTERIO DE ECONOMÍA, ha informado que se han cumplido los requisitos exigidos por los artículos 20 y 21 de la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, el artículo 6º del Convenio Internacional para la Protección de las Obtenciones Vegetales, aprobado por la Ley Nº 24.376 y los artículos 26, 27, 29 y 31 del Decreto Nº 2.183 de fecha 21 de octubre de 1991, reglamentario de la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, para la inscripción en el Registro Nacional de la Propiedad de Cultivares y el otorgamiento de los respectivos títulos de propiedad.\nQue la COMISIÓN NACIONAL DE SEMILLAS, creada por la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, en su reunión de fecha 18 de agosto de 2026, según Acta Nº 536, ha tomado la intervención de su competencia.\nQue la Dirección de Asuntos Jurídicos de este INSTITUTO NACIONAL DE SEMILLAS, ha dictaminado al respecto.\nQue el suscripto es competente para dictar el presente acto, en virtud de lo establecido en los artículos 8° y 9º del Decreto Nº 2.817 de fecha 30 de diciembre de 1991, ratificado por la Ley Nº 25.845, y el Decreto Nº 684 de fecha 22 de septiembre de 2025.\nPor ello,\nEL PRESIDENTE DEL DIRECTORIO DEL INSTITUTO NACIONAL DE SEMILLAS\nRESUELVE:\nARTÍCULO 1º.- Ordénase la inscripción en el Registro Nacional de la Propiedad de Cultivares, de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita de la SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA del MINISTERIO DE ECONOMÍA, creado por la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, de las creaciones fitogenéticas genéticamente modificadas de soja (Glycine max (L.) Merr.) de denominaciones 5122IPRO y 6122IPRO, solicitadas por la empresa MONSANTO TECHNOLOGY LLC.\nARTÍCULO 2º.- Por la DIRECCIÓN NACIONAL DE REGISTRO DE VARIEDADES, expídanse los respectivos títulos de propiedad, una vez cumplido el artículo 3°.\nARTÍCULO 3º.- Comuníquese, publíquese a cargo del interesado en la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMartin Famulari\ne. 22/12/2026 N° 96347/26 v. 22/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-580-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352186",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:40:27+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352186.html.gz",
+    "sha256": "5f693fccbbbb1e8c104c6310358f1e8a64f295edfd093451d813bd9475982941",
+    "bytes": 53578
+  },
+  "texto_sha256": "be6bc3d643e89bcbe52a3370461505fccb08f88497b7ca1c22dfe4d77fd6fa7c",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución 580/2026 (INSTITUTO NACIONAL DE SEMILLAS): Ordénase la inscripción en el Registro Nacional de la Propiedad de Cultivares, de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita d…",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646904",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 107 (DGR) del 18/12/2026",
+  "fecha": "2026-12-22",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646904/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 107",
+  "organismo": "DGR",
+  "sumario_oficial": "DIRECCION GENERAL DE RENTAS. RESOLUCIÓN GENERAL Nº 107/26, del 18/12/2026.\r\nVISTO el Decreto N° 2547/3 (MEyP)-2026, y\r\nCONSIDERANDO: \r\nQue mediante el instrumento legal citado en el Visto, se dispuso una bonificación del veinte por ciento (20%) en el pago total anual anticipado de los Impuestos Inmobiliario y a los Automotores y Rodados y en las Contribuciones que Inciden sobre los Inmuebles –CISI Comunas Rurales-, correspondientes al año 2027, cuando el mismo sea abonado íntegramente en dinero en efectivo hasta el día 18 de Diciembre de 2026 inclusive;\r\nQue a los efectos de posibilitar que los contribuyentes puedan acceder al citado beneficio, es que corresponde proceder a prorrogar el vencimiento del referido pago anual anticipado con el descuento del veinte por ciento (20%), hasta el 30 de Diciembre de 2026 inclusive;\r\nQue han tomado la intervención que les compete los Departamentos Técnico Tributario, Técnico Legal, Recaudación e Informática;\r\nPor ello, y en uso de las facultades c",
+  "texto": "RESOLUCIONES N° 107 (DGR) del 18/12/2026\nBoletin n°: 31.347 - Aviso n°: 276.542 - Fecha Boletín: 22/12/2026\nDIRECCION GENERAL DE RENTAS. RESOLUCIÓN GENERAL Nº 107/26, del 18/12/2026.\r\nVISTO el Decreto N° 2547/3 (MEyP)-2026, y\r\nCONSIDERANDO: \r\nQue mediante el instrumento legal citado en el Visto, se dispuso una bonificación del veinte por ciento (20%) en el pago total anual anticipado de los Impuestos Inmobiliario y a los Automotores y Rodados y en las Contribuciones que Inciden sobre los Inmuebles –CISI Comunas Rurales-, correspondientes al año 2027, cuando el mismo sea abonado íntegramente en dinero en efectivo hasta el día 18 de Diciembre de 2026 inclusive;\r\nQue a los efectos de posibilitar que los contribuyentes puedan acceder al citado beneficio, es que corresponde proceder a prorrogar el vencimiento del referido pago anual anticipado con el descuento del veinte por ciento (20%), hasta el 30 de Diciembre de 2026 inclusive;\r\nQue han tomado la intervención que les compete los Departamentos Técnico Tributario, Técnico Legal, Recaudación e Informática;\r\nPor ello, y en uso de las facultades conferidas por el artículo 2° del Decreto N° 2547/3 (MEyP)-2026,\r\n\r\nLA DIRECTORA GENERAL DE LA DIRECCIÓN GENERAL DE RENTAS\r\nRESUELVE:\r\n\r\nArtículo 1º.- PRORROGAR hasta el día 30 de Diciembre de 2026 inclusive, el plazo establecido en el inciso a) del artículo 1° del Decreto N° 2547/3 (MEyP)-2026.-\r\nArtículo 2º.- Notifíquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646904/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-107-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31347,
+    "numero_aviso": 276542,
+    "edicion": "Número 31.347 del martes, 22 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646904",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-22T19:41:46+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646904.html.gz",
+    "sha256": "49c43e17143ea76e2b691ee425ead39b4ac03f4409409208a197a30ba71da107",
+    "bytes": 5949
+  },
+  "texto_sha256": "62e5c1985b29c189d58ba2601aa014440121dd43b950f93cb06e4c49e5b7c795",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Resolución 107 (DGR): PRORROGAR hasta el día 30 de Diciembre de 2026 inclusive, el plazo establecido en el inciso a) del artículo 1° del Decreto N° 2547/3 (MEyP)-2026.- Artículo 2º.…",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

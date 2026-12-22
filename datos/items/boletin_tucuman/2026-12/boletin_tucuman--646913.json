@@ -1,0 +1,47 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646913",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2997/3 (SH) del 30/11/2026",
+  "fecha": "2026-12-22",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646913/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2997/3",
+  "organismo": "SH",
+  "sumario_oficial": "DECRETO N° 2.997/3 (SH), del 30/11/2026. \r\nEXPEDIENTE N° 3800/232-P-2026 \r\nVISTO el presente expediente mediante el cual el Ente Cultural de Tucumán solicita un Aporte Financiero No Reintegrable, y \r\nCONSIDERANDO: \r\nQue a fs. 1/2, el organismo informa que los fondos serán destinados a afrontar gastos corrientes en bienes de consumo, servicios no personales y transferencias, para el funcionamiento del organismo correspondientes al mes de setiembre de 2026. \r\nQue corresponde dictar la medida administrativa tendiente a autorizar a la Dirección de Administración del Ministerio de Economía y Producción a emitir la respectiva orden de pago, teniendo en cuenta los informes de la Contaduría General de la Provincia a fs. 6, Dirección General de Presupuesto a fs. 7 y Tesorería General de la Provincia a fs. 8. \r\nPor ello, atento al pronunciamiento legal emitido por la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a fs. 9 y el Dictamen Fiscal N° 1607 del 14 de setiembre de ",
+  "texto": "DECRETO N° 2997/3 (SH) del 30/11/2026\nBoletin n°: 31.347 - Aviso n°: 276.550 - Fecha Boletín: 22/12/2026\nDECRETO N° 2.997/3 (SH), del 30/11/2026. \r\nEXPEDIENTE N° 3800/232-P-2026 \r\nVISTO el presente expediente mediante el cual el Ente Cultural de Tucumán solicita un Aporte Financiero No Reintegrable, y \r\nCONSIDERANDO: \r\nQue a fs. 1/2, el organismo informa que los fondos serán destinados a afrontar gastos corrientes en bienes de consumo, servicios no personales y transferencias, para el funcionamiento del organismo correspondientes al mes de setiembre de 2026. \r\nQue corresponde dictar la medida administrativa tendiente a autorizar a la Dirección de Administración del Ministerio de Economía y Producción a emitir la respectiva orden de pago, teniendo en cuenta los informes de la Contaduría General de la Provincia a fs. 6, Dirección General de Presupuesto a fs. 7 y Tesorería General de la Provincia a fs. 8. \r\nPor ello, atento al pronunciamiento legal emitido por la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a fs. 9 y el Dictamen Fiscal N° 1607 del 14 de setiembre de 2026, obrante a fs. 11 de estos actuados, \r\n\r\nEL VICEGOBERNADOR DE LA PROVINCIA EN EJERCICIO DEL PODER EJECUTIVO \r\nDECRETA: \r\n\r\nARTICULO 1°.- OTÓRGASE, al ENTE CULTURAL DE TUCUMÁN un Aporte Financiero No Reintegrable, por la suma de PESOS CUARENTA Y DOS MILLONES CIENTO DIECISIETE MIL ($ 42.117.000.-), que será destinado al pago de gastos corrientes en bienes de consumo, servicios no personales y transferencias, para el funcionamiento del organismo correspondientes al mes de SETIEMBRE de 2026. \r\nARTICULO 2°.- AUTORÍZASE la DIRECCIÓN DE ADMINISTRACIÓN DEL MINISTERIO DE ECONOMÍA Y PRODUCCIÓN a emitir la respectiva orden de pago, por la suma y el concepto citados en el artículo precedente, con imputación a la Jurisdicción 50: SAF OBLIGACIONES A CARGO DEL TESORO, Programa 97: Transferencias a Organismos Descentralizados y Autárquicos que Consolidan, Finalidad/Función 199, Subprograma 00, Proyecto 00, Actividad 11: Transferencias Figurativas al E.C.T., Partida Subparcial 912: Contribuciones a Instituciones Descentralizadas y Autárquicos que Consolidan, Financiamiento 10: Recursos Tesoro General de la Provincia, del Presupuesto General 2026. \r\nARTICULO 3°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción, y firmado por el señor Secretario de Estado de Hacienda. \r\nARTICULO 4º.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646913/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2997-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31347,
+    "numero_aviso": 276550,
+    "edicion": "Número 31.347 del martes, 22 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646913",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-22T19:42:03+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646913.html.gz",
+    "sha256": "1eebc1780ad6b1ff181029f79321c7e3fbff7c462186c6ccac1c6a753610aa67",
+    "bytes": 7095
+  },
+  "texto_sha256": "e7c403c6fbe2f40a071b90ddb7d8ba1475a19d33b918ad814f4ef05a6b8595ea",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, impuestos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "impuestos"
+    ],
+    "resumen": "Decreto 2997/3 (SH): OTÓRGASE, al ENTE CULTURAL DE TUCUMÁN un Aporte Financiero No Reintegrable, por la suma de PESOS CUARENTA Y DOS MILLONES CIENTO DIECISIETE MIL ($ 42.117.000.-)…"
+  }
+}

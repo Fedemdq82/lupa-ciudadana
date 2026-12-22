@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352211",
+  "tipo": "norma_vigente",
+  "titulo": "Comunicación \"B\" 13277/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352211/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Comunicación \"B\" 13277/2026",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "18/12/2026\nA LAS ENTIDADES FINANCIERAS:\nRef.: Circular OPASI 2 – Garantía de los depósitos – Tasas de referencia.\nNos dirigimos a Uds. para comunicarles, en Anexo, los valores de las tasas de referencia aplicables a partir de la fecha que se indica.\nSaludamos a Uds. atentamente.\nBANCO CENTRAL DE LA REPÚBLICA ARGENTINA\nMaría Cecilia Pazos, Subgte. de Administración y Difusión de Series Estadísticas - Adriana Paz, Gerente de Estadísticas Monetarias.\nToda la información disponible puede ser consultada accediendo a: www.bcra.gob.ar / Estadísticas e indicadores / Monetarias y Financieras / Tasas de interés / Tasas y coeficientes de referencia del BCRA / Otras. Archivo de datos: https://www.bcra.gob.ar/archivos/pdfs/PublicacionesEstadisticas/tasser.xls, hoja “Garantía”. Referencias metodológicas:\nhttps://www.bcra.gob.ar/archivos/pdfs/PublicacionesEstadisticas/bolmetes.pdf.\nhttps://www.bcra.gob.ar/archivos/pdfs/PublicacionesEstadisticas/tasmet.pdf. Consultas:\nestadis.monyfin@bcra.gob.ar.\nANEXO\nNOTA: El/los Anexo/s que integra/n este(a) Comunicación “B” se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 22/12/2026 N° 96120/26 v. 22/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "comunicacion-b-13277-2026",
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352211",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:40:52+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352211.html.gz",
+    "sha256": "5a30b70082def3b0566bdbeaa045d6b33a98074df4e4077687a84bb545a981d5",
+    "bytes": 55140
+  },
+  "texto_sha256": "6a1f2efe1e7374ce6c60ea932155585e14056561a82d87115d63d3c755dcf947",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Comunicación \"B\" 13277/2026 (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): Comunicación \"B\" 13277/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

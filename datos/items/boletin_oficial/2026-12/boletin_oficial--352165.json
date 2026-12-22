@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352165",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 485/2026 - MINISTERIO DE CAPITAL HUMANO",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352165/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 485/2026",
+  "organismo": "MINISTERIO DE CAPITAL HUMANO",
+  "sumario_oficial": "RESOL-2026-485-APN-MCH",
+  "texto": "Ciudad de Buenos Aires, 17/12/2026\nVISTO el Expediente Nº EX-2026-119718655- -APN-DAYL#MCH, los Decretos Nros. 1386 del 29 de noviembre de 1996 y sus modificatorios, 257 del 15 de marzo de 2024, y\nCONSIDERANDO:\nQue el artículo 6° del Decreto N° 1386/96 y sus modificatorios establece que “el Director y el Subdirector de la BIBLIOTECA NACIONAL serán designados por el PODER EJECUTIVO NACIONAL a propuesta del MINISTERIO DE CAPITAL HUMANO y permanecerán en sus funciones por TRES (3) años, con posibilidad de continuar por otro período, por resolución del Titular del MINISTERIO DE CAPITAL HUMANO”.\nQue mediante el Decreto N° 257/24 se designó a la Bibliotecaria Susana SOTO (D.N.I. N° 6.661.092), en el cargo de Directora de la BIBLIOTECA NACIONAL DOCTOR MARIANO MORENO, organismo descentralizado actuante en el ámbito del MINISTERIO DE CAPITAL HUMANO, con rango y jerarquía de Secretaria, por un período de ley, a partir del 18 de diciembre de 2023.\nQue atento haberse cumplido el citado período, resulta procedente prorrogar la designación de la Bibliotecaria Susana SOTO, en el mencionado cargo de Directora de la BIBLIOTECA NACIONAL DOCTOR MARIANO MORENO.\nQue el Servicio Jurídico Permanente ha tomado la intervención de su competencia.\nQue la SUBSECRETARÍA DE GESTIÓN ADMINISTRATIVA y la SECRETARÍA DE COORDINACIÓN LEGAL Y ADMINISTRATIVA, ambas del MINISTERIO DE CAPITAL HUMANO, han intervenido conforme les es pertinente.\nQue la presente medida se dicta en uso de la facultad conferida por el artículo 6º del Decreto N° 1386/96 y sus modificatorios.\nPor ello,\nLA MINISTRA DE CAPITAL HUMANO\nRESUELVE:\nARTÍCULO 1º.- Prorrógase, a partir del 18 de diciembre de 2026, la designación de la Bibliotecaria Susana SOTO (D.N.I. N° 6.661.092), en el cargo de Directora de la BIBLIOTECA NACIONAL DOCTOR MARIANO MORENO, organismo descentralizado actuante en el ámbito del MINISTERIO DE CAPITAL HUMANO, con rango y jerarquía de Secretaria, por un período de ley, oportunamente dispuesta por el Decreto N° 257/24.\nARTÍCULO 2º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nSandra Pettovello\ne. 22/12/2026 N° 96219/26 v. 22/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-485-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352165",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:40:06+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352165.html.gz",
+    "sha256": "ed205ff53dc76df8d57071b3faf8ee76af11b6243722c303819cdea8c687881b",
+    "bytes": 54480
+  },
+  "texto_sha256": "190e15a7923b480f0d4f5598f6a7f5d7ad9fff7a5e4b2c71c70b5b16575fa9c0",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Prórroga de una designación",
+    "regla": "prorrogase.*designaci|prorroganse.*designaci|prorrogar.*designaci",
+    "decidio": "reglas",
+    "resumen": "Resolución 485/2026 (MINISTERIO DE CAPITAL HUMANO): Prorrógase, a partir del 18 de diciembre de 2026, la designación de la Bibliotecaria Susana SOTO (D.N.I. N° 6.661.092), en el cargo de Directora de la BIBLIOTE…",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

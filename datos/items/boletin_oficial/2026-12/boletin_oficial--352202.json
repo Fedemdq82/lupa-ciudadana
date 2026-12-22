@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352202",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición Sintetizada 12707/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352202/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición Sintetizada 12707/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "DI-2026-12707-APN-DNLAYR#ENACOM FECHA 15/12/2026\nEX-2026-98327139-APN-DNLAYR#ENACOM\nLA DIRECCIÓN NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES ha dispuesto; 1.- Inscribir a la empresa DEPOLOGAR S.A.S como prestador de servicios postales bajo el número de Prestador Postal P.P. N° 1.477, para la oferta y prestación de los servicios de CARTA SIMPLE, ENCOMIENDA / PAQUETE POSTAL y SERVICIO ELECTORAL con cobertura parcial en el ámbito nacional, en la Provincia de CÓRDOBA. 2.- Notifíquese, publíquese en extracto y cumplido, archívese.- Firmado: Sofia Angelica Fariña. Directora Nacional de la DIRECCION NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 22/12/2026 N° 95987/26 v. 22/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-sintetizada-12707-2026",
+    "rubro": "DISPOSICIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352202",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:40:43+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352202.html.gz",
+    "sha256": "acd8fdfc80a5d3a36a289d9edf4e23b6262400af32d65ef8bc1ea0e7db1a2289",
+    "bytes": 52996
+  },
+  "texto_sha256": "83cbd1538bd8f74c14aa93a3bded133557cd36dda5e85874a9160fdfe353c8df",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición Sintetizada 12707/2026 (ENTE NACIONAL DE COMUNICACIONES): Disposición Sintetizada 12707/2026 - ENTE NACIONAL DE COMUNICACIONES",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

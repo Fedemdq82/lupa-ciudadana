@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646905",
+  "tipo": "norma_vigente",
+  "titulo": "ACUERDO N° 31/ (TFA) del 15/12/2026",
+  "fecha": "2026-12-22",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646905/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": null,
+  "organismo": null,
+  "sumario_oficial": "TRIBUNAL FISCAL DE APELACION. ACUERDO Nº 31, del 15/12/2026.\r\nVISTO \r\nLa proximidad del receso estival 2027, y\r\nCONSIDERANDO\r\nQue conforme lo establecido por el artículo 17 inciso 7 de la Ley 5121 (t.v.), el Presidente del Tribunal Fiscal de Apelación cuenta con facultades para fijar las ferias en concordancia con las del Poder Judicial de la Provincia, dejando guardias y designando a él o los miembros que quedaran a cargo para la atención de asuntos urgentes.\r\nPor ello,\r\n\r\nEL TRIBUNAL FISCAL DE APELACION\r\nACUERDA\r\n\r\nARTICULO Nº1: DECLARAR EL RECESO ESTIVAL DE 2027 y por lo tanto inhábil para todos los asuntos que tramiten ante el Tribunal Fiscal de Apelación de la Provincia de Tucumán, el periodo comprendido entre los días 01 al 31 de Enero de 2027, ambos inclusive.\r\nARTICULO Nº2: La atención del Tribunal Fiscal de Apelación será exclusiva para los asuntos que hacen al funcionamiento interno del Organismo, estando a cargo los señores Vocales en los siguientes periodos:\r\nCPN Jorge Gust",
+  "texto": "ACUERDO N° 31/ (TFA) del 15/12/2026\nBoletin n°: 31.347 - Aviso n°: 276.543 - Fecha Boletín: 22/12/2026\nTRIBUNAL FISCAL DE APELACION. ACUERDO Nº 31, del 15/12/2026.\r\nVISTO \r\nLa proximidad del receso estival 2027, y\r\nCONSIDERANDO\r\nQue conforme lo establecido por el artículo 17 inciso 7 de la Ley 5121 (t.v.), el Presidente del Tribunal Fiscal de Apelación cuenta con facultades para fijar las ferias en concordancia con las del Poder Judicial de la Provincia, dejando guardias y designando a él o los miembros que quedaran a cargo para la atención de asuntos urgentes.\r\nPor ello,\r\n\r\nEL TRIBUNAL FISCAL DE APELACION\r\nACUERDA\r\n\r\nARTICULO Nº1: DECLARAR EL RECESO ESTIVAL DE 2027 y por lo tanto inhábil para todos los asuntos que tramiten ante el Tribunal Fiscal de Apelación de la Provincia de Tucumán, el periodo comprendido entre los días 01 al 31 de Enero de 2027, ambos inclusive.\r\nARTICULO Nº2: La atención del Tribunal Fiscal de Apelación será exclusiva para los asuntos que hacen al funcionamiento interno del Organismo, estando a cargo los señores Vocales en los siguientes periodos:\r\nCPN Jorge Gustavo Jiménez desde el 01/01/2027 al 31/01/2027\r\nDR Jorge Esteban Posse Ponessa desde el 01/01/2027 al 31/01/2027\r\nQuedando facultado el señor Presidente a designar al personal del Organismo, para realizar las tareas internas administrativas necesarias durante dicho periodo.\r\nARTICULO Nº3: Dejar a cargo de la Presidencia durante el receso estival al Dr. Jorge Esteban Posse Ponessa, debido a la ausencia de su titular.\r\nARTICULO Nº4: REGISTRESE, NOTIFIQUESE Y PUBLIQUESE en el Boletín Oficial de la Provincia.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646905/2",
+  "extra": {
+    "clave_norma": null,
+    "rubro": "ACUERDO",
+    "seccion": "normas",
+    "numero_boletin": 31347,
+    "numero_aviso": 276543,
+    "edicion": "Número 31.347 del martes, 22 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646905",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-22T19:41:47+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646905.html.gz",
+    "sha256": "a8a05d251d2a559b2638fcf338cfae3e695ab4ea6af2ad2f4743849d2c82f302",
+    "bytes": 6067
+  },
+  "texto_sha256": "1376958cd675359711e3f189a9b79a4afc844459f8279e75caabe2bb33a9e143",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "ACUERDO N° 31/ (TFA) del 15/12/2026: inciso 7 de la Ley 5121 (t.v.), el Presidente del Tribunal Fiscal de Apelación cuenta con facultades para fijar las ferias en concordancia con las del Poder Ju…",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

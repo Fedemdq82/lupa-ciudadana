@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352214",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA QUIACA",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352214/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA QUIACA",
+  "sumario_oficial": "",
+  "texto": "EDICTO ADUANA LA QUIACA – CORRIDO DE VISTA\nSe hace saber a los abajo mencionados, que se ha resuelto correrle vista en los términos del artículo 1101 del Código Aduanero, de las resoluciones de apertura de sumario dictadas en el marco de las actuaciones sumariales que se describen, las que tramitan por ante la División Aduana La Quiaca sita en Av. Lamadrid N°555 – La Quiaca, provincia de Jujuy, por el término de diez (10) días hábiles para que se presenten a estar a derecho bajo apercibimiento de ser declarados rebeldes (art. 1105 del citado texto legal) imputándoseles la infracción que se detalla. Asimismo se informa que en su primera presentación deberá constituir domicilio en el radio urbano de la Aduana (Art. 1001 C.A.), debiendo tener presente lo prescripto por el Art. 1034 del C.A., bajo apercibimiento de los Arts. 1004, 1005 y 1013 inc.h) del citado cuerpo legal. Que en virtud de los arts. 930 y 931 del Código Aduanero, el pago voluntario de la multa mínima, tributos aplicables y el abandono de la mercadería en los casos que proceda el comiso en el plazo conferido por el Art. 1101 del C.A., posee efectos extintivos de la acción penal infraccional correspondiente.\nNRO DE SIGEA\nSUMARIO CONTENCIOSO\nINFRACTOR\nTIPO\nN.º DE DOCUMENTO\nINFRACCION (ART. C.A.)\nMULTA MÍNIMA\nTRIBUTOS\n17694-144-2021\n034-SC-5-2022/4\nMAMANI, Sergio Aurelio\nCUIT\n20-22.044.658-2\n987\n$308.733,60\nUSD 1.271,62\nJavier Antonio Herrera, Empleado Administrativo.\ne. 22/12/2026 N° 96087/26 v. 22/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352214",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:40:55+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352214.html.gz",
+    "sha256": "25f2d4815b2c78fb1596f13f8eaa36b8dab4f72940583b66f866705115398226",
+    "bytes": 53723
+  },
+  "texto_sha256": "58df50c584d675d7d3f50a35bd30f7a58937f13591f39e2549d65f17e0a87cdd",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA QUIACA): del Código Aduanero, de las resoluciones de apertura de sumario dictadas en el marco de las actuaciones sumariales que se describen, las que tramitan por ante…",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

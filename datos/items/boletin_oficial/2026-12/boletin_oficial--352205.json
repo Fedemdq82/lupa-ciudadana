@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352205",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición Sintetizada 12715/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352205/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición Sintetizada 12715/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "DI-2026-12715-APN-DNLAYR#ENACOM FECHA 15/12/2026\nEX-2026-95579189- APN-DNLAYR#ENACOM\nLA DIRECCIÓN NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES ha dispuesto; 1.- Regístrar que la firma DROPSHIPPING S.A. , inscripta oportunamente bajo el N° P.P. 1.038 en el ex REGISTRO NACIONAL DE PRESTADORES DE SERVICIOS POSTALES, extiende su cobertura geográfica para el servicio de ENVÍO COURIER, con alcance internacional parcial en los países de BRASIL, CHILE, CHINA, PARAGUAY y URUGUAY. 2.- Notifíquese, comuníquese a la ARCA ,publíquese en extracto y cumplido, archívese. Firmado: Sofia Angelica Fariña. Directora Nacional de la DIRECCION NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 22/12/2026 N° 96215/26 v. 22/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-sintetizada-12715-2026",
+    "rubro": "DISPOSICIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352205",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:40:46+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352205.html.gz",
+    "sha256": "8c9ed882b2c82f5286484ac05fb0b70cff53d59dbf4fa835bcea343b0e36619d",
+    "bytes": 53025
+  },
+  "texto_sha256": "21ea431aebd04aa4468ccc483148b869f0f5747d3960ee46d9bb9a05538ab721",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición Sintetizada 12715/2026 (ENTE NACIONAL DE COMUNICACIONES): Disposición Sintetizada 12715/2026 - ENTE NACIONAL DE COMUNICACIONES",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

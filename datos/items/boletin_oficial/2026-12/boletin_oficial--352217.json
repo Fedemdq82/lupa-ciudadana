@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352217",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PARANÁ",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352217/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PARANÁ",
+  "sumario_oficial": "",
+  "texto": "La DIVISION ADUANA DE PARANA, en los términos del inciso i) del artículo 1013º del Código Aduanero, NOTIFICA a los imputados seguidamente referenciados que, en el marco de los sumarios contenciosos aduaneros indicados, se ha resuelto CORRER VISTA en los términos del artículo 1101º del Código Aduanero por el término de diez (10) días hábiles, para que presenten sus defensas ante las oficinas de esta División Aduana de Paraná sita en calle Güemes s/nro. Puerto Nuevo, Paraná, Entre Ríos, siendo aplicables las disposiciones de los artículos 1001º, 1004º, 1030º y siguientes, artículo 1034º, bajo apercibimiento de rebeldía del artículo 1105º, todos del Código Aduanero; haciéndoles saber que haciendo abandono de la mercadería involucrada en favor del estado y abonando el monto mínimo de la multa por la infracción aduanera que se les imputa (art. 987 CA), dentro del plazo antes indicado, se producirá la extinción de la acción penal aduanera y el antecedente no será registrado (artículos 931º y 932º C.A.), ello sin perjuicio de la prosecución de la Causa Judicial que se encontrare en trámite -en su caso-, aclarando que con respecto a la mercadería secuestrada, eventualmente podrán aplicar el procedimiento previsto en el artículo 12º de la Ley Nº 25.603:\nNombre del imputado\nDNI\nNº Sumario Contencioso\nInfracción artículo CA\nRESOLUCION NRO\nImporte de la multa\nBOGADO OSVALDO GABRIEL\n25030663\n19-2026/1\n987\n62/2026\n218.394,43\nBRANQUI MARTIN DANIEL\n24812445\n20-2026/0\n987\n63/2026\n238.248,47\nFAROLLCH JORGE JOSE RAMON\n22775167\n21-2026/4\n987\n64/2026\n496.351,00\nMONTERO HUGO RODOLFO\n14324499\n22-2026/2\n987\n65/2026\n238.248,47\nMONTERO HUGO RODOLFO\n14324499\n23-2026/0\n987\n66/2026\n238.248,47\nNGOM SALIOU\n19125303\n48-2026/8\n987\n126/2026\n11.467.919,18\nADRIAN JORGE LUIS\n23376856\n48-2026/8\n987\n126/2026\n11.467.919,18\nGOMEZ JAVIER FERNANDO\n30197282\n59-2026/3\n987\n237/2026\n9.185.481,78\nGOMEZ MIGUEL RICARDO\n8287416\n59-2026/3\n987\n237/2026\n9.185.481,78\nFONZO MARCELO\n20978756\n60-2026/9\n987\n229/2026\n219.206,40\nGENES JOSE LORENZO\n37324442\n61-2026/7\n987\n228/2026\n276.200,06\nVERA MARIO JOSE\n24978656\n62-2026/5\n987\n226/2026\n412.108,00\nSOTELO LORENA PATRICIA\n30422171\n65-2026/K\n987\n246/2026\n1.351.576,20\nJuan Agustin Silio, Administrador de Aduana.\ne. 22/12/2026 N° 96088/26 v. 22/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352217",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:40:58+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352217.html.gz",
+    "sha256": "3703bbc0a3863ba9c956c91e7d2853ed5f28a38910ab870dd72088af10f784e5",
+    "bytes": 55166
+  },
+  "texto_sha256": "92332f83d86ae22ab2b8c5211b40db25a0e4ef9585af6c5aa074a7fef14c49c7",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PARANÁ): del Código Aduanero, NOTIFICA a los imputados seguidamente referenciados que, en el marco de los sumarios contenciosos aduaneros indicados, se ha resuelto CORR…",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

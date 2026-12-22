@@ -44,3 +44,6 @@ senado--2147-s-2026
 senado--2146-s-2026
 senado--2145-s-2026
 senado--373-pe-2026
+senado--374-pe-2026
+senado--372-pe-2026
+senado--30-cd-2026

@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352219",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA ROSARIO",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352219/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA ROSARIO",
+  "sumario_oficial": "",
+  "texto": "Se notifica a los abajo mencionados que en los sumarios contenciosos que se detallan se ha resuelto CONDENAR a los sumariados en los términos de los Artículos 1018, 1023 y 1112 inc. a) de la Ley 22415 al pago de una multa y tributos por haberse configurado la infracción prevista y penada en el artículo del Código Aduanero que se detalla, INTIMANDOSE a su cancelación dentro del plazo de quince días de quedar firme la Resolución. Se hace saber que contra este decisorio los imputados podrán interponer los recursos previstos en el art. 1132 del Código Aduanero, al Tribunal Fiscal de la Nación o ante el Juez Federal de Rosario en turno, de forma excluyente, dentro del plazo previsto en el art. 1133 del Código Aduanero. Las mercaderías han sido destinadas de acuerdo a las previsiones de la Ley 25603 y 22415.\nNro. Sumario\nNombre Sumariado\nDNI /Pasaporte\nMulta\nInfr.\nSA52-84-2025/5\nPEREYRA JANETH CAMILA\n43061087\n$300.454,17\n987\nSA52-37-2026/8\nVARELA RUIZ DIAZ RODRIGO\n94700244\n$180.471,90\n987\nSA52-88-2026/6\nBENITEZ LUIS DE JESUS\n40339950\n$1.518.445,65\n987\nSA52-91-2026/8\nFERNANDEZ DANTE PEDRO\n45432726\n$27.811.721,28\n987\nSA52-85-2026/1\nRIVEROS MIGUEL ANGEL\n33863472\n$455.428,69\n987\nSA52-90-2026/K\nGARCIA SOTO HEYDI ZAMIRA\n95671512\n$296.830,36\n987\nSA52-84-2026/3\nMAIDANA ESTEFANIA BELEN\n44528529\n$3.934.839,88\n987\nSA52-80-2025/3\nBARRIGA RUBEN FRANCISCO\n28050677\n$877.953,54\n987\nSA52-89-2026/4\nFERNANDEZ CRISTIAN GUILLERMO\n44270985\n$35.872.051,50\n987\nSA52-26-2026/1\nCHAVEZ FERNANDA SOLEDAD\n29870576\n$379.027,58\n987\nSA52-86-2026/K\nMARTINEZ JORGE JAVIER\n39783333\n$68.180.958,56\n987\nSA52-54-2026/K\nCALVO NATHALIA SOLANGE\n25467741\n$192.811,08\n987\nFernando Adolfo Vasconcelos, Administrador de Aduana.\ne. 22/12/2026 N° 95885/26 v. 22/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352219",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:41:00+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352219.html.gz",
+    "sha256": "5a35cf90f06431bf2933720d5da36aa12d18299bf78451ae362d102f62313f6b",
+    "bytes": 54432
+  },
+  "texto_sha256": "88bd7489f7ad9146fbff57fac4f8b4b545c439b1e6d3ca1dfc09784f02d05ba4",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA ROSARIO): del Código Aduanero, al Tribunal Fiscal de la Nación o ante el Juez Federal de Rosario en turno, de forma excluyente, dentro del plazo previsto en el art. 1133…",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

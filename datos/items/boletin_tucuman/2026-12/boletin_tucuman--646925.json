@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646925",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3208/1 del 21/12/2026",
+  "fecha": "2026-12-22",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646925/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3208/1",
+  "organismo": null,
+  "sumario_oficial": "DECRETO N° 3.208/1, del 21/12/2026.  \r\nVISTO, la proximidad de las celebraciones de Navidad y Año Nuevo, y \r\nCONSIDERANDO: \r\nQue dichas festividades resultan propicias para estrechar los vínculos familiares, más aún de aquellas personas que deben recorrer largas distancias para conseguirlo, ya que tradicionalmente estas fechas constituyen motivo de festejo para las familias que habitan nuestro País. \r\nQue al efecto, se estima del caso declarar asueto los días 24 y 31 de diciembre de 2026, a fin de permitir a los empleados estatales su integración con el grupo familiar. \r\nQue a fin de proceder en conformidad se estima dictar la pertinente medida administrativa. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Declárase asueto administrativo los días 24 y 31 de diciembre de 2026, para la Administración Pública Provincial Centralizada y Comunas Rurales, en atención a lo expresado precedentemente. \r\nARTICULO 2°.- Facúltase a los señores Ministros, Fiscal de Estado",
+  "texto": "DECRETO N° 3208/1 del 21/12/2026\nBoletin n°: 31.347 - Aviso n°: 276.562 - Fecha Boletín: 22/12/2026\nDECRETO N° 3.208/1, del 21/12/2026.  \r\nVISTO, la proximidad de las celebraciones de Navidad y Año Nuevo, y \r\nCONSIDERANDO: \r\nQue dichas festividades resultan propicias para estrechar los vínculos familiares, más aún de aquellas personas que deben recorrer largas distancias para conseguirlo, ya que tradicionalmente estas fechas constituyen motivo de festejo para las familias que habitan nuestro País. \r\nQue al efecto, se estima del caso declarar asueto los días 24 y 31 de diciembre de 2026, a fin de permitir a los empleados estatales su integración con el grupo familiar. \r\nQue a fin de proceder en conformidad se estima dictar la pertinente medida administrativa. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Declárase asueto administrativo los días 24 y 31 de diciembre de 2026, para la Administración Pública Provincial Centralizada y Comunas Rurales, en atención a lo expresado precedentemente. \r\nARTICULO 2°.- Facúltase a los señores Ministros, Fiscal de Estado, Secretario General de la Gobernación y Secretarios de Estado Independientes, a disponer medidas excepcionales para atender necesidades del servicio de las respectivas áreas de gobierno. \r\nARTICULO 3°.- Invítase a los Poderes Legislativo, Judicial, Municipios, Entes Descentralizados y Organismos Autárquicos, a adherirse a lo dispuesto en el Artículo 1º. \r\nARTICULO 4°.- El presente Decreto será refrendado por el señor Ministro de Gobierno y Justicia y firmado por el señor Secretario General de la Gobernación. \r\nARTICULO 5°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646925/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3208-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31347,
+    "numero_aviso": 276562,
+    "edicion": "Número 31.347 del martes, 22 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646925",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-22T19:42:15+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646925.html.gz",
+    "sha256": "3d5ff49d35184d3a723cebd2e400640090669f9487fcc15a3f9f228005f83fc9",
+    "bytes": 6263
+  },
+  "texto_sha256": "114359cfe5ee971cbfefeece6e6b960545ef934f22bc06531dde4d5587742e25",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 3208/1: Declárase asueto administrativo los días 24 y 31 de diciembre de 2026, para la Administración Pública Provincial Centralizada y Comunas Rurales, en atención a…",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

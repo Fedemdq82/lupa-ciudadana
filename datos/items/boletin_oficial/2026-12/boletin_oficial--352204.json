@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352204",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición Sintetizada 12714/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352204/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición Sintetizada 12714/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "DI-2026-12714-APN-DNLAYR#ENACOM FECHA 15/12/2026\nEX-2026-97415788- -APN-DNLAYR#ENACOM\nLA DIRECCIÓN NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES ha dispuesto; 1.- Inscribir a la empresa LOGIXAR SOCIEDAD POR ACCIONES SIMPLIFICADA como prestador de servicios postales bajo el N° P.P. MIL CUATROCIENTOS SETENTA Y SEIS (1.476), para la oferta y prestación de los siguientes servicios: ENCOMIENDA / PAQUETE POSTAL con cobertura total en el ámbito nacional. MENSAJERÍA URBANA con alcance en la CIUDAD AUTÓNOMA DE BUENOS AIRES y el ÁREA METROPOLITANA DE BUENOS AIRES. 2.- Notifíquese, publíquese en extracto y cumplido, archívese. Firmado: Sofia Angelica Fariña. Directora Nacional de la DIRECCION NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 22/12/2026 N° 95983/26 v. 22/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-sintetizada-12714-2026",
+    "rubro": "DISPOSICIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352204",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:40:45+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352204.html.gz",
+    "sha256": "d0fc4c87bd2c1a0b864d411f31ab6178b565d830b0df5e862180c7147d7606b2",
+    "bytes": 53086
+  },
+  "texto_sha256": "1185e8e252740f690e2d7f15df13d66c8ad24a3c63f02730f1dedc4a2ea9cf14",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición Sintetizada 12714/2026 (ENTE NACIONAL DE COMUNICACIONES): Disposición Sintetizada 12714/2026 - ENTE NACIONAL DE COMUNICACIONES",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

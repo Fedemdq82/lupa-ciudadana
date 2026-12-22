@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352210",
+  "tipo": "norma_vigente",
+  "titulo": "Comunicación \"B\" 13276/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352210/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Comunicación \"B\" 13276/2026",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "18/12/2026\nA LAS EMPRESAS NO FINANCIERAS EMISORAS DE TARJETAS DE CRÉDITO,\nA LAS EMPRESAS NO FINANCIERAS EMISORAS DE TARJETAS DE COMPRA\nRef.: Circular OPRAC 1 - 896 - Tasas de interés en las operaciones de crédito. Límites a las tasas de interés por financiaciones vinculadas a tarjetas de crédito.\nNos dirigimos a Uds. para comunicarles, en Anexo, el valor de la tasa de interés del sistema financiero para operaciones de préstamos personales sin garantía real que se menciona en el punto 2.1.2. de la sección 2 de las normas sobre “Tasas de interés en las operaciones de crédito”, correspondiente a la información de diciembre 2026 y aplicable para las operaciones del ciclo de facturación de enero 2027.\nSaludamos a Uds. atentamente.\nBANCO CENTRAL DE LA REPÚBLICA ARGENTINA\nMaría Cecilia Pazos, Subgte. de Administración y Difusión de Series Estadísticas - Adriana Paz, Gerente de Estadísticas Monetarias.\nToda la información disponible puede ser consultada accediendo a: www.bcra.gob.ar / Estadísticas e indicadores / Monetarias y Financieras / Tasas de interés/ Tasas y coeficientes de referencia del BCRA/ Otras. Archivo de datos: https://www.bcra.gob.ar/archivos/pdfs/PublicacionesEstadisticas/tasser.xls, hoja “Tarjetas”. Consultas: estadis.monyfin@bcra.gob.ar.\nANEXO\nNOTA: El/los Anexo/s que integra/n este(a) Comunicación “B” se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 22/12/2026 N° 95911/26 v. 22/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "comunicacion-b-13276-2026",
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352210",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:40:51+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352210.html.gz",
+    "sha256": "f37f6601bfde5ab5fccc40875c5934e64c402b24494f42113c255599ef1801ec",
+    "bytes": 55411
+  },
+  "texto_sha256": "6d024b738417dbfb09165b0f9a7e2e80b540abbc4ab16de27442619678d29370",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Comunicación \"B\" 13276/2026 (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): Comunicación \"B\" 13276/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

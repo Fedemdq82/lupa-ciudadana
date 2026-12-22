@@ -1,0 +1,44 @@
+{
+  "fecha": "2026-12-22",
+  "inicio": "2026-12-22T19:39:54+00:00",
+  "fuentes": {
+    "boletin_oficial": {
+      "desde": "2026-12-20",
+      "hasta": "2026-12-22",
+      "nuevos": 84,
+      "vistos": 84
+    },
+    "hcdn": {
+      "desde": "2026-12-06",
+      "hasta": "2026-12-22",
+      "nuevos": 0,
+      "vistos": 0,
+      "omitida": "https://www.hcdn.gob.ar/proyectos/buscador/api/v1/proyectos?pagina=1&fecha_desde=2026-12-06&fecha_hasta=2026-12-22 solo acepta conexiones desde Argentina. Correr la ingesta desde una máquina en Argentina; si la PC tiene una VPN prendida, apagarla (con VPN el sitio también rechaza)."
+    },
+    "senado": {
+      "desde": "2026-12-14",
+      "hasta": "2026-12-22",
+      "nuevos": 3,
+      "vistos": 27
+    },
+    "boletin_tucuman": {
+      "desde": "2026-12-20",
+      "hasta": "2026-12-22",
+      "nuevos": 46,
+      "vistos": 46
+    },
+    "legislatura_tucuman": {
+      "desde": "2026-12-07",
+      "hasta": "2026-12-22",
+      "nuevos": 0,
+      "vistos": 0
+    },
+    "concejo_smt": {
+      "desde": "2026-12-07",
+      "hasta": "2026-12-22",
+      "nuevos": 0,
+      "vistos": 0
+    }
+  },
+  "fin": "2026-12-22T19:42:18+00:00"
+}

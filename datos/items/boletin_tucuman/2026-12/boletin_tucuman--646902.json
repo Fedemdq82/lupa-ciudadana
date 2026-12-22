@@ -1,0 +1,47 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646902",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 23 (JET) del 18/12/2026",
+  "fecha": "2026-12-22",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646902/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 23",
+  "organismo": "JET",
+  "sumario_oficial": "JUNTA ELECTORAL TUCUMAN. RESOLUCION Nº 23/2026 H.J.E.P (E), del 18/12/2026.\r\nVISTO: la solicitud de cambio de nombre efectuada por el apoderado del partido “Proyecto K” Nº 278 y\r\nCONSIDERANDO\r\nQue, el Dr. Franco Javier Rojas apoderado del partido “Proyecto K” Nº 278, solicita el cambio de nombre de la referida agrupación. A tal fin, acompaña copia del Acta de fecha 27/11/2026, en la cual el Consejo y Congreso partidario, decidieron el cambio de nombre a “Partido Fundacional”. \r\nEn virtud de ello, la Secretaría Electoral citó a los apoderados partidarios a una audiencia fijada para el día 14/12/2026 a horas 08:00, conforme Art. 2 inc. b) del Decreto 1835/14 (SSG), reglamentario de la Ley Nº 5454.\r\nAsimismo, se notificó a las distintas agrupaciones políticas, mediante correos electrónicos,  con el propósito que los apoderados puedan formular observaciones al cambio de nombre.\r\nA fs. 498 consta Acta de audiencia, compareciendo el Dr. Franco Javier Rojas, en representación del partido “Pro",
+  "texto": "RESOLUCIONES N° 23 (JET) del 18/12/2026\nBoletin n°: 31.347 - Aviso n°: 276.540 - Fecha Boletín: 22/12/2026\nJUNTA ELECTORAL TUCUMAN. RESOLUCION Nº 23/2026 H.J.E.P (E), del 18/12/2026.\r\nVISTO: la solicitud de cambio de nombre efectuada por el apoderado del partido “Proyecto K” Nº 278 y\r\nCONSIDERANDO\r\nQue, el Dr. Franco Javier Rojas apoderado del partido “Proyecto K” Nº 278, solicita el cambio de nombre de la referida agrupación. A tal fin, acompaña copia del Acta de fecha 27/11/2026, en la cual el Consejo y Congreso partidario, decidieron el cambio de nombre a “Partido Fundacional”. \r\nEn virtud de ello, la Secretaría Electoral citó a los apoderados partidarios a una audiencia fijada para el día 14/12/2026 a horas 08:00, conforme Art. 2 inc. b) del Decreto 1835/14 (SSG), reglamentario de la Ley Nº 5454.\r\nAsimismo, se notificó a las distintas agrupaciones políticas, mediante correos electrónicos,  con el propósito que los apoderados puedan formular observaciones al cambio de nombre.\r\nA fs. 498 consta Acta de audiencia, compareciendo el Dr. Franco Javier Rojas, en representación del partido “Proyecto K”, quien ratifica el cambio de nombre.\r\nA fs. 503 glosa dictamen de la Sra. Fiscal en lo Civil, Comercial y del Trabajo de la Iª Nominación.\r\nA fs. 505 interviene Asesoría Letrada de la Junta Electoral y emite dictamen jurídico. \r\nPor lo expuesto, habiéndose realizado el procedimiento de rigor, corresponde se autorice el cambio de nombre del partido “Proyecto K” a “Partido Fundacional”.\r\nPor ello,  la Honorable Junta Electoral Provincial,\r\n\r\nRESUELVE\r\n\r\nI.- AUTORIZAR el cambio de nombre del partido “Proyecto K”, cuya denominación a partir de la presente será “Partido Fundacional”, manteniendo el N° 278.\r\nII.- REGISTRAR el cambio de nombre en el libro respectivo.\r\nIII.-  PUBLICAR en el Boletín Oficial de la Provincia por el término de un (01) día, libre de derechos, la presente resolución. HAGASE SABER",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646902/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-23-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31347,
+    "numero_aviso": 276540,
+    "edicion": "Número 31.347 del martes, 22 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646902",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-22T19:41:44+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646902.html.gz",
+    "sha256": "bbae040fd3ba986a331a900eb75a9e81342d07b844b9a22f382b49b1859d846c",
+    "bytes": 6533
+  },
+  "texto_sha256": "041ab6cc8881156aaf0aa7cf7031b1ac8e47b7dfdb04a950d5a13f8c5993c74b",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, derechos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Resolución 23 (JET): JUNTA ELECTORAL TUCUMAN."
+  }
+}

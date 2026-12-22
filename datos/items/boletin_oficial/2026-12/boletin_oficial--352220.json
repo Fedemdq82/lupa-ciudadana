@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352220",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - GENDARMERÍA NACIONAL ARGENTINA",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352220/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "GENDARMERÍA NACIONAL ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "Gendarmería Nacional - Av. Antártida Argentina 1480, C.A.B.A., notifica al Sargento (GRL -AAD) Leonardo Ariel SALVATIERRA (DNI: 28.695.757 – CE: 69842), de la Disposición Nro. DI-2026-3988-APN-JEFEGNA#GNA (15/09/26), que dice: “VISTO, (…) y CONSIDERANDO: (…) por ello, el Jefe de la Gendarmería Nacional Argentina dispone: ARTÍCULO 1º-. Rechazar el pedido de revisión interpuesto por el Sargento (GRL-AAD) Leonardo Ariel Salvatierra (DNI: 28.695.757 – CE: 69842), de conformidad a los lineamientos legales imperantes en la Fuerza. ARTÍCULO 2º-. Notificar al Sargento (GRL-AAD) Leonardo Ariel Salvatierra (DNI: 28.695.757 – CE: 69842), que se encuentra agotada la vía administrativa, quedando expedita la judicial. Fdo. Claudio Miguel BRILLONI – Comandante General (R) – JEFE DE LA GENDARMERÍA NACIONAL ARGENTINA”.\nGerman Hector Eduardo Garcia, Comandante Mayor Director, Dirección de Recursos Humanos.\ne. 22/12/2026 N° 96084/26 v. 24/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352220",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:41:01+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352220.html.gz",
+    "sha256": "7b2fd15dfaee21e06d9388a3a6c298884dd567a13f9e7d3f91084d29f0ed0f28",
+    "bytes": 52691
+  },
+  "texto_sha256": "d597f7e13082c57c787e78fae7d9504714654ef2f4f55390eeeacff3fd4dcbc6",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Recurso de un particular",
+    "regla": "rechazase|rechazanse|rechazar\\b|recurso\\b",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (GENDARMERÍA NACIONAL ARGENTINA): Rechazar el pedido de revisión interpuesto por el Sargento (GRL-AAD) Leonardo Ariel Salvatierra (DNI: 28.695.757 – CE: 69842), de conformidad a los lineamiento…",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646923",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3047/14 (MGyJ) del 04/12/2026",
+  "fecha": "2026-12-22",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646923/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3047/14",
+  "organismo": "MGyJ",
+  "sumario_oficial": "DECRETO N° 3.047/14 (MGyJ), del 04/12/2026.  \r\nEXPEDIENTE N° 2395/110-C-2026.- \r\nVISTO, la presentación efectuada por la señora Karen Juliana Cappovila, con domicilio en Manzana C Casa 3, barrio San Martín de la ciudad de Trancas, mediante la cual solicitan se otorgue un subsidio; y \r\nCONSIDERANDO: \r\nQue la ayuda solicitada tiene por objeto afrontar los honorarios médicos de una cirugía programada por endometriosis profunda, para el día 07/12/2026. \r\nQue intervienen la Dirección General de Presupuesto de la provincia y la Asesoría Letrada del Ministerio de Gobierno y Justicia. \r\nQue el Gobierno de la Provincia considera procedente brindar la asistencia económica solicitada, en la medida que las posibilidades del Estado así lo permitan. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Otórgase por la señora Karen Juliana Cappovila, con domicilio en Manzana C Casa 3, barrio San Martín de la ciudad de Trancas, un subsidio con cargo de oportuna rendición de cuenta",
+  "texto": "DECRETO N° 3047/14 (MGyJ) del 04/12/2026\nBoletin n°: 31.347 - Aviso n°: 276.560 - Fecha Boletín: 22/12/2026\nDECRETO N° 3.047/14 (MGyJ), del 04/12/2026.  \r\nEXPEDIENTE N° 2395/110-C-2026.- \r\nVISTO, la presentación efectuada por la señora Karen Juliana Cappovila, con domicilio en Manzana C Casa 3, barrio San Martín de la ciudad de Trancas, mediante la cual solicitan se otorgue un subsidio; y \r\nCONSIDERANDO: \r\nQue la ayuda solicitada tiene por objeto afrontar los honorarios médicos de una cirugía programada por endometriosis profunda, para el día 07/12/2026. \r\nQue intervienen la Dirección General de Presupuesto de la provincia y la Asesoría Letrada del Ministerio de Gobierno y Justicia. \r\nQue el Gobierno de la Provincia considera procedente brindar la asistencia económica solicitada, en la medida que las posibilidades del Estado así lo permitan. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Otórgase por la señora Karen Juliana Cappovila, con domicilio en Manzana C Casa 3, barrio San Martín de la ciudad de Trancas, un subsidio con cargo de oportuna rendición de cuentas, por la suma de $ 1.300.000 (pesos un millón trescientos mil), CBU N° 0110481730048179249001 del Banco de la Nación Argentina, quedando facultada la Dirección de Administración del Ministerio de \r\nGobierno y Justicia a emitirla correspondiente orden de pago. \r\nARTICULO 2°. - El gasto que demande lo dispuesto en el presente Decreto será imputado a la Jurisdicción 11: SAF MGJ - DIR. ADM. MIN. GOB Y JUST. Programa 11, U.O. N° 230 - Ministerio de Gobierno y Justicia, Fin/Función 131, Subprograma 00, Proyecto 00, Actividad 01, Financiamiento 10 - Recursos Tesoro General de la Provincia, Partida Subparcial 514 - Ayuda Sociales a Personas, la suma de $ 1.300.000.- Presupuesto General Vigente. \r\nARTICULO 3°.- El presente Decreto será refrendado por el señor Ministro de Gobierno y Justicia.  \r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646923/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3047-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31347,
+    "numero_aviso": 276560,
+    "edicion": "Número 31.347 del martes, 22 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646923",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-22T19:42:13+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646923.html.gz",
+    "sha256": "2361edc10f9d026fe0bebf5c7e65fe9ed68f823da6428df9c398f01321e4c1bb",
+    "bytes": 6570
+  },
+  "texto_sha256": "dfd11bdfd2571ddbb1dfb98eff4ab42c12f53600f82d6265c701fb3b7c33cd8d",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 3047/14 (MGyJ): Otórgase por la señora Karen Juliana Cappovila, con domicilio en Manzana C Casa 3, barrio San Martín de la ciudad de Trancas, un subsidio con cargo de oportuna…"
+  }
+}

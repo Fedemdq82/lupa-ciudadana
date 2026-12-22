@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352208",
+  "tipo": "norma_vigente",
+  "titulo": "Concurso Oficial - UNIVERSIDAD NACIONAL DE LA PAMPA - FACULTAD DE CIENCIAS HUMANAS",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352208/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Concurso Oficial",
+  "organismo": "UNIVERSIDAD NACIONAL DE LA PAMPA - FACULTAD DE CIENCIAS HUMANAS",
+  "sumario_oficial": "",
+  "texto": "La Facultad de Ciencias Humanas de la Universidad Nacional de La Pampa convoca a Concurso de Cargo de Ayudante de Primera, aprobados por Resolución N° 396 de 2026 del Consejo Superior de la UNLPam.\nDepartamento de Educación Primaria\nCantidad\nCargo y Dedicación\nActividad Curricular\nCarrera/s\n1\nAyudante de Primera\nCiencias Sociales y su Didáctica I\nCiencias Sociales y su Didáctica II\nProfesorado en Educación Primaria\nPeríodo de Inscripción: 10 de febrero al 3 de marzo de 2027.\nHorario: desde las 08:00 del 10 de febrero hasta las 12:00 del día 3 de marzo de 2027.\nRecepción de solicitudes de inscripción:\nAl momento de inscribirse, las y los aspirantes deberán completar el formulario web de acuerdo con lo establecido por Res. 051-CS-23, en tiempo y forma, publicado a tal fin en la página web de la Facultad:\nhttps://www.humanas.unlpam.edu.ar/llamadosSeleccion#ConcursosDocentes\nA este formulario, quien se inscribe deberá anexar la siguiente documentación:\n· Copia del documento nacional de identidad (formato foto digital o pdf)\n· Currículum vitae en versión PDF y en formato editable.\n· Imagen de copia certificada (autenticada) del título que le habilita al cargo en que se inscribe, y de los títulos de posgrado en caso de corresponder (formato foto digital o pdf)\n· Toda otra documentación requerida en el Artículo 6° de la Resolución N° 051/2023 de Consejo Superior.\nEric Morales Schmuker, Decano.\ne. 22/12/2026 N° 95986/26 v. 22/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "CONCURSOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352208",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:40:49+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352208.html.gz",
+    "sha256": "2764f45bd7ab2b709c0156c8f9039d381965d63596d3edd7a161556aba889670",
+    "bytes": 53709
+  },
+  "texto_sha256": "29fdd35b7f83bed65200b5e62b3b8cf579e437c98492e778adebb898e398e823",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Concurso para cubrir un cargo",
+    "regla": "rubro: concursos oficiales",
+    "decidio": "reglas",
+    "resumen": "Concurso Oficial (UNIVERSIDAD NACIONAL DE LA PAMPA - FACULTAD DE CIENCIAS HUMANAS): Concurso Oficial - UNIVERSIDAD NACIONAL DE LA PAMPA - FACULTAD DE CIENCIAS HUMANAS",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

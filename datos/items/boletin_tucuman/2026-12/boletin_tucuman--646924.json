@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646924",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3207/1 del 21/12/2026",
+  "fecha": "2026-12-22",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646924/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3207/1",
+  "organismo": null,
+  "sumario_oficial": "DECRETO N° 3.207/1, del 21/12/2026.  \r\nVISTO, la proximidad de las celebraciones de Navidad y Año Nuevo, y \r\nCONSIDERANDO: \r\nQue tales fechas poseen un arraigado significado cultural, social y familiar y constituye motivo de celebración y de acercamiento familiar. \r\nQue resulta oportuno facilitar la organización, descanso y disfrute de dichas festividades, así como los desplazamientos y distintas actividades vinculadas a las mismas. \r\nQue corresponde se exceptúe aquellas áreas de la Administración Pública Provincial Centralizada y Comunas Rurales, encargadas del pago de sueldos y otros trámites impostergables, responsabilizando a cada Ministerio en cada caso. \r\nQue a fin de proceder en conformidad se estima dictar la pertinente medida administrativa. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Declárase asueto administrativo los días 23 y 30 de diciembre de 2026, a partir de las 12:00 horas, para la Administración Pública Provincial Centralizada y Comunas",
+  "texto": "DECRETO N° 3207/1 del 21/12/2026\nBoletin n°: 31.347 - Aviso n°: 276.561 - Fecha Boletín: 22/12/2026\nDECRETO N° 3.207/1, del 21/12/2026.  \r\nVISTO, la proximidad de las celebraciones de Navidad y Año Nuevo, y \r\nCONSIDERANDO: \r\nQue tales fechas poseen un arraigado significado cultural, social y familiar y constituye motivo de celebración y de acercamiento familiar. \r\nQue resulta oportuno facilitar la organización, descanso y disfrute de dichas festividades, así como los desplazamientos y distintas actividades vinculadas a las mismas. \r\nQue corresponde se exceptúe aquellas áreas de la Administración Pública Provincial Centralizada y Comunas Rurales, encargadas del pago de sueldos y otros trámites impostergables, responsabilizando a cada Ministerio en cada caso. \r\nQue a fin de proceder en conformidad se estima dictar la pertinente medida administrativa. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Declárase asueto administrativo los días 23 y 30 de diciembre de 2026, a partir de las 12:00 horas, para la Administración Pública Provincial Centralizada y Comunas Rurales, en atención a lo expresado precedentemente. \r\nARTICULO 2°.- Exceptúase aquellas áreas de la Administración Pública Provincial Centralizada y Comunas Rurales encargadas del pago de sueldo y otros trámites impostergables, responsabilizando a los señores Ministros, Fiscal de Estado y Secretario General de la Gobernación, en cada caso. \r\nARTICULO 3°.- Invítase a los Poderes Legislativo, Judicial, Municipios, Entes Descentralizados y Organismos Autárquicos, a adherirse a lo dispuesto en el Artículo 1º. \r\nARTICULO 4°.- El presente Decreto será refrendado por el señor Ministro de Gobierno y Justicia y firmado por el señor Secretario General de la Gobernación. \r\nARTICULO 5°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646924/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3207-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31347,
+    "numero_aviso": 276561,
+    "edicion": "Número 31.347 del martes, 22 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646924",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-22T19:42:14+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646924.html.gz",
+    "sha256": "097c420b082dfadbc56623d021ac5c142929cb1daee64aa3f1977b731b56477b",
+    "bytes": 6452
+  },
+  "texto_sha256": "b678493fffb531573466c6e46b2d69e5a45609586b0534f5962e5cab2e80ffaf",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 3207/1: Declárase asueto administrativo los días 23 y 30 de diciembre de 2026, a partir de las 12:00 horas, para la Administración Pública Provincial Centralizada y Co…",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

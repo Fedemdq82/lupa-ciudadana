@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646882",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 4915 (DGC) del 15/12/2026",
+  "fecha": "2026-12-22",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646882/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 4915",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 4915 (DGC) del 15/12/2026\nBoletin n°: 31.347 - Aviso n°: 276.522 - Fecha Boletín: 22/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646882/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-4915-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31347,
+    "numero_aviso": 276522,
+    "edicion": "Número 31.347 del martes, 22 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646882",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-22T19:41:35+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646882.html.gz",
+    "sha256": "429fcde460d4ac33b3139db02ec48ef5d4e9d32bdd351a65fb5d909901fe6e76",
+    "bytes": 4657
+  },
+  "texto_sha256": "77ea0b8040cd43a65ecabfae006d51d5fa7ea2b89809558ff861939a1848a4ad",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 4915 (DGC): DGC"
+  }
+}

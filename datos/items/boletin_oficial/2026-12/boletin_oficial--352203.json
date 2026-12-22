@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352203",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición Sintetizada 12708/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352203/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición Sintetizada 12708/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "DI-2026-12708-APN-DNLAYR#ENACOM FECHA 15/12/2026\nEX-2026-95092619-APN-DNLAYR#ENACOM\nLA DIRECCIÓN NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES ha dispuesto: 1.- Registrar que la firma LOGINTER S.A., inscripta bajo el Nro. PP 1040 como prestadora de servicios postales, ha declarado extender en forma total la cobertura geográfica nacional registrada oportunamente para el servicio de ENCOMIENDA/PAQUETE POSTAL. 2- Registrar que la firma LOGINTER S.A. inscripta oportunamente bajo el Nro. PP 1040 como prestadora de servicios postales, ha declarado que comenzará a brindar el servicio de ENVÍO COURIER en el ámbito internacional con cobertura parcial en ESTADOS UNIDOS DE AMÉRICA, REPÚBLICA FEDERATIVA DE BRASIL, REPÚBLICA DE CHILE, REPÚBLICA ORIENTAL DEL URUGUAY y REPÚBLICA DEL PARAGUAY. 3.- Notifíquese, comuníquese a la ARCA, publíquese en extracto y cumplido, archívese. Firmado: Sofia Angelica Fariña. Directora Nacional de la DIRECCION NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 22/12/2026 N° 96121/26 v. 22/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-sintetizada-12708-2026",
+    "rubro": "DISPOSICIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352203",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:40:44+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352203.html.gz",
+    "sha256": "22f25d547b73a970ff78b51bc8fac45179b23a13df0731e0cb7fb454ac547da5",
+    "bytes": 53340
+  },
+  "texto_sha256": "6b0cadfbb7622c598950d5daf87f1c348a62dd6f8d6e179cfe8b5b3b763b4f90",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición Sintetizada 12708/2026 (ENTE NACIONAL DE COMUNICACIONES): Registrar que la firma LOGINTER S.A., inscripta bajo el Nro. PP 1040 como prestadora de servicios postales, ha declarado extender en forma total la cobertura g…",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

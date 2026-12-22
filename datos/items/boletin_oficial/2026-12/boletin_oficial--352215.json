@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352215",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA NEUQUÉN",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352215/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA NEUQUÉN",
+  "sumario_oficial": "",
+  "texto": "Se hace saber a los abajo mencionados que se instruyó sumario contencioso por la presunta comisión de la infracción prevista y penada en el art. 977 del Código Aduanero, disponiéndose correr vista -en los términos del art. 1101 de la Ley 22.415- de las actuaciones sumariales que se describen por el término de diez (10) días hábiles, para que se presenten a estar a derecho, evacúe su defensa y ofrezcan todas las pruebas de que intenten valerse en un mismo escrito, acompañen la documentación que estuviere en su poder y tomen vista de todo lo actuado, bajo apercibimiento de ser declarados rebelde de no comparecer (conforme arts. 1001 / 1010, 1101, 1103, 1105 y concordantes del Código Aduanero).\nHágasele saber a los sumariados que, conforme a lo normado en los arts. 930, 932 de la citado Código, la infracción aduanera se extingue con el pago voluntario del mínimo de la multa; para que surta tales efectos deberá efectuarse dentro del plazo indicado en el presente, en cuyo caso el antecedente no será registrado. La notificación de la presente produce los efectos del art. 794 del texto legal antes citado sobre los intereses que pudieren corresponder con relación al importe de los tributos reclamados.\nAsimismo se informa a los abajo nombrados que en caso de presentarse a estar a derecho por interpósita persona, el presentante deberá acreditar la personería invocada en su primera presentación (conf. arts. 1030 y 1031 del Código Aduanero); deberá constituir domicilio dentro del radio urbano de esta División Aduana de Neuquén, bajo apercibimiento de tenérselo por constituido en los estrados de la misma donde quedarán notificadas de pleno derecho todas las providencias y resoluciones que se dictaren (art. 1004 del mismo texto legal); en todas las actuaciones en las que se debatan o planteen cuestiones jurídicas será obligatorio el patrocinio letrado (art. 1034 del Código Aduanero).\nActuación SIGEA\nCAUSANTE\nPROVIDENCIA\nART.\nMONTO\nEX-2025-03321896- -ARCA-SITEADNEUQ#SDGOAI\nLEON VILLAR Nicolás Sebastián, C.I. (Chile) N.º 19.226.049-3\nRESOL-2026-171-E-ARCA-ADNEUQ#SDGOAI\n970\n$ 1.533.166,75 multa?U$S 1.125,26 tributos\nRosario Casajus, Administradora de Aduana.\ne. 22/12/2026 N° 96099/26 v. 22/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352215",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:40:56+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352215.html.gz",
+    "sha256": "b9bd0ca770837f5be8e55a341e45f75edd0375053a7ad216aeccc723f3207436",
+    "bytes": 54419
+  },
+  "texto_sha256": "80bc4cb2ab1c925d8fda2735162f35d2578834080c708772a2622abb8fa164e5",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA NEUQUÉN): de la Ley 22.415- de las actuaciones sumariales que se describen por el término de diez (10) días hábiles, para que se presenten a estar a derecho, evacúe su d…",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

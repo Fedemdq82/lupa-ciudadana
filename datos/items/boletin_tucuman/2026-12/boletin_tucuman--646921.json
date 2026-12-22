@@ -1,0 +1,47 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646921",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2976/5 (MED) del 27/11/2026",
+  "fecha": "2026-12-22",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646921/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2976/5",
+  "organismo": "MED",
+  "sumario_oficial": "DECRETO N° 2.976/5 (MEd), del 27/11/2026.  \r\nVISTO que se hace necesario autorizar a la señora Directora de Planeamiento y Calidad Educativa, Lic. Eugenia Analía Giménez, a trasladarse en misión oficial, con destino a la Ciudad Autónoma de Buenos Aires el día 30 de noviembre de 2026, con retorno el día 03 de diciembre del corriente año, y \r\nCONSIDERANDO: \r\nQue la señora Directora de Educación Secundaria participará de la \"Encuentro Presencial de la red Federal de Evaluación\", que se llevarán a cabo los días 02 y 03 de diciembre del 2026, en la Ciudad Autónoma de Buenos Aires. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorízase en mérito a lo expresado precedentemente a la Directora de Planeamiento y Calidad Educativa, Prof. Eugenia Analía Giménez (DNI N° 29.745.360), a trasladarse en misión oficial, con destino a la Ciudad Autónoma de Buenos Aires, vía aérea, el día 30 de noviembre de 2026, con regreso a la Provincia de Tucumán el día 03 de diciembre d",
+  "texto": "DECRETO N° 2976/5 (MED) del 27/11/2026\nBoletin n°: 31.347 - Aviso n°: 276.558 - Fecha Boletín: 22/12/2026\nDECRETO N° 2.976/5 (MEd), del 27/11/2026.  \r\nVISTO que se hace necesario autorizar a la señora Directora de Planeamiento y Calidad Educativa, Lic. Eugenia Analía Giménez, a trasladarse en misión oficial, con destino a la Ciudad Autónoma de Buenos Aires el día 30 de noviembre de 2026, con retorno el día 03 de diciembre del corriente año, y \r\nCONSIDERANDO: \r\nQue la señora Directora de Educación Secundaria participará de la \"Encuentro Presencial de la red Federal de Evaluación\", que se llevarán a cabo los días 02 y 03 de diciembre del 2026, en la Ciudad Autónoma de Buenos Aires. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorízase en mérito a lo expresado precedentemente a la Directora de Planeamiento y Calidad Educativa, Prof. Eugenia Analía Giménez (DNI N° 29.745.360), a trasladarse en misión oficial, con destino a la Ciudad Autónoma de Buenos Aires, vía aérea, el día 30 de noviembre de 2026, con regreso a la Provincia de Tucumán el día 03 de diciembre del corriente año. \r\nARTICULO 2°.- Impútase el gasto resultante de lo establecido en el artículo 1° del presente Decreto a las partidas específicas con que al efecto cuenta la U. O. N° 329 - Denominación: Ministerio de Educación- del Presupuesto General Año 2.026. \r\nARTICULO 3°.- El presente Decreto será refrendado por la señora Ministra de Educación. \r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646921/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2976-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31347,
+    "numero_aviso": 276558,
+    "edicion": "Número 31.347 del martes, 22 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646921",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-22T19:42:11+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646921.html.gz",
+    "sha256": "b6ef87a16436baca251292089397b1389fc07e8ea779a480906c4da9246b7237",
+    "bytes": 6169
+  },
+  "texto_sha256": "4efd78c43dcd4a66aaa38a61209b0c02be02570d0e094b4e043149b52818aff1",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "servicios"
+    ],
+    "resumen": "Decreto 2976/5 (MED): Autorízase en mérito a lo expresado precedentemente a la Directora de Planeamiento y Calidad Educativa, Prof."
+  }
+}

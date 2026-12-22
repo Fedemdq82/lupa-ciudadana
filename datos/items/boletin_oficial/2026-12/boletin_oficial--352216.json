@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352216",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA NEUQUÉN",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352216/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA NEUQUÉN",
+  "sumario_oficial": "",
+  "texto": "Se hace saber a los abajo mencionados que se ha ordenado notificarles la resolución por la cual se los CONDENA por la infracción prevista y penada en el Código Aduanero abajo detallada, haciéndoles saber que dentro de los quince (15) días hábiles de notificados, deberán abonar la multa y los tributos abajo detallados, caso contrario quedarán automáticamente constituidos en mora, procediéndose de conformidad a lo normado en los art. 1122, ss y concordantes del Código Aduanero, más los intereses correspondientes conforme lo previsto en los artículos 794 y 924 del mismo cuerpo legal.\nSe notifica a los interesados que dentro del plazo antes indicado, tienen derecho a interponer contra la misma recurso de apelación o demanda contenciosa, previstos por el art. 1132 y 1133 del Código Aduanero, en su defecto, la presente resolución se tendrá por firme y pasará en autoridad de cosa juzgada (art. 1139 C.A.).\nAsimismo, se hace saber a los nombrados que se decretó el COMISO de la mercadería comprendida bajo los Acta Lote mencionados.\nActuación SIGEA\nCAUSANTE\nNRO RESOLUCION\nART\nMONTO\nACTA LOTE\nEX-2024-02758875- -AFIP-SEIOADNEUQ#SDGOAI\nBASTIAS Oscar Angel, D.N.I. N.º 25.451.745\nRESOL-2026-153-E-ARCA-ADNEUQ#SDGOAI\n947\n$ 103.140,98 multa?U$S 816,75 (tributos: D.I.-Estadística-IVA)\n24075ALOT000049M\nPESCI SAN ROMAN Marina Alejandra,\nD.N.I. N.º 35.188.165\nRosario Casajus, Administradora de Aduana.\ne. 22/12/2026 N° 96100/26 v. 22/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352216",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:40:57+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352216.html.gz",
+    "sha256": "41c7814ea84d8bb43154789010b2caa204f8a6b5045f384cc2baa203db07122b",
+    "bytes": 53724
+  },
+  "texto_sha256": "60f4c9a8f47fb2778d910ebf4729a7436145805c69da5426bf0f61d17d4bcfb1",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA NEUQUÉN): ss y concordantes del Código Aduanero, más los intereses correspondientes conforme lo previsto en los artículos 794 y 924 del mismo cuerpo legal.",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

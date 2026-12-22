@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352240",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - SUPERINTENDENCIA DE RIESGOS DEL TRABAJO",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352240/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "SUPERINTENDENCIA DE RIESGOS DEL TRABAJO",
+  "sumario_oficial": "",
+  "texto": "La Superintendencia de Riesgos del Trabajo, en cumplimiento de lo dispuesto en la normativa vigente notifica según IF-2026-121276281-APN-GACM#SRT, a los siguientes afiliados y/o damnificados que deberán presentarse dentro de los CINCO (5) días posteriores a la presente publicación, en los domicilios que más abajo se detallan, con el objeto de ratificar y/o rectificar la intervención de la respectiva Comisión Médica a fin de proceder a su citación a audiencia médica, dejando constancia de que ante la incomparecencia se procederá al cierre de las actuaciones. Publíquese durante TRES (3) días en el Boletín Oficial.\nIgnacio Jose Isidoro Subizar, Gerente, Gerencia de Administración de Comisiones Médicas.\nNOTA: El/los Anexo/s que integra/n este(a) Aviso Oficial se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 21/12/2026 N° 95489/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES  - ANTERIOR",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352240",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:41:21+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352240.html.gz",
+    "sha256": "27b5dbfba1309e654523c576b68b3de62be9d678dc3457b4d5e6c9b97d612011",
+    "bytes": 54381
+  },
+  "texto_sha256": "b2ed08131e6018ee95214c7a8782ec7ad376a5acfea11f207488cdfd04adb676",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (SUPERINTENDENCIA DE RIESGOS DEL TRABAJO): Aviso Oficial - SUPERINTENDENCIA DE RIESGOS DEL TRABAJO",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}

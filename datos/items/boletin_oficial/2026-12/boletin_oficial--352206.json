@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352206",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición Sintetizada 12774/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-22",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352206/20261222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición Sintetizada 12774/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "DI-2026-12774-APN-DNLAYR#ENACOM FECHA 16/12/2026\nEX-2026-109452433-APN-DNLAYR#ENACOM\nLA DIRECCIÓN NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES ha dispuesto; 1.- Inscribir a la empresa SER-VIR LOGÍSTICA Y MENSAJERÍA SOCIEDAD POR ACCIONES SIMPLIFICADA como prestador de servicios postales bajo el número de Prestador Postal MIL CUATROCIENTOS SETENTA Y CINCO (P.P. N° 1.475), para la oferta y prestación de los siguientes servicios: CARTA SIMPLE, CARTA CERTIFICADA, CARTA CONFRONTE y ENCOMIENDA / PAQUETE POSTAL con cobertura total en el ámbito nacional. MENSAJERÍA URBANA con alcance en la Localidad de CONCORDIA, Departamento de CONCORDIA, Provincia de ENTRE RÍOS. 2.- Notifíquese, publíquese en extracto y cumplido, archívese. Firmado: Sofia Angelica Fariña. Directora Nacional de la DIRECCION NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 22/12/2026 N° 95984/26 v. 22/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-sintetizada-12774-2026",
+    "rubro": "DISPOSICIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352206",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-22T19:40:47+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352206.html.gz",
+    "sha256": "da2f2ae9bdad12314257ce8f7b4665d20544185f15ba947f5b6d4852a683b1db",
+    "bytes": 53192
+  },
+  "texto_sha256": "512f94b0ec47e8ac7cfc9fbbdef92fba2005b997c065235ccb13245b3aa45491",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición Sintetizada 12774/2026 (ENTE NACIONAL DE COMUNICACIONES): Disposición Sintetizada 12774/2026 - ENTE NACIONAL DE COMUNICACIONES",
+    "fecha": "2026-12-22T19:42:18+00:00"
+  }
+}
