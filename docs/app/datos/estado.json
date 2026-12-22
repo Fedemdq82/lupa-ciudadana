@@ -7,15 +7,7 @@
   "problemas": [
     {
       "nivel": "problema",
-      "texto": "Hay una corrida de la ingesta esperando en la cola desde hace 1 h (desde el 22/12 15:14). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
-    },
-    {
-      "nivel": "problema",
       "texto": "Hay una corrida de la ingesta esperando en la cola desde hace 2 h (desde el 22/12 14:10). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
-    },
-    {
-      "nivel": "aviso",
-      "texto": "La PC no respondió: el guardián lanzó el plan B en los servidores de GitHub. Se actualiza todo menos Diputados, que se completa cuando vuelva la PC."
     },
     {
       "nivel": "aviso",
@@ -34,7 +26,7 @@
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50922035873",
       "proxima": "2026-12-23T11:43:00+00:00",
-      "detalle": "Hay una corrida de la ingesta esperando en la cola desde hace 1 h (desde el 22/12 15:14). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
+      "detalle": "Hay una corrida de la ingesta esperando en la cola desde hace 2 h (desde el 22/12 14:10). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
     },
     {
       "id": "compras_nacion",
@@ -66,12 +58,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-22T17:10:06Z",
+      "ultima": "2026-12-22T19:39:08Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51119130079",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51151517366",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-22T19:39:43+00:00"
+  "generado": "2026-12-22T19:54:12+00:00"
 }
