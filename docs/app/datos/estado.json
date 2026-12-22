@@ -3,8 +3,20 @@
   "estado": "aviso",
   "fecha_datos": "2026-12-21",
   "ultima_ingesta": "2026-12-21T21:53:01+00:00",
-  "proxima_programada": "2026-12-22T11:43:00+00:00",
+  "proxima_programada": "2026-12-23T11:43:00+00:00",
   "problemas": [
+    {
+      "nivel": "aviso",
+      "texto": "La corrida programada de la ingesta del 22/12 08:43 no arrancó: GitHub la lleva atrasada 5 h. El guardián la dispara a mano."
+    },
+    {
+      "nivel": "aviso",
+      "texto": "La corrida programada de «Compras del país» del 22/12 09:47 no arrancó: GitHub la lleva atrasada 4 h. El guardián la dispara a mano."
+    },
+    {
+      "nivel": "aviso",
+      "texto": "La corrida programada de «Qué hace cada legislador» del 22/12 10:37 no arrancó: GitHub la lleva atrasada 3 h. El guardián la dispara a mano."
+    },
     {
       "nivel": "aviso",
       "texto": "Enlace roto en la app (404): https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
@@ -21,8 +33,8 @@
       "ultima": "2026-12-21T23:09:49Z",
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50922035873",
-      "proxima": "2026-12-22T11:43:00+00:00",
-      "detalle": null
+      "proxima": "2026-12-23T11:43:00+00:00",
+      "detalle": "La corrida programada de la ingesta del 22/12 08:43 no arrancó: GitHub la lleva atrasada 5 h. El guardián la dispara a mano."
     },
     {
       "id": "compras_nacion",
@@ -33,8 +45,8 @@
       "ultima": "2026-12-21T23:50:37Z",
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50929112920",
-      "proxima": "2026-12-22T12:47:00+00:00",
-      "detalle": null
+      "proxima": "2026-12-23T12:47:00+00:00",
+      "detalle": "La corrida programada de «Compras del país» del 22/12 09:47 no arrancó: GitHub la lleva atrasada 4 h. El guardián la dispara a mano."
     },
     {
       "id": "congreso",
@@ -45,8 +57,8 @@
       "ultima": "2026-12-22T01:40:20Z",
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50946780192",
-      "proxima": "2026-12-22T13:37:00+00:00",
-      "detalle": null
+      "proxima": "2026-12-23T13:37:00+00:00",
+      "detalle": "La corrida programada de «Qué hace cada legislador» del 22/12 10:37 no arrancó: GitHub la lleva atrasada 3 h. El guardián la dispara a mano."
     },
     {
       "id": "guardian",
@@ -54,12 +66,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-22T01:48:50Z",
+      "ultima": "2026-12-22T09:29:19Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50948069781",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51022538428",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-22T09:29:48+00:00"
+  "generado": "2026-12-22T17:10:41+00:00"
 }
