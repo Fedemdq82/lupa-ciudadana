@@ -1,13 +1,17 @@
 {
   "version": 1,
   "estado": "problema",
-  "fecha_datos": "2026-12-21",
-  "ultima_ingesta": "2026-12-21T21:53:01+00:00",
+  "fecha_datos": "2026-12-22",
+  "ultima_ingesta": "2026-12-22T19:42:18+00:00",
   "proxima_programada": "2026-12-23T11:43:00+00:00",
   "problemas": [
     {
       "nivel": "problema",
-      "texto": "Hay una corrida de la ingesta esperando en la cola desde hace 2 h (desde el 22/12 14:10). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
+      "texto": "Hay una corrida de la ingesta esperando en la cola desde hace 3 h (desde el 22/12 14:10). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
+    },
+    {
+      "nivel": "aviso",
+      "texto": "hcdn: omitida. https://www.hcdn.gob.ar/proyectos/buscador/api/v1/proyectos?pagina=1&fecha_desde=2026-12-06&fecha_hasta=2026-12-22 solo acepta conexiones desde Argentina. Correr la ingesta desde una máquina en Argentina; si la PC tiene una VPN prendida, apagarla (con VPN el sitio también rechaza)."
     },
     {
       "nivel": "aviso",
@@ -22,11 +26,11 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
       "estado": "problema",
-      "ultima": "2026-12-21T23:09:49Z",
+      "ultima": "2026-12-22T19:39:27Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/50922035873",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51151585777",
       "proxima": "2026-12-23T11:43:00+00:00",
-      "detalle": "Hay una corrida de la ingesta esperando en la cola desde hace 2 h (desde el 22/12 14:10). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
+      "detalle": "Hay una corrida de la ingesta esperando en la cola desde hace 3 h (desde el 22/12 14:10). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
     },
     {
       "id": "compras_nacion",
@@ -34,9 +38,9 @@
       "donde": "Servidores de GitHub",
       "cuando": "Lunes a viernes, 9:47 (respaldos 11:19 y 14:53)",
       "estado": "ok",
-      "ultima": "2026-12-22T19:38:53Z",
+      "ultima": "2026-12-22T20:26:43Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51151463166",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51161581200",
       "proxima": "2026-12-23T12:47:00+00:00",
       "detalle": null
     },
@@ -58,12 +62,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-22T19:53:39Z",
+      "ultima": "2026-12-22T20:00:07Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51154537611",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51155895199",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-22T20:01:03+00:00"
+  "generado": "2026-12-22T20:27:38+00:00"
 }
