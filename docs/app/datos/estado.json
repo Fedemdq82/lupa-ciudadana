@@ -7,7 +7,11 @@
   "problemas": [
     {
       "nivel": "problema",
-      "texto": "Hay una corrida de la ingesta esperando en la cola desde hace 4 h (desde el 23/12 15:11). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
+      "texto": "Hay una corrida de la ingesta esperando en la cola desde hace 2 h (desde el 23/12 18:25). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
+    },
+    {
+      "nivel": "problema",
+      "texto": "Hay una corrida de la ingesta esperando en la cola desde hace 5 h (desde el 23/12 15:11). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
     },
     {
       "nivel": "problema",
@@ -34,7 +38,7 @@
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51417283157",
       "proxima": "2026-12-24T11:43:00+00:00",
-      "detalle": "Hay una corrida de la ingesta esperando en la cola desde hace 4 h (desde el 23/12 15:11). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
+      "detalle": "Hay una corrida de la ingesta esperando en la cola desde hace 2 h (desde el 23/12 18:25). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
     },
     {
       "id": "compras_nacion",
@@ -66,12 +70,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-23T19:58:33Z",
+      "ultima": "2026-12-23T22:18:56Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51425020101",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51451654332",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-23T22:19:38+00:00"
+  "generado": "2026-12-23T23:31:02+00:00"
 }
