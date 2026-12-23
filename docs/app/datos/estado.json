@@ -1,8 +1,8 @@
 {
   "version": 1,
   "estado": "problema",
-  "fecha_datos": "2026-12-22",
-  "ultima_ingesta": "2026-12-22T23:54:45+00:00",
+  "fecha_datos": "2026-12-23",
+  "ultima_ingesta": "2026-12-23T19:22:12+00:00",
   "proxima_programada": "2026-12-24T11:43:00+00:00",
   "problemas": [
     {
@@ -11,15 +11,11 @@
     },
     {
       "nivel": "problema",
-      "texto": "La última corrida de la ingesta (23/12 15:10) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
-    },
-    {
-      "nivel": "problema",
       "texto": "La última corrida de «Qué hace cada legislador» (22/12 20:54) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
     },
     {
-      "nivel": "aviso",
-      "texto": "hcdn: omitida. https://www.hcdn.gob.ar/proyectos/buscador/api/v1/proyectos?pagina=1&fecha_desde=2026-12-06&fecha_hasta=2026-12-22 solo acepta conexiones desde Argentina. Correr la ingesta desde una máquina en Argentina; si la PC tiene una VPN prendida, apagarla (con VPN el sitio también rechaza)."
+      "nivel": "problema",
+      "texto": "boletin_tucuman: la descarga falló (HTTPError: 522 Server Error: <none> for url: https://boletin.tucuman.gob.ar/api/frontend/GetAvisosFromTodayBoletin/2). Puede ser el sitio caído o un cambio de formato: correr «python -m ingesta diagnostico»."
     },
     {
       "nivel": "aviso",
@@ -34,9 +30,9 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
       "estado": "problema",
-      "ultima": "2026-12-23T18:10:11Z",
-      "resultado": "failure",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51403176412",
+      "ultima": "2026-12-23T19:19:38Z",
+      "resultado": "success",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51417283157",
       "proxima": "2026-12-24T11:43:00+00:00",
       "detalle": "Hay una corrida de la ingesta esperando en la cola desde hace 1 h (desde el 23/12 15:11). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
     },
@@ -46,9 +42,9 @@
       "donde": "Servidores de GitHub",
       "cuando": "Lunes a viernes, 9:47 (respaldos 11:19 y 14:53)",
       "estado": "ok",
-      "ultima": "2026-12-23T19:19:07Z",
+      "ultima": "2026-12-23T19:58:18Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51417179863",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51424975618",
       "proxima": "2026-12-24T12:47:00+00:00",
       "detalle": null
     },
@@ -70,12 +66,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-23T19:19:23Z",
+      "ultima": "2026-12-23T19:41:54Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51417234245",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51421744496",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-23T19:44:32+00:00"
+  "generado": "2026-12-23T19:59:37+00:00"
 }
