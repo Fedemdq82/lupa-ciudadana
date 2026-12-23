@@ -1,5 +1,21 @@
 [
  {
+  "exp": "2113-S-2026",
+  "tipo": "PL",
+  "fecha": "2026-12-11",
+  "titulo": "PROYECTO DE LEY QUE ESTABLECE UN REGIMEN DE TOPE A LOS AUMENTOS DE TARIFAS DE SERVICIOS PUBLICOS Y DE BIENES Y SERVICIOS CONCESIONADOS POR EL ESTADO NACIONAL.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2113.26/S/PL"
+ },
+ {
+  "exp": "2112-S-2026",
+  "tipo": "PL",
+  "fecha": "2026-12-11",
+  "titulo": "PROYECTO DE LEY QUE PROMUEVE ALIVIO TARIFARIO Y FOMENTO DE ENERGIA SOLAR DOMICILIARIA.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2112.26/S/PL"
+ },
+ {
   "exp": "2028-S-2026",
   "tipo": "PD",
   "fecha": "2026-11-19",

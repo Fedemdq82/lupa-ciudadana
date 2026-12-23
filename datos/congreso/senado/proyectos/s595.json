@@ -1,5 +1,21 @@
 [
  {
+  "exp": "2157-S-2026",
+  "tipo": "PR",
+  "fecha": "2026-12-22",
+  "titulo": "PROYECTO DE RESOLUCION QUE CREA LA AGRUPACION DE PARLAMENTARIOS ARGENTINOS DE AMISTAD CON PARLAMENTARIOS DE LA REPUBLICA DE IRLANDA.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2157.26/S/PR"
+ },
+ {
+  "exp": "2131-S-2026",
+  "tipo": "PD",
+  "fecha": "2026-12-16",
+  "titulo": "PROYECTO DE DECLARACIÓN QUE REPUDIA LA CONDENA A PRISIÓN DEL CIUDADANO ARGENTINO GERMÁN DARÍO GIULIANI, EN LA REP. BOLIVARIANA DE VENEZUELA, Y OTRAS CUESTIONES CONEXAS.",
+  "autor": false,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2131.26/S/PD"
+ },
+ {
   "exp": "2085-S-2026",
   "tipo": "PC",
   "fecha": "2026-12-01",

@@ -1,5 +1,29 @@
 [
  {
+  "exp": "2156-S-2026",
+  "tipo": "PD",
+  "fecha": "2026-12-22",
+  "titulo": "PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLACITO Y ADHIERE A LA CONMEMORACION DEL 115° ANIVERSARIO DE LA FUNDACION DEL DIARIO LA GACETA DE LA CDAD. DE SAN MIGUEL DE TUCUMAN, PROVINCIA HOMONIMA, EN AGOSTO DE 2027",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2156.26/S/PD"
+ },
+ {
+  "exp": "2155-S-2026",
+  "tipo": "PR",
+  "fecha": "2026-12-22",
+  "titulo": "PROYECTO DE RESOLUCION QUE DISPONE LA COLOCACIÓN DE UNA PLACA CONMEMORATIVA EN LA SEDE DEL DIARIO LA GACETA DE LA CDAD. DE SAN MIGUEL DE TUCUMAN.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2155.26/S/PR"
+ },
+ {
+  "exp": "2131-S-2026",
+  "tipo": "PD",
+  "fecha": "2026-12-16",
+  "titulo": "PROYECTO DE DECLARACIÓN QUE REPUDIA LA CONDENA A PRISIÓN DEL CIUDADANO ARGENTINO GERMÁN DARÍO GIULIANI, EN LA REP. BOLIVARIANA DE VENEZUELA, Y OTRAS CUESTIONES CONEXAS.",
+  "autor": false,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2131.26/S/PD"
+ },
+ {
   "exp": "2011-S-2026",
   "tipo": "PC",
   "fecha": "2026-11-19",
