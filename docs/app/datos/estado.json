@@ -6,16 +6,16 @@
   "proxima_programada": "2026-12-24T11:43:00+00:00",
   "problemas": [
     {
-      "nivel": "aviso",
-      "texto": "La corrida programada de la ingesta del 23/12 08:43 no arrancó: GitHub la lleva atrasada 6 h. El guardián la dispara a mano."
+      "nivel": "problema",
+      "texto": "Hay una corrida de la ingesta esperando en la cola desde hace 1 h (desde el 23/12 15:11). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
+    },
+    {
+      "nivel": "problema",
+      "texto": "La última corrida de la ingesta (23/12 15:10) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
     },
     {
       "nivel": "aviso",
-      "texto": "La corrida programada de «Compras del país» del 23/12 09:47 no arrancó: GitHub la lleva atrasada 5 h. El guardián la dispara a mano."
-    },
-    {
-      "nivel": "aviso",
-      "texto": "La corrida programada de «Qué hace cada legislador» del 23/12 10:37 no arrancó: GitHub la lleva atrasada 4 h. El guardián la dispara a mano."
+      "texto": "La PC no respondió: el guardián lanzó el plan B en los servidores de GitHub. Se actualiza todo menos Diputados, que se completa cuando vuelva la PC."
     },
     {
       "nivel": "problema",
@@ -37,12 +37,12 @@
       "nombre": "Lectura diaria de boletines y Congreso",
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
-      "estado": "ok",
-      "ultima": "2026-12-22T19:39:27Z",
-      "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51151585777",
+      "estado": "problema",
+      "ultima": "2026-12-23T18:10:11Z",
+      "resultado": "failure",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51403176412",
       "proxima": "2026-12-24T11:43:00+00:00",
-      "detalle": "La corrida programada de la ingesta del 23/12 08:43 no arrancó: GitHub la lleva atrasada 6 h. El guardián la dispara a mano."
+      "detalle": "Hay una corrida de la ingesta esperando en la cola desde hace 1 h (desde el 23/12 15:11). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
     },
     {
       "id": "compras_nacion",
@@ -50,11 +50,11 @@
       "donde": "Servidores de GitHub",
       "cuando": "Lunes a viernes, 9:47 (respaldos 11:19 y 14:53)",
       "estado": "ok",
-      "ultima": "2026-12-22T22:31:55Z",
+      "ultima": "2026-12-23T19:19:07Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51187222167",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51417179863",
       "proxima": "2026-12-24T12:47:00+00:00",
-      "detalle": "La corrida programada de «Compras del país» del 23/12 09:47 no arrancó: GitHub la lleva atrasada 5 h. El guardián la dispara a mano."
+      "detalle": null
     },
     {
       "id": "congreso",
@@ -74,12 +74,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-23T10:48:17Z",
+      "ultima": "2026-12-23T18:09:52Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51313348891",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51403103424",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-23T18:10:56+00:00"
+  "generado": "2026-12-23T19:22:17+00:00"
 }
