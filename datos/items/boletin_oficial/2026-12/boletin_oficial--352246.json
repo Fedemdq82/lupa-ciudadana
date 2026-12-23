@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352246",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1523/2026 - MINISTERIO PÚBLICO",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352246/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1523/2026",
+  "organismo": "MINISTERIO PÚBLICO",
+  "sumario_oficial": "DECTO-2026-1523-APN-PTE - Nombramiento.",
+  "texto": "Ciudad de Buenos Aires, 22/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga la Ley N° 27.149 y el artículo 99, inciso 1 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbrase DEFENSORA PÚBLICA OFICIAL ANTE LOS JUZGADOS Y CÁMARA NACIONAL DE APELACIONES EN LO CIVIL, COMERCIAL Y DEL TRABAJO DE LA CAPITAL FEDERAL, DEFENSORÍA N° 4, a la doctora Analía Isabel CASCONE (D.N.I. N° 31.207.456).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 23/12/2026 N° 97086/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1523-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352246",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:20:16+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352246.html.gz",
+    "sha256": "7f67aadf53ae69a662664e98d1d095d32e896142b3b6031cb0dd070df64c2a94",
+    "bytes": 52871
+  },
+  "texto_sha256": "b39c33dfc107c6c2cd81f2f5d2ad63efdad3a3c2048ac470ee73f648fa674bb0",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1523/2026 (MINISTERIO PÚBLICO): Nómbrase DEFENSORA PÚBLICA OFICIAL ANTE LOS JUZGADOS Y CÁMARA NACIONAL DE APELACIONES EN LO CIVIL, COMERCIAL Y DEL TRABAJO DE LA CAPITAL FEDERAL, DEFENSORÍA N°…",
+    "fecha": "2026-12-23T19:22:12+00:00"
+  }
+}

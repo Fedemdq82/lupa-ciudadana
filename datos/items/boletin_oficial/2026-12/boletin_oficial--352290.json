@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352290",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición Sintetizada 12713/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352290/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición Sintetizada 12713/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "DI-2026-12713-APN-DNLAYR#ENACOM FECHA 15/12/2026\nEX-2026-93234448-APN-DNLAYR#ENACOM\nLA DIRECCIÓN NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES ha dispuesto: 1.- Registrar que la firma HOLADECO DISTRIBUIDORA S.R.L., inscripta como prestador de servicios postales, bajo el número de Prestador Postal MIL TRESCIENTOS SETENTA Y TRES (P.P. N° 1.373), ofertará y prestará los siguientes servicios: CARTA DOCUMENTO, TELEGRAMA y CARTA CONFRONTE con cobertura total en el ámbito nacional. •CARTA SIMPLE, CARTA CERTIFICADA, GIROS POSTALES, GIRO TELEGRÁFICO, CASILLA DE CORREO, TARJETA POSTAL y CECOGRAMA con cobertura total en el ámbito nacional e internacional. •ENVÍO COURIER con cobertura total en el ámbito internacional. •SERVICIO ELECTORAL con alcance en el ámbito municipal en el Departamento de GENERAL PUEYRREDÓN, Provincia de BUENOS AIRES. 2- Registrar que la firma HOLADECO DISTRIBUIDORA S.R.L., extenderá la cobertura geográfica correspondiente a los siguientes servicios: ENCOMIENDA / PAQUETE POSTAL en el ámbito internacional en forma total. •MENSAJERÍA URBANA con alcance en la CIUDAD AUTÓNOMA DE BUENOS AIRES y el ÁREA METROPOLITANA DE BUENOS AIRES. 3.- Notifíquese, comuníquese a la ARCA, publíquese en extracto y cumplido, archívese. Firmado: Sofia Angelica Fariña. Directora Nacional de la DIRECCION NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES.\nFernando Oppedisano, Asesor Jurídico, Área Despacho.\ne. 23/12/2026 N° 96705/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-sintetizada-12713-2026",
+    "rubro": "DISPOSICIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352290",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:21:00+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352290.html.gz",
+    "sha256": "cc7a38cd9799e124c201624e5948ea7a1d855bb678cecde0155bd7423d8f2833",
+    "bytes": 53726
+  },
+  "texto_sha256": "465a0639c994c916b910f20eb22fc75a71edf59e8a2882b4f73bbdb30f31090a",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición Sintetizada 12713/2026 (ENTE NACIONAL DE COMUNICACIONES): Registrar que la firma HOLADECO DISTRIBUIDORA S.R.L., inscripta como prestador de servicios postales, bajo el número de Prestador Postal MIL TRESCIENTOS SETENT…",
+    "fecha": "2026-12-23T19:22:12+00:00"
+  }
+}

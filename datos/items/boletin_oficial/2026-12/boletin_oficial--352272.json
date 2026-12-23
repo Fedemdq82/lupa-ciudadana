@@ -1,0 +1,45 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352272",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 639/2026 - MINISTERIO DE JUSTICIA",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352272/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 639/2026",
+  "organismo": "MINISTERIO DE JUSTICIA",
+  "sumario_oficial": "RESOL-2026-639-APN-MJ",
+  "texto": "Ciudad de Buenos Aires, 22/12/2026\nVISTO el Expediente N° EX-2026-121636202- -APN-DSC#IGJ, las Leyes Nros. 22.520 (T.O. Decreto N° 438 del 12 de marzo de 1992) y sus modificaciones y 22.315 y sus modificaciones, el Decreto N° 1493 del 13 de diciembre de 1982, la Decisión Administrativa N° 46 del 24 de abril de 2001, y\nCONSIDERANDO:\nQue por la Decisión Administrativa N° 46/2001 se estableció que la INSPECCIÓN GENERAL DE JUSTICIA dependiente de esta Cartera de Estado, percibirá, por los servicios prestados en el ejercicio de las funciones y facultades que le atribuyen la Ley N° 22.315 y su Decreto Reglamentario N° 1493/1982, las tasas que en dicha norma se determinan.\nQue el artículo 4° de la citada Decisión Administrativa prevé que las sociedades por acciones ya inscriptas en la INSPECCIÓN GENERAL DE JUSTICIA, abonarán una tasa anual cuyo monto se determinará con relación a la sumatoria del capital social de sus estatutos y de la cuenta ajuste de capital resultante de sus estados contables, considerándose a tal fin los últimos estados contables cuya presentación ante el Organismo hubiere correspondido con anterioridad al vencimiento de la tasa.\nQue, por su parte, el artículo 7° de la Decisión Administrativa N° 46/2001 dispone que, el incumplimiento de las obligaciones de pago allí establecidas, será sancionado con una multa equivalente al monto que resulta de aplicar una vez y media la tasa de interés mensual que utiliza el BANCO DE LA NACIÓN ARGENTINA en sus operaciones de descuento para documentos comerciales, sobre los importes omitidos.\nQue el segundo párrafo del artículo 9° de la mencionada Decisión Administrativa, atribuyó al entonces MINISTERIO DE JUSTICIA Y DERECHOS HUMANOS, actual MINISTERIO DE JUSTICIA, la facultad de fijar la fecha de vencimiento para el pago de la tasa anual establecida en el mencionado artículo 4°, en tanto que el primer párrafo del mismo artículo faculta a la INSPECCIÓN GENERAL DE JUSTICIA a dictar las normas interpretativas y complementarias necesarias para su aplicación.\nQue, en ese marco, resulta apropiado fijar el vencimiento de la tasa anual prevista por el citado artículo 4° correspondiente al período 2026, para el día 29 de diciembre de 2026.\nQue el servicio de asesoramiento jurídico permanente ha tomado la intervención que le compete.\nQue la presente se dicta en uso de las facultades conferidas por la Ley N° 22.520 (T.O. 1992) y sus modificaciones y el segundo párrafo del artículo 9° de la Decisión Administrativa N° 46/2001.\nPor ello,\nEL MINISTRO DE JUSTICIA\nRESUELVE:\nARTÍCULO 1°.- Fíjase el día 29 de diciembre de 2026 como fecha de vencimiento para el pago de la tasa anual correspondiente al período 2026, establecida por el artículo 4° de la Decisión Administrativa N° 46/2001.\nARTÍCULO 2°.- Vencida la fecha establecida en el artículo anterior, será de aplicación la multa prevista en el artículo 7° de la Decisión Administrativa N° 46/2001.\nARTÍCULO 3°.- La presente resolución entrará en vigencia el día de su publicación en el BOLETÍN OFICIAL DE LA REPÚBLICA ARGENTINA.\nARTÍCULO 4°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nJuan Bautista Mahiques\ne. 23/12/2026 N° 96941/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-639-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352272",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:20:42+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352272.html.gz",
+    "sha256": "c05a7817edcec63817008ef48a871155f2a6c3dad7c53fc04d8e335c5c2d9d27",
+    "bytes": 55563
+  },
+  "texto_sha256": "da4d83b55378d8cbd53b88690866971eda584fcfb6450ea9a872f05f8a6bf081",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Fija un monto, plazo o valor",
+    "regla": "fijase|fijanse|fijar\\b",
+    "puntaje": 2,
+    "senales": [
+      "impuestos",
+      "derechos"
+    ],
+    "resumen": "Resolución 639/2026 (MINISTERIO DE JUSTICIA): Fíjase el día 29 de diciembre de 2026 como fecha de vencimiento para el pago de la tasa anual correspondiente al período 2026, establecida por el artículo 4° d…"
+  }
+}

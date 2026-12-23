@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352296",
+  "tipo": "norma_vigente",
+  "titulo": "Comunicación \"B\" 13278/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352296/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Comunicación \"B\" 13278/2026",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "21/12/2026\nA LAS ENTIDADES FINANCIERAS,\nA LAS CÁMARAS ELECTRÓNICAS DE COMPENSACIÓN,\nA LAS REDES DE CAJEROS AUTOMÁTICOS,\nA LAS REDES DE TRANSFERENCIAS ELECTRÓNICAS DE FONDOS,\nA LOS ADMINISTRADORES DE ESQUEMAS DE PAGO DE TRANSFERENCIAS ELECTRÓNICAS DE FONDOS:\nRef.: Medio Electrónico de Pago (MEP). Cámaras Electrónicas de Compensación (CEC). Horarios Especiales.\nNos dirigimos a ustedes a efectos de informarles los siguientes horarios operativos para el día 24 de diciembre:\nMEDIO ELECTRÓNICO DE PAGOS (MEP)\nEl MEP se encontrará habilitado desde las 8:00 y hasta las 15:00.\nSe detallan a continuación los horarios específicos de las operatorias, los que serán improrrogables.\nSOLICITUD DE BILLETES Y MONEDAS\nLas operatorias de solicitud de billetes y monedas se encontrarán habilitadas entre las 8:00 y las 11:00.\nOPERACIONES SML Y ALADI\n- La declaración y liquidación de operaciones ALADI estará habilitada entre las 8:30 y 13:00.\n- El pago vía MEP de operaciones ALADI se habilitará entre las 8:00 y las 12:00.\n- El SML no estará habilitado.\nCOMPRA/VENTA DE CHEQUES CANCELATORIOS\nLa compra / venta de cheques cancelatorios se podrá cursar a través del MEP hasta las 14:30.\nOPERACIONES DE CERTIFICADOS DE DEPOSITO PARA INVERSION\nLas operaciones de CEDIN (suscripción, endoso, aplicación, pago, novedades) se podrán cursar hasta las 13:00.\nRESTANTES OPERATORIAS MEP\nSe podrán cursar en el horario habitual a través del MEP hasta las 15.00.\nCENTRAL DE REGISTRACIÓN (CRyL)\nSe podrán cursar operaciones intra CRyL desde las 8:00 y hasta las 15:00, siendo estos horarios improrrogables.\nCÁMARA ELECTRÓNICA DE COMPENSACIÓN (CEC) DE BAJO VALOR\nSESIÓN DE RECHAZADOS\nNo habrá sesión.\nSESIÓN DE PRESENTADOS\nSólo habrá sesión de transferencias Pago de Sueldos, que será hasta las 13.00.\nLIQUIDACIÓN\nTransferencias Pago de Sueldos\nSu liquidación en el MEP, por las entidades financieras, se llevará a cabo hasta las 13:00. La CEC podrá liquidar en el MEP los saldos acreedores hasta las 14:30.\nTarjetas de Crédito: horario habitual.\nLos restantes horarios operativos que sea necesario adecuar serán informados por las CEC de alto y bajo valor.\nSaludamos a Uds. atentamente.\nBANCO CENTRAL DE LA REPÚBLICA ARGENTINA\nJosé Luis Nicolucci, Subgerente de Administración de Medios de Pago - Matías A. Gutiérrez Girault, Gerente Principal de Sistemas de Pago y Cuentas Corrientes.\ne. 23/12/2026 N° 96840/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "comunicacion-b-13278-2026",
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352296",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:21:06+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352296.html.gz",
+    "sha256": "105c7c10cfab8eebbacad6cf6e3b735da8f71ac94548cfe046bbd398c592567e",
+    "bytes": 54861
+  },
+  "texto_sha256": "4ee684e3e68e2531c737a8eb6d11c0220aa6845e9a4187d769162fb2e4a84d7c",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Comunicación \"B\" 13278/2026 (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): Comunicación \"B\" 13278/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+    "fecha": "2026-12-23T19:22:12+00:00"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352243",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1522/2026 - JUSTICIA",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352243/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1522/2026",
+  "organismo": "JUSTICIA",
+  "sumario_oficial": "DECTO-2026-1522-APN-PTE - Nombramiento.",
+  "texto": "Ciudad de Buenos Aires, 22/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga el artículo 99, inciso 4 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbrase JUEZA DE CÁMARA DEL TRIBUNAL ORAL EN LO CRIMINAL Y CORRECCIONAL N° 22 DE LA CAPITAL FEDERAL a la doctora Laura BELLOQUI (D.N.I. Nº 23.008.666).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 23/12/2026 N° 97083/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1522-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352243",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:20:13+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352243.html.gz",
+    "sha256": "9ca7efe0dd41c61647287cfeea7c74e9e7ddea30b61f8f478d5e66923163ee20",
+    "bytes": 52690
+  },
+  "texto_sha256": "e1dc48bf426a95d7dc99e3caa425bb70a97d4a43d91f90f1d114394249ca5208",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1522/2026 (JUSTICIA): Nómbrase JUEZA DE CÁMARA DEL TRIBUNAL ORAL EN LO CRIMINAL Y CORRECCIONAL N° 22 DE LA CAPITAL FEDERAL a la doctora Laura BELLOQUI (D.N.I. Nº 23.008.666).",
+    "fecha": "2026-12-23T19:22:12+00:00"
+  }
+}

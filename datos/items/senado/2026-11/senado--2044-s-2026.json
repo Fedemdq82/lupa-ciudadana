@@ -1,0 +1,29 @@
+{
+  "fuente": "senado",
+  "id_externo": "2044-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de ley de combate contra el juego ilegal.",
+  "fecha": "2026-11-25",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2044.26/S/PL",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2044-S-2026 (ley)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "BULLRICH Y OTROS: PROYECTO DE LEY DE COMBATE CONTRA EL JUEGO ILEGAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2044-S-2026",
+    "tipo_proyecto": "PL",
+    "autor": "BULLRICH Y OTROS",
+    "exp_hcd": null
+  },
+  "id": "senado--2044-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:21:48+00:00",
+  "estado": "duplicado",
+  "duplicado_de": "hcdn--296148"
+}

@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352324",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352324/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "El Banco Central de la República Argentina, intima a Fátima Edith Medina (DNI 24.298.729) que en el plazo de cinco (5) días hábiles bancarios designe abogado defensor en los términos del artículo 105 del Código Procesal Penal de la Nación, constituya domicilio legal dentro del radio de la Ciudad Autónoma de Buenos Aires y domicilio electrónico de conformidad con lo establecido en las Comunicaciones “A” 5818 y “B” 11158 de este Banco Central, y comparezca a estar a derecho y presente su descargo en la Gerencia de Asuntos Contenciosos en lo Cambiario, sita en Reconquista 250, Piso 6°, Oficina “8601”, Capital Federal (previa solicitud de turno a gerencia.cambiaria@bcra.gob.ar) en el Expediente N° 383/1423/17, Sumario N° 7422, caratulado “Melmet S.A. y Otros” que se sustancia en esta Institución de acuerdo con el artículo 8° de la Ley del Régimen Penal Cambiario N° 19.359 (TO por Decreto N° 480/95), bajo apercibimiento de mantener la rebeldía oportunamente decretada en autos. Publíquese por 5 (cinco) días en el Boletín Oficial.\nPaula Lorena Castro, Analista Coordinadora, Gerencia de Asuntos Contenciosos en lo Cambiario - Paola Castelli, Analista Sr., Gerencia de Asuntos Contenciosos en lo Cambiario.\ne. 21/12/2026 N° 95623/26 v. 28/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES  - ANTERIOR",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352324",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:21:34+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352324.html.gz",
+    "sha256": "ad3608a57bb457a3dfe8a53d35988941193d863f2203032b25357d3b2256d884",
+    "bytes": 53103
+  },
+  "texto_sha256": "734c0a39e6e10ad4c2d347dddf79ec7bc902018194194019dcb4c7327ea9d974",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (BANCO CENTRAL DE LA REPÚBLICA ARGENTINA): del Código Procesal Penal de la Nación, constituya domicilio legal dentro del radio de la Ciudad Autónoma de Buenos Aires y domicilio electrónico de conformida…",
+    "fecha": "2026-12-23T19:22:12+00:00"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352247",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 74/2026 - CÁMARA NACIONAL ELECTORAL",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352247/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 74/2026",
+  "organismo": "CÁMARA NACIONAL ELECTORAL",
+  "sumario_oficial": "",
+  "texto": "Ciudad de Buenos Aires, 22/12/2026\nVISTO el expediente “S” 74/2026 caratulado “Registro Nacional de Divisiones Electorales s/ distrito NEUQUÉN s/ delimitación de límites electorales (Municipio de Chos Malal)”, elevado en virtud de lo previsto por el artículo 40 del Código Electoral Nacional, y\nCONSIDERANDO:\n1º) Que a fs. 130, el Juzgado Federal con competencia electoral de Neuquén eleva para consideración del Tribunal el anteproyecto de subdivisión del circuito electoral 0500 “Chos Malal”, Sección Electoral 005 – Chos Malal, con el propósito de facilitar el ejercicio del voto de sus habitantes y mejorar el ordenamiento del tránsito durante la jornada electoral, debido al crecimiento demográfico de la localidad.\n2º) Que a fs. 132/136 obra el informe técnico elaborado por la Unidad de Geografía Electoral. Sobre la base de la propuesta confeccionada por la Secretaria Electoral del distrito y conforme lo establecido por los criterios Nº 3, 4, 6, 8, 9, 10, 12 y 14 -del Anexo I de la Acordada Nº 49/2020 CNE-, se prevé la subdivisión y supresión del Circuito Electoral 0500 “Chos Malal”, y la posterior creación de los Circuitos 0501 “Chos Malal Centro”, 0502 “Chos Malal Sur”, 0503 “Chos Malal Este” y 0504 “Chos Malal Oeste”, Sección Electoral 005 - Chos Malal.\n3º) Que, con la intervención de la Unidad de Geografía Electoral del Tribunal, el anteproyecto aludido cumple actualmente con los lineamientos técnicos previstos para su integración en el Sistema de Información Geográfica (S.I.G.).\nCabe destacar que en las presentes actuaciones obra la información de los locales de votación y la documentación cartográfica correspondiente.\n4º) Que, por otra parte, resulta pertinente señalar que han tomado conocimiento el señor Gobernador de la Provincia de Neuquén (fs. 70), el señor Intendente del Municipio de Chos Malal (fs. 72), el Juzgado Electoral Provincial (fs. 74) y las agrupaciones políticas con reconocimiento en el distrito (fs. 76/106).\n5º) Que, finalmente, no puede pasarse por alto que la modificación de circuitos conlleva numerosas tareas registrales y de administración electoral, las que deben realizarse con la suficiente antelación. Por ello, y sin perjuicio de la prosecución del trámite de las presentes actuaciones, resulta ineludible disponer que tales tareas se realicen a partir de la fecha de la comunicación de la presente, ad referendum de la resolución definitiva sobre la cuestión.\nPor todo lo expuesto, la Cámara Nacional Electoral\nRESUELVE:\n1º) Aprobar el anteproyecto de subdivisión y supresión del Circuito Electoral 0500 “Chos Malal”, y la consecuente creación de los Circuitos 0501 “Chos Malal Centro”; 0502 “Chos Malal Sur”, 0503 “Chos Malal Este” y 0504 “Chos Malal Oeste”, Sección Electoral 005 – Chos Malal, cuya representación y delimitación cartográfica obran como Anexos I y II de la presente.\n2º) Hacer saber al Juzgado Federal con competencia electoral de Neuquén lo previsto en el considerando 5º de la presente.\n3º) Remitir las actuaciones al Poder Ejecutivo Nacional.\nRegístrese, notifíquese al Juzgado Federal con competencia electoral de Neuquén, tómese nota en el Sistema de Gestión Electoral (SGE), publíquese en el Boletín Oficial de la República Argentina y ofíciese al Poder Ejecutivo Nacional.\nAlberto Ricardo Dalla Vía - Santiago H. Corcuera - Daniel Bejas\nNOTA: El/los Anexo/s que integra/n este(a) Resolución se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 23/12/2026 N° 96942/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-74-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352247",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:20:17+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352247.html.gz",
+    "sha256": "91912fc4abd294f97a3d4f0909b377189aa80d58e45154325172926d5c172f34",
+    "bytes": 57372
+  },
+  "texto_sha256": "8f3c4d8eef2b3d1f9e61e6d837f6ad5bc1a452057045fe67620cbcea17b17f1b",
+  "estado": "duplicado",
+  "duplicado_de": "boletin_oficial--351729"
+}

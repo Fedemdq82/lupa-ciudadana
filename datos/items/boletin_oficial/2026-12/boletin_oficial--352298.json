@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352298",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352298/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+  "sumario_oficial": "",
+  "texto": "El INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL (INAES), con domicilio en Av. Belgrano Nº 1656, (CABA) informa que por RESFC-2026-2546-APN-DI#INAES se ordenó suspender la operatoria del servicio de crédito de la COOPERATIVA COMUNITARIA BONAERENSE DE PROVISIÓN DE SERVICIOS PÚBLICOS, VIVIENDA, CRÉDITO Y CONSUMO LIMITADA, matrícula nº 34.220, CUIT: 30-71087165-1, con domicilio legal en la calle Córdoba nº 1882, 5º piso, of./dpto. 50, de la ciudad de Mar del Plata, partido General Pueyrredón, provincia de Buenos Aires, en los términos de lo estipulado en el artículo 1° incisos c) y d) de la Resolución Nº 1659/16 (T.O. Res. 3916/18). Asimismo, se ordenó la instrucción de sumario en los términos contemplados en el Anexo I de esa normativa. Se notifica además que he sido designada como instructora sumariante. FDO: Dra. Viviana Andrea Martinez.\nViviana Andrea Martinez, Instructora Sumariante, Coordinación de Sumarios a Cooperativas y Mutuales.\ne. 23/12/2026 N° 96532/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352298",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:21:08+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352298.html.gz",
+    "sha256": "c4daeddd7fbd6ef11538fc3f5be30149e0e65bea1b75409f881fd5ad49c6e9b3",
+    "bytes": 52940
+  },
+  "texto_sha256": "0be20aea1e27a36219d791f660c892b697e2411a96e2d643105778d1cffba704",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL): incisos c) y d) de la Resolución Nº 1659/16 (T.O. Res. 3916/18).",
+    "fecha": "2026-12-23T19:22:12+00:00"
+  }
+}

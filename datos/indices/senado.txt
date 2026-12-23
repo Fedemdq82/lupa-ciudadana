@@ -79,3 +79,4 @@ senado--2118-s-2026
 senado--374-pe-2026
 senado--372-pe-2026
 senado--30-cd-2026
+senado--2044-s-2026

@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352295",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352295/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+  "sumario_oficial": "",
+  "texto": "La Agencia de Recaudación y Control Aduanero cita por diez (10) días a parientes del agente fallecido MARTINEZ, ALBERTO ANGEL (D.N.I. N° 20.733.630), alcanzados por el beneficio establecido en el artículo 173 del Convenio Colectivo de Trabajo Nº 56/92 Laudo N° 16/92 (T.O. Resolución S.T. N° 924/10), para que dentro de dicho término se contacten a hacer valer sus derechos al correo electrónico: fallecimiento@arca.gob.ar.\nAsimismo, quienes se consideren con derecho a la percepción de los haberes pendientes de cobro por parte del agente fallecido deberán contactarse al siguiente correo electrónico: dvgesf@arca.gob.ar de la División Gestión Financiera, aportando la documentación respaldatoria que acredite su vínculo familiar con el agente fallecido y, en caso de corresponder, la declaratoria de herederos.\nNOTA: La publicación deberá efectuarse por tres (3) días hábiles consecutivos.\nTatiana Yael Capelo, Jefa de División, División Tramitaciones.\ne. 23/12/2026 N° 96714/26 v. 28/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352295",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:21:05+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352295.html.gz",
+    "sha256": "e3007eeb00732eb2162f40e18b635bd8ece6faaf433493492469626db336613a",
+    "bytes": 52852
+  },
+  "texto_sha256": "904388121a3d0dbf79260311ca47edacd5ae972037055c58183d33748703b64b",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO): del Convenio Colectivo de Trabajo Nº 56/92 Laudo N° 16/92 (T.O. Resolución S.T. N° 924/10), para que dentro de dicho término se contacten a hacer valer sus der…",
+    "fecha": "2026-12-23T19:22:12+00:00"
+  }
+}

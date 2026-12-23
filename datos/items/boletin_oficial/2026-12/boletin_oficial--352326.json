@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352326",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - GENDARMERÍA NACIONAL ARGENTINA",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352326/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "GENDARMERÍA NACIONAL ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "Gendarmería Nacional - Av. Antártida Argentina 1480, C.A.B.A., notifica al Sargento Eduardo Antonio MATORRAS, titular del DNI: 34.863.134 – CE: 83.037, que se efectiviza su baja de la institución a partir de su notificación, conforme a lo establecido en el artículo 23 del Anexo IV de la Ley 26.394 (Código de Disciplina de las Fuerzas Armadas), reguladas en los artículos 19 y 20 del mismo cuerpo, el artículo 37, Inc. e), del Decreto 454/2025 y la Resolución dictada con fecha 30 de noviembre de 2026, por el Consejo de Disciplina de la Jefatura de Región II, donde se ordena imponer al causante la Sanción de Destitución, por haber incurrido en la comisión de una Falta de carácter Gravísima prevista en el Artículo 13, del Anexo IV, de la Ley 26.394 por la siguiente causal: “HABERSE ACREDITADO EN EL MARCO DE LA INSTRUCCIÓN DISCIPLINARIA NRO. 01/26, EXPEDIENTE ELECTRÓNICO EX-2026-04762327-APN-AGRUNRIOS#GNA, REGISTRO DE LA INACTIVA AGRUPACIÓN V “ENTRE RÍOS”, QUE EL SARGENTO (GRL-SEG) EDUARDO ANTONIO MATORRAS (MI: 34.863.134 – CE: 83.037), NO EFECTUÓ SU PRESENTACIÓN EN SU UNIDAD DE DESTINO EL 30DIC25 Y PERMANECIÓ AUSENTE SIN CAUSA JUSTIFICADA POR MÁS DE CINCO (5) DÍAS CONSECUTIVOS, TRANSCURRIDAS CINCO (5) NOCHES DESDE EL INICIO DE LA AUSENCIA E INCUMPLIÓ LA ORDEN DE PRESENTARSE A PRESTAR SERVICIOS EL 06ENE26 A LAS 06:00 HORAS, NOTIFICADA PERSONALMENTE EL 04ENE26, CONTRAVINIENDO REITERADAS ÓRDENES PARA QUE SE PRESENTE A SU UNIDAD A PRESTAR SERVICIOS, QUEDANDO ACREDITADA LA COMISIÓN DE LA FALTA DISCIPLINARIA GRAVÍSIMA DE DESERCIÓN, CONDUCTA ENCUADRADA EN EL ARTÍCULO 13, INCISO 15, APARTADO A), DEL ANEXO IV, TÍTULO II, CAPÍTULO III, DEL CÓDIGO DE DISCIPLINA DE LAS FUERZAS ARMADAS, APROBADO POR LEY NRO. 26.394” y que dicha sanción disciplinaria podrá ser apelada dentro de los DIEZ (10) días corridos contados a partir de la notificación y que la omisión de hacerlo en ese término, o su interposición extemporánea, implicaran consentimiento con lo actuado, conforme artículo 66, de la Reglamentación del Código de Disciplina de las Fuerzas Armadas (Decreto Nro. 2666/12).\nGerman Hector Eduardo Garcia, Comandante Mayor Director, Dirección de Recursos Humanos.\ne. 22/12/2026 N° 96085/26 v. 24/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES  - ANTERIOR",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352326",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:21:36+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352326.html.gz",
+    "sha256": "a543ea3c701b0061ba705d3e28303b29c152328cd52cf0e5b060d799ce9716da",
+    "bytes": 54007
+  },
+  "texto_sha256": "a23357d87093ab845f8f4f7f25ffc5cbf7cfe009e23c6247fc392df6474c1d2a",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (GENDARMERÍA NACIONAL ARGENTINA): del Anexo IV, de la Ley 26.394 por la siguiente causal: “HABERSE ACREDITADO EN EL MARCO DE LA INSTRUCCIÓN DISCIPLINARIA NRO. 01/26, EXPEDIENTE ELECTRÓNICO EX-2…",
+    "fecha": "2026-12-23T19:22:12+00:00"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352299",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352299/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "",
+  "texto": "En cumplimiento del Art. 32 del Decreto Nº 2183/91, se comunica a terceros interesados la solicitud de inscripción en el Registro Nacional de la Propiedad de Cultivares, de la creación fitogenética de CANNABIS ( Cannabis sativa L.) de nombre MAMA AURORA obtenida por SITKA GROUP SRL.\nSolicitante: SITKA GROUP SRL\nRepresentante legal: CHRISTIAN DE ROIA\nIng. Agr. Patrocinante: RODRIGO EZEQUIEL MALTZ\nFundamentación de novedad:\nSe comparan los siguientes caracteres entre MAMA AURORA / ANANDA001 / KALI FELIX. Época de floración masculina: Temprana/ Muy Tardía/ Tardía; Hoja: Número de Foliolos: Medio/Medio/Bajo; Planta: Proporción de plantas masculinas: Media/Baja/Media; Planta: Altura natural: Media/ Alta/ Media; Planta: Color del tallo principal: Verde Medio/ Púrpura/ Verde Medio; Tallo principal: médula en sección transversal: Media/ Gruesa/ Gruesa; Semilla: peso de mil semillas: Muy alto/ Medio/ Medio.\nFecha de verificación de estabilidad: 01/09/2022\nSe recibirán las impugnaciones que se presenten dentro de los TREINTA (30) días de aparecido este aviso.\nMariano Alejandro Mangieri, a cargo de Despacho, Dirección Nacional de Registro de Variedades.\ne. 23/12/2026 N° 96710/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352299",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:21:09+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352299.html.gz",
+    "sha256": "2113d03edda0d3787df5506aa2ce87b1c9f9b9d5bcbc3b9175b75902fec54e47",
+    "bytes": 52984
+  },
+  "texto_sha256": "8fdb9af3a477b5cfefbd5c733a455260767112794aa67ff88725198732c4e7cb",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE SEMILLAS): Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+    "fecha": "2026-12-23T19:22:12+00:00"
+  }
+}

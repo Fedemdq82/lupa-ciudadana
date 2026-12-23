@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352301",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - MINISTERIO DE JUSTICIA - DIRECCIÓN NACIONAL DEL DERECHO DE AUTOR",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352301/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "MINISTERIO DE JUSTICIA - DIRECCIÓN NACIONAL DEL DERECHO DE AUTOR",
+  "sumario_oficial": "",
+  "texto": "De conformidad a lo previsto por el artículo 59 de la ley 11.723 y sus modificatorias, se procede a la publicación del listado de Obras Publicadas presentadas a inscripción los días 14/12/2026, 15/12/2026, 16/12/2026, 17/12/2026 y 18/12/2026 a las cuales se accederá consultando los Anexos GDE IF-2026-122550928-APN-DNDA#MJ, GDE IF-2026-122551438-APN-DNDA#MJ, GDE IF-2026-122551988-APN-DNDA#MJ, GDE IF-2026-122552478-APN-DNDA#MJ, GDE IF-2026-122553036-APN-DNDA#MJ del presente.\nFirmado: Dr. Lucas Rizzo Arrivillaga - Director Nacional - Direccion Nacional del Derecho de Autor- Ministerio de Justicia.\nEl presente ha sido remitido por el debajo firmante.\nJorge Mario Viglianti, Asesor Técnico.\nNOTA: El/los Anexo/s que integra/n este(a) Aviso Oficial se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 23/12/2026 N° 96651/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352301",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:21:11+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352301.html.gz",
+    "sha256": "bf1ebf5a527e80065c751577c25f3fd1bc717ec55b3f418ac33b4f328f2125c4",
+    "bytes": 57725
+  },
+  "texto_sha256": "2672bec54d99eab7b127e86d38a48719b8177c1fa7216a57e016ced953be9a39",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (MINISTERIO DE JUSTICIA - DIRECCIÓN NACIONAL DEL DERECHO DE AUTOR): Aviso Oficial - MINISTERIO DE JUSTICIA - DIRECCIÓN NACIONAL DEL DERECHO DE AUTOR",
+    "fecha": "2026-12-23T19:22:12+00:00"
+  }
+}

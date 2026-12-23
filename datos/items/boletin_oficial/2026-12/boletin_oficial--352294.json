@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352294",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352294/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS",
+  "sumario_oficial": "",
+  "texto": "Por ignorarse los domicilios se notifica a las personas que más abajo se mencionan, que en las actuaciones tramitadas por ante esta dependencia en las que se encuentran involucradas como imputados, han recaído resoluciones Fallos que disponen la extinción de la acción penal por el pago de las multas referidas supra y en caso de corresponder el abandono de las mercaderías oportunamente secuestradas, por la comisión de la infracción mencionada para cada caso. Asimismo, respecto a los tipos infraccionales que así lo contemplen, se informan los tributos cuyo pago esta dependencia impulsará por los cargos respectivos.\nSC 46-\nIMPUTADO\nDOC. IDENTIDAD\nART\nTRIBUTOS (DÓLARES)\nFALLO\n1353-\n2025/4\nCAÑETE SARA ALEJANDRA\nDNI 27.466.056\n987\n100,47\nRESOL-2025-2862-E-ARCA-ADPOSA#SDGOAI\n1380-\n2025/4\nCACERES PINTO MARIA MAGDALENA\nCI (PY) 5066335\n977\n-----------\nRESOL-2025-2268-E-ARCA-ADPOSA#SDGOAI\n1500-\n2025/5\nORELLANA HUARACHI CYNTHIA\nDNI 96.009.441\n986\n645,02\nRESOL-2026-4-E-ARCA-ADPOSA#SDGOAI\n1818-\n2025/2\nMARTINEZ DANIEL HORACIO\nDNI 27.015.540\n985\n497,89\nRESOL-2025-3024-E-ARCA-ADPOSA#SDGOAI\n118-\n2026/1\nSOTO JONATAN RAMIRO\nDNI 30.997.273\n985\n25,33\nRESOL-2026-1884-E-ARCA-ADPOSA#SDGOAI\n312-\n2026/3\nBENITEZ MARÍA DE LOS ÁNGELES\nDNI 26.773.944\n987\n80,38\nRESOL-2026-2085-E-ARCA-ADPOSA#SDGOAI\n408-\n2026/8\nSARAVIA JUAN CARLOS\nDNI 28.256.787\n977\n-----------\nRESOL-2026-585-E-ARCA-ADPOSA#SDGOAI\n724-\n2026/6\nMARTINEZ ERNESTO FABIAN\nDNI 34.893.344\n987\n1437,47\nRESOL-2026-1535-E-ARCA-ADPOSA#SDGOAI\n744-\n2026/2\nBERNAL LEONARDO\nDNI 24.123.551\n977\n-----------\nRESOL-2026-1602-E-ARCA-ADPOSA#SDGOAI\n747-\n2026/7\nSILVERO FLEITAS JACINTO ARIEL\nDNI 94.667.602\n977\n-----------\nRESOL-2026-1615-E-ARCA-ADPOSA#SDGOAI\n828-\n2026/7\nCABALLERO ANTONIO\nCI (PY) 3579493\n977\n-----------\nRESOL-2026-1934-E-ARCA-ADPOSA#SDGOAI\n859-\n2026/5\nBARRIOS MACIEL MARCO ESTEBAN\nCI (PY) 6906897\n977\n-----------\nRESOL-2026-1947-E-ARCA-ADPOSA#SDGOAI\n876-\n2026/7\nEXPRESO PARAGUAY S.A.\nRC N° 80007518-8 (PY)\n962\n-----------\nRESOL-2026-2072-E-ARCA-ADPOSA#SDGOAI\n877-\n2026/5\nLOPEZ LOPEZ ELADIO\nDNI 94.706.099\n977\n-----------\nRESOL-2026-2083-E-ARCA-ADPOSA#SDGOAI\n1836-\n2026/0\nSANCHEZ ANTONELLA AYELEN\nDNI 40.982.958\n986\n-----------\nRESOL-2026-3640-E-ARCA-ADPOSA#SDGOAI\nRoberto Eduardo Zalazar, Administrador de Aduana.\ne. 23/12/2026 N° 96630/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352294",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:21:04+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352294.html.gz",
+    "sha256": "422ceaa30a3899162e59d02d18ccf9b95121b668758f933d8250e7239def11a8",
+    "bytes": 55416
+  },
+  "texto_sha256": "4c924761cdb01861cd48e588d9b34f5b8f00ec10c1d14e0c9aab0c2877b56c6f",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS): Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS",
+    "fecha": "2026-12-23T19:22:12+00:00"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352297",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352297/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+  "sumario_oficial": "",
+  "texto": "El INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL (INAES), con domicilio en Av. Belgrano Nº 1656, (CABA) informa que por RESFC-2026-2552-APN-DI#INAES se ordenó suspender la operatoria del servicio de crédito de la COOPERATIVA DE VIVIENDA, CRÉDITO Y CONSUMO “MAWLIKAN” LIMITADA, matrícula Nº 30.513, CUIT.- 33-70970718-9, con domicilio legal en la calle Jean Jaures Nº 1133, piso 1º, departamento “G”, de la Ciudad Autónoma de Buenos Aires, en los términos de lo estipulado en el artículo 1° incisos c) y d) de la Resolución Nº 1659/16 (T.O. Res. 3916/18). Asimismo, se ordenó la instrucción de sumario en los términos contemplados en el Anexo I de esa normativa. Se notifica además que he sido designada como instructora sumariante. FDO: Dra. Viviana Andrea Martinez.\nViviana Andrea Martinez, Instructora Sumariante, Coordinación de Sumarios a Cooperativas y Mutuales.\ne. 23/12/2026 N° 96531/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352297",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:21:07+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352297.html.gz",
+    "sha256": "caee957c7b965327c2127d446a5d4bc2d93d1fcbebd81be03889fdda20020f51",
+    "bytes": 52862
+  },
+  "texto_sha256": "92b827196a44cca4c37823870b30dbe298c2a79c3ef49d8ac00b7226d2a78236",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL): incisos c) y d) de la Resolución Nº 1659/16 (T.O. Res. 3916/18).",
+    "fecha": "2026-12-23T19:22:12+00:00"
+  }
+}

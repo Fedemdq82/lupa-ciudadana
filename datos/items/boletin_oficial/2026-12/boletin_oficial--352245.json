@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352245",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1521/2026 - JUSTICIA",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352245/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1521/2026",
+  "organismo": "JUSTICIA",
+  "sumario_oficial": "DECTO-2026-1521-APN-PTE - Nombramiento.",
+  "texto": "Ciudad de Buenos Aires, 22/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga el artículo 99, inciso 4 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbrase JUEZ DEL JUZGADO FEDERAL DE PRIMERA INSTANCIA N° 1 DE SAN JUAN, PROVINCIA DE SAN JUAN, al doctor Gonzalo Luis GASSULL (D.N.I. Nº 32.316.095).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 23/12/2026 N° 97085/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1521-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352245",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:20:15+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352245.html.gz",
+    "sha256": "88717dfd3229d34dd2f6471343e0a15eb732cdf11999d20243d516e8424cd049",
+    "bytes": 52687
+  },
+  "texto_sha256": "f19a2e955a37bc027d2aff9e064087b9a4ecf653d5dd1117c432401339d28d93",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1521/2026 (JUSTICIA): Nómbrase JUEZ DEL JUZGADO FEDERAL DE PRIMERA INSTANCIA N° 1 DE SAN JUAN, PROVINCIA DE SAN JUAN, al doctor Gonzalo Luis GASSULL (D.N.I. Nº 32.316.095).",
+    "fecha": "2026-12-23T19:22:12+00:00"
+  }
+}

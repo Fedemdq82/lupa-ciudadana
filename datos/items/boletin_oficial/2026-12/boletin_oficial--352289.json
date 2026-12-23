@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352289",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición 174/2026 - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352289/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición 174/2026",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+  "sumario_oficial": "DI-2026-174-E-ARCA-ARCA",
+  "texto": "Ciudad de Buenos Aires, 22/12/2026\nVISTO la Disposición N° DI-2025-34-E-AFIP-ARCA del 24 de febrero de 2025 y sus modificatorias y\nCONSIDERANDO:\nQue por la Disposición citada en el VISTO se estableció el Régimen de Reemplazos, para casos de ausencia o impedimento de la AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO (ARCA), de las Direcciones Generales y de las Subdirecciones Generales en sus respectivas jurisdicciones.\nQue por el Decreto N° 13 del 6 de enero de 2025 se aprobó la estructura organizativa de la referida Agencia hasta nivel de Subdirección General inclusive, y se facultó a su Director Ejecutivo a efectuar las adecuaciones y a aprobar la estructura organizativa de nivel inferior.\nQue por razones funcionales, resulta necesario introducir una adecuación en el régimen de reemplazos correspondiente a la AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO (ARCA).\nQue la presente se dicta en ejercicio de las facultades conferidas por los artículos 4° y 6° del Decreto N° 618 del 10 de julio de 1997, sus modificatorios y sus complementarios y por el Decreto N° 953 del 24 de octubre de 2024 y el artículo 8° del Decreto N° 13 del 6 de enero de 2025 y su modificatorio.\nPor ello,\nEL DIRECTOR EJECUTIVO DE LA AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO\nDISPONE:\nARTÍCULO 1º.- Modificar el Régimen de reemplazos de la AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO (ARCA), aprobado por la Disposición N° DI-2025-34-E-AFIP-ARCA del 24 de febrero de 2025 y sus modificatorias, el que quedará establecido en la forma que seguidamente se indica:\nUNIDAD DE ESTRUCTURA\nREEMPLAZANTE Y ORDEN DE SUSTITUCIÓN\nDIRECTOR EJECUTIVO\n1°\nSUBDIRECTOR GENERAL DE LA SUBDIRECCIÓN GENERAL INSTITUCIONAL\n2°\nSUBDIRECTOR GENERAL DE LA SUBDIRECCIÓN GENERAL DE ASUNTOS JURÍDICOS\n3°\nSUBDIRECTOR GENERAL DE LA SUBDIRECCIÓN GENERAL DE ADMINISTRACIÓN\nARTÍCULO 2°.- Esta norma entrará en vigencia a partir de su publicación en el Boletín Oficial.\nARTÍCULO 3°.- Remítase a la Sección Gestión de Recursos de la Dirección de Gestión Documental para su registro en el Sistema SARHA.\nARTÍCULO 4°.- Comuníquese, dese a la DIRECCIÓN NACIONAL DE REGISTRO OFICIAL para su publicación en el Boletín Oficial y archívese.\nAndres Edgardo Vazquez\ne. 23/12/2026 N° 96880/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-174-2026",
+    "rubro": "DISPOSICIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352289",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:20:59+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352289.html.gz",
+    "sha256": "66dd595f0a021f1ccc5ad44a6fee5bad97e59b55d069cf79c5faad33a12a26c9",
+    "bytes": 54922
+  },
+  "texto_sha256": "8759c27e85b0bf0bc5396b975f7805cffae44684a553a204f2ecf3dc1c305798",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Modifica una norma",
+    "regla": "modificase la ley|modificase el (decreto|articulo)|modificanse|modificase\\b|modificar\\b",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Disposición 174/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO): Modificar el Régimen de reemplazos de la AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO (ARCA), aprobado por la Disposición N° DI-2025-34-E-AFIP-ARCA del 24 de febr…"
+  }
+}

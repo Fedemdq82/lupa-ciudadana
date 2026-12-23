@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352282",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 2129/2026 - SUPERINTENDENCIA DE SERVICIOS DE SALUD",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352282/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 2129/2026",
+  "organismo": "SUPERINTENDENCIA DE SERVICIOS DE SALUD",
+  "sumario_oficial": "RESOL-2026-2129-APN-SSS#MS",
+  "texto": "Ciudad de Buenos Aires, 18/12/2026\nVISTO el Expediente N° EX-2026-43409669-APN-CRAS#SSS, el Decreto N° 1 del 4 de enero de 2010 y sus modificatorios, la Resolución de la SUPERINTENDENCIA DE SERVICIOS DE SALUD N° 492 del 18 de marzo de 2026, y\nCONSIDERANDO:\nQue la OBRA SOCIAL DE FARMACÉUTICOS Y BIOQUÍMICOS (RNAS N° 1-2850-8) manifestó su voluntad de inscribirse en la Sección Especial del REGISTRO DE AGENTES DEL SEGURO DE SALUD PARA LA COBERTURA MÉDICO ASISTENCIAL DE PEQUEÑOS CONTRIBUYENTES ADHERIDOS AL RÉGIMEN SIMPLIFICADO PARA PEQUEÑOS CONTRIBUYENTES, conforme surge del acta presentada.\nQue el artículo 69 bis del Decreto N° 1/2010 creó el REGISTRO DE AGENTES DEL SEGURO DE SALUD PARA LA COBERTURA MÉDICO ASISTENCIAL DE PEQUEÑOS CONTRIBUYENTES ADHERIDOS AL RÉGIMEN SIMPLIFICADO PARA PEQUEÑOS CONTRIBUYENTES, en el ámbito de esta SUPERINTENDENCIA DE SERVICIOS DE SALUD, estableciendo que en el mismo se inscribirán las entidades del Sistema Nacional del Seguro de Salud que acepten recibir a los pequeños contribuyentes adheridos a dicho régimen como parte integrante de su población beneficiaria.\nQue, a su vez, la Resolución de esta SUPERINTENDENCIA DE SERVICIOS DE SALUD N° 492/2026 incorporó una Sección Especial dentro del mencionado registro, destinada a la inscripción de los Agentes del Seguro de Salud que manifiesten su voluntad de recibir afiliados monotributistas provenientes de Agentes del Seguro de Salud dados de baja.\nQue la inscripción en dicha Sección Especial implica la manifestación expresa de la entidad de su voluntad de aceptar afiliados monotributistas provenientes de agentes dados de baja, en los términos de la normativa vigente.\nQue la GERENCIA DE CONTROL PRESTACIONAL analizó la presentación efectuada por el Agente del Seguro de Salud y, en el marco de sus competencias técnicas, verificó el cumplimiento de los requisitos aplicables, propiciando en consecuencia la inscripción solicitada.\nQue, en ese marco, corresponde formalizar la inscripción de la entidad mencionada en la Sección Especial del registro referido.\nQue la GERENCIA DE ASUNTOS JURÍDICOS tomó la intervención de su competencia.\nQue la presente se dicta en uso de las facultades y atribuciones conferidas por los Decretos Nº 1615 de fecha 23 de diciembre de 1996 y Nº 1152 del 06 de octubre de 2026.\nPor ello,\nEL SUPERINTENDENTE DE SERVICIOS DE SALUD\nRESUELVE:\nARTÍCULO 1°.- Inscríbase en la Sección Especial del REGISTRO DE AGENTES DEL SEGURO DE SALUD PARA LA COBERTURA MÉDICO ASISTENCIAL DE PEQUEÑOS CONTRIBUYENTES ADHERIDOS AL RÉGIMEN SIMPLIFICADO PARA PEQUEÑOS CONTRIBUYENTES, incorporada por la Resolución de la SUPERINTENDENCIA DE SERVICIOS DE SALUD N° 492 del 18 de marzo de 2026, a la OBRA SOCIAL DE FARMACÉUTICOS Y BIOQUÍMICOS (RNAS N° 1-2850-8).\nARTÍCULO 2°.- Comunìquese a la GERENCIA DE CONTROL PRESTACIONAL a los efectos de instrumentar la inscripción dispuesta en el artículo 1° de la presente resolución.\nARTÍCULO 3°.- Regístrese, comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y oportunamente, vincúlese al expediente electrónico que le dio origen.\nHoracio Alberto Guevara\ne. 23/12/2026 N° 96706/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-2129-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352282",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:20:52+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352282.html.gz",
+    "sha256": "f7148c15a8a9febd8378ac34c114e320d29a5731e1215d47bf7f4581c520fc1f",
+    "bytes": 55640
+  },
+  "texto_sha256": "4b283b351a8cbf0550d43622ed987add5f69e91ef9cc014b2eea7ee44bcaf6a2",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución 2129/2026 (SUPERINTENDENCIA DE SERVICIOS DE SALUD): Inscríbase en la Sección Especial del REGISTRO DE AGENTES DEL SEGURO DE SALUD PARA LA COBERTURA MÉDICO ASISTENCIAL DE PEQUEÑOS CONTRIBUYENTES ADHERIDOS AL RÉGI…",
+    "fecha": "2026-12-23T19:22:12+00:00"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352288",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1101/2026 - ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352288/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1101/2026",
+  "organismo": "ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
+  "sumario_oficial": "",
+  "texto": "Resolución RESFC-2026-1101-APN-DIRECTORIO#ENREGE\nExpediente EX-2026-121226348-APN-USDE#ENREGE\nBuenos Aires, 21 de DICIEMBRE de 2026\nEl Directorio del ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD ha resuelto ha resuelto: 1°. - Modifíquese el Presupuesto de la Administración Nacional para el Ejercicio 2026 en la parte correspondiente al Organismo Descentralizado SAF 674 – ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD, Programa 18 - Regulación y Contralor del Mercado Eléctrico, de acuerdo con el detalle obrante en la Planilla Anexa (IF-2026-121259316-APN-UAE#ENREGE) a este artículo, que integra el presente acto. 2°. - Regístrese, comuníquese a la Oficina Nacional de Presupuesto, publíquese en extracto, dese a la DIRECCION NACIONAL DEL REGISTRO OFICIAL y archívese. Firmado: Héctor Sergio Falzone - Griselda Lambertini - Marcelo Alejandro Nachon - Vicente Serra. -\nLohana Arturo, Asistente Administrativo, Unidad Secretaría de Directorio - Electricidad.\nNOTA: El/los Anexo/s que integra/n este(a) Resolución Sintetizada se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 23/12/2026 N° 96693/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1101-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352288",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:20:58+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352288.html.gz",
+    "sha256": "74b10df75a71855330afd02c03edf2eb514609b214e808ce2646b2b43486d717",
+    "bytes": 55162
+  },
+  "texto_sha256": "f3e36c63644eba52462408450032aca5a4a518c42d4fd7ab800e5bf14c9baba1",
+  "estado": "duplicado",
+  "duplicado_de": "boletin_oficial--351504"
+}

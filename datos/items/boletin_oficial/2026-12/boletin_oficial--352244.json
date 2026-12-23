@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352244",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1520/2026 - JUSTICIA",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352244/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1520/2026",
+  "organismo": "JUSTICIA",
+  "sumario_oficial": "DECTO-2026-1520-APN-PTE - Nombramiento.",
+  "texto": "Ciudad de Buenos Aires, 22/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga el artículo 99, inciso 4 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbrase JUEZ DEL JUZGADO FEDERAL DE PRIMERA INSTANCIA N° 1 DE CORRIENTES, PROVINCIA DE CORRIENTES, al doctor Juan Carlos VALLEJOS (D.N.I. Nº 16.928.317).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 23/12/2026 N° 97084/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1520-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352244",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:20:14+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352244.html.gz",
+    "sha256": "d10203c076f7b2c2e471d803b13ca32ee8576e93fe2e04de4a4439174c738850",
+    "bytes": 52691
+  },
+  "texto_sha256": "b222749709f53e42ed85cdc259161b40e6c8735a9419a30ff270d5c9c99d5d64",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "nombrase|nombrese|nombramientos?\\b|designaci[oó]n(es)?\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1520/2026 (JUSTICIA): Nómbrase JUEZ DEL JUZGADO FEDERAL DE PRIMERA INSTANCIA N° 1 DE CORRIENTES, PROVINCIA DE CORRIENTES, al doctor Juan Carlos VALLEJOS (D.N.I. Nº 16.928.317).",
+    "fecha": "2026-12-23T19:22:12+00:00"
+  }
+}

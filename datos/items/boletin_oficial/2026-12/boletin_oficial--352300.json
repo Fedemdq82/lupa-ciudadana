@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352300",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - MINISTERIO DE JUSTICIA",
+  "fecha": "2026-12-23",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352300/20261223",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "MINISTERIO DE JUSTICIA",
+  "sumario_oficial": "",
+  "texto": "PROPUESTA DE MAGISTRADO -ART. 99, INC. 4, TERCER PÁRRAFO DE LA CONSTITUCIÓN NACIONAL\nEn el marco de lo establecido por el art. 3º del Reglamento del Ministerio de Justicia, aprobado por Resolución N° RESOL-2026-384-APN-MJ para el trámite del nuevo nombramiento de Jueces y Magistrados del Ministerio Público que alcancen los setenta y cinco años de edad, se hace saber que los siguientes magistrados han solicitado ser mantenidos en su cargo:\nExpediente\nCargo\nMagistrado\nEX-2026-105388329--APN-DGDYD#MJ\nJueza del Juzgado Federal de Primera Instancia de Comodoro Rivadavia, Provincia del Chubut.\nDra. Eva Liliana PARCIO\n“ARTÍCULO 3º.- A efectos de dar difusión a la solicitud, el MINISTERIO DE JUSTICIA la publicará en el BOLETÍN OFICIAL durante UN (1) día haciendo referencia a la página web del MINISTERIO DE JUSTICIA en la que, asimismo, podrá consultarse el curriculum vitae del magistrado solicitante.”\nLos antecedentes del solicitante, pueden consultarse en:\nhttps://www.argentina.gob.ar/justicia/argentina/nuevos-nombramientos\nSilvia Mabel Parenti, Coordinadora, Dirección de Gestión Documental y Despacho.\ne. 23/12/2026 N° 96641/26 v. 23/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352300",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-23T19:21:10+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352300.html.gz",
+    "sha256": "2969eeba783f3d80f4f9771a882ca280ef568029358c0b1ae55e7d2dcd9d6398",
+    "bytes": 53022
+  },
+  "texto_sha256": "edfa945f44cddc72c6185a0594d7f69d1b02ea3cf125ff8e1ebf8c213e753021",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (MINISTERIO DE JUSTICIA): Aviso Oficial - MINISTERIO DE JUSTICIA",
+    "fecha": "2026-12-23T19:22:12+00:00"
+  }
+}
