@@ -14,10 +14,6 @@
       "texto": "La última corrida de la ingesta (23/12 15:10) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
     },
     {
-      "nivel": "aviso",
-      "texto": "La PC no respondió: el guardián lanzó el plan B en los servidores de GitHub. Se actualiza todo menos Diputados, que se completa cuando vuelva la PC."
-    },
-    {
       "nivel": "problema",
       "texto": "La última corrida de «Qué hace cada legislador» (22/12 20:54) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
     },
@@ -74,12 +70,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-23T18:09:52Z",
+      "ultima": "2026-12-23T19:19:23Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51403103424",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51417234245",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-23T19:22:17+00:00"
+  "generado": "2026-12-23T19:44:32+00:00"
 }
