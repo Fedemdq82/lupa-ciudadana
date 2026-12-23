@@ -4,17 +4,17 @@
  "anio": 2026,
  "fuente": "https://www.boletinoficial.gob.ar/seccion/tercera",
  "desde": "2026-11-02",
- "buscado": "2026-12-22",
+ "buscado": "2026-12-23",
  "pareto": 0.8,
- "total_ars": 4460175507.9,
+ "total_ars": 4476691709.18,
  "por_rubro": [
   {
    "clave": "obras",
    "nombre": "Obras, materiales y arreglos de edificios",
    "icono": "🏗️",
-   "total": 981539124.89,
-   "compras": 4,
-   "participacion": 22.0
+   "total": 982379124.89,
+   "compras": 5,
+   "participacion": 21.9
   },
   {
    "clave": "limpieza",
@@ -22,15 +22,15 @@
    "icono": "🧹",
    "total": 958762239.21,
    "compras": 6,
-   "participacion": 21.5
+   "participacion": 21.4
   },
   {
    "clave": "otros",
    "nombre": "Otras compras",
    "icono": "📦",
-   "total": 863557648.14,
-   "compras": 9,
-   "participacion": 19.4
+   "total": 879233849.42,
+   "compras": 10,
+   "participacion": 19.6
   },
   {
    "clave": "alquileres",
@@ -38,7 +38,7 @@
    "icono": "🏢",
    "total": 579600000.0,
    "compras": 1,
-   "participacion": 13.0
+   "participacion": 12.9
   },
   {
    "clave": "oficina",
@@ -46,7 +46,7 @@
    "icono": "🖨️",
    "total": 346565140.0,
    "compras": 3,
-   "participacion": 7.8
+   "participacion": 7.7
   },
   {
    "clave": "comida",
@@ -62,7 +62,7 @@
    "icono": "🚗",
    "total": 145296300.01,
    "compras": 3,
-   "participacion": 3.3
+   "participacion": 3.2
   },
   {
    "clave": "seguridad",
@@ -138,7 +138,7 @@
    "decreto": "Licitación Pública 11/26",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 13.0,
+   "participacion": 12.9,
    "rubro": "alquileres",
    "rubro_por": "palabras"
   },
@@ -160,7 +160,7 @@
    "decreto": "Licitación Pública 22/26",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 10.5,
+   "participacion": 10.4,
    "rubro": "otros",
    "rubro_por": "otros"
   },
@@ -227,7 +227,7 @@
    "decreto": "Licitación Pública A0KJ000000-0021-LPU24",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 6.7,
+   "participacion": 6.6,
    "rubro": "comida",
    "rubro_por": "palabras"
   },
@@ -336,7 +336,7 @@
    "cita": "por la suma de PESOS CIENTO VEINTINUEVE MILLONES CUATROCIENTOS CUARENTA Y UN MIL NOVECIENTOS CON 00/100 ($129.441.900,00)",
    "decreto": "Licitación Pública 181/2026",
    "boletin": "",
-   "en_pareto": false,
+   "en_pareto": true,
    "participacion": 2.9,
    "rubro": "vehiculos",
    "rubro_por": "palabras"
@@ -588,6 +588,28 @@
    "rubro_por": "otros"
   },
   {
+   "id": "bo3-2422791",
+   "organismo": "MINISTERIO PÚBLICO DE LA DEFENSA - DEFENSORÍA GENERAL DE LA NACIÓN",
+   "procedimiento": "Contratación Directa 09/2026",
+   "objeto": "Ejecución de trabajos necesarios por filtraciones pluviales y deterioros ocasionados por las mismas en el inmueble sito en la calle Pedro Molina 83 de la ciudad de Mendoza, provincia homónima",
+   "fecha_boletin": "23/12/2026",
+   "fecha": "2026-12-23",
+   "aviso": "2422791",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422791/20261223",
+   "adjudicatarios": [
+    "IN GE SAS"
+   ],
+   "monto": 15676201.28,
+   "moneda": "ARS",
+   "cita": "MONTO TOTAL ADJUDICADO: PESOS QUINCE MILLONES SEISCIENTOS SETENTA Y SEIS MIL DOSCIENTOS UNO CON 28/100 ($ 15.676.201,28)",
+   "decreto": "Contratación Directa 09/2026",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 0.4,
+   "rubro": "otros",
+   "rubro_por": "otros"
+  },
+  {
    "id": "bo3-2422316",
    "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL JUNÍN",
    "procedimiento": "Licitación Pública 0000022/2026",
@@ -829,6 +851,28 @@
    "participacion": 0.1,
    "rubro": "limpieza",
    "rubro_por": "palabras"
+  },
+  {
+   "id": "bo3-2422790",
+   "organismo": "MINISTERIO PÚBLICO DE LA DEFENSA - DEFENSORÍA GENERAL DE LA NACIÓN",
+   "procedimiento": "Contratación Directa Trámite Simplificado 9/2025",
+   "objeto": "Contratación del servicio de mantenimiento mensual preventivo de un ascensor del tipo hidráulico y una plataforma salva escalera del edificio sito en el Pasaje Castro N° 302, de la ciudad de Salta, provincia homónima",
+   "fecha_boletin": "23/12/2026",
+   "fecha": "2026-12-23",
+   "aviso": "2422790",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422790/20261223",
+   "adjudicatarios": [
+    "VERTICAL ASCENSORES S.R.L."
+   ],
+   "monto": 840000.0,
+   "moneda": "ARS",
+   "cita": "MONTO TOTAL ADJUDICADO DE LA CONTRATACION: PESOS OCHOCIENTOS CUARENTA MIL ($ 840.000,00)",
+   "decreto": "Contratación Directa Trámite Simplificado 9/2025",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 0.0,
+   "rubro": "obras",
+   "rubro_por": "palabras"
   }
  ],
  "en_dolares": [
@@ -870,6 +914,46 @@
    "decreto": "Licitación Pública 508/2026",
    "boletin": "",
    "rubro": "vehiculos",
+   "rubro_por": "palabras"
+  },
+  {
+   "id": "bo3-2422793",
+   "organismo": "AGENCIA DE ADMINISTRACIÓN DE BIENES DEL ESTADO",
+   "procedimiento": "Subasta Pública 76/2026",
+   "objeto": "Venta Inmueble calle Teniente General Eustaquio Frías Nº 247/249,CABA",
+   "fecha_boletin": "23/12/2026",
+   "fecha": "2026-12-23",
+   "aviso": "2422793",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422793/20261223",
+   "adjudicatarios": [
+    "FRIAS 247 SOCIEDAD ANÓNIMA"
+   ],
+   "monto": 306007.0,
+   "moneda": "USD",
+   "cita": "USD 306.007)",
+   "decreto": "Subasta Pública 76/2026",
+   "boletin": "",
+   "rubro": "otros",
+   "rubro_por": "otros"
+  },
+  {
+   "id": "bo3-2422789",
+   "organismo": "INSTITUTO NACIONAL DE ESTADÍSTICA Y CENSOS",
+   "procedimiento": "Licitación Pública 5/2026",
+   "objeto": "Renovación de licencias y soporte plataforma Fortinet",
+   "fecha_boletin": "23/12/2026",
+   "fecha": "2026-12-23",
+   "aviso": "2422789",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422789/20261223",
+   "adjudicatarios": [
+    "NOVARED S.A."
+   ],
+   "monto": 288348.0,
+   "moneda": "USD",
+   "cita": "por la suma total de DÓLARES ESTADOUNIDENSES DOSCIENTOS OCHENTA Y OCHO MIL TRESCIENTOS CUARENTA Y OCHO (USD 288.348,00)",
+   "decreto": "Licitación Pública 5/2026",
+   "boletin": "",
+   "rubro": "oficina",
    "rubro_por": "palabras"
   },
   {
@@ -1364,6 +1448,38 @@
    "objeto": "Tareas de demolición de la antigua casa habitación y ejecución de estacionamiento con cocheras para la guarda de vehículos oficiales en el predio del edificio histórico, sede de la Aduana de Bahía Blanca – DI RARC. Adjudicada: GALAK WASSERMAN S.A. CUIT 30-62326922-8",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422683/20261222",
    "fecha_boletin": "22/12/2026"
+  },
+  {
+   "id": "bo3-2422784",
+   "organismo": "EMPRESA ARGENTINA DE NAVEGACIÓN AÉREA S.E.",
+   "procedimiento": "Licitación Pública (Modo IV) 16/2026",
+   "objeto": "Sin descripción en el aviso",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422784/20261223",
+   "fecha_boletin": "23/12/2026"
+  },
+  {
+   "id": "bo3-2422787",
+   "organismo": "POLICÍA FEDERAL ARGENTINA",
+   "procedimiento": "Licitación Pública 12/2026",
+   "objeto": "Adquisición de uniformes de instrucción para los institutos de formación",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422787/20261223",
+   "fecha_boletin": "23/12/2026"
+  },
+  {
+   "id": "bo3-2422788",
+   "organismo": "ADMINISTRACIÓN NACIONAL DE ESTABLECIMIENTOS DE SALUD",
+   "procedimiento": "Licitación Pública 19/2026",
+   "objeto": "Adquisicion de insumos descartables hospitalarios",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422788/20261223",
+   "fecha_boletin": "23/12/2026"
+  },
+  {
+   "id": "bo3-2422792",
+   "organismo": "ADMINISTRACIÓN NACIONAL DE LA SEGURIDAD SOCIAL",
+   "procedimiento": "Licitación Pública PROCESO COMPR.AR N° 63-0090-LPU25",
+   "objeto": "Contratación de servicios de transferencia de datos, por un plazo de DOCE (12) MESES, con opción a prórroga por DOCE (12) meses a favor de ANSES y por única vez",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422792/20261223",
+   "fecha_boletin": "23/12/2026"
   }
  ]
 }
