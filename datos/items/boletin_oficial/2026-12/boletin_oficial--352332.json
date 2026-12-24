@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352332",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1530/2026 - MINISTERIO DE SEGURIDAD NACIONAL",
+  "fecha": "2026-12-24",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352332/20261224",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1530/2026",
+  "organismo": "MINISTERIO DE SEGURIDAD NACIONAL",
+  "sumario_oficial": "DECTO-2026-1530-APN-PTE - Promociones.",
+  "texto": "Ciudad de Buenos Aires, 23/12/2026\nVISTO el Expediente N° EX-2026-104745271-APN-DPER#PNA, la Ley General de la PREFECTURA NAVAL ARGENTINA N° 18.398 y sus modificaciones y el Decreto N° 6242 del 24 de diciembre de 1971 y sus modificatorios, y\nCONSIDERANDO:\nQue es procedente promover al grado inmediato superior, con fecha 31 de diciembre de 2026, a los señores Oficiales Superiores del Cuerpo General de la PREFECTURA NAVAL ARGENTINA que reúnen los requisitos reglamentarios para ello.\nQue han tomado la intervención que les compete la Asesoría Jurídica de la PREFECTURA NAVAL ARGENTINA y la DIRECCIÓN GENERAL DE ASUNTOS JURÍDICOS del MINISTERIO DE SEGURIDAD NACIONAL.\nQue la presente medida se dicta de conformidad con lo establecido en los artículos 99, inciso 1 de la CONSTITUCIÓN NACIONAL y 45 de la Ley General de la PREFECTURA NAVAL ARGENTINA Nº 18.398 y sus modificaciones.\nPor ello,\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1º.- Promuévese, con fecha 31 de diciembre de 2026, en la PREFECTURA NAVAL ARGENTINA al Personal Superior que se detalla en el ANEXO I (IF-2026-109862432-APN-PNA#MSG), que forma parte integrante del presente decreto.\nARTÍCULO 2º.- El gasto que demande el cumplimiento de lo dispuesto precedentemente se imputará con cargo a las partidas específicas de la Jurisdicción 41 - MINISTERIO DE SEGURIDAD NACIONAL - Subjurisdicción 41.06 - Programa 31 - POLICÍA DE SEGURIDAD DE LA NAVEGACIÓN - Actividad 6 - SERVICIO DE POLICÍA EN DESPLIEGUE PERMANENTE.\nARTÍCULO 3º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Alejandra Susana Monteoliva\nNOTA: El/los Anexo/s que integra/n este(a) Decreto se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 24/12/2026 N° 97525/26 v. 24/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1530-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352332",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-24T19:12:32+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352332.html.gz",
+    "sha256": "3dd6b9706588d1b8b5c3afdc83fee9aa3a7cd7d5fe00854c2450cd3edfa25304",
+    "bytes": 55867
+  },
+  "texto_sha256": "4d52cc3458ab5252505544d69f8aa6c4572845f1f7c8d620206c2560647afc1b",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 1530/2026 (MINISTERIO DE SEGURIDAD NACIONAL): Promuévese, con fecha 31 de diciembre de 2026, en la PREFECTURA NAVAL ARGENTINA al Personal Superior que se detalla en el ANEXO I (IF-2026-109862432-APN-PNA#MS…"
+  }
+}

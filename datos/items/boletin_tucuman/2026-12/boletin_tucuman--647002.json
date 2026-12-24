@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647002",
+  "tipo": "norma_vigente",
+  "titulo": "LEY N° 10041 del 21/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647002/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Ley 10041",
+  "organismo": null,
+  "sumario_oficial": "Ley de Presupuesto  General",
+  "texto": "LEY N° 10041 del 21/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.624 - Fecha Boletín: 23/12/2026\nLey de Presupuesto  General",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647002/2",
+  "extra": {
+    "clave_norma": "tucuman/ley-10041-2026",
+    "rubro": "LEY",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276624,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647002",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:14:36+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--647002.html.gz",
+    "sha256": "7b7b873f5eb6aa79822b8accf48e00b9e84ab794ea2c56c08c9adaa45515f3de",
+    "bytes": 4668
+  },
+  "texto_sha256": "cecb58dca7581b895b4b498a41102f2b7851c944a34502f4290e0b0bf2b0900c",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: ley",
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Ley 10041: Ley de Presupuesto General"
+  }
+}

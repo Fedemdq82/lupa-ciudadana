@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646949",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3062/7 (MS) del 10/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646949/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3062/7",
+  "organismo": "MS",
+  "sumario_oficial": "DECRETO N° 3.062/7 (MS), del 10/12/2026.  \r\nVISTO, el Decreto N° 68/7 (MS) de fecha 11 de Enero del 2024; y \r\nCONSIDERANDO: \r\nQue por el citado decreto se designó, entre otros, a la señora Noelia Susana Cristo, D.N.I. N° 27.960.462, como personal de Gabinete del Ministerio de Seguridad. \r\nQue habiendo desaparecido las causales que dieron lugar a la designación de la nombrada, se hace necesario dejar sin efecto la misma, para lo cual debe dictarse el pertinente acto administrativo. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Déjase sin efecto lo dispuesto en el Decreto N° 68/7 (MS) de fecha 11 de Enero de 2024, únicamente en lo que respecta a la designación de la señora Noelia Susana Cristo, D.N.I. N° 27.960.462, en atención a lo precedentemente expresado. \r\nARTICULO 2°.- El presente Decreto será refrendado por el señor Ministro de Seguridad. \r\nARTICULO 3°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archí",
+  "texto": "DECRETO N° 3062/7 (MS) del 10/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.573 - Fecha Boletín: 23/12/2026\nDECRETO N° 3.062/7 (MS), del 10/12/2026.  \r\nVISTO, el Decreto N° 68/7 (MS) de fecha 11 de Enero del 2024; y \r\nCONSIDERANDO: \r\nQue por el citado decreto se designó, entre otros, a la señora Noelia Susana Cristo, D.N.I. N° 27.960.462, como personal de Gabinete del Ministerio de Seguridad. \r\nQue habiendo desaparecido las causales que dieron lugar a la designación de la nombrada, se hace necesario dejar sin efecto la misma, para lo cual debe dictarse el pertinente acto administrativo. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Déjase sin efecto lo dispuesto en el Decreto N° 68/7 (MS) de fecha 11 de Enero de 2024, únicamente en lo que respecta a la designación de la señora Noelia Susana Cristo, D.N.I. N° 27.960.462, en atención a lo precedentemente expresado. \r\nARTICULO 2°.- El presente Decreto será refrendado por el señor Ministro de Seguridad. \r\nARTICULO 3°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646949/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3062-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276573,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646949",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:14:10+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646949.html.gz",
+    "sha256": "8729085c40adb0a32014107b48d998b67f7fb81f0b46c42d303293f39cdb0231",
+    "bytes": 5553
+  },
+  "texto_sha256": "a6d25109daecba280b1a378834b59dde9ca2b39c0b18f77458730e7c27d29366",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 3062/7 (MS): Déjase sin efecto lo dispuesto en el Decreto N° 68/7 (MS) de fecha 11 de Enero de 2024, únicamente en lo que respecta a la designación de la señora Noelia Susa…",
+    "fecha": "2026-12-24T19:14:47+00:00"
+  }
+}

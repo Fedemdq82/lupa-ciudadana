@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646999",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 5024 (DGC) del 21/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646999/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 5024",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 5024 (DGC) del 21/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.621 - Fecha Boletín: 23/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646999/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-5024-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276621,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646999",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:13:52+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646999.html.gz",
+    "sha256": "f6fe3f623eb50f7a1e776ca3ac05a904c3765bfd70443525dab42bd6d9ed079c",
+    "bytes": 4657
+  },
+  "texto_sha256": "8af9fd65bddf3b18f68366b01a9438e1f6d0c178a91a025f9b314dccbc22f1c6",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 5024 (DGC): DGC"
+  }
+}

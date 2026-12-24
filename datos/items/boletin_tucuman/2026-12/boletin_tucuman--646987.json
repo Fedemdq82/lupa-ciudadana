@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646987",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 4982 (DGC) del 17/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646987/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 4982",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 4982 (DGC) del 17/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.609 - Fecha Boletín: 23/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646987/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-4982-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276609,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646987",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:13:40+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646987.html.gz",
+    "sha256": "1100900e660d842bc95606b8e3ceb8f827e34e7b38b4b0d2619cab5241ce0390",
+    "bytes": 4657
+  },
+  "texto_sha256": "50750c5841a86f95fd203dfde534b4a566a2d246a70216aedbb43fd37ff856c4",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 4982 (DGC): DGC"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646970",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2960/21 (MSP) del 25/11/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646970/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2960/21",
+  "organismo": "MSP",
+  "sumario_oficial": "DECRETO N° 2.960/21 (MSP), del 25/11/2026. \r\nVISTO: que el Dr. Mario Marcelo Montoya Cruz, Personal de Gabinete con rango de Subsecretario del Ministerio de Salud Pública, debe trasladarse en Misión Oficial a la Ciudad Autónoma de Buenos Aires -vía aérea- desde el 14 al 16 de diciembre del corriente año, y \r\nCONSIDERANDO: \r\nQue dicho traslado es con el fin de participar de la Reunión Ordinaria del Consejo Federal de Salud (CO.FE.SA.) el día 15 de diciembre en el Salón Oñativia del Ministerio de Salud de la Nación, de la mencionada Ciudad. \r\nQue en consecuencia se estima del caso dictar el pertinente acto administrativo. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorízase, por los motivos señalados, al Dr. Mario Marcelo Montoya Cruz, Personal de Gabinete con rango de Subsecretario del Ministerio de Salud Pública, a trasladarse en Misión Oficial a la ciudad Autónoma de Buenos Aires, desde el 14 al 16 de diciembre del corriente año.- \r\nARTICULO 2°.- Autor",
+  "texto": "DECRETO N° 2960/21 (MSP) del 25/11/2026\nBoletin n°: 31.348 - Aviso n°: 276.592 - Fecha Boletín: 23/12/2026\nDECRETO N° 2.960/21 (MSP), del 25/11/2026. \r\nVISTO: que el Dr. Mario Marcelo Montoya Cruz, Personal de Gabinete con rango de Subsecretario del Ministerio de Salud Pública, debe trasladarse en Misión Oficial a la Ciudad Autónoma de Buenos Aires -vía aérea- desde el 14 al 16 de diciembre del corriente año, y \r\nCONSIDERANDO: \r\nQue dicho traslado es con el fin de participar de la Reunión Ordinaria del Consejo Federal de Salud (CO.FE.SA.) el día 15 de diciembre en el Salón Oñativia del Ministerio de Salud de la Nación, de la mencionada Ciudad. \r\nQue en consecuencia se estima del caso dictar el pertinente acto administrativo. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorízase, por los motivos señalados, al Dr. Mario Marcelo Montoya Cruz, Personal de Gabinete con rango de Subsecretario del Ministerio de Salud Pública, a trasladarse en Misión Oficial a la ciudad Autónoma de Buenos Aires, desde el 14 al 16 de diciembre del corriente año.- \r\nARTICULO 2°.- Autorízase a la Subdirección de Contabilidad del Ministerio de Salud Pública a abonar los gastos de pasajes y viáticos que demande la Misión Oficial que se autoriza por el artículo anterior, gasto que será imputado a las partidas específicas con que a tales efectos cuenta la Unidad de Organización N° 710, Ministerio de Salud Pública, del Presupuesto General Vigente.- \r\nARTICULO 3°.- El presente Decreto será refrendado por el Sr. Ministro de Salud Pública.- \r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646970/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2960-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276592,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646970",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:14:29+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646970.html.gz",
+    "sha256": "20f8578287a2d9f85ee715ba6598cfbd338415a872106ce27213ad06f44e44c8",
+    "bytes": 6226
+  },
+  "texto_sha256": "9ec973c6879eabb67b02fcfaaeef70e77babcc9b3f52b287baf381f4251d31ef",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "servicios"
+    ],
+    "resumen": "Decreto 2960/21 (MSP): Autorízase, por los motivos señalados, al Dr. Mario Marcelo Montoya Cruz, Personal de Gabinete con rango de Subsecretario del Ministerio de Salud Pública, a tr…"
+  }
+}

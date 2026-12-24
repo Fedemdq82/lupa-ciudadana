@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646965",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3054/7 (MS) del 04/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646965/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3054/7",
+  "organismo": "MS",
+  "sumario_oficial": "DECRETO N° 3.054/7 (MS), del 04/12/2026.- \r\nEXPEDIENTE N° 3651/480-2026.- \r\nVISTO, el Decreto N° 2.480/7 (MS) de fecha 06 de octubre de 2026 (fs.02); y \r\nCONSIDERANDO: \r\nQue por el citado instrumento legal se dispuso la prórroga de la designación como interventor del Instituto Provincial de Lucha Contra el Alcoholismo (IPLA), del señor Dante Rolando LOZA, medida dispuesta en el marco del artículo 12 de la Ley N° 7.243, que habilita la intervención del citado organismo.\r\nQue la tarea desarrollada por la intervención ha sido satisfactoria, permitiendo que el organismo tenga una más extensa, activa y eficiente presencia en la tarea de control de la venta y suministro de bebidas alcohólicas en la provincia y en lo establecido por la Ley N° 7.575. \r\nQue este Gobierno es absolutamente respetuoso de las Instituciones, y en esa inteligencia, actualmente se encuentra estudiando la normalización del citado ente, procurándose que en dicha etapa se continúe con la activa y efectiva tarea hasta aqu",
+  "texto": "DECRETO N° 3054/7 (MS) del 04/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.587 - Fecha Boletín: 23/12/2026\nDECRETO N° 3.054/7 (MS), del 04/12/2026.- \r\nEXPEDIENTE N° 3651/480-2026.- \r\nVISTO, el Decreto N° 2.480/7 (MS) de fecha 06 de octubre de 2026 (fs.02); y \r\nCONSIDERANDO: \r\nQue por el citado instrumento legal se dispuso la prórroga de la designación como interventor del Instituto Provincial de Lucha Contra el Alcoholismo (IPLA), del señor Dante Rolando LOZA, medida dispuesta en el marco del artículo 12 de la Ley N° 7.243, que habilita la intervención del citado organismo.\r\nQue la tarea desarrollada por la intervención ha sido satisfactoria, permitiendo que el organismo tenga una más extensa, activa y eficiente presencia en la tarea de control de la venta y suministro de bebidas alcohólicas en la provincia y en lo establecido por la Ley N° 7.575. \r\nQue este Gobierno es absolutamente respetuoso de las Instituciones, y en esa inteligencia, actualmente se encuentra estudiando la normalización del citado ente, procurándose que en dicha etapa se continúe con la activa y efectiva tarea hasta aquí desarrollada. \r\nPor ello, y estando próximo el vencimiento del plazo legal previsto para la intervención, es menester disponer la prórroga de la misma, por la que debe dictarse el pertinente acto administrativo, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA DECRETA: \r\n\r\nARTICULO 1°.- Dispónese la prórroga de la designación del señor Dante Rolando LOZA, DNI N° 16.784.762, en el cargo de Interventor del Instituto Provincial de Lucha Contra el Alcoholismo (IPLA), por el termino de sesenta (60) días, a partir del 11/12/2026, por las razones expuestas en los considerandos precedentes. \r\nARTICULO 2°.- El presente Decreto será refrendado por el señor Ministro de Seguridad.\r\nARTICULO 3°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646965/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3054-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276587,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646965",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:14:24+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646965.html.gz",
+    "sha256": "e31889ee0091bc19c9d26e084b5e8a81019feba26d49f82b0bd03c502a668787",
+    "bytes": 6396
+  },
+  "texto_sha256": "f9ed6d3f28644b8e710e418a65e5b72eb521961b975f280bca5e55f7d38743d8",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 3054/7 (MS): Dispónese la prórroga de la designación del señor Dante Rolando LOZA, DNI N° 16.784.762, en el cargo de Interventor del Instituto Provincial de Lucha Contra el…",
+    "fecha": "2026-12-24T19:14:47+00:00"
+  }
+}

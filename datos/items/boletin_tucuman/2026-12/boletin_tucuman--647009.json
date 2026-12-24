@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647009",
+  "tipo": "norma_vigente",
+  "titulo": "LEY N° 10048 del 21/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647009/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Ley 10048",
+  "organismo": null,
+  "sumario_oficial": "Ley Nº 10.048 \r\n\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de \r\n\r\nLEY:\r\n\r\nArtículo 1º.- Modifícase la Ley N° 8162 (TC) en la forma que a continuación se detalla: \r\n\r\n- En el Anexo I, sustituir el inciso 10, por el siguiente: \r\n\r\n\"10. Ubicado en el departamento Cruz Alta, localidad de Ranchillos, Matrícula Registral A-9546, Padrón N° 470003, de propiedad del Superior Gobierno de la Provincia de Tucumán.\" \r\n\r\nArt. 2º.- Comuníquese. \r\n\r\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los diez días del mes de diciembre del año dos mil veintiséis. \r\nC.P.N. Miguel Ángel Acevedo, Presidente H. Legislatura de Tucumán.\r\nClaudio Antonio Pérez, Secretario H. Legislatura de Tucumán.\r\n\r\nREGISTRADA BAJO EL N° 10.048.- \r\nSan Miguel de Tucumán, 21 de Diciembre de 2026.- \r\nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Artículo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y a",
+  "texto": "LEY N° 10048 del 21/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.631 - Fecha Boletín: 23/12/2026\nLey Nº 10.048 \r\n\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de \r\n\r\nLEY:\r\n\r\nArtículo 1º.- Modifícase la Ley N° 8162 (TC) en la forma que a continuación se detalla: \r\n\r\n- En el Anexo I, sustituir el inciso 10, por el siguiente: \r\n\r\n\"10. Ubicado en el departamento Cruz Alta, localidad de Ranchillos, Matrícula Registral A-9546, Padrón N° 470003, de propiedad del Superior Gobierno de la Provincia de Tucumán.\" \r\n\r\nArt. 2º.- Comuníquese. \r\n\r\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los diez días del mes de diciembre del año dos mil veintiséis. \r\nC.P.N. Miguel Ángel Acevedo, Presidente H. Legislatura de Tucumán.\r\nClaudio Antonio Pérez, Secretario H. Legislatura de Tucumán.\r\n\r\nREGISTRADA BAJO EL N° 10.048.- \r\nSan Miguel de Tucumán, 21 de Diciembre de 2026.- \r\nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Artículo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y archívese en el Registro Oficial de Leyes y Decretos.\r\nC.P.N. Osvaldo Francisco Jaldo, Gobernador de Tucumán.\r\nC.P. Daniel Víctor Abad, Ministro de Economía y Producción.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647009/2",
+  "extra": {
+    "clave_norma": "tucuman/ley-10048-2026",
+    "rubro": "LEY",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276631,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647009",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:14:43+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--647009.html.gz",
+    "sha256": "49f0269581da31d8c995de8012321a3ff4897ff778f5e6a506f748f93be10485",
+    "bytes": 5862
+  },
+  "texto_sha256": "11977e0a86632d3170633603b5fa33dc3d2ed89bcb3db50b43ae02375871bc7a",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: ley",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Ley 10048: Modifícase la Ley N° 8162 (TC) en la forma que a continuación se detalla: - En el Anexo I, sustituir el inciso 10, por el siguiente: \"10. Ubicado en el departa…"
+  }
+}

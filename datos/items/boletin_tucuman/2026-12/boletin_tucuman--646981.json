@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646981",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 108 (DGR) del 22/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646981/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 108",
+  "organismo": "DGR",
+  "sumario_oficial": "DIRECCION GENERAL DE RENTAS. RESOLUCION GENERAL Nº 108/26, del 22/12/2026.\r\nVISTO las RG (DGR) Nro. 23/02 y RG (DGR) Nro. 86/00,  y sus modificatorias y normas complementarias, la RG (DGR) Nº 5/19 y las facultades establecidas por el artículo 32 del Código Tributario Provincial, y\r\nCONSIDERANDO:\r\nQue se hace necesario incorporar nuevos agentes al  Régimen de Retención y Percepción del Impuesto sobre los Ingresos Brutos, habida cuenta del interés fiscal que los mismos implican dentro del sistema implementado;\r\nQue tal procedimiento redunda en beneficio para el Fisco por cuanto el mismo ha demostrado su eficiencia como medio de cobro e ingreso efectivo de gravámenes;\r\nQue el mencionado sistema beneficia al mismo tiempo a los contribuyentes ya que facilita el cumplimiento de sus obligaciones tributarias;\r\nQue esta autoridad de Aplicación ha efectuado un estudio pormenorizado de la operatoria desarrollada por determinados contribuyentes, su envergadura comercial y la magnitud de sus activi",
+  "texto": "RESOLUCIONES N° 108 (DGR) del 22/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.603 - Fecha Boletín: 23/12/2026\nDIRECCION GENERAL DE RENTAS. RESOLUCION GENERAL Nº 108/26, del 22/12/2026.\r\nVISTO las RG (DGR) Nro. 23/02 y RG (DGR) Nro. 86/00,  y sus modificatorias y normas complementarias, la RG (DGR) Nº 5/19 y las facultades establecidas por el artículo 32 del Código Tributario Provincial, y\r\nCONSIDERANDO:\r\nQue se hace necesario incorporar nuevos agentes al  Régimen de Retención y Percepción del Impuesto sobre los Ingresos Brutos, habida cuenta del interés fiscal que los mismos implican dentro del sistema implementado;\r\nQue tal procedimiento redunda en beneficio para el Fisco por cuanto el mismo ha demostrado su eficiencia como medio de cobro e ingreso efectivo de gravámenes;\r\nQue el mencionado sistema beneficia al mismo tiempo a los contribuyentes ya que facilita el cumplimiento de sus obligaciones tributarias;\r\nQue esta autoridad de Aplicación ha efectuado un estudio pormenorizado de la operatoria desarrollada por determinados contribuyentes, su envergadura comercial y la magnitud de sus actividades;\r\nQue en este contexto, razones de administración tributaria aconsejan la conveniencia de designar al mismo como agente de Retención y Percepción del Impuesto sobre los Ingresos Brutos;\r\nQue el Departamento Técnico Legal se expide en forma positiva;\r\nPor ello, y atento a las facultades conferidas en el artículo 17 de la RG (DGR) Nº 180/10;\r\n\r\n LA JEFA DEL DEPARTAMENTO RECAUDACION DE LA DIRECCION GENERAL DE RENTAS\r\n RESUELVE:\r\n\r\nArtículo 1º.- Desígnase Agente de Retención y Percepción del Impuesto sobre los Ingresos Brutos, en el marco de las RG (DGR) Nro. 23/00 RG y (DGR) Nro. 86/00, respectivamente, sus modificatorias y normas complementarias, de conformidad con lo dispuesto por la RG (DGR) Nº 5/19, a la firma FIDEICOMISO DE ADMINISTRACION Y COBRANZAS CCC, CUIT Nº 30-71939224-1.-\r\nArtículo 2º.- ACTUALICESE las nóminas aprobadas por los artículos 1° de las RG (DGR) N° 16/09 y 14/15.-\r\nArtículo 3º.-  El Agente de Retención y Percepción designado por la presente Resolución General, deberá comenzar a actuar como tal, a  partir del 1º de Febrero de 2027, inclusive.-\r\nArtículo 5º.- Notifíquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646981/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-108-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276603,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646981",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:13:34+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646981.html.gz",
+    "sha256": "65a67e433430177c789f6d74cc38a41ecf124989d1af63753e98c6e12a300d95",
+    "bytes": 6850
+  },
+  "texto_sha256": "e49e333eb5145c91ffadc390f3d152e4b4dcbf5f0c1dfef62b202c0ef233a513",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Nombramiento, pero menciona \"impuesto\": no se descarta por regla",
+    "regla": "designase|designanse|designese|designar\\b",
+    "puntaje": 1,
+    "senales": [
+      "impuestos"
+    ],
+    "resumen": "Resolución 108 (DGR): Desígnase Agente de Retención y Percepción del Impuesto sobre los Ingresos Brutos, en el marco de las RG (DGR) Nro. 23/00 RG y (DGR) Nro. 86/00, respectivament…"
+  }
+}

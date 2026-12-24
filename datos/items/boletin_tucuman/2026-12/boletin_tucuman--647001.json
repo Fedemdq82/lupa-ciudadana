@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647001",
+  "tipo": "norma_vigente",
+  "titulo": "LEY N° 10040 del 14/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647001/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Ley 10040",
+  "organismo": null,
+  "sumario_oficial": "Ley Nº 10.040 \r\n\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de \r\n\r\nLEY:\r\n\r\nArtículo 1º.- Declarar de Interés Provincial la promoción del conjunto de acciones destinadas al proyecto y construcción de Plantas de Generación de Energía Fotovoltaica y/o aprovechamiento solar en todo el territorio de la Provincia. \r\n\r\nArt. 2°.- Facultar al Poder Ejecutivo Provincial a constituir esquemas de asociaciones con propietarios, comunidades originarias, desarrolladoras de emprendimientos ligados directamente a la actividad, empresas de tecnología y universidades locales, destinadas al desarrollo de los proyectos, y la construcción de aprovechamientos de energía solar; hasta un total de generación de 500 MW. \r\n\r\nArt. 3º.- Comuníquese. \r\n\r\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los veinticinco días del mes de noviembre del año dos mil veintiséis. \r\nC.P.N. Miguel Ángel Acevedo, Presidente H. Legislatura de Tucumán.\r\nClaudio Antonio Pér",
+  "texto": "LEY N° 10040 del 14/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.623 - Fecha Boletín: 23/12/2026\nLey Nº 10.040 \r\n\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de \r\n\r\nLEY:\r\n\r\nArtículo 1º.- Declarar de Interés Provincial la promoción del conjunto de acciones destinadas al proyecto y construcción de Plantas de Generación de Energía Fotovoltaica y/o aprovechamiento solar en todo el territorio de la Provincia. \r\n\r\nArt. 2°.- Facultar al Poder Ejecutivo Provincial a constituir esquemas de asociaciones con propietarios, comunidades originarias, desarrolladoras de emprendimientos ligados directamente a la actividad, empresas de tecnología y universidades locales, destinadas al desarrollo de los proyectos, y la construcción de aprovechamientos de energía solar; hasta un total de generación de 500 MW. \r\n\r\nArt. 3º.- Comuníquese. \r\n\r\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los veinticinco días del mes de noviembre del año dos mil veintiséis. \r\nC.P.N. Miguel Ángel Acevedo, Presidente H. Legislatura de Tucumán.\r\nClaudio Antonio Pérez, Secretario H. Legislatura de Tucumán.\r\n\r\nREGISTRADA BAJO EL N° 10.040.- \r\nSan Miguel de Tucumán, 14 de Diciembre de 2026.- \r\nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Artículo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y archívese en el Registro Oficial de Leyes y Decretos.\r\nC.P.N. Osvaldo Francisco Jaldo, Gobernador de Tucumán. \r\nC.P. Daniel Víctor Abad, Ministro de Economía y Producción.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647001/2",
+  "extra": {
+    "clave_norma": "tucuman/ley-10040-2026",
+    "rubro": "LEY",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276623,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647001",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:14:35+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--647001.html.gz",
+    "sha256": "2af7e8fe5cd38be5d85504018f2a120d6f93affa3ba5ef4591ca42ea8a003f53",
+    "bytes": 6144
+  },
+  "texto_sha256": "1bc0aec460433e1ca400110463119ea9c6921d201ef1e5708bfe215b6a9fb6bb",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: ley",
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Ley 10040: Declarar de Interés Provincial la promoción del conjunto de acciones destinadas al proyecto y construcción de Plantas de Generación de Energía Fotovoltaica y/o…"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647000",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3209/3 (MEyP) del 21/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647000/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3209/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 3.209/3 (MEyP), del 21/12/2026.  \r\nVISTO la RG (AFIP) N° 1983/05 y sus modificatorias, y \r\nCONSIDERANDO: \r\nQue la Agencia de Recaudación y Control Aduanero (ARCA) tiene actualmente establecido que durante determinados períodos del año -coincidentes con las ferias que establece el Poder Judicial de la Nación-, no se computen los plazos previstos en los distintos procedimientos vigentes ante la misma, vinculados con la aplicación, percepción y fiscalización de los tributos a su cargo, siendo el período establecido para el mes de enero el comprendido entre el 1° y el 31 de cada año, ambas fechas inclusive, conforme lo dispuesto por el inciso a) del artículo 1° de la RG (AFIP) N° 1983/05; \r\nQue, teniendo en cuenta la necesidad de propender a la armónica relación entre el citado organismo fiscal y la Dirección General de Rentas, como así también entre las referidas administraciones y los contribuyentes y responsables, es que resulta aconsejable establecer en el ámbito provincial ",
+  "texto": "DECRETO N° 3209/3 (MEyP) del 21/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.622 - Fecha Boletín: 23/12/2026\nDECRETO N° 3.209/3 (MEyP), del 21/12/2026.  \r\nVISTO la RG (AFIP) N° 1983/05 y sus modificatorias, y \r\nCONSIDERANDO: \r\nQue la Agencia de Recaudación y Control Aduanero (ARCA) tiene actualmente establecido que durante determinados períodos del año -coincidentes con las ferias que establece el Poder Judicial de la Nación-, no se computen los plazos previstos en los distintos procedimientos vigentes ante la misma, vinculados con la aplicación, percepción y fiscalización de los tributos a su cargo, siendo el período establecido para el mes de enero el comprendido entre el 1° y el 31 de cada año, ambas fechas inclusive, conforme lo dispuesto por el inciso a) del artículo 1° de la RG (AFIP) N° 1983/05; \r\nQue, teniendo en cuenta la necesidad de propender a la armónica relación entre el citado organismo fiscal y la Dirección General de Rentas, como así también entre las referidas administraciones y los contribuyentes y responsables, es que resulta aconsejable establecer en el ámbito provincial el instituto dispuesto por el fisco nacional, para el mes de enero de 2027, fijando un período uniforme de suspensión de plazos procedimentales; \r\nQue no obstante ello, corresponde garantizar el pleno ejercicio de las facultades de contralor de la Dirección General de Rentas, así como los intereses del fisco provincial y el derecho de los administrados a peticionar ante la Autoridad de Aplicación, fijando las excepciones pertinentes; \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA\r\nDECRETA: \r\n\r\nARTICULO 1°.- Establécese que en el ámbito de la Dirección General de Rentas, no se computarán respecto de los plazos procedimentales los días hábiles administrativos comprendidos entre el 1° y el 31 de enero de 2027, ambas fechas inclusive.- \r\nARTICULO 2°.- Lo dispuesto en el artículo anterior no obsta al ejercicio de las facultades de contralor de la Dirección General de Rentas durante el citado período.- \r\nARTICULO 3°.- Los plazos para la contestación de requerimientos, citaciones y/o actuaciones administrativas notificadas durante el período a que se refiere el artículo 1°, comenzarán a correr a partir del primer día hábil administrativo inmediato siguiente a la finalización del período que por el presente se establece.- \r\nARTICULO 4°.- La Dirección General de Rentas podrá, mediante resolución fundada, habilitar días y horas para la realización de determinados actos o trámites, en los casos en que la demora afecte los intereses del fisco provincial.- \r\nAsimismo, podrá disponer la realización de aquellos trámites que resulten improrrogables no solo para el contribuyente y/o responsable sino también para la citada Autoridad de Aplicación.- \r\nARTICULO 5°.- Las disposiciones del presente Decreto no comprenden a los procedimientos administrativos ajenos a la materia tributaria.- \r\nARTICULO 6°.- El presente Decreto será refrendado por el señor Ministro de Economía y Producción.- \r\nARTICULO 7°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647000/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3209-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276622,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647000",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:14:34+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--647000.html.gz",
+    "sha256": "7b6ffa9fc9e811229748df3f9aec88150d35fb25b5bacddb719b777a9ce4a922",
+    "bytes": 7868
+  },
+  "texto_sha256": "fb151009695caed9fe5c771f13f61da99fd551537f94168b52ec5b8695123195",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 2,
+    "senales": [
+      "impuestos",
+      "derechos"
+    ],
+    "resumen": "Decreto 3209/3 (MEyP): Establécese que en el ámbito de la Dirección General de Rentas, no se computarán respecto de los plazos procedimentales los días hábiles administrativos compre…"
+  }
+}

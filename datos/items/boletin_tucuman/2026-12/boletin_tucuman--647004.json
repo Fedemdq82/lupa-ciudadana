@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647004",
+  "tipo": "norma_vigente",
+  "titulo": "LEY N° 10043 del 21/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647004/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Ley 10043",
+  "organismo": null,
+  "sumario_oficial": "Ley Nº 10.043 \r\n\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de \r\n\r\nLEY:\r\n\r\nArtículo 1º.- Modifíquese el Artículo 1° de la Ley N° 8342 -Texto Consolidado- y sus modificatorias, en la forma en que a continuación se indica: \r\n\r\n- Reemplazar la expresión: \"31 de Diciembre de 2026\", por: \"31 de Diciembre de 2027\". \r\n\r\nArt. 2º.- Comuníquese. \r\n\r\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los diez días del mes de diciembre del año dos mil veintiséis. \r\nC.P.N. Miguel Ángel Acevedo, Presidente H. Legislatura de Tucumán.\r\nClaudio Antonio Pérez, Secretario H. Legislatura de Tucumán.\r\n\r\nREGISTRADA BAJO EL N° 10.043.- \r\nSan Miguel de Tucumán, 21 de Diciembre de 2026.- \r\nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Artículo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y archívese en el Registro Oficial de Leyes y Decretos.\r\nC.P.N. Osvaldo Francisco Jaldo, Gobernador ",
+  "texto": "LEY N° 10043 del 21/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.626 - Fecha Boletín: 23/12/2026\nLey Nº 10.043 \r\n\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de \r\n\r\nLEY:\r\n\r\nArtículo 1º.- Modifíquese el Artículo 1° de la Ley N° 8342 -Texto Consolidado- y sus modificatorias, en la forma en que a continuación se indica: \r\n\r\n- Reemplazar la expresión: \"31 de Diciembre de 2026\", por: \"31 de Diciembre de 2027\". \r\n\r\nArt. 2º.- Comuníquese. \r\n\r\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los diez días del mes de diciembre del año dos mil veintiséis. \r\nC.P.N. Miguel Ángel Acevedo, Presidente H. Legislatura de Tucumán.\r\nClaudio Antonio Pérez, Secretario H. Legislatura de Tucumán.\r\n\r\nREGISTRADA BAJO EL N° 10.043.- \r\nSan Miguel de Tucumán, 21 de Diciembre de 2026.- \r\nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Artículo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y archívese en el Registro Oficial de Leyes y Decretos.\r\nC.P.N. Osvaldo Francisco Jaldo, Gobernador de Tucumán.\r\nC.P. Daniel Víctor Abad, Ministro de Economía y Producción.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647004/2",
+  "extra": {
+    "clave_norma": "tucuman/ley-10043-2026",
+    "rubro": "LEY",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276626,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647004",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:14:38+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--647004.html.gz",
+    "sha256": "4ac30ccd9906e468347e4e3d9cad9cd548a51b7ceb753f399db7dd4eaec51085",
+    "bytes": 5754
+  },
+  "texto_sha256": "d5f6499ca26b17d0dd682e51dbb11c79d266a4099fc1af646bebdaf2cfb41e94",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: ley",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Ley 10043: Modifíquese el Artículo 1° de la Ley N° 8342 -Texto Consolidado- y sus modificatorias, en la forma en que a continuación se indica: - Reemplazar la expresión:…"
+  }
+}

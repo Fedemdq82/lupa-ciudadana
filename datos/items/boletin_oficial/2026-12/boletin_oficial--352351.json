@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352351",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1104/2026 - ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
+  "fecha": "2026-12-24",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352351/20261224",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1104/2026",
+  "organismo": "ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
+  "sumario_oficial": "",
+  "texto": "Resolución RESFC-2026-1104-APN-DIRECTORIO#ENREGE\nExpediente EX-2023-151998539-APN-SD#ENRE\nBuenos Aires, 22 de DICIEMBRE de 2026\nEl Directorio del ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD ha resuelto ha resuelto: 1°. - Déjese sin efecto la Resolución N° 20/2026 y la Nota NO-2026-63129335-APNDIRECTORIO#ENREGE del 26 de junio de 2026, del ENTE NACIONAL REGULADOR DEL GAS Y DE LA ELECTRICIDAD (ENReGE), en virtud del cambio del punto de conexión requerido por INDUSTRIAS JUAN F. SECCO SOCIEDAD ANÓNIMA (INDUSTRIAS JUAN F. SECCO S.A.). 2°. - Dese a publicidad el pedido de Acceso a la Capacidad de Transporte Existente requerido por la empresa INDUSTRIAS JUAN F. SECCO S.A., para la vinculación de la Central Térmica (CT) a Biogás San Martín Norte III D10 de 10 MW de potencia en el nuevo punto de conexión en la Subestación Transformadora (SET) Rotonda, ubicado en el Partido de Tres de Febrero, Provincia de BUENOS AIRES, siendo su conexión en barras de 13,2 kV, jurisdicción de la EMPRESA DISTRIBUIDORA Y COMERCIALIZADORA NORTE SOCIEDAD ANÓNIMA (EDENOR S.A.), la cual actuará en calidad de Prestador Adicional de la Función Técnica de Transporte (PAFTT). 3°. - Establécese que la publicación ordenada en el artículo 2° de este Acto se realizará mediante un AVISO en la página web del ENReGE, requiriendo a la COMPAÑÍA ADMINISTRADORA DEL MERCADO MAYORISTA ELÉCTRICO SOCIEDAD ANÓNIMA (CAMMESA) que haga lo propio en su portal de internet por un plazo de CINCO (5) días hábiles administrativos. Así también, se otorga un plazo de CINCO (5) días hábiles administrativos, contados a partir del día siguiente al de la última publicación efectuada, para que quién lo considere procedente, presente por escrito, ante el ENReGE, un proyecto alternativo de Acceso que produzca una optimización del funcionamiento técnico-económico del Sistema Argentino de Interconexión (SADI) o presente observaciones u oposiciones sobre la base de la existencia de perjuicios para el mismo. 4°. - Establécese que, en caso de que se plantee una oposición fundada o que sea común a otros usuarios, se convocará a Audiencia Pública a fin de recibir las oposiciones y permitir al solicitante contestarlas y exponer sus argumentos. 5°. - Dispónese que, operado el vencimiento de los plazos fijados en el artículo 3° de este acto, sin que se registren presentaciones de oposición fundadas en los términos descriptos o proyecto alternativo superador, se considerará otorgado el acceso referido en el artículo 2° y se procederá a indicar esta condición en el “Registro Informativo de Accesos a la Capacidad de Transporte Existente” de la página de Internet del Ente y se informará a las partes. 6°. - Ordénese que, una vez aprobado el Acceso al Sistema de Transporte Existente para la CT a Biogás San Martín Norte III D10 de 10 MW, la empresa INDUSTRIAS JUAN F. SECCO S.A. deberá dar cumplimiento a las indicaciones y requerimientos técnicos efectuados por CAMMESA, EDENOR S.A. y la Unidad de Seguridad Pública y Medio Ambiente (USPyMA) del ENReGE. 7°. - Notifíquese a INDUSTRIAS JUAN F. SECCO S.A., EDENOR S.A. y CAMMESA, en los términos previstos en el artículo 41 del Decreto N° 1759/72 - T.O. 2017. 8°. - Regístrese, comuníquese, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese. Firmado: Héctor Sergio Falzone - Griselda Lambertini - Marcelo Alejandro Nachon - Vicente Serra. -\nLohana Arturo, Asistente Administrativo, Unidad Secretaría de Directorio - Electricidad.\ne. 24/12/2026 N° 97257/26 v. 24/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1104-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352351",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-24T19:12:51+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352351.html.gz",
+    "sha256": "6d4addea391ff29bc5f4e8a025d7a4e1b9f288730d5b5ea0c5675b634b09f695",
+    "bytes": 55922
+  },
+  "texto_sha256": "65c010c3e9719e835ccd8eaa98bb37c46126118ba378ce1edc0c920fa0fff888",
+  "estado": "duplicado",
+  "duplicado_de": "boletin_oficial--351507"
+}

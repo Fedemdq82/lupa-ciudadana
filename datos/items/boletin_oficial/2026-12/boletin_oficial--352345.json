@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352345",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Conjunta 5/2026 - COMISIÓN ADMINISTRADORA DEL RÍO DE LA PLATA Y COMISIÓN TÉCNICA MIXTA DEL FRENTE MARÍTIMO",
+  "fecha": "2026-12-24",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352345/20261224",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Conjunta 5/2026",
+  "organismo": "COMISIÓN ADMINISTRADORA DEL RÍO DE LA PLATA Y COMISIÓN TÉCNICA MIXTA DEL FRENTE MARÍTIMO",
+  "sumario_oficial": "",
+  "texto": "Montevideo, 16/12/2026\nVisto:\nLa necesidad de adoptar medidas relativas a la conservación y racional explotación del recurso corvina (Micropogonias furnieri) en aguas bajo jurisdicción del Tratado del Río de la Plata y su Frente Marítimo.\nResultando:\n1) Que se encomendó al Grupo de Trabajo de Recursos Costeros la tarea de sugerir una captura biológicamente aceptable para el año 2027.\n2) Que las Delegaciones, teniendo en cuenta la información científica disponible acerca del estado de explotación del recurso, acordaron medidas de conservación y manejo con el objetivo de mantener su sustentabilidad tal como establece el Tratado.\n3) Que ante eventos de carácter fortuito que pudieran impactar sobre el desarrollo de la pesquería es menester prever una reserva administrativa dentro de los márgenes de manejo sustentable del recurso.\nConsiderando:\n1) Que el Tratado otorga a las Comisiones los cometidos de realizar estudios y coordinar planes y medidas relativas a la conservación y racional explotación de las especies en el área del Tratado.\n2) Que ambas Comisiones han coordinado por Resolución Conjunta Nº 2/2006 la forma de llevar a cabo los cometidos indicados en considerando 1).\nAtento:\nA lo establecido en los Artículos 54, 55, 66 incisos a) y b), 80 y 82 incisos a), b), c) y d) del Tratado del Río de la Plata y su Frente Marítimo.\nLA COMISIÓN ADMINISTRADORA DEL RÍO DE LA PLATA\nY\nLA COMISIÓN TÉCNICA MIXTA DEL FRENTE MARÍTIMO\nRESUELVEN:\nArtículo 1º) Fíjese una captura total permisible de 46.000 toneladas para la especie corvina (Micropogonias furnieri) en el área geográfica del Tratado del Río de la Plata y su Frente Marítimo para el año 2027.\nArtículo 2º) De la captura total permisible establecida en el Artículo 1°, habilítense para la pesca 42.000 toneladas y fíjese una reserva administrativa de hasta 4.000 toneladas, de la que podrá disponerse mediante Resolución fundada.\nArtículo 3º) Fíjense los siguientes cupos de distribución para la captura habilitada para la pesca, en el Artículo 2º.\nRepública Argentina: 21.000 toneladas\nRepública Oriental del Uruguay: 21.000 toneladas\nArtículo 4º) Manténgase un seguimiento de la evolución de las capturas, que permita reasignar, en caso de ser necesario, eventuales remanentes de los cupos dispuestos para el año 2027.\nArtículo 5º) Comuníquese al Ministerio de Relaciones Exteriores y Culto de la República Argentina y al Ministerio de Relaciones Exteriores de la República Oriental del Uruguay.\nArtículo 6º) Publíquese en el Boletín Oficial de la República Argentina y en el Diario Oficial de la República Oriental del Uruguay.\nDaniel Montiel - María Fernanda Fabré - Alvaro Fernández González - Luis E. Bellando\ne. 24/12/2026 N° 97416/26 v. 24/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-conjunta-5-2026",
+    "rubro": "RESOLUCIONES CONJUNTAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352345",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-24T19:12:45+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352345.html.gz",
+    "sha256": "7721d2582212fd67f946d1fa99f78e77b43a4f601804d3c607b1ea21d01070e7",
+    "bytes": 55522
+  },
+  "texto_sha256": "fbf2a159c940868df9b3ccdf90cfc8e988aa453fa588d2d62f0bc9f7ffcd896d",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Resolución Conjunta 5/2026 (COMISIÓN ADMINISTRADORA DEL RÍO DE LA PLATA Y COMISIÓN TÉCNICA MIXTA DEL FRENTE MARÍTIMO): ) Fíjese una captura total permisible de 46.000 toneladas para la especie corvina (Micropogonias furnieri) en el área geográfica del Tratado del Río de la Plat…"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647008",
+  "tipo": "norma_vigente",
+  "titulo": "LEY N° 10047 del 21/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647008/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Ley 10047",
+  "organismo": null,
+  "sumario_oficial": "Ley Nº 10.047 \r\n\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de \r\n\r\nLEY:\r\n\r\nArtículo 1º.- Modifícase la Ley N° 9614 -Texto Consolidado- en la forma que a continuación se indica: \r\n\r\n- En el Artículo 1°, reemplazar la expresión: \"31 de Diciembre de 2026\", por la siguiente: \"31 de Diciembre de 2027\", \r\n\r\nArt. 2º.- Comuníquese. \r\n\r\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los diez días del mes de diciembre del año dos mil veintiséis. \r\nC.P.N. Miguel Ángel Acevedo, Presidente H. Legislatura de Tucumán.\r\nClaudio Antonio Pérez, Secretario H. Legislatura de Tucumán.\r\n\r\nREGISTRADA BAJO EL N° 10.047.- \r\nSan Miguel de Tucumán, 21 de Diciembre de 2026.- \r\nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Artículo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y archívese en el Registro Oficial de Leyes y Decretos.\r\nC.P.N. Osvaldo Francisco Jaldo, Gobernador de Tucumán.\r",
+  "texto": "LEY N° 10047 del 21/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.630 - Fecha Boletín: 23/12/2026\nLey Nº 10.047 \r\n\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de \r\n\r\nLEY:\r\n\r\nArtículo 1º.- Modifícase la Ley N° 9614 -Texto Consolidado- en la forma que a continuación se indica: \r\n\r\n- En el Artículo 1°, reemplazar la expresión: \"31 de Diciembre de 2026\", por la siguiente: \"31 de Diciembre de 2027\", \r\n\r\nArt. 2º.- Comuníquese. \r\n\r\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los diez días del mes de diciembre del año dos mil veintiséis. \r\nC.P.N. Miguel Ángel Acevedo, Presidente H. Legislatura de Tucumán.\r\nClaudio Antonio Pérez, Secretario H. Legislatura de Tucumán.\r\n\r\nREGISTRADA BAJO EL N° 10.047.- \r\nSan Miguel de Tucumán, 21 de Diciembre de 2026.- \r\nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Artículo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y archívese en el Registro Oficial de Leyes y Decretos.\r\nC.P.N. Osvaldo Francisco Jaldo, Gobernador de Tucumán.\r\nC.P. Daniel Víctor Abad, Ministro de Economía y Producción.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647008/2",
+  "extra": {
+    "clave_norma": "tucuman/ley-10047-2026",
+    "rubro": "LEY",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276630,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647008",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:14:42+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--647008.html.gz",
+    "sha256": "416cdbd1bb3a24e1ab24beed329c1387469a551a5d9940d7fa03020d9f864ccd",
+    "bytes": 5752
+  },
+  "texto_sha256": "29baad2b172951a0cfd103addcfd22ff37dafcd4cb06f98dca8bcccb2be88bd3",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: ley",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Ley 10047: Modifícase la Ley N° 9614 -Texto Consolidado- en la forma que a continuación se indica: - En el Artículo 1°, reemplazar la expresión: \"31 de Diciembre de 2026\"…"
+  }
+}

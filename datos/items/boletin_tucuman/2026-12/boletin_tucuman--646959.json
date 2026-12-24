@@ -1,0 +1,47 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646959",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3076/3 (SH) del 10/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646959/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3076/3",
+  "organismo": "SH",
+  "sumario_oficial": "DECRETO N° 3.076/3 (SH), del 10/12/2026.- \r\nEXPEDIENTE N° 770/455-S-2026.- \r\nVISTO el presente expediente mediante el cual, el Ente de Infraestructura Comunitaria solicita un Aporte Financiero No Reintegrable, destinado a la atención de los trabajos habituales de mantenimiento e infraestructura, correspondiente al mes de octubre de 2026, y \r\nCONSIDERANDO: \r\nQue en consecuencia, resulta menester dictar la pertinente medida administrativa y autorizar a la Dirección de Administración del Ministerio de Economía y Producción a emitir la correspondiente Orden de Pago. \r\nPor ello, atento a lo informado por la Contaduría General de la Provincia a foja 3, Dirección General de Presupuesto a foja 4, Tesorería General de la Provincia a foja 5, Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a foja 6 y al Dictamen Fiscal N° 1771 del 8 de octubre de 2026 adjunto a foja 8 estos actuados, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA DECRETA: \r\n\r\nARTICULO 1°.- Otórgase, al ENTE DE INFRAESTRU",
+  "texto": "DECRETO N° 3076/3 (SH) del 10/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.581 - Fecha Boletín: 23/12/2026\nDECRETO N° 3.076/3 (SH), del 10/12/2026.- \r\nEXPEDIENTE N° 770/455-S-2026.- \r\nVISTO el presente expediente mediante el cual, el Ente de Infraestructura Comunitaria solicita un Aporte Financiero No Reintegrable, destinado a la atención de los trabajos habituales de mantenimiento e infraestructura, correspondiente al mes de octubre de 2026, y \r\nCONSIDERANDO: \r\nQue en consecuencia, resulta menester dictar la pertinente medida administrativa y autorizar a la Dirección de Administración del Ministerio de Economía y Producción a emitir la correspondiente Orden de Pago. \r\nPor ello, atento a lo informado por la Contaduría General de la Provincia a foja 3, Dirección General de Presupuesto a foja 4, Tesorería General de la Provincia a foja 5, Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a foja 6 y al Dictamen Fiscal N° 1771 del 8 de octubre de 2026 adjunto a foja 8 estos actuados, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA DECRETA: \r\n\r\nARTICULO 1°.- Otórgase, al ENTE DE INFRAESTRUCTURA COMUNITARIA un Aporte Financiero No Reintegrable, por la suma total de PESOS VEINTICINCO MILLONES ($ 25.000.000.-), que será destinado a la atención de los trabajos habituales de mantenimiento e infraestructura, correspondiente al mes de octubre de 2026. \r\nARTICULO 2°.- Autorízase a la DIRECCIÓN DE ADMINISTRACIÓN DEL MINISTERIO DE ECONOMIA Y PRODUCCIÓN a emitir la correspondiente Orden de Pago a favor del ENTE DE INFRAESTRUCTURA COMUNITARIA, con imputación a la Jurisdicción 50 - SAF Obligaciones a Cargo del Tesoro, Programa 97 - Transferencias a Organismos Descentralizados y Aut. Consol., Finalidad/Función 199, Subprograma 00, Proyecto 00, Actividad 07 - Transferencias Figurativas al Ente de Infraest. Comunitaria, Financiamiento 10 - Recursos Tesoro General de la Provincia, Partida Subparcial 912 Contribuciones a Inst. Desc. y Autárq. que Consolidan, la suma de PESOS VEINTICINCO MILLONES ($25.000.000.-), del Presupuesto General 2026. \r\nARTICULO 3°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción y firmado por el señor Secretario de Estado de Hacienda. \r\nARTICULO 4°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646959/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3076-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276581,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646959",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:14:18+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646959.html.gz",
+    "sha256": "51c1f820196830f4e8521d1de1389134b624422f58148968bbfff500d0b951ad",
+    "bytes": 6849
+  },
+  "texto_sha256": "e34614f0a30062defa394ccdfa9c3374886d35a3d7685d08a9aaf841998e75d3",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, impuestos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "impuestos"
+    ],
+    "resumen": "Decreto 3076/3 (SH): Otórgase, al ENTE DE INFRAESTRUCTURA COMUNITARIA un Aporte Financiero No Reintegrable, por la suma total de PESOS VEINTICINCO MILLONES ($ 25.000.000.-), que se…"
+  }
+}

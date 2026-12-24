@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352341",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 613/2026 - INSTITUTO NACIONAL DE SEMILLAS",
+  "fecha": "2026-12-24",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352341/20261224",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 613/2026",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "RESOL-2026-613-APN-INASE#MEC",
+  "texto": "Ciudad de Buenos Aires, 15/10/2026\nVISTO el Expediente N° EX-2026-05782266- -APN-DRV#INASE, y\nCONSIDERANDO:\nQue la firma SECOBRA RECHERCHES S.A.S., representada en la REPÚBLICA ARGENTINA por la firma SYNGENTA AGRO S.A., ha solicitado la inscripción de la creación fitogenética de trigo pan (Triticum aestivum (L.) emend. Fiori et P.) de denominación BAGUETTE 513, en el Registro Nacional de la Propiedad de Cultivares, creado por el artículo 19 de la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247.\nQue la DIRECCIÓN NACIONAL DE REGISTRO DE VARIEDADES de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita de la SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA del MINISTERIO DE ECONOMÍA, ha informado que se han cumplido los requisitos exigidos por los artículos 20 y 21 de la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, el artículo 6º del Convenio Internacional para la Protección de las Obtenciones Vegetales, aprobado por la Ley Nº 24.376 y los artículos 26, 27, 29 y 31 del Decreto Nº 2.183 de fecha 21 de octubre de 1991, reglamentario de la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, para la inscripción en el Registro Nacional de la Propiedad de Cultivares y el otorgamiento del respectivo título de propiedad.\nQue la COMISIÓN NACIONAL DE SEMILLAS, creada por la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, en su reunión de fecha 09 de septiembre de 2026, según Acta Nº 537, ha tomado la intervención de su competencia.\nQue la Dirección de Asuntos Jurídicos de este INSTITUTO NACIONAL DE SEMILLAS, ha dictaminado al respecto.\nQue el suscripto es competente para dictar el presente acto, en virtud de lo establecido en los artículos 8° y 9º del Decreto Nº 2.817 de fecha 30 de diciembre de 1991, ratificado por la Ley Nº 25.845, y el Decreto Nº 684 de fecha 22 de septiembre de 2025.\nPor ello,\nEL PRESIDENTE DEL DIRECTORIO DEL INSTITUTO NACIONAL DE SEMILLAS\nRESUELVE:\nARTÍCULO 1º.- Ordénase la inscripción en el Registro Nacional de la Propiedad de Cultivares, de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita de la SECRETARÍA DE AGRICULTURA, GANADERÍA Y PESCA del MINISTERIO DE ECONOMÍA, creado por la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, de la creación fitogenética de trigo pan (Triticum aestivum (L.) emend. Fiori et P.) de denominación BAGUETTE 513, solicitada por firma SECOBRA RECHERCHES S.A.S., representada en la REPÚBLICA ARGENTINA por la firma SYNGENTA AGRO S.A..\nARTÍCULO 2º.- Por la DIRECCIÓN NACIONAL DE REGISTRO DE VARIEDADES, expídase el respectivo título de propiedad, una vez cumplido el artículo 3°.\nARTÍCULO 3º.- Comuníquese, publíquese a cargo del interesado en la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMartin Famulari\ne. 24/12/2026 N° 97223/26 v. 24/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-613-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352341",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-24T19:12:41+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352341.html.gz",
+    "sha256": "59a3b6ac4e480f3eca460bc4de0ee1aa4698feac88f3f6081b2e212b93f30ffb",
+    "bytes": 55210
+  },
+  "texto_sha256": "2901730211cc35ab5e32c4d14196d4c65ec6f4f00fcff13d4a3ed4e8c257bdad",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Resolución 613/2026 (INSTITUTO NACIONAL DE SEMILLAS): Ordénase la inscripción en el Registro Nacional de la Propiedad de Cultivares, de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita d…",
+    "fecha": "2026-12-24T19:14:47+00:00"
+  }
+}

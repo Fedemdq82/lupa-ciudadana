@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646994",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 4996 (DGC) del 18/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646994/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 4996",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 4996 (DGC) del 18/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.616 - Fecha Boletín: 23/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646994/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-4996-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276616,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646994",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:13:47+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646994.html.gz",
+    "sha256": "aa378b6fc6f96705527902e2eb1b2ce4a1e3f3f44ee89c399063e4d3dd9bbc22",
+    "bytes": 4657
+  },
+  "texto_sha256": "38bee8d12a5466551f8c0cd1e960e7ada1796a65d872368582f5eae1eff0c35a",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 4996 (DGC): DGC"
+  }
+}

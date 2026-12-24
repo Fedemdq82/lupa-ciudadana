@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352354",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - MINISTERIO DE SALUD",
+  "fecha": "2026-12-24",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352354/20261224",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "MINISTERIO DE SALUD",
+  "sumario_oficial": "",
+  "texto": "“MINISTERIO DE SALUD DE LA NACIÒN. Conforme a lo dispuesto por el art. 49 -segundo párrafo- de la Ley 17.565 y atento a la imposibilidad de ubicarlo, por el presente se cita al Representante Legal de la razón social DISPENSARIO S.A.U (CUIT 30-71751861-2) para que en el plazo de DIEZ (10) días, a contar del quinto de esta publicación, comparezca ante el DEPARTAMENTO DE FALTAS SANITARIAS de la DIRECCIÓN DE SUMARIOS del MINISTERIO DE SALUD DE LA NACION, sito en la Avda. 9 de Julio 1925, Piso 3°, C.A.B.A., en el horario de 11:00 h. a 17:00 h. (acompañado del poder que acredite Personería Jurídica y munido de soporte técnico/ pendrive), a los efectos de tomar vista del Expediente EX-2025-68536690- -APNDNHFYSF#MS para posteriormente, formular descargo y ofrecer la prueba que haga al derecho de su defensa, por la presunta infracción a los arts. 2°, 4° y 18 de la Ley 17.565 en que habría incurrido, bajo APERCIBIMIENTO, en caso de incomparecencia, de juzgar en rebeldía. FIRMADO: María Pia Escuderao Directora de la Dirección del Sumarios”.\nLilia del Carmen Vera, Consultora, Dirección de Gestión Documental.\ne. 24/12/2026 N° 97309/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352354",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-24T19:12:54+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352354.html.gz",
+    "sha256": "cd6ecd28dc34229b18745fd7e841955d46e8e3a9f6660d19d146ae2dbe82e1e2",
+    "bytes": 52824
+  },
+  "texto_sha256": "4793898e97ab2c947174cb288cca1dac5b9b768fa1fa80d0ae4cf3bbd0053c94",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (MINISTERIO DE SALUD): Aviso Oficial - MINISTERIO DE SALUD",
+    "fecha": "2026-12-24T19:14:47+00:00"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352333",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1526/2026 - MINISTERIO PÚBLICO",
+  "fecha": "2026-12-24",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352333/20261224",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1526/2026",
+  "organismo": "MINISTERIO PÚBLICO",
+  "sumario_oficial": "DECTO-2026-1526-APN-PTE - Acéptase renuncia.",
+  "texto": "Ciudad de Buenos Aires, 23/12/2026\nVISTO el Expediente Nº EX-2026-116760839-APN-DGDYD#MJ, y\nCONSIDERANDO:\nQue el doctor Sergio Raúl MORENO ha presentado su renuncia, a partir del 1° de febrero de 2027, al cargo de DEFENSOR PÚBLICO OFICIAL ANTE LOS TRIBUNALES ORALES EN LO CRIMINAL FEDERAL DE SAN MARTÍN, PROVINCIA DE BUENOS AIRES, DEFENSORÍA N° 2.\nQue el presente se dicta en uso de las atribuciones conferidas por el artículo 99, inciso 7 de la CONSTITUCIÓN NACIONAL.\nPor ello,\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1º.- Acéptase, a partir del 1° de febrero de 2027, la renuncia presentada por el doctor Sergio Raúl MORENO (D.N.I. Nº 14.616.141) al cargo de DEFENSOR PÚBLICO OFICIAL ANTE LOS TRIBUNALES ORALES EN LO CRIMINAL FEDERAL DE SAN MARTÍN, PROVINCIA DE BUENOS AIRES, DEFENSORÍA N° 2.\nARTÍCULO 2º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 24/12/2026 N° 97521/26 v. 24/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1526-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352333",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-24T19:12:33+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352333.html.gz",
+    "sha256": "676bf08608d5e75b2ec2548bdc1946b976403b7ad5710d183ec4a96849a24177",
+    "bytes": 53261
+  },
+  "texto_sha256": "e358ec721d41f36f4e5968f661581ec7e0d08ad07f4e534f7e74f3dcba250bd3",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Renuncia",
+    "regla": "aceptase la renuncia|aceptanse las renuncias|aceptase,? a partir|aceptar la renuncia|renuncia\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 1526/2026 (MINISTERIO PÚBLICO): Acéptase, a partir del 1° de febrero de 2027, la renuncia presentada por el doctor Sergio Raúl MORENO (D.N.I. Nº 14.616.141) al cargo de DEFENSOR PÚBLICO OFICI…",
+    "fecha": "2026-12-24T19:14:47+00:00"
+  }
+}

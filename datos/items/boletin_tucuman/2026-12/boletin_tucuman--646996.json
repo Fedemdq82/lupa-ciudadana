@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646996",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 5008 (DGC) del 21/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646996/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 5008",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 5008 (DGC) del 21/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.618 - Fecha Boletín: 23/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646996/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-5008-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276618,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646996",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:13:49+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646996.html.gz",
+    "sha256": "55b5f596d78ae4d6f3e5f2dd09382b3ec2be9ff6ee2a0a3ceb387b8dbbb663a9",
+    "bytes": 4657
+  },
+  "texto_sha256": "32d814652d1af2647f4faada556cd6af121b2f1193e16e6ffe2273437e72862b",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 5008 (DGC): DGC"
+  }
+}

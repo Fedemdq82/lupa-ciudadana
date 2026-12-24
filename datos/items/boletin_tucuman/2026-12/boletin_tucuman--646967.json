@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646967",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2987/14 (MGyJ) del 27/11/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646967/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2987/14",
+  "organismo": "MGyJ",
+  "sumario_oficial": "DECRETO N° 2.987/14 (MGyJ), del 27/11/2026.- \r\nVISTO, que se hace necesario autorizar al Sr. Secretario de Estado de la Representación Oficial de la Provincia en la Ciudad Autónoma de Buenos Aires, a trasladarse en misión oficial, vía aérea a la Provincia de Tucumán el 11 de diciembre de 2026; y \r\nCONSIDERANDO: \r\nQue la medida tiene por objeto realizar gestiones inherentes a esa Cartera de Gobierno. \r\nQue resulta procedente designar al funcionario que se hará cargo del despacho de la mencionada Secretaría de Estado, mientras dure la ausencia de su titular. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA DECRETA: \r\n\r\nARTICULO 1°.- Autorizase al señor Enrique Rene Salvatierra, Sr. Secretario de Estado de la Representación Oficial de la Provincia en la Ciudad Autónoma de Buenos Aires (CABA), a trasladarse en misión oficial vía aérea a la Provincia de Tucumán, el día 11 de diciembre de 2026, con fecha de regreso a la Ciudad Autónoma de Buenos Aires el día 15 de diciembre de 2026, en atención",
+  "texto": "DECRETO N° 2987/14 (MGyJ) del 27/11/2026\nBoletin n°: 31.348 - Aviso n°: 276.589 - Fecha Boletín: 23/12/2026\nDECRETO N° 2.987/14 (MGyJ), del 27/11/2026.- \r\nVISTO, que se hace necesario autorizar al Sr. Secretario de Estado de la Representación Oficial de la Provincia en la Ciudad Autónoma de Buenos Aires, a trasladarse en misión oficial, vía aérea a la Provincia de Tucumán el 11 de diciembre de 2026; y \r\nCONSIDERANDO: \r\nQue la medida tiene por objeto realizar gestiones inherentes a esa Cartera de Gobierno. \r\nQue resulta procedente designar al funcionario que se hará cargo del despacho de la mencionada Secretaría de Estado, mientras dure la ausencia de su titular. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA DECRETA: \r\n\r\nARTICULO 1°.- Autorizase al señor Enrique Rene Salvatierra, Sr. Secretario de Estado de la Representación Oficial de la Provincia en la Ciudad Autónoma de Buenos Aires (CABA), a trasladarse en misión oficial vía aérea a la Provincia de Tucumán, el día 11 de diciembre de 2026, con fecha de regreso a la Ciudad Autónoma de Buenos Aires el día 15 de diciembre de 2026, en atención a lo expresado precedentemente.\r\nARTICULO 2°.- Facultase a la Dirección de Administración y Despacho de la Representación Oficial de la Provincia en Ciudad Autónoma de Buenos Aires, a proveer al señor Secretario los pasajes de traslado, vía aérea (Buenos Aires-Tucumán-Buenos Aires) y a abonar los viáticos correspondientes. \r\nARTICULO 3°.- Impútese la erogación resultante de lo dispuesto en el artículo precedente a las Partidas Presupuestarias especificas con que al efecto cuenta la Unidad de Organización N° 080, Denominación: Representación Oficial de la Provincia en Capital Federal, Finalidad/Función 199, Programa 11, Subp. 00, Proy. 00, A/O 01, Partidas 371 y 372, Financiamiento: Fuente 10 - Recursos del Tesoro General de la Provincia del Presupuesto General en vigencia.\r\nARTICULO 4°.- Encárguese la atención del Despacho de la mencionada Secretaria de Estado, mientras dure la ausencia del titular, al señor Félix Eduardo Farhat, Director de Administración y Despacho de dicho Organismo.\r\nARTICULO 5°.- El presente Decreto será refrendado por el señor Ministro de Gobierno y Justicia.\r\nARTICULO 6°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646967/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2987-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276589,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646967",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:14:26+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646967.html.gz",
+    "sha256": "3a699c50b519fd7f14522c40d454225ea4e152db3a60dfc9e776a89903644c7f",
+    "bytes": 6942
+  },
+  "texto_sha256": "8a6291bb6010c168a43da3feee0fd4b2d47c6a9bb5734f14322d1b7aa63bde92",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 2987/14 (MGyJ): Autorizase al señor Enrique Rene Salvatierra, Sr. Secretario de Estado de la Representación Oficial de la Provincia en la Ciudad Autónoma de Buenos Aires (CABA…"
+  }
+}

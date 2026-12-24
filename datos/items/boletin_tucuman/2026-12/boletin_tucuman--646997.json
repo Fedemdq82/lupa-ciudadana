@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646997",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 5009 (DGC) del 21/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646997/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 5009",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 5009 (DGC) del 21/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.619 - Fecha Boletín: 23/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646997/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-5009-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276619,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646997",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:13:50+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646997.html.gz",
+    "sha256": "6b0a6b80b81a7941652a94607106f4b7c336d45807c7d202bc5ac0c77c75c747",
+    "bytes": 4657
+  },
+  "texto_sha256": "9cfbd5beb5377cba799e6202806a5539cc3679460cfa2f423f9bab186653ba83",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 5009 (DGC): DGC"
+  }
+}

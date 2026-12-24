@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646979",
+  "tipo": "norma_vigente",
+  "titulo": "ACUERDO N° 4899/ (TC) del 17/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646979/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": null,
+  "organismo": null,
+  "sumario_oficial": "TRIBUNAL DE CUENTAS. ACUERDO N° 4899, del 17/12/2026.-\r\nVISTO:\r\nEl expediente Nº 2009-270-RCCR-2025, en el cual por Acuerdo N.° 3539, de fecha 27 de agosto de 2025 (fs. 15/16), se dispuso mediante su Art. 2°, Iniciar Juicio de Cuentas en contra del Sr. MIGUEL ANTONIO DIAZ, DNI N.° 14.368.597, y a la Sra. SILVIA VIVIANA FRIAS, DNI N.° 26.585.376, Comisionado Comunal y Secretaria Habilitada respectivamente, de la Comuna Rural de LA ESPERANZA durante el período observado, en razón de la falta de regularización del Comprobante de Observación N.° 1839 (1° Bimestre 2023), por la suma de $ 39.572.265,42; y\r\nCONSIDERANDO:\r\nQue, el mencionado Acuerdo fue debidamente notificado mediante cédulas obrantes a fs. 17/18.\r\nQue, habiendo sido debidamente citados a los efectos de constituir domicilio legal los inculpados por la Instrucción (Art. 146 de la Ley de Administración Financiera), conforme cedulas de notificación obrantes a fs. 20/22, los mismos no comparecen a dar cumplimiento.\r\nPor tal razón,",
+  "texto": "ACUERDO N° 4899/ (TC) del 17/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.601 - Fecha Boletín: 23/12/2026\nTRIBUNAL DE CUENTAS. ACUERDO N° 4899, del 17/12/2026.-\r\nVISTO:\r\nEl expediente Nº 2009-270-RCCR-2025, en el cual por Acuerdo N.° 3539, de fecha 27 de agosto de 2025 (fs. 15/16), se dispuso mediante su Art. 2°, Iniciar Juicio de Cuentas en contra del Sr. MIGUEL ANTONIO DIAZ, DNI N.° 14.368.597, y a la Sra. SILVIA VIVIANA FRIAS, DNI N.° 26.585.376, Comisionado Comunal y Secretaria Habilitada respectivamente, de la Comuna Rural de LA ESPERANZA durante el período observado, en razón de la falta de regularización del Comprobante de Observación N.° 1839 (1° Bimestre 2023), por la suma de $ 39.572.265,42; y\r\nCONSIDERANDO:\r\nQue, el mencionado Acuerdo fue debidamente notificado mediante cédulas obrantes a fs. 17/18.\r\nQue, habiendo sido debidamente citados a los efectos de constituir domicilio legal los inculpados por la Instrucción (Art. 146 de la Ley de Administración Financiera), conforme cedulas de notificación obrantes a fs. 20/22, los mismos no comparecen a dar cumplimiento.\r\nPor tal razón, y atento a las incomparecencias del Sr. MIGUEL ANTONIO DIAZ, DNI N.° 14.368.597, y a la Sra. SILVIA VIVIANA FRIAS, DNI N.° 26.585.376, corresponde declarar sus rebeldías en el presente Juicio de Cuentas, conforme lo normado por el Art. 183° de la Ley N.° 6.970 de Administración Financiera.\r\nA fs. 23 obra Dictamen N.º 3203/2026 de Asesoría Jurídica.\r\nPor ello,\r\n\r\nEL TRIBUNAL DE CUENTAS\r\nACUERDA\r\n\r\nARTICULO 1°: DECLARAR LA REBELDIA del Sr. MIGUEL ANTONIO DIAZ, DNI N.° 14.368.597, y a la Sra. SILVIA VIVIANA FRIAS, DNI N.° 26.585.376, Comisionado Comunal y Secretaria Habilitada respectivamente, de la Comuna Rural de LA ESPERANZA durante el período observado, en el Juicio de Cuentas dispuesto por Acuerdo N° 3539, de fecha 27 de agosto de 2025, conforme lo expuesto en los considerandos que anteceden.\r\nARTICULO 2°: Publíquese en el Boletín Oficial por un (1) día, agréguese, y vuelva a la instrucción.\r\nARTICULO 3º: Comuníquese y oportunamente archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646979/2",
+  "extra": {
+    "clave_norma": null,
+    "rubro": "ACUERDO",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276601,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646979",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:13:58+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646979.html.gz",
+    "sha256": "c14e9a6f71c5b0cb4ffc8e746bebdf6369cac3f1b02259f69c0f761874d8205b",
+    "bytes": 6611
+  },
+  "texto_sha256": "232e7f5689f374285667bb954b4632c4c940e1e08b6eadc57ea670c13668267a",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "ACUERDO N° 4899/ (TC) del 17/12/2026: de la Ley de Administración Financiera), conforme cedulas de notificación obrantes a fs. 20/22, los mismos no comparecen a dar cumplimiento."
+  }
+}

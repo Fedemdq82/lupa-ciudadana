@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352355",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - MINISTERIO DE SALUD - SECRETARÍA NACIONAL DE DISCAPACIDAD",
+  "fecha": "2026-12-24",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352355/20261224",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "MINISTERIO DE SALUD - SECRETARÍA NACIONAL DE DISCAPACIDAD",
+  "sumario_oficial": "",
+  "texto": "EDICTO DE CITACIÓN\nLa SECRETARÍA NACIONAL DE DISCAPACIDAD del MINISTERIO DE SALUD, en los términos del artículo 10, inciso h), del Anexo I del Decreto N.º 432/1997 y sus modificatorios y complementarios, cita a comparecer a las personas titulares de Pensiones No Contributivas por Invalidez Laboral cuyas prestaciones se encuentren alcanzadas por la Resolución Nro. 3954 de fecha 22 de Diciembre de 2026 (RESOL-2026-3954-APN-SND#MS), —cuyo Anexo I (IF-2026-122801984-APN-SSPAYA#MS) se mantiene en reserva en resguardo de la confidencialidad y protección de datos sensibles conforme a la normativa vigente—, dentro del plazo de TREINTA (30) días hábiles, contados a partir del día siguiente al de la última publicación del presente edicto.\nLas personas alcanzadas podrán comparecer por sí o mediante representante debidamente acreditado, actualizar sus datos personales, efectuar las presentaciones que estimen pertinentes y solicitar la rehabilitación de su prestación conforme al artículo 11 del Anexo I del citado Decreto, sus modificatorios y complementarios, acompañando documentación actualizada y/u otros antecedentes que permitan acreditar su derecho.\nLas presentaciones podrán efectuarse ante las oficinas de atención de la ADMINISTRACIÓN NACIONAL DE LA SEGURIDAD SOCIAL (ANSES); las dependencias de atención de la SECRETARÍA NACIONAL DE DISCAPACIDAD habilitadas para su recepción; mediante el Formulario de Consultas del MINISTERIO DE SALUD, disponible en https://www.argentina.gob.ar/salud/consultas-al-ministerio-de-salud; o por correo electrónico a la casilla citacion@senadis.gob.ar.\nA través de los canales oficiales de atención, que se detallan, las personas interesadas podrán consultar si se encuentran comprendidas en la presente citación y conocer el estado de su prestación, previa acreditación de su identidad o representación y con resguardo de la confidencialidad de sus datos personales: formulario de consultas del Ministerio de Salud (https://www.argentina.gob.ar/salud/consultas-al-ministerio-de-salud), en la Opción Discapacidad / Pensiones No contributivas por Invalidez Laboral / Quiero saber si estoy citado; ó ingresando al formulario directamente a través del siguiente link: https://www.argentina.gob.ar/salud/senadis/formulario?id_ticketera=406 . Por teléfono puede llamar al 0800-555-3472, de lunes a viernes de 8 a 18 horas.\nLa falta de comparecencia dentro del plazo indicado podrá dar lugar a la caducidad de la prestación, en los términos del artículo 10, inciso h), del Anexo I del Decreto N.º 432/1997 y sus modificatorios y complementarios, previa verificación de los requisitos legales y mediante el dictado del acto administrativo correspondiente por la autoridad competente, conforme al artículo 12 del mismo Anexo.\nLa presente citación no modifica el plazo de TREINTA (30) días hábiles para solicitar la rehabilitación contado desde la notificación individual de la resolución que corresponda, ni los plazos para interponer los recursos administrativos previstos en los artículos 84 y 89 del Reglamento de Procedimientos Administrativos aprobado por Decreto N.º 1759/72 (T.O. 2017).FIRMADO: Dr. Diego Pablo Masaragian. Secretario de la SECRETARÍA NACIONAL DE DISCAPACIDAD\nLilia del Carmen Vera, Consultora, Dirección de Gestión Documental.\ne. 24/12/2026 N° 97434/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352355",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-24T19:12:55+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352355.html.gz",
+    "sha256": "9d3027e733cd39611854d174ed5fc7fa01ce077ae0467716793228ef4c41a94f",
+    "bytes": 55379
+  },
+  "texto_sha256": "6ae148a5106bba17d19379126ff0613ff9c316e5a7ef144e9a4582e380701e9a",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (MINISTERIO DE SALUD - SECRETARÍA NACIONAL DE DISCAPACIDAD): inciso h), del Anexo I del Decreto N.º 432/1997 y sus modificatorios y complementarios, cita a comparecer a las personas titulares de Pensiones No Contributiva…",
+    "fecha": "2026-12-24T19:14:47+00:00"
+  }
+}

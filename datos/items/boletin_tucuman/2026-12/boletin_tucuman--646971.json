@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646971",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3052/14 (MGyJ) del 04/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646971/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3052/14",
+  "organismo": "MGyJ",
+  "sumario_oficial": "DECRETO N° 3.052/14 (MGyJ), del 04/12/2026.  \r\nEXPEDIENTE N° 1331/200-I-2026.- \r\nVISTO, la presentación efectuada por el Pbro. Roque Fabián Brito, DNI N° 20.422.541, de la Parroquia Catedral Inmaculada Concepción (Iglesia Catedral) ubicada en la calle Nasif Estefano 67, de la ciudad de Concepción, solicita se le otorgue un subsidio, y \r\nCONSIDERANDO: \r\nQue el destino del mismo será para solventar gastos derivados de la organización de la celebración de la novena a la Virgen Inmaculada que culminará con una fiesta central el día 8 de diciembre del corriente año. \r\nQue el Gobierno de la Provincia considera procedente brindar la asistencia económica solicitada, en la medida que las posibilidades del Estado así lo permitan. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°. Otórgase a la Parroquia Catedral Inmaculada Concepción, CUIT N° 30-67523380-9, ubicada en la calle Nasif Estefano 67, de la ciudad de Concepción, representada por el Pbro. Roque Fabián Brito, DNI ",
+  "texto": "DECRETO N° 3052/14 (MGyJ) del 04/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.593 - Fecha Boletín: 23/12/2026\nDECRETO N° 3.052/14 (MGyJ), del 04/12/2026.  \r\nEXPEDIENTE N° 1331/200-I-2026.- \r\nVISTO, la presentación efectuada por el Pbro. Roque Fabián Brito, DNI N° 20.422.541, de la Parroquia Catedral Inmaculada Concepción (Iglesia Catedral) ubicada en la calle Nasif Estefano 67, de la ciudad de Concepción, solicita se le otorgue un subsidio, y \r\nCONSIDERANDO: \r\nQue el destino del mismo será para solventar gastos derivados de la organización de la celebración de la novena a la Virgen Inmaculada que culminará con una fiesta central el día 8 de diciembre del corriente año. \r\nQue el Gobierno de la Provincia considera procedente brindar la asistencia económica solicitada, en la medida que las posibilidades del Estado así lo permitan. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°. Otórgase a la Parroquia Catedral Inmaculada Concepción, CUIT N° 30-67523380-9, ubicada en la calle Nasif Estefano 67, de la ciudad de Concepción, representada por el Pbro. Roque Fabián Brito, DNI N° 20.422.541, un subsidio por la suma de $20.000.000 (pesos veinte millones); quedando facultada la Dirección de Administración del Ministerio de Gobierno y Justicia, a emitir la correspondiente Orden de Pago, con la finalidad señalada precedentemente. \r\nARTICULO 2°.- Impútase a la Jurisdicción 11 - SAF MGJ - DIR. ADM. MIN. GOB Y JUSTICIA - Programa 11 - Unidad de Organización N° 230: Ministerio de Gobierno y Justicia - Finalidad/Función 131 - Subprograma 00 - Proyecto 00 - Actividad 01- Fuente de Financiamiento 10 - Recursos Tesoro General de la Provincia - Partida Subparcial 517 - Transferencias a otras Instituciones Culturales y Sociales sin fines de lucro, la suma de $ 20.000.000, del Presupuesto General Vigente. \r\nARTICULO 3°.- El presente decreto será refrendado por el señor Ministro de Gobierno y Justicia. \r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646971/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3052-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276593,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646971",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:14:30+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--646971.html.gz",
+    "sha256": "6e58d8af26f56901399e21a633c1328a7aeab7114a2156b992301914dd25f7e6",
+    "bytes": 6603
+  },
+  "texto_sha256": "f1645fcc82e57bdd7b8921cdbd249a1c7a884e8192c2a06ee63171aa970d45dc",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 3052/14 (MGyJ): Otórgase a la Parroquia Catedral Inmaculada Concepción, CUIT N° 30-67523380-9, ubicada en la calle Nasif Estefano 67, de la ciudad de Concepción, representada…"
+  }
+}

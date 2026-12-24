@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647006",
+  "tipo": "norma_vigente",
+  "titulo": "LEY N° 10045 del 21/12/2026",
+  "fecha": "2026-12-23",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647006/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Ley 10045",
+  "organismo": null,
+  "sumario_oficial": "Ley Nº 10.045 \r\n\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de \r\n\r\nLEY:\r\n\r\nArtículo 1º.- Facúltase a la Caja Popular de Ahorros de la Provincia a prorrogar hasta el 31 de Diciembre de 2027, los contratos de fideicomiso celebrados con los Municipios de la Provincia, conforme las disposiciones de la Ley N° 7467 y modificatorias. \r\n\r\nArt. 2º.- Comuníquese. \r\n\r\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los diez días del mes de diciembre del año dos mil veintiséis. \r\nC.P.N. Miguel Ángel Acevedo, Presidente H. Legislatura de Tucumán.\r\nClaudio Antonio Pérez, Secretario H. Legislatura de Tucumán.\r\n\r\nREGISTRADA BAJO EL N° 10.045.- \r\nSan Miguel de Tucumán, 21 de Diciembre de 2026.- \r\nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Artículo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y archívese en el Registro Oficial de Leyes y Decretos.\r\nC.P.N. Osvaldo Francisco ",
+  "texto": "LEY N° 10045 del 21/12/2026\nBoletin n°: 31.348 - Aviso n°: 276.628 - Fecha Boletín: 23/12/2026\nLey Nº 10.045 \r\n\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de \r\n\r\nLEY:\r\n\r\nArtículo 1º.- Facúltase a la Caja Popular de Ahorros de la Provincia a prorrogar hasta el 31 de Diciembre de 2027, los contratos de fideicomiso celebrados con los Municipios de la Provincia, conforme las disposiciones de la Ley N° 7467 y modificatorias. \r\n\r\nArt. 2º.- Comuníquese. \r\n\r\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los diez días del mes de diciembre del año dos mil veintiséis. \r\nC.P.N. Miguel Ángel Acevedo, Presidente H. Legislatura de Tucumán.\r\nClaudio Antonio Pérez, Secretario H. Legislatura de Tucumán.\r\n\r\nREGISTRADA BAJO EL N° 10.045.- \r\nSan Miguel de Tucumán, 21 de Diciembre de 2026.- \r\nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Artículo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y archívese en el Registro Oficial de Leyes y Decretos.\r\nC.P.N. Osvaldo Francisco Jaldo, Gobernador de Tucumán.\r\nC.P. Daniel Víctor Abad, Ministro de Economía y Producción.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647006/2",
+  "extra": {
+    "clave_norma": "tucuman/ley-10045-2026",
+    "rubro": "LEY",
+    "seccion": "normas",
+    "numero_boletin": 31348,
+    "numero_aviso": 276628,
+    "edicion": "Número 31.348 del miércoles, 23 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647006",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-24T19:14:40+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--647006.html.gz",
+    "sha256": "2026f0bcac8c785614723491b26d63cc307cc619a503bce0311d71997213258e",
+    "bytes": 5716
+  },
+  "texto_sha256": "1abdf4447a67ecbaaa139b01df0278e1f65c64868297f72f685ade12fac01fbb",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: ley",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Ley 10045: Facúltase a la Caja Popular de Ahorros de la Provincia a prorrogar hasta el 31 de Diciembre de 2027, los contratos de fideicomiso celebrados con los Municipios…"
+  }
+}
