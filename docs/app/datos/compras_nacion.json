@@ -4,7 +4,7 @@
  "anio": 2026,
  "fuente": "https://www.boletinoficial.gob.ar/seccion/tercera",
  "desde": "2026-11-02",
- "buscado": "2026-12-23",
+ "buscado": "2026-12-24",
  "pareto": 0.8,
  "total_ars": 4476691709.18,
  "por_rubro": [
@@ -1480,6 +1480,14 @@
    "objeto": "Contratación de servicios de transferencia de datos, por un plazo de DOCE (12) MESES, con opción a prórroga por DOCE (12) meses a favor de ANSES y por única vez",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422792/20261223",
    "fecha_boletin": "23/12/2026"
+  },
+  {
+   "id": "bo3-2422853",
+   "organismo": "SERVICIO PENITENCIARIO FEDERAL",
+   "procedimiento": "Licitación Pública de Etapa Única Nacional 31-0074-LPU24",
+   "objeto": "adquisición de medicamentos destinados abastecer las necesidades de los distintos Centros Médicos del SERVICIO PENITENCIARIO FEDERAL, emplazados en la Ciudad Autónoma de Buenos Aires, Gran Buenos Aires e interior del país",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422853/20261224",
+   "fecha_boletin": "24/12/2026"
   }
  ]
 }
