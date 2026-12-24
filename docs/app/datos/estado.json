@@ -1,21 +1,17 @@
 {
   "version": 1,
   "estado": "problema",
-  "fecha_datos": "2026-12-23",
-  "ultima_ingesta": "2026-12-23T19:22:12+00:00",
+  "fecha_datos": "2026-12-24",
+  "ultima_ingesta": "2026-12-24T19:14:46+00:00",
   "proxima_programada": "2026-12-25T11:43:00+00:00",
   "problemas": [
     {
       "nivel": "problema",
-      "texto": "Hay una corrida de la ingesta esperando en la cola desde hace 1 h (desde el 24/12 14:54). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
+      "texto": "Hay una corrida de la ingesta esperando en la cola desde hace 2 h (desde el 24/12 14:54). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
     },
     {
       "nivel": "problema",
       "texto": "La última corrida de «Qué hace cada legislador» (22/12 20:54) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
-    },
-    {
-      "nivel": "problema",
-      "texto": "boletin_tucuman: la descarga falló (HTTPError: 522 Server Error: <none> for url: https://boletin.tucuman.gob.ar/api/frontend/GetAvisosFromTodayBoletin/2). Puede ser el sitio caído o un cambio de formato: correr «python -m ingesta diagnostico»."
     },
     {
       "nivel": "aviso",
@@ -30,11 +26,11 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
       "estado": "problema",
-      "ultima": "2026-12-23T19:19:38Z",
+      "ultima": "2026-12-24T19:12:02Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51417283157",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51650516068",
       "proxima": "2026-12-25T11:43:00+00:00",
-      "detalle": "Hay una corrida de la ingesta esperando en la cola desde hace 1 h (desde el 24/12 14:54). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
+      "detalle": "Hay una corrida de la ingesta esperando en la cola desde hace 2 h (desde el 24/12 14:54). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
     },
     {
       "id": "compras_nacion",
@@ -42,9 +38,9 @@
       "donde": "Servidores de GitHub",
       "cuando": "Lunes a viernes, 9:47 (respaldos 11:19 y 14:53)",
       "estado": "ok",
-      "ultima": "2026-12-24T19:15:58Z",
+      "ultima": "2026-12-24T19:59:28Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51651108407",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51657418152",
       "proxima": "2026-12-25T12:47:00+00:00",
       "detalle": null
     },
@@ -66,12 +62,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-24T19:16:31Z",
+      "ultima": "2026-12-24T19:38:59Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51651186715",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51654490144",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-24T19:39:40+00:00"
+  "generado": "2026-12-24T20:00:49+00:00"
 }
