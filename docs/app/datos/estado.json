@@ -1,8 +1,8 @@
 {
   "version": 1,
   "estado": "problema",
-  "fecha_datos": "2026-12-24",
-  "ultima_ingesta": "2026-12-24T19:14:46+00:00",
+  "fecha_datos": "2026-12-25",
+  "ultima_ingesta": "2026-12-25T19:03:27+00:00",
   "proxima_programada": "2026-12-28T11:43:00+00:00",
   "problemas": [
     {
@@ -26,9 +26,9 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
       "estado": "problema",
-      "ultima": "2026-12-24T19:12:02Z",
+      "ultima": "2026-12-25T19:02:14Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51650516068",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51833347328",
       "proxima": "2026-12-28T11:43:00+00:00",
       "detalle": "Hay una corrida de la ingesta esperando en la cola desde hace 1 h (desde el 25/12 14:55). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
     },
@@ -38,9 +38,9 @@
       "donde": "Servidores de GitHub",
       "cuando": "Lunes a viernes, 9:47 (respaldos 11:19 y 14:53)",
       "estado": "ok",
-      "ultima": "2026-12-25T19:01:41Z",
+      "ultima": "2026-12-25T19:51:40Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51833279447",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51839244760",
       "proxima": "2026-12-28T12:47:00+00:00",
       "detalle": null
     },
@@ -62,12 +62,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-25T19:01:55Z",
+      "ultima": "2026-12-25T19:26:24Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51833307320",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51836286418",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-25T19:27:02+00:00"
+  "generado": "2026-12-25T19:52:42+00:00"
 }
