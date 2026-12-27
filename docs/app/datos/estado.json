@@ -7,7 +7,7 @@
   "problemas": [
     {
       "nivel": "problema",
-      "texto": "Hay una corrida de «Qué hace cada legislador» esperando en la cola desde hace 30 h (desde el 25/12 20:28). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
+      "texto": "Hay una corrida de «Qué hace cada legislador» esperando en la cola desde hace 38 h (desde el 25/12 20:28). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
     },
     {
       "nivel": "problema",
@@ -54,7 +54,7 @@
       "resultado": "failure",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51202432025",
       "proxima": "2026-12-28T13:37:00+00:00",
-      "detalle": "Hay una corrida de «Qué hace cada legislador» esperando en la cola desde hace 30 h (desde el 25/12 20:28). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
+      "detalle": "Hay una corrida de «Qué hace cada legislador» esperando en la cola desde hace 38 h (desde el 25/12 20:28). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
     },
     {
       "id": "guardian",
@@ -62,12 +62,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-26T23:58:01Z",
+      "ultima": "2026-12-27T06:25:47Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52028229292",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52068670123",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-27T06:26:28+00:00"
+  "generado": "2026-12-27T13:54:41+00:00"
 }
