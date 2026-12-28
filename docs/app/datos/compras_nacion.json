@@ -4,9 +4,9 @@
  "anio": 2026,
  "fuente": "https://www.boletinoficial.gob.ar/seccion/tercera",
  "desde": "2026-11-02",
- "buscado": "2026-12-24",
+ "buscado": "2026-12-28",
  "pareto": 0.8,
- "total_ars": 4476691709.18,
+ "total_ars": 4486437709.18,
  "por_rubro": [
   {
    "clave": "obras",
@@ -20,9 +20,9 @@
    "clave": "limpieza",
    "nombre": "Limpieza",
    "icono": "🧹",
-   "total": 958762239.21,
-   "compras": 6,
-   "participacion": 21.4
+   "total": 968508239.21,
+   "compras": 7,
+   "participacion": 21.6
   },
   {
    "clave": "otros",
@@ -116,7 +116,7 @@
    "decreto": "Licitación Pública 1/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 13.4,
+   "participacion": 13.3,
    "rubro": "limpieza",
    "rubro_por": "palabras"
   },
@@ -605,7 +605,7 @@
    "decreto": "Contratación Directa 09/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.4,
+   "participacion": 0.3,
    "rubro": "otros",
    "rubro_por": "otros"
   },
@@ -674,6 +674,28 @@
    "participacion": 0.2,
    "rubro": "otros",
    "rubro_por": "otros"
+  },
+  {
+   "id": "bo3-2422890",
+   "organismo": "MINISTERIO PÚBLICO FISCAL - PROCURACIÓN GENERAL DE LA NACIÓN",
+   "procedimiento": "Contratación Directa Por Monto 20/26",
+   "objeto": "Sin descripción en el aviso",
+   "fecha_boletin": "28/12/2026",
+   "fecha": "2026-12-28",
+   "aviso": "2422890",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422890/20261228",
+   "adjudicatarios": [
+    "AVELLANEDA MAXIMILIANO Y AVELLANEDA SEBASTIAN"
+   ],
+   "monto": 9746000.0,
+   "moneda": "ARS",
+   "cita": "por la suma de pesos nueve millones setecientos cuarenta y seis mil ($ 9.746.000,00)",
+   "decreto": "Contratación Directa Por Monto 20/26",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 0.2,
+   "rubro": "limpieza",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2422268",
@@ -1488,6 +1510,30 @@
    "objeto": "adquisición de medicamentos destinados abastecer las necesidades de los distintos Centros Médicos del SERVICIO PENITENCIARIO FEDERAL, emplazados en la Ciudad Autónoma de Buenos Aires, Gran Buenos Aires e interior del país",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422853/20261224",
    "fecha_boletin": "24/12/2026"
+  },
+  {
+   "id": "bo3-2422886",
+   "organismo": "EMPRESA ARGENTINA DE NAVEGACIÓN AÉREA S.E.",
+   "procedimiento": "Licitación Pública (Modo IV) 14/2026",
+   "objeto": "Sin descripción en el aviso",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422886/20261228",
+   "fecha_boletin": "28/12/2026"
+  },
+  {
+   "id": "bo3-2422887",
+   "organismo": "EMPRESA ARGENTINA DE NAVEGACIÓN AÉREA S.E.",
+   "procedimiento": "Licitación Pública (Modo IV) 13/2026",
+   "objeto": "Sin descripción en el aviso",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422887/20261228",
+   "fecha_boletin": "28/12/2026"
+  },
+  {
+   "id": "bo3-2422888",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL COMODORO RIVADAVIA",
+   "procedimiento": "Licitación Pública 07/2026",
+   "objeto": "Sin descripción en el aviso",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422888/20261228",
+   "fecha_boletin": "28/12/2026"
   }
  ]
 }
