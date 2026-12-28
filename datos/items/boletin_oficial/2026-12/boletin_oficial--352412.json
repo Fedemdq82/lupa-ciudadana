@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352412",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA DEHEZA",
+  "fecha": "2026-12-28",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352412/20261228",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA DEHEZA",
+  "sumario_oficial": "",
+  "texto": "La Aduana General Deheza (DI RACE) cita y emplaza a las personas que mas abajo se mencionan para que, dentro de los diez (10) dias hábiles de publicado el presente, comparezcan en los respectivos Sumarios Contenciosos, a presentar sus defensas y ofrecer todas las pruebas y acompañar la documental que estuviere en su poder y/o individualización, indicando su contenido, el lugar y/o a la persona en cuyo poder se encontrare, por infracción al Código Aduanero, según el encuadre dado, bajo apercibimiento de declararse su rebeldia (Art. 1.105 C.A.). Ademas, deberán constituir domicilio procesal dentro del radio urbano de esta Aduana (Art. 1.001 C.A.), bajo apercibimiento de tenérselo por constituido en sede de esta División (Art. 1.004 C.A.), sita en Juan Pablo II Nº572, de la ciudad de General Deheza (Provincia de Córdoba). Al mismo tiempo, de optar por acogerse a los beneficios establecidos por los Arts. 930 y 932 del Código Aduanero, deberan procedes en el termino fijado precedentemente, al pago del monto de la multa mínima, la cual es de figuración en la planilla que luce al pié y al abandono de las mercaderías a favor del Estado Nacional, de corresponder. Asimismo se hace saber los tributos que gravan la importación para consumo de las mercaderías secuestradas. Teniendo en cuenta que la permanencia en deposito de las mercaderías secuestradas en autos implica peligro para su conservación y de las mercaderías contiguas, se hace saber a los interesados que se detallan, que esta Aduana procederá en un plazo no inferior a diez (10) días de notificado el presente, a obrar conforme las Leyes N.º 22,415 y/o 25,603, según su naturaleza, disponiéndose de las mismas. FIRMADO: CARABAJAL, ALEJANDRO- ADMINISTRADOR ADUANA GENERAL DEHEZA (DI RACE).\nSUMARIO CONTENCIOSO 088-SC\nDENUNCIA 088-DN\nD.N.I\nAPELLIDOS Y NOMBRES\nINFRACCIÓN ARTICULO LEY N° 22.415\nMONTO MULTA PRETENDIDA $\nTRIBUTOS\n088-SC-69-2026\n088-DN-163-2026/9\n95692980\nESPINOZA LÓPEZ, FIDEL\nArt. 987\n$ 19.181.169,64\n$ 9.725.769,64\n088-SC-46-2026\n088-DN-139-2026/3\n30-71565688-0\nHIPER SECO S.A\nArt. 954\n$ 28.317.724,20\nUSD 20.520.09\n088-SC-75-2026\n088-DN-169-2026/3\n94060323\nFERNANDEZ CHOQUE, PERSEVERANDA\nArt. 986\n$ 9.063.801,01\n$ 4.595.793,01\n088-SC-74-2026\n088-DN-168-2026/5\n42753986\nVILLAGOMEZ, RAMIRO TEODOSIO\nArt. 987\n$ 35.018.715,60\n$ 17.756.211,60\n088-SC-52-2026\n088-DN-145-2026/9\n23271365\nVIZCARRA, ANA CARINA\nArt. 987\n$ 8.025.831,32\n$ 4.069.491,32\n088-SC-43-2026\n088-DN-96-2026/1\n31300494\nOLAVIAGA, NICOLAS JAVIER\nArt. 987\n$ 4.114.767,00\n$ 1.304.325,75\n088-SC-76-2026\n088-DN-170-2026/2\n35554800\nMAMANI CHAPANA, OMAR DIEGO\nArt. 987\n$ 4.021.423,59\n$ 2.039.059,59\n088-SC-75-2026\n088-DN-146-2026/7\n94304247\nARISPE ROJAS, ANA ROSA\nArt. 987\n$ 6.069.003,18\n$ 3.077.283,18\n088-SC-58-2026\n088-DN-152-2026/2\n46100808\nPALMA, JONATHAN NAHUEL\nArt. 987\n$ 15.059.068,66\n$ 7.635.688,66\nAlejandro Carabajal, Administrador de Aduana.\ne. 28/12/2026 N° 97406/26 v. 28/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352412",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-28T21:46:34+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352412.html.gz",
+    "sha256": "f98b5c4bc75d7ff7cfaace743d668ce56b7e7d4c2d32d4847c3bc888623fe9c2",
+    "bytes": 55702
+  },
+  "texto_sha256": "cb1cff944d4176c2560c5cd776d9b9873a870b053eff4d89ffc29602cbf9569e",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA DEHEZA): C.A.).",
+    "fecha": "2026-12-28T23:39:02+00:00"
+  }
+}

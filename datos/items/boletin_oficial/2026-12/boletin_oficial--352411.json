@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352411",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+  "fecha": "2026-12-28",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352411/20261228",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+  "sumario_oficial": "",
+  "texto": "EDICTO\n“-----Se pone en conocimiento de Oscar Julian RAMIREZ MARTINEZ (DNI Nº 94.666.423) que, en el marco de la Actuación Nº 12459-296-2019/15 (013-SC-149-2021/9) y mediante RESOL-2026-189-E-ARCA-ADCOLO#SDGOAI de fecha 27 de Julio de 2026, se ha resuelto su CONDENA al pago -en forma solidaria con Emiliano Alfredo ALBARIÑO (DNI N° 28.032.0999) - de una MULTA igual a una (1) vez el valor en plaza de la mercadería involucrada equivalente a Pesos ciento noventa y seis mil novecientos setenta y ocho con cero centavos ($ 196.978,00), en su condición de socios/administradores de la firma UNIR EXPRESS S.A. (CUIT Nº 30-71600118-7) quien fuera encontrada responsable de haber cometido la infracción prevista y penada en el art. 987 del Código Aduanero (Ley Nº 22.415). Se le notifica que el cobro de la misma contra su persona quedará habilitado en el supuesto que la firma mencionada no cancelare su importe dentro del plazo legal (conf. art. 904 del Cód. Aduanero, Ley N° 22.415). Asimismo, se le hace saber también que de no abonarse tal suma dentro de los QUINCE (15) DÍAS de quedar ejecutoriada esta resolución, se dará inicio al procedimiento de ejecución de conformidad con lo previsto por los arts. 1122, siguientes y concordantes del Cód. Aduanero (Ley N° 22.415). Finalmente, se le comunica que contra el presente pronunciamiento podrá interponer recurso de apelación ante el Tribunal Fiscal de la Nación dentro del plazo de quince (15) días hábiles a contar desde la notificación de este acto, en los términos de los arts. 1132 y 1133 del Cód. Aduanero (Ley N° 22.415). Firmado: Hugo Ramón MARSILLI – Administrador Aduana de Colón - Aduana de Colón sita en Alejo Peyret 114 – COLÓN – ENTRE RÍOS”.-\nHugo Ramon Marsilli, Administrador de Aduana.\ne. 28/12/2026 N° 97417/26 v. 28/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352411",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-28T21:46:28+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352411.html.gz",
+    "sha256": "537e63ea1760c1feda9b3156374d1f2d2d35e7b1ae87d07699a63ae0c80594af",
+    "bytes": 53823
+  },
+  "texto_sha256": "d5adfce5007ad2e2ffe933e6ce6cdf0def88b600e394f434c6da1a94340d5b3d",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN): Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN",
+    "fecha": "2026-12-28T23:39:02+00:00"
+  }
+}

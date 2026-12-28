@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352399",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 2162/2026 - UNIVERSIDAD DE BUENOS AIRES",
+  "fecha": "2026-12-28",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352399/20261228",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 2162/2026",
+  "organismo": "UNIVERSIDAD DE BUENOS AIRES",
+  "sumario_oficial": "REREC-2026-2162-E-UBA-REC",
+  "texto": "Ciudad de Buenos Aires, 22/12/2026\nVISTO\nEl artículo 75 inc. 19 de la Constitución Nacional, y;\nCONSIDERANDO:\nQue el Artículo 84 CÓDIGO.UBA I-15 (Convenio Colectivo de Trabajo para el Sector No Docente de las Instituciones Universitarias Nacionales) establece que la licencia anual ordinaria será otorgada entre el 15 de diciembre del año al que corresponde y el 28 de febrero del año siguiente, teniendo en cuenta el período de receso de actividades y pudiendo cada Institución Universitaria disponer excepciones a esa regla, cuando razones suficientemente fundadas en necesidades del servicio así lo aconsejen.\nQue, teniendo en cuenta el calendario académico vigente y que gran parte del personal de esta Universidad hará uso de su licencia anual ordinaria durante el mes de enero, resulta conveniente suspender todos los plazos administrativos entre el 04 de enero y el 31 de enero de 2027, ambas fechas inclusive, en el ámbito de esta Universidad, sin perjuicio de la validez de los actos que se cumplan, como así también autorizar a disponer excepciones a la referida suspensión.\nPor ello y en uso de las atribuciones conferidas por el Estatuto Universitario;\nEL RECTOR DE LA UNIVERSIDAD DE BUENOS AIRES\n“Ad-referéndum” del Consejo Superior\nRESUELVE:\nARTÍCULO 1º.- Suspender todos los plazos administrativos en el ámbito de la Universidad de Buenos Aires desde el 04 de enero hasta el 31 de enero de 2027, ambas fechas inclusive - sin perjuicio de la validez de los actos que se cumplan con excepción de aquellos trámites o procedimientos que se determinen de conformidad con el procedimiento establecido en el artículo 2°.\nARTÍCULO 2°.- Facultar al señor Secretario de Hacienda y Administración a disponer excepciones a la suspensión de los plazos prevista en el artículo 1°.\nARTÍCULO 3°.- Regístrese, comuníquese a las Unidades Académicas, al Ciclo Básico Común, a los Institutos Asistenciales y de Investigación, Hospitales, Establecimientos de Enseñanza Secundaria, a la Auditoría General de la Universidad, a las Secretarías del Rectorado y Consejo Superior y por su intermedio a sus dependencias. Dése amplia difusión. Publíquese en el Boletín Oficial de la República Argentina, dése a la Dirección Nacional del Registro Oficial y archívese.\nRicardo Jorge Gelpi - Juan Alfonsin\ne. 28/12/2026 N° 97408/26 v. 28/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-2162-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352399",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-28T21:45:39+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352399.html.gz",
+    "sha256": "9e80c917a2a7f5f1fe66c65e3f74a0459998279455825a48f207ee1c9593b9d6",
+    "bytes": 54684
+  },
+  "texto_sha256": "41bcd03fdf70081c2381208b7a87b2a531670a6f18ff1f297a8dcf83a236ec7e",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: servicios)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "servicios"
+    ],
+    "resumen": "Resolución 2162/2026 (UNIVERSIDAD DE BUENOS AIRES): Suspender todos los plazos administrativos en el ámbito de la Universidad de Buenos Aires desde el 04 de enero hasta el 31 de enero de 2027, ambas fechas inclu…"
+  }
+}

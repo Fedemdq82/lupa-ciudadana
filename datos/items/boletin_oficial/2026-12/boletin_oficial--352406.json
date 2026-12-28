@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352406",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición Sintetizada 12777/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-28",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352406/20261228",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición Sintetizada 12777/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "DI-2026-12777-APN-DNLAYR#ENACOM FECHA 21/12/2026\nEX-2026-93261625-APN-DNLAYR#ENACOM\nLA DIRECCIÓN NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES ha dispuesto: 1.- Registrar que la firma SPEED BE S.A.S, inscripta anteriormente como prestador de servicios postales, bajo el número de Prestador Postal P.P. N° 1.204, extenderá la cobertura geográfica correspondiente a los siguientes servicios: ENCOMIENDA / PAQUETE POSTAL con cobertura total en el ámbito nacional. ENVÍO COURIER con cobertura total en el ámbito internacional. 2.- Notifíquese, comuníquese a la ARCA, publíquese en extracto y cumplido, archívese. - Firmado: Sofia Angelica Fariña. Directora Nacional de la DIRECCION NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 28/12/2026 N° 97168/26 v. 28/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-sintetizada-12777-2026",
+    "rubro": "DISPOSICIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352406",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-28T21:46:13+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352406.html.gz",
+    "sha256": "3b19c92022462f7c48dc53b5aa129028bdd47f2c28c22f3c8e2a55eb5ab2257e",
+    "bytes": 53109
+  },
+  "texto_sha256": "dc344f00116c96709eb2700e8ba8432460a1201db18ddae8d1f77d48326239b9",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición Sintetizada 12777/2026 (ENTE NACIONAL DE COMUNICACIONES): Registrar que la firma SPEED BE S.A.S, inscripta anteriormente como prestador de servicios postales, bajo el número de Prestador Postal P.P. N° 1.204, extender…",
+    "fecha": "2026-12-28T23:39:02+00:00"
+  }
+}

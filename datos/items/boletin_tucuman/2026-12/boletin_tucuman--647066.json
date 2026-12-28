@@ -1,0 +1,48 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647066",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2995/3 (SH) del 30/11/2026",
+  "fecha": "2026-12-28",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647066/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2995/3",
+  "organismo": "SH",
+  "sumario_oficial": "DECRETO N° 2.995/3 (SH), del 30/11/2026.  \r\nEXPEDIENTE N° 1385/618-SEC-2026 \r\nVISTO el presente expediente mediante el cual el Sistema Provincial de Salud solicita un Aporte Financiero No Reintegrable, por la suma de $3.000.000.000.-, y \r\nCONSIDERANDO: \r\nQue lo pedido será destinado a garantizar el normal funcionamiento de noviembre de 2026 del Sistema Provincial de Salud. \r\nQue la Ley N° 9942 - Presupuesto General 2026, faculta al Poder Ejecutivo a otorgar, a través de la Secretaría de Estado de Hacienda, el Aporte Financiero No Reintegrable solicitado, y asimismo autorizar a la Dirección de Administración del Ministerio de Economía y Producción a emitir la respectiva orden de pago. \r\nQue teniendo en cuenta lo informado por la Dirección de Programación Económica del Ministerio de Economía y Producción a fs. 2, la Contaduría General de la Provincia a foja 3, la Dirección General de Presupuesto a foja 4, y la Tesorería General de la Provincia a fs. 5, corresponde dictar la pertinente me",
+  "texto": "DECRETO N° 2995/3 (SH) del 30/11/2026\nBoletin n°: 31.350 - Aviso n°: 276.656 - Fecha Boletín: 28/12/2026\nDECRETO N° 2.995/3 (SH), del 30/11/2026.  \r\nEXPEDIENTE N° 1385/618-SEC-2026 \r\nVISTO el presente expediente mediante el cual el Sistema Provincial de Salud solicita un Aporte Financiero No Reintegrable, por la suma de $3.000.000.000.-, y \r\nCONSIDERANDO: \r\nQue lo pedido será destinado a garantizar el normal funcionamiento de noviembre de 2026 del Sistema Provincial de Salud. \r\nQue la Ley N° 9942 - Presupuesto General 2026, faculta al Poder Ejecutivo a otorgar, a través de la Secretaría de Estado de Hacienda, el Aporte Financiero No Reintegrable solicitado, y asimismo autorizar a la Dirección de Administración del Ministerio de Economía y Producción a emitir la respectiva orden de pago. \r\nQue teniendo en cuenta lo informado por la Dirección de Programación Económica del Ministerio de Economía y Producción a fs. 2, la Contaduría General de la Provincia a foja 3, la Dirección General de Presupuesto a foja 4, y la Tesorería General de la Provincia a fs. 5, corresponde dictar la pertinente medida administrativa.-\r\nPor ello, atento a lo dictaminado por la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a fs. 6 y el Dictamen Fiscal N° 2137 del 27 de noviembre de 2026, obrante a fs. 8 de estos actuados, \r\n\r\nEL VICEGOBERNADOR DE LA PROVINCIA EN EJERCICIO DEL PODER EJECUTIVO \r\nDECRETA: \r\n\r\nARTICULO 1°.- Otórgase al SISTEMA PROVINCIAL DE SALUD un Aporte Financiero No Reintegrable por la suma total de PESOS TRES MIL MILLONES ($ 3.000.000.000.-) correspondiente al mes de NOVIEMBRE de 2026, de acuerdo a las disponibilidades del Tesoro Provincial. \r\nARTICULO 2°.- Autorízase a la Dirección de Administración del Ministerio de Economía y Producción, a emitir la correspondiente orden de pago con imputación a la Jurisdicción 50: SAF OBLIGACIONES A CARGO DEL TESORO, Programa 97: Transferencias a Organismos Descentralizados y Autárquicos que Consolidan, Finalidad/ Función 199, Subprograma 00, Proyecto 00, Actividad: 04 Transferencias Figurativas al SIPROSA, Financiamiento 10: Recursos Tesoro General de la Provincia, del Presupuesto General 2026, la Partida Subparcial 912 Contribuciones a Inst. Desc. y Autárquicos que Consolidan por la suma de PESOS TRES MIL MILLONES ($ 3.000.000.000.-) \r\nARTICULO 3°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción y firmado por el señor Secretario de Estado de Hacienda. \r\nARTICULO 4°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647066/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2995-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31350,
+    "numero_aviso": 276656,
+    "edicion": "Número 31.350 del lunes, 28 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647066",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-28T23:38:38+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647066.html.gz",
+    "sha256": "06c5821406822837852ef1ae085c118e7d3439ab79291177ccc82c6277257e3f",
+    "bytes": 7192
+  },
+  "texto_sha256": "e06057f24bab4286af1e956bac0fce783348e0079cd4cf321a761e75b5a57930",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, impuestos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "impuestos",
+      "servicios"
+    ],
+    "resumen": "Decreto 2995/3 (SH): Otórgase al SISTEMA PROVINCIAL DE SALUD un Aporte Financiero No Reintegrable por la suma total de PESOS TRES MIL MILLONES ($ 3.000.000.000.-) correspondiente a…"
+  }
+}

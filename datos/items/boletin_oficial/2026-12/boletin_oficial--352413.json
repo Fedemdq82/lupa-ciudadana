@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352413",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+  "fecha": "2026-12-28",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352413/20261228",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "",
+  "texto": "En cumplimiento del Art. 32 del Decreto Nº 2183/91, se comunica a terceros interesados la solicitud de inscripción en el Registro Nacional de la Propiedad de Cultivares, de la creación fitogenética de soja (Glycine max (L.) Merr.) de nombre 60A06 obtenida por ASOCIACIÓN DE COOPERATIVAS ARGENTINAS COOP. LTDA.\nSolicitante: ASOCIACIÓN DE COOPERATIVAS ARGENTINAS COOP. LTDA.\nRepresentante legal: Marco Eugenio Prenna\nIng. Agr. Patrocinante: Leandro Ignacio Ortis\nFundamentación de novedad: 60A06, es un cultivar no transgénico, pertenece al grupo de madurez VI y dentro de este grupo es de ciclo corto. Se asemeja al cultivar K 6501 en su tipo de crecimiento indeterminado, color de pubescencia gris, color de flor blanca y ambas son tolerantes al herbicida sulfonilureas. 60A06 se diferencia de K 6501 en el comportamiento a las razas 1 y 17 de Phytophthora sojae. 60A06 presenta comportamiento resistente a las razas 1 y 17 de Phytophthora sojae mientras que K 6501 presenta comportamiento susceptible a las razas 1 y 17 de Phytophthora sojae. (datos de laboratorio).\nFecha de verificación de estabilidad: 04/05/2022\nSe recibirán las impugnaciones que se presenten dentro de los TREINTA (30) días de aparecido este aviso.\nMariano Alejandro Mangieri, a cargo de Despacho, Dirección Nacional de Registro de Variedades.\ne. 28/12/2026 N° 97294/26 v. 28/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352413",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-28T21:46:36+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352413.html.gz",
+    "sha256": "de1a97b0d5f76e5544d83568297d59f7a8708592de11976e87812fad2e60794a",
+    "bytes": 53151
+  },
+  "texto_sha256": "57bb770763d671656812a901ada29ed8319851b3907fac81b301b5253f7e7b12",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE SEMILLAS): Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+    "fecha": "2026-12-28T23:39:02+00:00"
+  }
+}

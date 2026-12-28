@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352409",
+  "tipo": "norma_vigente",
+  "titulo": "Remate Oficial - BANCO DE LA CIUDAD DE BUENOS AIRES",
+  "fecha": "2026-12-28",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352409/20261228",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Remate Oficial",
+  "organismo": "BANCO DE LA CIUDAD DE BUENOS AIRES",
+  "sumario_oficial": "",
+  "texto": "www.bancociudad.com.ar\nSUBASTA ONLINE CON BASE\nPOR CUENTA, ORDEN Y EN NOMBRE DE LA PROCURACIÓN GENERAL DEL GOBIERNO DE LA CIUDAD DE BUENOS AIRES\nLOS VALORES RECAUDADOS SE DESTINAN AL FONDO EDUCATIVO PERMANENTE\nINMUEBLES EN LA CIUDAD DE BUENOS AIRES QUE INTEGRAN EL ACERVO DE SUCESIONES VACANTES\nSUBASTAS: El día 08 de enero DE 2027 a partir de las 10h se llevará a cabo a través del portal https://subastas.bancociudad.com.ar SUBASTAS ONLINE.\n1- Tomas Manuel de Anchorena 924/30/32/34 Piso 12° “C” UF 32, Recoleta, C.A.B.A Superficie: cubierta: 66,40 m2, balcón: 4,20 m2. Total: 70,60 m2. Exhibición: 28 de diciembre de 2026 en el horario de 9 a 12 h.\nBASE: USD 97.150,00 Inicio 10:00 h\n2- Perú 1086/88 Piso 1° “A” UF 4, San Telmo, C.A.B.A Superficie: cubierta 75,20 m2. Exhibición: 29 de diciembre de 2026 en el horario de 9 a 12h.\nBASE: USD 73.700,00 Inicio 10:45 h\n3- Moldes 1435/45/53 Piso 2° “E” UF. 15 Y UC. XV sótano, Colegiales, C.A.B.A Superficie: UF.15 cubierta 37,17 m2, semicubierta 0,75 m2: Total 43,73 m2, Total UC XV 0,54 m2. Exhibición: 30 de diciembre de 2026 en el horario de 9 a 12 h.\nBASE: USD 53.600,00 Inicio 11:30 h\n4- Avda. Tte. Donato Alvarez 1996/98 PB UF. 1, Villa Gral. Mitre, C.A.B.A Superficie: cubierta: 43,98 m2, semicubierta 1,85 m2, descubierta 6,10 m2. Total: 51,94 m2. Exhibición: 04 de enero de 2027 en el horario de 9 a 12 h.\nBASE: USD 36.656,54 Inicio 12:15 h\nINSCRIPCION PREVIA: Los interesados en realizar ofertas en la subasta deberán registrarse hasta 48 horas hábiles antes de la fecha de la misma, de acuerdo con lo estipulado en las condiciones de venta (ver punto 5° de las condiciones de venta).\nGARANTÍA: Al momento de inscribirse los interesados deberán acreditar haber constituido una garantía equivalente al 3% (tres por ciento) del valor de Base establecido para cada inmueble pagadera en pesos argentinos de acuerdo a la cotización del dólar billete al tipo de cambio vendedor del Banco de la Nación Argentina vigente al cierre del día hábil anterior a la constitución de la garantía, o en dólares estadounidenses hasta 48 h. hábiles anteriores a la fecha de la\nSubasta (ver punto 6° de las condiciones de venta).\nFORMA Y MODALIDAD DE PAGO: Seña: 10% Comisión: 3% más IVA. A integrarse dentro de los TRES (3) días hábiles a contar desde la notificación electrónica cursada al oferente de que ha resultado preadjudicatario de la subasta únicamente mediante transferencia electrónica bancaria (ver punto 7° de las Condiciones de Venta) en pesos argentinos a la cotización del dólar billete al tipo de cambio vendedor del Banco de la Nación Argentina vigente al cierre del día hábil anterior a la subasta.\nINFORMES: *Banco Ciudad de Buenos Aires al e-mail: subastasonline@bancociudad.com.ar\n*Procuración General de la Ciudad de Buenos Aires, Depto. de Herencias Vacantes: al e-mail: sbrundo@buenosaires.gob.ar lsubies@buenosaires.gob.ar\nVENTA SUJETA A LA APROBACIÓN DE LA ENTIDAD VENDEDORA\ne. 28/12/2026 N° 96990/26 v. 28/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "REMATES OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352409",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-28T21:46:23+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352409.html.gz",
+    "sha256": "39ab093311a2933f4165aff363a91b58a36a2755c86ab61af2feb38a4301acdc",
+    "bytes": 54931
+  },
+  "texto_sha256": "cde3d5f233b15921ec589057a9692350025fb42a1173366541cfdb7b88caa878",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Remate",
+    "regla": "rubro: remates oficiales",
+    "decidio": "reglas",
+    "resumen": "Remate Oficial (BANCO DE LA CIUDAD DE BUENOS AIRES): Remate Oficial - BANCO DE LA CIUDAD DE BUENOS AIRES",
+    "fecha": "2026-12-28T23:39:02+00:00"
+  }
+}

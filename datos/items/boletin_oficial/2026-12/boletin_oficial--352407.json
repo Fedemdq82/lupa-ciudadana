@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352407",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición Sintetizada 12789/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-28",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352407/20261228",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición Sintetizada 12789/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "DI-2026-12789-APN-DNLAYR#ENACOM FECHA 21/12/2026\nEX-2026-101588109- -APNDNLAYR#ENACOM\nLA DIRECCIÓN NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES ha dispuesto; 1.- Registrar que la firma WORLD BOX SOCIEDAD DE RESPONSABILIDAD LIMITADA, inscripta anteriormente como prestador de servicios postales, bajo el N° P.P. MIL TRESCIENTOS SEIS (1.306), extenderá la cobertura geográfica para el servicio ENVÍO COURIER con cobertura total en el ámbito internacional. 2.- Notifíquese, comuníquese a la ARCA, publíquese en extracto y cumplido, archívese. Firmado: Sofia Angelica Fariña. Directora Nacional de la DIRECCION NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES.\nFernando Oppedisano, Asesor Jurídico, Área Despacho.\ne. 28/12/2026 N° 97009/26 v. 28/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-sintetizada-12789-2026",
+    "rubro": "DISPOSICIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352407",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-28T21:46:16+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352407.html.gz",
+    "sha256": "b117a21aa1db75592bc83d5db12dba4f4561357931dba84798972981c34ac2c7",
+    "bytes": 53027
+  },
+  "texto_sha256": "2f7b547e077fc719cb1927f6e95a4e81b72ca2b2207168619f30d2de5119144e",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Disposición Sintetizada 12789/2026 (ENTE NACIONAL DE COMUNICACIONES): Disposición Sintetizada 12789/2026 - ENTE NACIONAL DE COMUNICACIONES",
+    "fecha": "2026-12-28T23:39:02+00:00"
+  }
+}

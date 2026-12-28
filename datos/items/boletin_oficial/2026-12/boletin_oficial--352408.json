@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352408",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición Sintetizada 12790/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-28",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352408/20261228",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición Sintetizada 12790/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "DI-2026-12790-APN-DNLAYR#ENACOM FECHA 21/12/2026\nEX-2026-97657430- -APN-DNLAYR#ENACOM\nLA DIRECCIÓN NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES, ha dispuesto: 1.- Inscribir a la firma SHIPPAR GLOBAL LOGISTICS SOCIEDAD DE RESPONSABILIDAD LIMITADA, bajo el P.P. N° MIL CUATROCIENTOS SETENTA Y NUEVE (1.479) como prestador de servicios postales, para la oferta y prestación de los siguientes servicios: ENCOMIENDA / PAQUETE POSTAL, con cobertura total en el ámbito nacional y ENVÍO COURIER, con cobertura total en el ámbito nacional e internacional. 2.- Notifíquese, comuníquese a la ARCA, publíquese en extracto. Firmado: Sofia Angelica Fariña. Directora Nacional de la DIRECCION NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES.\nFernando Oppedisano, Asesor Jurídico, Área Despacho.\ne. 28/12/2026 N° 97031/26 v. 28/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-sintetizada-12790-2026",
+    "rubro": "DISPOSICIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352408",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-28T21:46:18+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352408.html.gz",
+    "sha256": "d8a1695632d5967ee0c134c2382e808afaedcf2a839dd52f2cbbfec3f29ba7dc",
+    "bytes": 53097
+  },
+  "texto_sha256": "704a3a5cf1b57f597bcc4ea1d5eb0f6b1889de61ae435ece9d9394a018f682fb",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Disposición Sintetizada 12790/2026 (ENTE NACIONAL DE COMUNICACIONES): Inscribir a la firma SHIPPAR GLOBAL LOGISTICS SOCIEDAD DE RESPONSABILIDAD LIMITADA, bajo el P.P. N° MIL CUATROCIENTOS SETENTA Y NUEVE (1.479) como prestador de…",
+    "fecha": "2026-12-28T23:39:02+00:00"
+  }
+}

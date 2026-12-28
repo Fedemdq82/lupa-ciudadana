@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647079",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 574 (DPJ) del 27/12/2026",
+  "fecha": "2026-12-28",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647079/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 574",
+  "organismo": "DPJ",
+  "sumario_oficial": "DIRECCION DE PERSONAS JURIDICAS. RESOLUCIÓN Nº 574/2026-DPJ, diciembre de 2026.\r\nVISTO: El Expte. Nº 5169/211/2026, Legajo N° 09 de la asociación civil TUCUMÁN LAWN TENNIS CLUB con domicilio legal en San Miguel de Tucumán, personería jurídica por Decreto Nº 1095 de fecha 18/11/1920, y;\r\nCONSIDERANDO:\r\nQue por el expte de referencia se comunica la reforma parcial del estatuto aprobada en Asamblea General Extraordinaria de fecha 30 de octubre de 2026.-\r\nQue acompañan a esos efectos copias de: publicación en diario (fs. 04), publicación en Boletín Oficial por 3 días (fs. 05/07), acta de asamblea extraída de libro (fs. 08/11) y acta complementaria (fs. 85/113), registro de asistencia (fs. 12/14), padrón de asociados (fs. 16/69), texto ordenado del estatuto (fs. 70/78) y acta de convocatoria (fs. 114/115).-\r\nQue de conformidad a las actuaciones, la entidad guardó observancia de todos los recaudos exigibles por su Estatuto y la normativa vigente de este Organismo de contralor.-\r\nQue así la r",
+  "texto": "RESOLUCIONES N° 574 (DPJ) del 27/12/2026\nBoletin n°: 31.350 - Aviso n°: 276.669 - Fecha Boletín: 28/12/2026\nDIRECCION DE PERSONAS JURIDICAS. RESOLUCIÓN Nº 574/2026-DPJ, diciembre de 2026.\r\nVISTO: El Expte. Nº 5169/211/2026, Legajo N° 09 de la asociación civil TUCUMÁN LAWN TENNIS CLUB con domicilio legal en San Miguel de Tucumán, personería jurídica por Decreto Nº 1095 de fecha 18/11/1920, y;\r\nCONSIDERANDO:\r\nQue por el expte de referencia se comunica la reforma parcial del estatuto aprobada en Asamblea General Extraordinaria de fecha 30 de octubre de 2026.-\r\nQue acompañan a esos efectos copias de: publicación en diario (fs. 04), publicación en Boletín Oficial por 3 días (fs. 05/07), acta de asamblea extraída de libro (fs. 08/11) y acta complementaria (fs. 85/113), registro de asistencia (fs. 12/14), padrón de asociados (fs. 16/69), texto ordenado del estatuto (fs. 70/78) y acta de convocatoria (fs. 114/115).-\r\nQue de conformidad a las actuaciones, la entidad guardó observancia de todos los recaudos exigibles por su Estatuto y la normativa vigente de este Organismo de contralor.-\r\nQue así la reforma no altera los fines y naturaleza jurídica de la asociación peticionante conforme los Artículos 141, 142, 148 y concordantes del Código Civil y Comercial de la Nación.-\r\nQue obra dictamen del Dpto. Asociaciones Civiles y Asesoría Legal interviniente.-\r\nPor ello, y de conformidad a lo estipulado por el Art. 157 del Cód. Civ. y Com. de la Nación, Art. 4° inc. 1 y 11° inc. 1 de la Ley Nº 8367, el Dcto. Nº 2942/1(FE)-2011;;\r\n\r\nLA DIRECCIÓN DE PERSONAS JURÍDICAS\r\nRESUELVE:\r\n\r\nARTÍCULO 1°: APROBAR la reforma parcial del Estatuto de la asociación civil TUCUMÁN LAWN TENNIS CLUB, personería jurídica; Decreto Nº 1095 de fecha 18/11/1920 como fuera resuelta en Asamblea General Extraordinaria de fecha 30 de octubre de 2026, en mérito a los precedentes considerandos.- \r\nARTÍCULO 2°: DETERMINAR que las copias del texto ordenado del estatuto que obran de fs. 70/78 del Expte. Nº 5169/211/2026 serán firmadas y selladas por el Sr. Director de este organismo de control.- \r\nARTÍCULO 3°: Regístrese, notifíquese, publíquese en Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647079/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-574-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31350,
+    "numero_aviso": 276669,
+    "edicion": "Número 31.350 del lunes, 28 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647079",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-28T23:38:30+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647079.html.gz",
+    "sha256": "ba9426f7f3c8d7aac5e6397c2ccfe0077c3e3a9e966ceb43b3576400f1e3c03e",
+    "bytes": 6771
+  },
+  "texto_sha256": "06b8a894cb50fc52573581e640d1d718775180b8d69e6d664d600e2ae7c89f83",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Resolución 574 (DPJ): APROBAR la reforma parcial del Estatuto de la asociación civil TUCUMÁN LAWN TENNIS CLUB, personería jurídica; Decreto Nº 1095 de fecha 18/11/1920 como fuera re…",
+    "fecha": "2026-12-28T23:39:03+00:00"
+  }
+}

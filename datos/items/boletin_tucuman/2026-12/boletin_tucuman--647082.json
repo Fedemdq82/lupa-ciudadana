@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647082",
+  "tipo": "norma_vigente",
+  "titulo": "ACUERDO N° 4926/ (TC) del 21/12/2026",
+  "fecha": "2026-12-28",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647082/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": null,
+  "organismo": null,
+  "sumario_oficial": "TRIBUNAL DE CUENTAS. ACUERDO N° 4926, del 21/12/2026.-\r\nVISTO:\r\nEl Expediente N° 1852-270-RCCR-26, por el que se tramita un Juicio de Cuentas ordenado por Acuerdo Nº 4153 de fecha 23 de octubre de 2026 (fs. 14/15) a las Sras. ZILMAN, GRACIELA DEL VALLE, DNI Nº 12.356.325 y ARRIETA, TAMARA CAMILA, DNI Nº 42.221.673, en el carácter de Comisionada Comunal y Secretaria Habilitada respectivamente de la Comuna Rural de Amberes, en razón de la falta de regularización del Comprobante de Observación Nº 3226 por $12.975.943,50, correspondiente al 5º Bimestre de 2025, y\r\nCONSIDERANDO:\r\nQue habiendo la Instrucción citado a las imputadas a tomar intervención y constituir domicilio de ley, siendo debidamente notificadas conforme constancia obrante en autos a fs. 20, comparece la Sra. Arrieta Tamara Camila constituyendo domicilio legal y electrónico (fs. 21), mientras que la Sra. Graciela del Valle Zilman no compareció.\r\nQue a fs. 22 obra Dictamen nº 3223/2026 de Asesoría Jurídica.\r\nEncontrándose ven",
+  "texto": "ACUERDO N° 4926/ (TC) del 21/12/2026\nBoletin n°: 31.350 - Aviso n°: 276.672 - Fecha Boletín: 28/12/2026\nTRIBUNAL DE CUENTAS. ACUERDO N° 4926, del 21/12/2026.-\r\nVISTO:\r\nEl Expediente N° 1852-270-RCCR-26, por el que se tramita un Juicio de Cuentas ordenado por Acuerdo Nº 4153 de fecha 23 de octubre de 2026 (fs. 14/15) a las Sras. ZILMAN, GRACIELA DEL VALLE, DNI Nº 12.356.325 y ARRIETA, TAMARA CAMILA, DNI Nº 42.221.673, en el carácter de Comisionada Comunal y Secretaria Habilitada respectivamente de la Comuna Rural de Amberes, en razón de la falta de regularización del Comprobante de Observación Nº 3226 por $12.975.943,50, correspondiente al 5º Bimestre de 2025, y\r\nCONSIDERANDO:\r\nQue habiendo la Instrucción citado a las imputadas a tomar intervención y constituir domicilio de ley, siendo debidamente notificadas conforme constancia obrante en autos a fs. 20, comparece la Sra. Arrieta Tamara Camila constituyendo domicilio legal y electrónico (fs. 21), mientras que la Sra. Graciela del Valle Zilman no compareció.\r\nQue a fs. 22 obra Dictamen nº 3223/2026 de Asesoría Jurídica.\r\nEncontrándose vencido el plazo que acuerda la ley, ante la incomparecencia de la Sra. Zilman, habiendo sido fehacientemente notificada del juicio de marras y de la obligación de comparecer a estar a derecho, en resguardo del debido proceso legal y la defensa en Juicio, atento el estado de la causa, corresponde declarar la Rebeldía de la misma, a tenor de lo prescripto por el Art. 183 de la Ley de Administración Financiera.\r\nPor ello,\r\n\r\nEL TRIBUNAL DE CUENTAS\r\nACUERDA\r\n\r\nARTICULO 1°: DECLARAR LA REBELDIA de la Sra. ZILMAN, GRACIELA DEL VALLE, DNI Nº 12.356.325, Comisionada Comunal de la Comuna Rural de AMBERES, en el Juicio de Cuentas dispuesto por Acuerdo Nº 4153 de fecha 23 de octubre de 2026, conforme lo expuesto en los Considerandos que anteceden.\r\nARTICULO 2°: Comuníquese, publíquese en el Boletín Oficial por un (1) día y oportunamente archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647082/2",
+  "extra": {
+    "clave_norma": null,
+    "rubro": "ACUERDO",
+    "seccion": "normas",
+    "numero_boletin": 31350,
+    "numero_aviso": 276672,
+    "edicion": "Número 31.350 del lunes, 28 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647082",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-28T23:38:33+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647082.html.gz",
+    "sha256": "a4fa55ff2d84d407a98250f4c991f2c8def173c98c7673e0f0b6f7e37004412e",
+    "bytes": 6436
+  },
+  "texto_sha256": "156a7ae8ac05502d93cf82874cae2ee91aba66e4870253916bd77683737309a6",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "ACUERDO N° 4926/ (TC) del 21/12/2026: de la Ley de Administración Financiera.",
+    "fecha": "2026-12-28T23:39:03+00:00"
+  }
+}

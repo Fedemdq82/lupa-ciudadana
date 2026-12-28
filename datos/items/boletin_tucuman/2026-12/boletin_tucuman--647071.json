@@ -1,0 +1,47 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647071",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3028/8 (MOySP) del 03/12/2026",
+  "fecha": "2026-12-28",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647071/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3028/8",
+  "organismo": "MOySP",
+  "sumario_oficial": "DECRETO Nº 3.028/8 (MOIyTP), del 03/12/2026. \r\nVISTO, la Ley N° 9.102, y \r\nCONSIDERANDO: \r\nQue por citado instrumento legal se prorrogó hasta el 31 de mayo de 2028, la Emergencia del Servicio Provincial de Transporte Público Automotor de Pasajeros, dispuesta en el art. 1° de la Ley N° 9.102. \r\nQue dadas las disposiciones de la mencionada ley, y tomando en cuenta el actual contexto económico-social, es voluntad del Estado Provincial asegurar el normal acceso de la población al mencionado servicio, preservando su naturaleza de prestación obligatoria para la satisfacción de necesidades colectivas primordiales, en un esfuerzo por limitar el impacto de la crisis del sector, producto del incremento en los precios de los insumos, repuestos, reparaciones, servicios de terceros y del costo laboral. \r\nQue al efecto, a fin de dar celeridad al trámite administrativo correspondiente, resulta necesario delegar en la Secretaría de Estado de Transporte y Seguridad Vial del Ministerio de Obras, Infraes",
+  "texto": "DECRETO N° 3028/8 (MOySP) del 03/12/2026\nBoletin n°: 31.350 - Aviso n°: 276.661 - Fecha Boletín: 28/12/2026\nDECRETO Nº 3.028/8 (MOIyTP), del 03/12/2026. \r\nVISTO, la Ley N° 9.102, y \r\nCONSIDERANDO: \r\nQue por citado instrumento legal se prorrogó hasta el 31 de mayo de 2028, la Emergencia del Servicio Provincial de Transporte Público Automotor de Pasajeros, dispuesta en el art. 1° de la Ley N° 9.102. \r\nQue dadas las disposiciones de la mencionada ley, y tomando en cuenta el actual contexto económico-social, es voluntad del Estado Provincial asegurar el normal acceso de la población al mencionado servicio, preservando su naturaleza de prestación obligatoria para la satisfacción de necesidades colectivas primordiales, en un esfuerzo por limitar el impacto de la crisis del sector, producto del incremento en los precios de los insumos, repuestos, reparaciones, servicios de terceros y del costo laboral. \r\nQue al efecto, a fin de dar celeridad al trámite administrativo correspondiente, resulta necesario delegar en la Secretaría de Estado de Transporte y Seguridad Vial del Ministerio de Obras, Infraestructura y Transporte Público la facultad de autorizar un adicional por la suma de $700.000.000,00 (Pesos setecientos millones), correspondiente al mes de noviembre de 2026, destinado a compensar a través de la Asociación de Empresarios del Transporte Automotor de Pasajeros (A.E.T.A.T.) a las empresas prestatarias de jurisdicción provincial. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Delégase en la Secretaría de Estado de Transporte y Seguridad Vial del Ministerio de Obras, Infraestructura y Transporte Público la facultad de otorgar a las empresas prestatarias del Servicio Público de Transporte Automotor de Pasajeros de jurisdicción provincial, a través de la Asociación de Empresarios del Transporte Automotor Tucumán (A.E.T.A.T.), un adicional por la suma de $700.000.000,00 (Pesos setecientos millones); correspondiente al mes de noviembre de 2026, en atención a lo expresado precedentemente. \r\nARTICULO 2°.- La distribución de las compensaciones entre las distintas empresas prestatarias del servicio deberá realizarse conforme a lo dispuesto por el segundo párrafo del art. 2° de la Ley N° 9.102. \r\nARTICULO 3°.- El gasto que demande el cumplimiento del presente Decreto será atendido con las partidas presupuestarias específicas con que a tal fin cuenta la Unidad de Organización N° 255 de la Jurisdicción 17 - SAF MOITP - DIR. ADM. Y DESP. SEC. DE ESTADO DE TRANSPORTE Y SEGURIDAD VIAL, en el Presupuesto General vigente, quedando facultada la Dirección de Administración de la Secretaría de Estado de Transporte y Seguridad Vial a emitir la Orden de Pago correspondiente. \r\nARTICULO 4°.- El presente Decreto será refrendado por el señor Ministro de Obras, Infraestructura y Transporte Público. \r\nARTICULO 5º.- Dese al Registro Oficial de Leyes y Decreto, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647071/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3028-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31350,
+    "numero_aviso": 276661,
+    "edicion": "Número 31.350 del lunes, 28 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647071",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-28T23:38:43+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647071.html.gz",
+    "sha256": "a1195c5bd5fb1eee662923e7e665792d5f13a7492ecfa88fe89a0cea8406ac00",
+    "bytes": 7577
+  },
+  "texto_sha256": "e60289d47ce0ed00ac21bb9c746d71f9b535e7ae27e652dd805f39cb5a8964bc",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "servicios"
+    ],
+    "resumen": "Decreto 3028/8 (MOySP): Delégase en la Secretaría de Estado de Transporte y Seguridad Vial del Ministerio de Obras, Infraestructura y Transporte Público la facultad de otorgar a las e…"
+  }
+}

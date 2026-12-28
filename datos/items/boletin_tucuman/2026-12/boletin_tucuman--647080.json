@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647080",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 109 (DGR) del 23/12/2026",
+  "fecha": "2026-12-28",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647080/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 109",
+  "organismo": "DGR",
+  "sumario_oficial": "DIRECCION GENERAL DE RENTAS. RESOLUCIÓN GENERAL Nº 109/26, del 23/12/2026.\r\nVISTO la RG (DGR) N° 98/14 y sus modificatorias, y\r\nCONSIDERANDO:\r\nQue en virtud a lo establecido por el artículo 4° de la resolución general citada en el Visto, corresponde proceder a incorporar como sujetos excluidos de percepción y de retenciones del Impuesto sobre los Ingresos Brutos, de los regímenes establecidos por las RG (DGR) Nros. 86/00, 54/01 y 23/02 y sus respectivas modificatorias, a un universo de contribuyentes, mediante el dictado del acto administrativo correspondiente;\r\nQue han tomado la intervención que les compete los Departamentos Técnico Tributario, Técnico Legal, Recaudación e Informática;\r\nPor ello, en uso de las facultades conferidas por el artículo 9° y concordantes de Código Tributario Provincial, y de conformidad con lo dispuesto por el artículo 1° de la RG (DGR) N° 51/25,\r\n\r\nEL SUBDIRECTOR GENERAL A CARGO DE LA DIRECCIÓN GENERAL DE RENTAS\r\nRESUELVE:\r\n\r\nArtículo 1º.- Incorporar a la ",
+  "texto": "RESOLUCIONES N° 109 (DGR) del 23/12/2026\nBoletin n°: 31.350 - Aviso n°: 276.670 - Fecha Boletín: 28/12/2026\nDIRECCION GENERAL DE RENTAS. RESOLUCIÓN GENERAL Nº 109/26, del 23/12/2026.\r\nVISTO la RG (DGR) N° 98/14 y sus modificatorias, y\r\nCONSIDERANDO:\r\nQue en virtud a lo establecido por el artículo 4° de la resolución general citada en el Visto, corresponde proceder a incorporar como sujetos excluidos de percepción y de retenciones del Impuesto sobre los Ingresos Brutos, de los regímenes establecidos por las RG (DGR) Nros. 86/00, 54/01 y 23/02 y sus respectivas modificatorias, a un universo de contribuyentes, mediante el dictado del acto administrativo correspondiente;\r\nQue han tomado la intervención que les compete los Departamentos Técnico Tributario, Técnico Legal, Recaudación e Informática;\r\nPor ello, en uso de las facultades conferidas por el artículo 9° y concordantes de Código Tributario Provincial, y de conformidad con lo dispuesto por el artículo 1° de la RG (DGR) N° 51/25,\r\n\r\nEL SUBDIRECTOR GENERAL A CARGO DE LA DIRECCIÓN GENERAL DE RENTAS\r\nRESUELVE:\r\n\r\nArtículo 1º.- Incorporar a la nómina de sujetos “Excluidos de Percepciones y Retenciones” prevista por el artículo 4° de la RG (DGR) N° 98/14 y sus modificatorias, a los contribuyentes que se consignan en los Anexos I y II que se aprueban por la presente resolución general, y podrán ser consultados en la página web de la DIRECCION GENERAL DE RENTAS (www.rentastucuman.gob.ar), link denominado “Biblioteca”, opción “Resoluciones Generales”, conforme se indica a continuación:\r\na) Anexo I: con vigencia para el primer trimestre del año calendario 2027.\r\nb) Anexo II: con vigencia para el primer y segundo trimestre del año calendario 2027.\r\nArtículo 2º.- Notifíquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647080/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-109-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31350,
+    "numero_aviso": 276670,
+    "edicion": "Número 31.350 del lunes, 28 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647080",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-28T23:38:32+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647080.html.gz",
+    "sha256": "7f10e3bbcb98bc896583d5a232697ea7998d1f9e20bb611404363a82b430fb45",
+    "bytes": 6687
+  },
+  "texto_sha256": "1eca0a783a2aef70fc74a33cdb5aff4660eedd55f8487fad33e256d29994a003",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Agrega algo a una norma",
+    "regla": "incorporase|incorporanse|incorporar\\b",
+    "puntaje": 1,
+    "senales": [
+      "impuestos"
+    ],
+    "resumen": "Resolución 109 (DGR): Incorporar a la nómina de sujetos “Excluidos de Percepciones y Retenciones” prevista por el artículo 4° de la RG (DGR) N° 98/14 y sus modificatorias, a los con…"
+  }
+}

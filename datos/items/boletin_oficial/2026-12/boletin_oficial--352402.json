@@ -1,0 +1,42 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352402",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución General 5943/2026 - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+  "fecha": "2026-12-28",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352402/20261228",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución General 5943/2026",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+  "sumario_oficial": "RESOG-2026-5943-E-ARCA-ARCA - Impuestos a las Ganancias y al Valor Agregado. Importación. Regímenes de percepción. Resoluciones Generales Nros. 2.281 ...",
+  "texto": "Ciudad de Buenos Aires, 23/12/2026\nVISTO el Expediente Electrónico N° EX-2026-04015829- -ARCA-DVNREC#SDGREC y\nCONSIDERANDO:\nQue la Resolución General N° 2.281, sus modificatorias y su complementaria, estableció un régimen de percepción del impuesto a las ganancias aplicable a las operaciones de importación definitiva de bienes que no se encontraren exceptuadas conforme a las respectivas normas legales.\nQue, por su parte, la Resolución General N° 2.937, sus modificatorias y su complementaria, implementó un régimen de percepción del impuesto al valor agregado que se aplica al momento de la importación definitiva de cosas muebles gravadas por el referido impuesto, salvo las exceptuadas normativamente.\nQue mediante la Resolución General N° 5.490 y sus modificatorias, se excluyó de los citados regímenes de percepción, por un plazo de CIENTO VEINTE (120) días corridos, a las operaciones de importación de determinados bienes de primera necesidad.\nQue, a su vez, la Resolución General N° 5.501 incorporó, hasta el vencimiento del plazo previsto por la norma precedente, una excepción adicional a los mencionados regímenes de percepción, respecto de las operaciones de importación de diversas clases de insumos requeridos por el sector productivode las microempresas y de las pequeñas y medianas empresas (MiPyME) que tengan vigente el “Certificado MiPyME”.\nQue el plazo de vigencia de las excepciones señaladas en los párrafos precedentes fue extendido por sucesivas resoluciones generales hasta el 31 de diciembre de 2026.\nQue, como continuidad de la política económica dispuesta por la Administración Nacional, se estima conveniente extender nuevamente el plazo de vigencia de los aludidos beneficios hasta el 30 de junio de 2027.\nQue han tomado la intervención que les compete la Dirección de Legislación, las Subdirecciones Generales de Asuntos Jurídicos, Recaudación, Fiscalización, Institucional y Técnico Legal Aduanera, y las Direcciones Generales Impositiva y de Aduanas.\nQue la presente se dicta en ejercicio de las facultades conferidas por el artículo 42 de la Ley de Impuesto a las Ganancias, texto ordenado en 2019 y sus modificaciones, por el artículo 27 de la Ley de Impuesto al Valor Agregado, texto ordenado en 1997 y sus modificaciones, por el artículo 7° del Decreto N° 618 del 10 de julio de 1997, sus modificatorios y sus complementarios, por el Decreto N° 953 del 24 de octubre de 2024 y por el artículo 8° del Decreto N° 13 del 6 de enero de 2025 y su modificatorio.\nPor ello,\nEL DIRECTOR EJECUTIVO DE LA AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO\nRESUELVE:\nARTÍCULO 1°.- Sustituir en los artículos 1°, 2°, 3° y 4° de la Resolución General N° 5.490 y sus modificatorias, la expresión “…hasta el día 31 de diciembre de 2026…”, por la expresión “…hasta el día 30 de junio de 2027…”.\nARTÍCULO 2°.- Esta resolución general entrará en vigencia el día de su publicación en el Boletín Oficial.\nARTÍCULO 3°.- Comuníquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL para su publicación en el Boletín Oficial, difúndase en el Boletín de la Dirección General de Aduanas y archívese.\nAndres Edgardo Vazquez\ne. 28/12/2026 N° 97437/26 v. 28/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-general-5943-2026",
+    "rubro": "RESOLUCIONES GENERALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352402",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-28T21:45:56+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352402.html.gz",
+    "sha256": "e8f9efc8e740bca0b31e157d1b2f3c22f948130552cdbc772050197957b9981f",
+    "bytes": 56702
+  },
+  "texto_sha256": "e056efed29db0614af2994bf930f31acfb3db7fc802e1bb622fec58e74c6dd9a",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Reemplaza el texto de una norma",
+    "regla": "sustituyese|sustituyense|sustituir\\b",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución General 5943/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO): Sustituir en los artículos 1°, 2°, 3° y 4° de la Resolución General N° 5.490 y sus modificatorias, la expresión “…hasta el día 31 de diciembre de 2026…”, por l…"
+  }
+}

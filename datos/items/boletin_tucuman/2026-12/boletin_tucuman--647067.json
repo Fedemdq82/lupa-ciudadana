@@ -1,0 +1,48 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647067",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3078/3 (SH) del 10/12/2026",
+  "fecha": "2026-12-28",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647067/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3078/3",
+  "organismo": "SH",
+  "sumario_oficial": "DECRETO N° 3.078/3 (SH), del 10/12/2026. \r\nEXPEDIENTE N° 1405/618-RF-2026 \r\nVISTO las actuaciones mediante las cuales el Sistema Provincial de Salud solicita ampliación de crédito presupuestario de las Partidas Principales 100, 200 y 300, por la suma de $ 5.500.000.000.-, financiados con el Recurso 12311 - Aranceles Hospitalarios, y \r\nCONSIDERANDO: \r\nQue corresponde dictar la pertinente medida administrativa, teniendo en cuenta las disposiciones del Artículo 13° inciso a) de la ley N° 9942 -Presupuesto General 2026- que faculta al Poder Ejecutivo, con comunicación a la H. Legislatura, a incrementar el Presupuesto General para incorporar las partidas de recursos y/o financiamiento y sus respectivas erogaciones en los organismos centralizados, descentralizados y autárquicos que consolidan, en los detallados en el Artículo 6° de la ley, y en el Plan de Trabajos Públicos, cuando se produjeran incrementos de los recursos y/o financiamiento, se generen nuevos recursos o surjan nuevas fuentes",
+  "texto": "DECRETO N° 3078/3 (SH) del 10/12/2026\nBoletin n°: 31.350 - Aviso n°: 276.657 - Fecha Boletín: 28/12/2026\nDECRETO N° 3.078/3 (SH), del 10/12/2026. \r\nEXPEDIENTE N° 1405/618-RF-2026 \r\nVISTO las actuaciones mediante las cuales el Sistema Provincial de Salud solicita ampliación de crédito presupuestario de las Partidas Principales 100, 200 y 300, por la suma de $ 5.500.000.000.-, financiados con el Recurso 12311 - Aranceles Hospitalarios, y \r\nCONSIDERANDO: \r\nQue corresponde dictar la pertinente medida administrativa, teniendo en cuenta las disposiciones del Artículo 13° inciso a) de la ley N° 9942 -Presupuesto General 2026- que faculta al Poder Ejecutivo, con comunicación a la H. Legislatura, a incrementar el Presupuesto General para incorporar las partidas de recursos y/o financiamiento y sus respectivas erogaciones en los organismos centralizados, descentralizados y autárquicos que consolidan, en los detallados en el Artículo 6° de la ley, y en el Plan de Trabajos Públicos, cuando se produjeran incrementos de los recursos y/o financiamiento, se generen nuevos recursos o surjan nuevas fuentes de financiamiento no previstas en la citada ley. \r\nPor ello, atento a lo informado por la Dirección General de Presupuesto a fs. 7, Contaduría General de la Provincia a foja 8, la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a foja 9, y al Dictamen Fiscal N° 2105 del 24 de noviembre de 2026, adjunto a foja 11 de estos actuados, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Increméntase el Presupuesto General 2026, en la Jurisdicción 67 - SISTEMA PROVINCIAL DE SALUD, Programa 11 - U.O. Nº 965 - Sistema Provincial de Salud, Finalidad/Función 314, Subprograma 00, Proyecto 00, Actividad 01 - U.O. Nº 965 - Sistema Provincial de Salud, incrementando el Recurso 12311 - Aranceles Hospitalarios, por la suma de PESOS CINCO MIL QUINIENTOS MILLONES ($ 5.500.000.000.-), e incrementando las siguientes partidas de gastos: \r\nSubparcial 111 - Retribución del Cargo $3.500.000.000.- \r\nSubparcial 252 - Productos Farmacéuticos y Medicinales $1.000.000.000.- \r\nSubparcial 379 - Otros no Especificados Precedentemente $1.000.000.000.- \r\nARTICULO 2°.- Comuníquese a la Honorable Legislatura de la Provincia, en virtud de lo dispuesto por el Artículo 13 inc. a) de la Ley N° 9942 - Presupuesto General 2026. \r\nARTICULO 3°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción y firmado por el señor Secretario de Estado de Hacienda. \r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647067/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3078-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31350,
+    "numero_aviso": 276657,
+    "edicion": "Número 31.350 del lunes, 28 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647067",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-28T23:38:38+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647067.html.gz",
+    "sha256": "58b5d53e286c3451fe996eee3e9e687c153482fac6ac7adf469fc77a57b0cc4d",
+    "bytes": 7197
+  },
+  "texto_sha256": "eb6d2b00918460151c2023917a17f1c6fb556ea64f38b4afdf460948515d6e51",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, impuestos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "impuestos",
+      "servicios"
+    ],
+    "resumen": "Decreto 3078/3 (SH): Increméntase el Presupuesto General 2026, en la Jurisdicción 67 - SISTEMA PROVINCIAL DE SALUD, Programa 11 - U.O. Nº 965 - Sistema Provincial de Salud, Finalid…"
+  }
+}

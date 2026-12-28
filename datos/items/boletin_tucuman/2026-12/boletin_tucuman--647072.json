@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647072",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3033/14 (MGyJ) del 03/12/2026",
+  "fecha": "2026-12-28",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647072/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3033/14",
+  "organismo": "MGyJ",
+  "sumario_oficial": "DECRETO N° 3.033/14 (MGyJ), del 03/12/2026.  \r\nVISTO, que se hace necesario designar Personal Transitorio del Secretaría de Estado de Derechos Humanos y Justicia del Ministerio de Gobierno y Justicia; y \r\nCONSIDERANDO: \r\nQue, debido a la baja por motivo de fallecimiento del agente, Señor Sosa Saturnino Segundo, DNI N° 8.292.005, planta permanente categoría 18 de la mencionada Secretaría de Estado, ocurrido en fecha 16/03/2026, resulta necesario designar personal a los fines de no resentir el normal funcionamiento de la Repartición. \r\nQue, en consecuencia, corresponde dictar el pertinente acto administrativo, conforme las prescripciones de los artículos 40 inc. 3°), 43 y 45 de la Ley N° 5.473. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Desígnase como Personal Transitorio Secretaría de Estado de Derechos Humanos y Justicia del Ministerio de Gobierno y Justicia, a la Señora Celeste Nahir Moreno, DNI N° 48.010.434 con una remuneración equivalente a la catego",
+  "texto": "DECRETO N° 3033/14 (MGyJ) del 03/12/2026\nBoletin n°: 31.350 - Aviso n°: 276.662 - Fecha Boletín: 28/12/2026\nDECRETO N° 3.033/14 (MGyJ), del 03/12/2026.  \r\nVISTO, que se hace necesario designar Personal Transitorio del Secretaría de Estado de Derechos Humanos y Justicia del Ministerio de Gobierno y Justicia; y \r\nCONSIDERANDO: \r\nQue, debido a la baja por motivo de fallecimiento del agente, Señor Sosa Saturnino Segundo, DNI N° 8.292.005, planta permanente categoría 18 de la mencionada Secretaría de Estado, ocurrido en fecha 16/03/2026, resulta necesario designar personal a los fines de no resentir el normal funcionamiento de la Repartición. \r\nQue, en consecuencia, corresponde dictar el pertinente acto administrativo, conforme las prescripciones de los artículos 40 inc. 3°), 43 y 45 de la Ley N° 5.473. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Desígnase como Personal Transitorio Secretaría de Estado de Derechos Humanos y Justicia del Ministerio de Gobierno y Justicia, a la Señora Celeste Nahir Moreno, DNI N° 48.010.434 con una remuneración equivalente a la categoría 18, a partir de la fecha de notificación del presente Decreto. \r\nARTICULO 2°.- El gasto que demande el cumplimiento de lo dispuesto en el presente Decreto, se imputará a las Partidas presupuestarias específicas con que al efecto cuenta la Unidad de Organización N° 190, en el Presupuesto General en Vigencia. \r\nARTICULO 3°.- El presente Decreto será refrendado por el Señor Ministro de Gobierno y Justicia. \r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647072/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3033-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31350,
+    "numero_aviso": 276662,
+    "edicion": "Número 31.350 del lunes, 28 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647072",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-28T23:38:44+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647072.html.gz",
+    "sha256": "cea804d356374a61f67a97506746e6df3b2531a8483db6f5ad347fcb381c938b",
+    "bytes": 6141
+  },
+  "texto_sha256": "c881b3c8b3c2be7c704836c390a35306f5e284e5319c692c03997e2952048a97",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "designase|designanse|designese|designar\\b",
+    "decidio": "reglas",
+    "resumen": "Decreto 3033/14 (MGyJ): Desígnase como Personal Transitorio Secretaría de Estado de Derechos Humanos y Justicia del Ministerio de Gobierno y Justicia, a la Señora Celeste Nahir Moreno…",
+    "fecha": "2026-12-28T23:39:03+00:00"
+  }
+}
