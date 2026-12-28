@@ -1,8 +1,8 @@
 {
   "version": 1,
   "estado": "aviso",
-  "fecha_datos": "2026-12-25",
-  "ultima_ingesta": "2026-12-25T19:03:27+00:00",
+  "fecha_datos": "2026-12-28",
+  "ultima_ingesta": "2026-12-28T23:38:56+00:00",
   "proxima_programada": "2026-12-29T11:43:00+00:00",
   "problemas": [
     {
@@ -18,9 +18,9 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
       "estado": "ok",
-      "ultima": "2026-12-25T19:02:14Z",
+      "ultima": "2026-12-28T21:41:02Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51833347328",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52391452319",
       "proxima": "2026-12-29T11:43:00+00:00",
       "detalle": null
     },
@@ -54,12 +54,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-28T23:00:08Z",
+      "ultima": "2026-12-28T23:29:54Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52404127387",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52408715402",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-28T23:30:29+00:00"
+  "generado": "2026-12-28T23:41:08+00:00"
 }
