@@ -3,7 +3,7 @@
   "estado": "aviso",
   "fecha_datos": "2026-12-25",
   "ultima_ingesta": "2026-12-25T19:03:27+00:00",
-  "proxima_programada": "2026-12-28T11:43:00+00:00",
+  "proxima_programada": "2026-12-29T11:43:00+00:00",
   "problemas": [
     {
       "nivel": "aviso",
@@ -21,7 +21,7 @@
       "ultima": "2026-12-25T19:02:14Z",
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/51833347328",
-      "proxima": "2026-12-28T11:43:00+00:00",
+      "proxima": "2026-12-29T11:43:00+00:00",
       "detalle": null
     },
     {
@@ -54,12 +54,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-27T23:12:42Z",
+      "ultima": "2026-12-28T03:13:05Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52186392708",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52215173368",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-28T03:13:57+00:00"
+  "generado": "2026-12-28T12:19:55+00:00"
 }
