@@ -3,8 +3,12 @@
   "estado": "aviso",
   "fecha_datos": "2026-12-28",
   "ultima_ingesta": "2026-12-28T23:38:56+00:00",
-  "proxima_programada": "2026-12-29T11:43:00+00:00",
+  "proxima_programada": "2026-12-30T11:43:00+00:00",
   "problemas": [
+    {
+      "nivel": "aviso",
+      "texto": "La corrida programada de la ingesta del 29/12 08:43 no arrancó: GitHub la lleva atrasada 2 h. El guardián la dispara a mano."
+    },
     {
       "nivel": "aviso",
       "texto": "Enlace roto en la app (404): https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
@@ -21,8 +25,8 @@
       "ultima": "2026-12-29T00:41:49Z",
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52418985058",
-      "proxima": "2026-12-29T11:43:00+00:00",
-      "detalle": null
+      "proxima": "2026-12-30T11:43:00+00:00",
+      "detalle": "La corrida programada de la ingesta del 29/12 08:43 no arrancó: GitHub la lleva atrasada 2 h. El guardián la dispara a mano."
     },
     {
       "id": "compras_nacion",
@@ -33,7 +37,7 @@
       "ultima": "2026-12-29T01:18:04Z",
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52423971299",
-      "proxima": "2026-12-29T12:47:00+00:00",
+      "proxima": "2026-12-30T12:47:00+00:00",
       "detalle": null
     },
     {
@@ -45,7 +49,7 @@
       "ultima": "2026-12-29T02:31:31Z",
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52433738389",
-      "proxima": "2026-12-29T13:37:00+00:00",
+      "proxima": "2026-12-30T13:37:00+00:00",
       "detalle": null
     },
     {
@@ -54,12 +58,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-29T01:18:18Z",
+      "ultima": "2026-12-29T04:53:18Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52424004107",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52452120802",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-29T04:53:48+00:00"
+  "generado": "2026-12-29T13:54:29+00:00"
 }
