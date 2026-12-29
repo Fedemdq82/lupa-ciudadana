@@ -4,7 +4,7 @@
  "anio": 2026,
  "fuente": "https://www.boletinoficial.gob.ar/seccion/tercera",
  "desde": "2026-11-02",
- "buscado": "2026-12-28",
+ "buscado": "2026-12-29",
  "pareto": 0.8,
  "total_ars": 4486437709.18,
  "por_rubro": [
@@ -1534,6 +1534,30 @@
    "objeto": "Sin descripción en el aviso",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422888/20261228",
    "fecha_boletin": "28/12/2026"
+  },
+  {
+   "id": "bo3-2422974",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL ADUANERA CENTRAL",
+   "procedimiento": "Licitación Pública 37/26",
+   "objeto": "Adquisición de discos, UPS y Servidor NAS para las distintas áreas de la Dirección Regional Aduanera Central",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422974/20261229",
+   "fecha_boletin": "29/12/2026"
+  },
+  {
+   "id": "bo3-2422975",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL ADUANERA CENTRAL",
+   "procedimiento": "Contrataciones Varias",
+   "objeto": "Servicio profesional de Higiene y Seguridad en el trabajo para la División Aduana La Rioja por un período de 12 meses",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422975/20261229",
+   "fecha_boletin": "29/12/2026"
+  },
+  {
+   "id": "bo3-2422977",
+   "organismo": "ADMINISTRACIÓN NACIONAL DE LA SEGURIDAD SOCIAL",
+   "procedimiento": "Licitación Pública PROCESO COMPR.AR N° 63-0013-LPU26",
+   "objeto": "Adquisición de insumos de ferretería y para instalaciones sanitarias",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422977/20261229",
+   "fecha_boletin": "29/12/2026"
   }
  ]
 }
