@@ -1,0 +1,42 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352487",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352487/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+  "sumario_oficial": "",
+  "texto": "SINTESIS: RESOL-2026-550-APN-SSN#MEC Fecha: 28/12/2026\nVisto el EX-2026-35288924-APN-GA#SSN...Y CONSIDERANDO... EL SUPERINTENDENTE DE SEGUROS DE LA NACIÓN RESUELVE: Establecer que la Sra. María Valeria CERVINI (DNI 22.472.038), se encuentra impedida en orden al ejercicio de cargos en los Órganos de Administración, de Fiscalización y/o de la Alta Gerencia de Entidades Aseguradoras y Reaseguradoras, por encontrarse incursa en la causal prevista en el inciso d) del apartado 2.1. del Anexo al punto 9.1.3. del Reglamento General de la Actividad Aseguradora (t.o. Resolución SSN N° 38.708 de fecha 6 de noviembre de 2014).\nFdo. Guillermo PLATE – Superintendente de Seguros de la Nación.\nNOTA: La versión completa de la presente Resolución puede ser consultada en https://kronos.ssn.gob.ar/ o personalmente en Avda. Julio A. Roca 721 de esta Ciudad de Buenos Aires.\nRamon Luis Conde, a cargo de Despacho, Gerencia Administrativa.\ne. 29/12/2026 N° 97825/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352487",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:39+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352487.html.gz",
+    "sha256": "5ccb9951b4f27f42090f6ae18706eec7bb2f52fe8fe6c71cff8b006538e34d5c",
+    "bytes": 52845
+  },
+  "texto_sha256": "26fe2aac72953bb438c2dd6221c91f3257f4374886ec7ccbd53a2c0bd625d3a1",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Aviso Oficial (SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN): Establecer que la Sra. María Valeria CERVINI (DNI 22.472.038), se encuentra impedida en orden al ejercicio de cargos en los Órganos de Administración, de Fisca…"
+  }
+}

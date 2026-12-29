@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "377-PE-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Remite respuesta en relación con lo dispuesto por el art. 2° de la resolución n° 2/2026, de la comisión bicameral de reforma del estado y seguimiento de las privatizaciones, y a los fines de poner en conocimiento la respuesta enviada por el ministerio de economía.",
+  "fecha": "2026-12-23",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/377.26/PE/RP",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 377-PE-2026 (RP)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "JEFATURA DE GABINETE: REMITE RESPUESTA EN RELACIÓN CON LO DISPUESTO POR EL ART. 2° DE LA RESOLUCIÓN N° 2/2026, DE LA COMISIÓN BICAMERAL DE REFORMA DEL ESTADO Y SEGUIMIENTO DE LAS PRIVATIZACIONES, Y A LOS FINES DE PONER EN CONOCIMIENTO LA RESPUESTA ENVIADA POR EL MINISTERIO DE ECONOMÍA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "377-PE-2026",
+    "tipo_proyecto": "RP",
+    "autor": "JEFATURA DE GABINETE",
+    "exp_hcd": null
+  },
+  "id": "senado--377-pe-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:58+00:00",
+  "estado": "descargado"
+}

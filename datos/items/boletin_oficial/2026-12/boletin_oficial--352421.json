@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352421",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1539/2026",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352421/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1539/2026",
+  "organismo": "",
+  "sumario_oficial": "DECTO-2026-1539-APN-PTE - Promúlgase la Ley Nº 27.830.",
+  "texto": "Ciudad de Buenos Aires, 28/12/2026\nEn uso de las facultades conferidas por el artículo 78 de la CONSTITUCIÓN NACIONAL, promúlgase la Ley Nº 27.830 (IF-2026-118731469-APN-DSGA#SLYT) con Anexos (IF-2026-118733447-APN-DSGA#SLYT) y (IF-2026-118734621-APN-DSGA#SLYT), sancionada por el H. CONGRESO DE LA NACIÓN en su sesión del día 19 de noviembre de 2026.\nDese para su publicación a la Dirección Nacional del Registro Oficial, gírese copia al H. CONGRESO DE LA NACIÓN y comuníquese al MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO. Cumplido, archívese.\nMILEI - Diego César Santilli - Pablo Quirno Magrane\ne. 29/12/2026 N° 98001/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1539-2026",
+    "rubro": "LEYES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352421",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:31:33+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352421.html.gz",
+    "sha256": "d738587eb1607b8a244ce90e49a5b71e6683a41f5b62732f33737175ef1a37a4",
+    "bytes": 52457
+  },
+  "texto_sha256": "6f5c69eedf48198e0524f73fdc340e1a1899236b2582beacb0312337cbf7c7b9",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: leyes",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Decreto 1539/2026: Promúlgase la Ley Nº 27.830."
+  }
+}

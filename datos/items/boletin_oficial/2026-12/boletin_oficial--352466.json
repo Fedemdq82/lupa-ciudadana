@@ -1,0 +1,45 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352466",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 116/2026 - REGISTRO NACIONAL DE TRABAJADORES RURALES Y EMPLEADORES",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352466/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 116/2026",
+  "organismo": "REGISTRO NACIONAL DE TRABAJADORES RURALES Y EMPLEADORES",
+  "sumario_oficial": "",
+  "texto": "Ciudad de Buenos Aires, 18/12/2026\nVISTO:\nLa Ley Nº 25.191 y su Decreto Reglamentario Nº 453/01 de fecha 24 de abril del 2001, la Resolución RENATRE N° 63/19, la Resolución RENATRE N° 6/22, la Resolución RENATRE N° 1/26 (B.O. 06/01/2026), el Acta de Directorio N° 164 de fecha 20 de agosto de 2026 y el Expediente Administrativo RENATRE N° EX-2026-25544-M-D;\nCONSIDERANDO QUE:\nLa Ley Nº 25.191 dispuso la creación del REGISTRO NACIONAL DE TRABAJADORES RURALES Y EMPLEADORES —RENATRE— como ente autárquico de derecho público no estatal.\nMediante Resolución RENATRE N° 01/2026 (B.O. 06/01/2026) se designó al Sr. Abel Francisco Guerrieri (DNI N° 10.668.726) como Presidente del REGISTRO NACIONAL DE TRABAJADORES RURALES Y EMPLEADORES (RENATRE) por el periodo comprendido entre el 01.01.2026 al 31.12.2026.\nPor Resolución RENATRE N° 63 de fecha 5 de abril de 2019 se aprobaron los modelos de certificados de deuda en concepto de contribución -C-, prevista por el artículo 14 de la Ley N° 25.191, en concepto de multa -M- conforme art. 15 de la Ley 25.191 y en concepto de contribución del art. 14 de la Ley 25.191 determinada de oficio -DOF C-.\nAsimismo, por Resolución RENATRE N° 6 de fecha 11 de enero de 2022 se aprobó e incorporó, como Anexo de la Resolución RENATRE N° 63/2019, el modelo de certificado de deuda por convenio de pago caído -PFP-.\nEl Cuerpo Directivo en su reunión de fecha 20 de agosto de 2026, Acta N° 164, tomó conocimiento del rediseño y optimización de los modelos de certificados de deuda elaborados por el Departamento de Recaudación, Contabilidad y Finanzas y aprobó el modelo de certificado de deuda en concepto de contribución -C-; el modelo de certificado de deuda en concepto de multa -M-; el modelo de certificado de deuda en concepto de contribución del art. 14 de la Ley 25.191 determinada de oficio -DOF C-; y el modelo de certificado de deuda en concepto de convenio de pago caído -PFP-.\nLa presente se dicta en virtud de las atribuciones conferidas por los artículos 8° y 12° de la Ley N° 25.191.\nLa Gerencia General, la Subgerencia, el Departamento de Recaudación, Contabilidad y Finanzas y el Departamento de Asuntos Jurídicos del Registro han tomado la intervención que les compete.\nPor ello,\nEL DIRECTORIO DEL REGISTRO NACIONAL DE TRABAJADORES RURALES Y EMPLEADORES (RENATRE)\nRESUELVE:\nARTÍCULO 1º.- Deróganse las Resoluciones RENATRE N° 63/2019 y 6/2022.\nARTÍCULO 2°.- Apruébase el modelo de certificado de deuda en concepto de contribución -C-, prevista en el artículo 14 de la Ley 25.191; el modelo de certificado de deuda en concepto de multa -M- prevista en el artículo 15 de la Ley 25.191; el modelo de certificado de deuda en concepto de contribución del art. 14 de la Ley 25.191 determinada de oficio -DOF C-; y el modelo de certificado de deuda en concepto de convenio de pago caído -PFP-.\nARTÍCULO 3°.- Incorpórase como Anexos I, II, III y IV los modelos de certificado de deuda aprobados en el artículo 2° de la presente Resolución.\nARTÍCULO 4°.- Regístrese en el Registro de Resoluciones del RENATRE. Comuníquese. Publíquese. Dese a la Dirección Nacional del Registro Oficial y archívese.\nAbel F. Guerrieri - Carolina Llanos\nNOTA: El/los Anexo/s que integra/n este(a) Resolución se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 29/12/2026 N° 97668/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-116-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352466",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:18+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352466.html.gz",
+    "sha256": "3920026abca777ba8cdbbb13921788d47dd860a351ff7d9599996b69ee290ee3",
+    "bytes": 59832
+  },
+  "texto_sha256": "faf1bde78c36853244f3489bce3e54197b85c243c9c1a8e2b0beaffc012a9d72",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Deroga una norma",
+    "regla": "derogase|deroganse|derogar\\b",
+    "puntaje": 2,
+    "senales": [
+      "impuestos",
+      "derechos"
+    ],
+    "resumen": "Resolución 116/2026 (REGISTRO NACIONAL DE TRABAJADORES RURALES Y EMPLEADORES): Deróganse las Resoluciones RENATRE N° 63/2019 y 6/2022. ARTÍCULO 2°.- Apruébase el modelo de certificado de deuda en concepto de contribución -C-, prevista en…"
+  }
+}

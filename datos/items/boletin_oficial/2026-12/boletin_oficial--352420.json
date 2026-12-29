@@ -1,0 +1,42 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352420",
+  "tipo": "norma_vigente",
+  "titulo": "Ley 27830 - TRATADOS",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352420/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Ley 27830",
+  "organismo": "TRATADOS",
+  "sumario_oficial": "Aprobación.",
+  "texto": "El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de Ley:\nArtículo 1º- Apruébase el Tratado de Cooperación en Materia de Patentes (PCT), suscripto en Washington el 19 de junio de 1970, enmendado el 28 de septiembre de 1979 y modificado el 3 de febrero de 1984 y el 3 de octubre de 2001, con reserva del Capítulo II conforme se encuentra previsto en el artículo 64 1. a) del Tratado.\nArtículo 2º- Comuníquese al Poder Ejecutivo Nacional.\nDADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS DIECINUEVE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTISÉIS.\nREGISTRADA BAJO EL N° 27830\nVICTORIA VILLARRUEL - MARTIN ALEXIS MENEM - Agustín Wenceslao Giustinian - Adrián Francisco Pagán\nNOTA: El/los Anexo/s que integra/n este(a) Ley se publican en la edición web del BORA -www.boletinoficial.gob.ar-.\ne. 29/12/2026 N° 98000/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "LEYES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352420",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:31:32+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352420.html.gz",
+    "sha256": "0d5a4e404a7286fd1885833c2d687de6eb2d915e6aa59355c6ab5d1d90d07385",
+    "bytes": 55374
+  },
+  "texto_sha256": "ef5700adbc99610993d1f583632401ea15fc0d095379be7e12d73a686bf29e1b",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Ley o DNU: pasa siempre",
+    "regla": "rubro: leyes",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Ley 27830 (TRATADOS): Apruébase el Tratado de Cooperación en Materia de Patentes (PCT), suscripto en Washington el 19 de junio de 1970, enmendado el 28 de septiembre de 1979 y modif…"
+  }
+}

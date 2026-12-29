@@ -1,0 +1,42 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352484",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352484/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+  "sumario_oficial": "",
+  "texto": "SINTESIS: RESOL-2026-553-APN-SSN#MEC Fecha: 28/12/2026\nVisto el EX-2026-35187260-APN-GA#SSN ...Y CONSIDERANDO... EL SUPERINTENDENTE DE SEGUROS DE LA NACIÓN RESUELVE: Establecer que el Sr. Gonzalo Martín CAMPICI (DNI 24.216.253), se encuentra impedido para ser accionista de entidades aseguradoras y reaseguradoras, por encontrarse incurso en la causal de impedimentos prevista en el punto 7.1.2.1. del Reglamento General de la Actividad Aseguradora (t.o. Resolución SSN N° 38.708 de fecha 6 de noviembre de 2014).\nFdo. Guillermo PLATE – Superintendente de Seguros de la Nación.\nNOTA: La versión completa de la presente Resolución puede ser consultada en https://kronos.ssn.gob.ar/ o personalmente en Avda. Julio A. Roca 721 de esta Ciudad de Buenos Aires.\nRamon Luis Conde, a cargo de Despacho, Gerencia Administrativa.\ne. 29/12/2026 N° 97806/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352484",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:36+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352484.html.gz",
+    "sha256": "8f508ff328e4aa803dc89317a2759b0a7935c6c6bf2a79e4554d2cf79e233a9a",
+    "bytes": 52733
+  },
+  "texto_sha256": "ab1f6b1f8c217ac78de86bea0168652217c3119634f3cfb72ba2309f8d97716e",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Aviso Oficial (SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN): Establecer que el Sr. Gonzalo Martín CAMPICI (DNI 24.216.253), se encuentra impedido para ser accionista de entidades aseguradoras y reaseguradoras, por encont…"
+  }
+}

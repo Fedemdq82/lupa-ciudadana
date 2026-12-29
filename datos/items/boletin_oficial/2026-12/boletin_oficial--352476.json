@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352476",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352476/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA",
+  "sumario_oficial": "",
+  "texto": "En el Sumario Contencioso 079-SC-95-2024/0, que tramita por ante esta División, se ha dispuesto notificar la Resolución Definitiva por la presunta comisión de la infracción prevista artículo 970 ap. 1 del C.A., en el cual se intima a la persona LABARCA VELIZ, CLAUDIO ERNESTO, DNI Nro. 94.999.599, para que en el plazo de quince (15) días notificada la presente, proceda a hacer efectiva la multa mínima impuesta, suma que asciende $1.309.383,92 (PESOS UN MILLON TRESCIENTOS NUEVE MIL CON TRESCIENTOS OCHENTA Y TRES CON NOVENTA Y DOS CENTAVOS), como así también, al pago de los tributos que gravan la importación de la mercadería obrante en autos, por considerarse la misma como importada a consumo, y cuyo monto asciende a un total de USD$8.216,00 (DOLARES ESTADOUNIDENSES OCHO MIL DOSCIENTOS DIECISEIS), los cuales se calcularán de oficio, bajo apercibimiento de lo dispuesto en los artículos 794, 924, 925, 1122 ss. y cc. del Codigo Aduanero. Asimismo, Condenar a la persona LABARCA VELIZ, CLAUDIO ERNESTO, DNI Nro. 94.999.599, por la comisión de la infracción prevista y reprimida por en el art. 970 ap. 2 del C.A., con el COMISO del vehículo Marca CHEVROLET, Modelo TrailBlazer, Tipo Station Wagon, Dominio colocado XA3134, Chasis N°IGNET16SX32143159, Origen: República de Chile. Hacer saber que, contra el presente podrá interponer, en forma optativa y excluyente, recurso de apelación ante el Tribunal Fiscal de la Nación o en su defecto, demanda contenciosa ante el Juzgado Federal de La Rioja, conforme lo descripto por el art. 1132 y s.s. C.A., en el plazo de quince (15) días de notificado la presente.\nFDO.: Viñas, José Antonio. – Administrador División Aduana La Rioja. Int.: Abog. Moya Pablo Gabriel - Jefe (I) Oficina Sumarios.\nJose Antonio Viñas, Administrador de Aduana.\ne. 29/12/2026 N° 97611/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352476",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:28+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352476.html.gz",
+    "sha256": "0d33eed505da98205cd80413a9eb3bd231b817f9da9e6320acf6d511443f1dff",
+    "bytes": 53859
+  },
+  "texto_sha256": "9078ea4879bd2b2ff44126049b78f63b913b0e3d2c4aac0c29afe86243e75b73",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA): y s.s. C.A., en el plazo de quince (15) días de notificado la presente.",
+    "fecha": "2026-12-29T20:33:25+00:00"
+  }
+}

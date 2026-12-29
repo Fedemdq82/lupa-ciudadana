@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352479",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352479/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA",
+  "sumario_oficial": "",
+  "texto": "En los Sumarios Contenciosos de referencia, que se tramitan por ante esta División, se ha resuelto notificar la Resolución Extintiva por la presunta comisión de las infracciones previstas en los artículos 987 y 995 del C.A., en los cuales se le hacer saber que, contra el presente podrá interponer, en forma optativa y excluyente, recurso de apelación ante el Tribunal Fiscal de la Nación o en su defecto, demanda contenciosa ante el Juzgado Federal de La Rioja, conforme lo descripto por el art. 1132 y s.s. C.A., en el plazo de quince (15) días de notificado la presente.\nSUM. 079-SC-\nART\nCausante/ I.D. N°\nResolución Nº\n154-2018/9\n987\nMAMANI QUINAYA JOSE RUBEN/39.082.009\n2025-209-E-ARCA-ADLARI#SDGOAI\n116-2024/8\n987\nVILLAFAÑE DIEGO EMMANUEL/35.303.291\n2025-152-E-ARCA-ADLARI#SDGOAI\n95-2024/2\n987\nGALALRDO EDUARDO ESTEBAN/20.393.050\n2025-35-E-AFIP-ADLARI#SDGOAI\n124-2024/K\n987\nLOZA MARIA MARIBEL/41.045.850\n2025-1-E-AFIP-ADLARI#SDGOAI\n62-2025/6\n987\nCONDO MIRANDA ISIDORA/92.540.600\n2026-236-E-ARCA-ADLARI#SDGOAI\n19-2026/0\n987\nMIRANDA ALEX FIDEL/46.508.597\n2026-238-E-ARCA-ADLARI#SDGOAI\n20-2026/5\n987\nMOLINA CHUMACERO MARTIN/95.481.206\n2026-240-E-ARCA-ADLARI#SDGOAI\nFDO: Viñas, José Antonio. – Administrador División Aduana La Rioja. Int: Abog. Moya Pablo Gabriel- Jefe (I) Oficina Sumarios.\nJose Antonio Viñas, Administrador de Aduana.\ne. 29/12/2026 N° 97625/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352479",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:31+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352479.html.gz",
+    "sha256": "88829ee854b1d2b68d59af85610fb5165885d7ac1429fcd819229ff9f0ae7b54",
+    "bytes": 53826
+  },
+  "texto_sha256": "2026d3b1db521f54130a9c37f55e15bf1b7c9a5b44b2bdf14546bd00e2f53e47",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA): y s.s. C.A., en el plazo de quince (15) días de notificado la presente.",
+    "fecha": "2026-12-29T20:33:25+00:00"
+  }
+}

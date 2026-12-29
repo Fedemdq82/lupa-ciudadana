@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "379-PE-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Remite nota por la cual se acompaña copia de la decisión administrativa n° 31/26 que modifico el presupuesto de la administración pública nacional para el ejercicio 2026, en virtud de lo dispuesto en el art. 37 de la ley 24.156 - administración financiera y de los sistema",
+  "fecha": "2026-12-29",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/379.26/PE/CE",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 379-PE-2026 (CE)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "JEFATURA DE GABINETE: REMITE NOTA POR LA CUAL SE ACOMPAÑA COPIA DE LA DECISIÓN ADMINISTRATIVA N° 31/26 QUE MODIFICO EL PRESUPUESTO DE LA ADMINISTRACIÓN PÚBLICA NACIONAL PARA EL EJERCICIO 2026, EN VIRTUD DE LO DISPUESTO EN EL ART. 37 DE LA LEY 24.156 - ADMINISTRACIÓN FINANCIERA Y DE LOS SISTEMA",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "379-PE-2026",
+    "tipo_proyecto": "CE",
+    "autor": "JEFATURA DE GABINETE",
+    "exp_hcd": null
+  },
+  "id": "senado--379-pe-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:58+00:00",
+  "estado": "descargado"
+}

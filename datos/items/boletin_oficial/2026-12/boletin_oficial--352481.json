@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352481",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352481/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE",
+  "sumario_oficial": "",
+  "texto": "Desde el Expediente Electrónico GDE Nº EX-2026-02976195-ARCA-ADRIOG#SDGOAI (SUCOA N.º 049-SC-87-2026/2), caratulada “Tania Yulisa GIMENEZ s/psta. inf. art. 991 del C.A.“, se hace saber a Tania Yulisa GIMENEZ, CUIL N.º 23-45134583-4, ...”RIO GRANDE, 29 OCTUBRE 2026 VISTO... CÓRRASE VISTA a Tania Yulisa GIMENEZ, CUIL N.º 23-45134583-4, por considerarla presunta responsable de la infracción prevista y penada por el art. 991 del Código Aduanero, al pago de PESOS UN MILLON CIEN MIL CIENTO SESENTA ($ 1.100.160,00), importe consistente en el valor en plaza de la mercadería involucrada, conforme lo tipificado en el art. 991 del Código Aduanero, como pago voluntario del mínimo de la multa que eventualmente le correspondiere, a fin de que dentro del plazo de (10) diez dias habiles de notificada la presente ejerza su derecho a defensa, ofrezca las pruebas que tiene en su poder y agregue la documental, o indique el lugar o la persona en cuyo poder se encontrare”. Firmado y sellado: SUAREZ MARCELO RUBEN Administrador Aduana Río Grande. Queda Ud. debidamente notificada.\nMarcelo Ruben Suarez, Administrador de Aduana.\ne. 29/12/2026 N° 97738/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352481",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:34+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352481.html.gz",
+    "sha256": "6fe317d92a01e7569f42fa0fc788fe65c523e7e23c8cffa7ea7e473bbb41b7b9",
+    "bytes": 53203
+  },
+  "texto_sha256": "5ee6e2d07ee10f75d5da7afa4caf284318fecf8dd32938518fe8de5f966ad7fe",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE): Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE",
+    "fecha": "2026-12-29T20:33:25+00:00"
+  }
+}

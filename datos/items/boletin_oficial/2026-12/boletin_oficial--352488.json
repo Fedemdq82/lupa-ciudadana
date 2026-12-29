@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352488",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352488/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+  "sumario_oficial": "",
+  "texto": "SINTESIS: RESOL-2026-544-APN-SSN#MEC Fecha: 28/12/2026\nVisto el EX-2026-57022087-APN-GAYR#SSN ...Y CONSIDERANDO... EL SUPERINTENDENTE DE SEGUROS DE LA NACIÓN RESUELVE: Inscribir en el Registro de Sociedades de Productores de Seguros, para ejercer la actividad de intermediación en seguros, en el Territorio Nacional y en todas las ramas del seguro a SAFECORP SOCIEDAD DE PRODUCTORES ASESORES DE SEGUROS S.R.L. (CUIT 30-71939590-9).\nFdo. Guillermo PLATE – Superintendente de Seguros de la Nación.\nNOTA: La versión completa de la presente Resolución puede ser consultada en https://kronos.ssn.gob.ar/ o personalmente en Avda. Julio A. Roca 721 de esta Ciudad de Buenos Aires.\nRamon Luis Conde, a cargo de Despacho, Gerencia Administrativa.\ne. 29/12/2026 N° 97826/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352488",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:41+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352488.html.gz",
+    "sha256": "630cd450ea9d985f3c18da765b79acdfc00ac7a516513b1cf08e712730f74578",
+    "bytes": 52649
+  },
+  "texto_sha256": "ee9e807450ab2f947bb0f126b0e217606e580d04878b163c0525a1a0de0ee0de",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN): Inscribir en el Registro de Sociedades de Productores de Seguros, para ejercer la actividad de intermediación en seguros, en el Territorio Nacional y en todas…",
+    "fecha": "2026-12-29T20:33:25+00:00"
+  }
+}

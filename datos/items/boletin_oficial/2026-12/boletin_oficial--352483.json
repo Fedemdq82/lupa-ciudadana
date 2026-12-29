@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352483",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352483/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "",
+  "texto": "En cumplimiento del Art. 32 del Decreto Nº 2183/91, se comunica a terceros interesados la solicitud de inscripción en el Registro Nacional de la Propiedad de Cultivares, de la creación fitogenética de Canola (Brassica napus L.) de nombre JUANA INTA obtenida por el INSTITUTO NACIONAL DE TECNOLOGÍA AGROPECUARIA.\nSolicitante: INSTITUTO NACIONAL DE TECNOLOGÍA AGROPECUARIA\nRepresentante legal: MARCELO DANIEL LABARTA\nIng. Agr. Patrocinante: LUCRECIA CRISTINA GIECO\nFundamentación de novedad: JUANA INTA es una variedad de canola primaveral, que se diferencia de las variedades NUVETTE 2286 y DELFINA INTA en las siguientes características:\nCarácter del descriptor\nJUANA INTA\nNUVETTE 2286\nDELFINA INTA\nLargo de hoja\nLarga (40,40 cm; a)\nLarga (39,10 cm; a)\nMediana (17,27cm; b)\nCerosidad de la hoja\nPresente\nAusente\nAusente\nÉpoca de floración\nTardía (115,33 días; a)\nMedia (94,00 días; b)\nTemprana (81,67 días; c)\nLargo de la silicua\nLarga (64,13 mm; a)\nMediana (45,93 mm; b)\nLarga (62,53 mm; a)\nLargo de cotiledón\nLargo (9,64 mm; a)\nCorto (6,27mm; b)\nCorto (6,02 mm; c)\nLetras diferentes indican diferencias significativas (p < 0,05). Datos obtenidos en Oro Verde, Paraná, Entre Ríos - campaña 2025.\nFecha de verificación de estabilidad: 12/11/2017\nSe recibirán las impugnaciones que se presenten dentro de los TREINTA (30) días de aparecido este aviso.\nMariano Alejandro Mangieri, a cargo de Despacho, Dirección Nacional de Registro de Variedades.\ne. 29/12/2026 N° 97838/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352483",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:35+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352483.html.gz",
+    "sha256": "ee01904397f86087dd221faa08cbe4d7e7289688f9fabb4269ea47a782871f3d",
+    "bytes": 53656
+  },
+  "texto_sha256": "a718a4e3eaacb357ed2b10b203c54dcafd0f31ad762131bd64775ca67a5a6142",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE SEMILLAS): Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+    "fecha": "2026-12-29T20:33:25+00:00"
+  }
+}

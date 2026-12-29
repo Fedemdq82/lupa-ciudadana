@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647105",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 602 (DFFSyS ) del 22/12/2026",
+  "fecha": "2026-12-29",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647105/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 602",
+  "organismo": "DFFSyS ",
+  "sumario_oficial": "DIRECCION DE FLORA, FAUNA SILVESTRE Y SUELOS.  RESOLUCIÓN  N° 602/(DFFSyS), del 22/12/2026. EXPEDIENTE N° 2855/330-A-2026\r\nVISTO la Resolución 595/(DFFSyS) del 21/12/2026; y\r\nCONSIDERANDO:\r\nQue por el citado instrumento se habilitó la práctica de pesca deportiva sobre todas las especies ictícolas en el Dique Celestino Gelsi, el Dique La Angostura y el Dique El Frontal, a partir del viernes 25/12/2026;\r\nQue debido a circunstancia propias del dique El Frontal, se considera necesario mantener la veda, por lo que su levantamiento deberá realizarse a partir de 11/01/2027; \r\nQue es necesario emitir el acto administrativo a fin de modificar el Artículo 1º de la Resolución 595/(DFFSyS) del 21/12/2026;\r\nQue la Ley Provincial N° 6.292 otorga las facultades para emitir la norma correspondiente;\r\nPor ello;\r\n\r\nEL DIRECTOR DE FORA, FAUNA SILVESTRE Y SUELOS\r\nRESUELVE:\r\n\r\nARTÍCULO 1º.- Rectificar el Artículo 1° de la Resolución Nº 595/(DFFSyS) de fecha 21/12/2026, el que quedará redactado de la siguie",
+  "texto": "RESOLUCIONES N° 602 (DFFSyS ) del 22/12/2026\nBoletin n°: 31.351 - Aviso n°: 276.680 - Fecha Boletín: 29/12/2026\nDIRECCION DE FLORA, FAUNA SILVESTRE Y SUELOS.  RESOLUCIÓN  N° 602/(DFFSyS), del 22/12/2026. EXPEDIENTE N° 2855/330-A-2026\r\nVISTO la Resolución 595/(DFFSyS) del 21/12/2026; y\r\nCONSIDERANDO:\r\nQue por el citado instrumento se habilitó la práctica de pesca deportiva sobre todas las especies ictícolas en el Dique Celestino Gelsi, el Dique La Angostura y el Dique El Frontal, a partir del viernes 25/12/2026;\r\nQue debido a circunstancia propias del dique El Frontal, se considera necesario mantener la veda, por lo que su levantamiento deberá realizarse a partir de 11/01/2027; \r\nQue es necesario emitir el acto administrativo a fin de modificar el Artículo 1º de la Resolución 595/(DFFSyS) del 21/12/2026;\r\nQue la Ley Provincial N° 6.292 otorga las facultades para emitir la norma correspondiente;\r\nPor ello;\r\n\r\nEL DIRECTOR DE FORA, FAUNA SILVESTRE Y SUELOS\r\nRESUELVE:\r\n\r\nARTÍCULO 1º.- Rectificar el Artículo 1° de la Resolución Nº 595/(DFFSyS) de fecha 21/12/2026, el que quedará redactado de la siguiente manera: “ARTÍCULO 1°.- Habilitar la práctica de pesca deportiva sobre todas las especies ictícolas en el Dique Celestino Gelsi y el Dique La Angostura, a partir del día 25 de diciembre de 2026, y en el Dique El Frontal, a partir del día 11 de enero de 2027, manteniéndose vigente dicha habilitación hasta tanto se disponga lo contrario, en virtud de lo considerado precedentemente”.\r\nARTÍCULO 2º. Mantener firme en todas sus partes restantes el Acto Administrativo Nº 595(DFFSyS) de fecha 21/12/2026, en virtud de lo considerado precedentemente. \r\nARTÍCULO 3º.- Notificar, comunicar, registrar y cumplido archivar.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647105/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-602-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31351,
+    "numero_aviso": 276680,
+    "edicion": "Número 31.351 del martes, 29 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647105",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-29T20:33:05+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--647105.html.gz",
+    "sha256": "19620eb7bc869a393b016521fed5f3311ed407eff98d6d936165a5ec6bc747eb",
+    "bytes": 6245
+  },
+  "texto_sha256": "ba4ca37d0ca92e752963009d187f220ba4a6f4f10cfcf920a0f0a933bf74006a",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Corrección de un error",
+    "regla": "rectificase|rectificanse|rectificar\\b|rectificacion",
+    "decidio": "reglas",
+    "resumen": "Resolución 602 (DFFSyS ): Rectificar el Artículo 1° de la Resolución Nº 595/(DFFSyS) de fecha 21/12/2026, el que quedará redactado de la siguiente manera: “ARTÍCULO 1°.- Habilitar la pr…",
+    "fecha": "2026-12-29T20:33:25+00:00"
+  }
+}

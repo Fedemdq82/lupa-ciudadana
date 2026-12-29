@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352470",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 457/2026 - INSTITUTO NACIONAL DE SEMILLAS",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352470/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 457/2026",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "RESOL-2026-457-APN-INASE#MEC",
+  "texto": "Ciudad de Buenos Aires, 24/08/2026\nVISTO el Expediente EX-2024-47517138--APN-DRV#INASE, y\nCONSIDERANDO\nQue el INSTITUTO NACIONAL DE TECNOLOGÍA AGROPECUARIA ha solicitado la inscripción de la creación fitogenética de festuca alta (Festuca arundinacea Schreb.) de denominación REAL INTA, en el Registro Nacional de Cultivares y en el Registro Nacional de la Propiedad de Cultivares, creados por los artículos 16 y 19 de la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247.\nQue la DIRECCIÓN NACIONAL DE REGISTRO DE VARIEDADES de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita de la SECRETARÍA DE AGRICULTURA, GANADERÍA y PESCA del MINISTERIO DE ECONOMÍA, ha informado que se han cumplido los requisitos exigidos por los artículos 17, 20 y 21 de la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, el artículo 6º del Convenio Internacional para la Protección de las Obtenciones Vegetales, aprobado por la Ley Nº 24.376 y los artículos 16, 18, 19, 20, 21, 26, 27, 29 y 31 del Decreto Nº 2.183 de fecha 21 de octubre de 1991, reglamentario de la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, para la inscripción en dichos registros y el otorgamiento del respectivo título de propiedad.\nQue la COMISIÓN NACIONAL DE SEMILLAS, creada por la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, en su reunión de fecha 9 de junio de 2026, según Acta Nº 534, ha tomado la intervención de su competencia.\nQue la Dirección de Asuntos Jurídicos de este INSTITUTO NACIONAL DE SEMILLAS, ha dictaminado al respecto.\nQue el suscripto es competente para dictar el presente acto, en virtud de lo establecido en los artículos 8° y 9º del Decreto Nº 2.817 de fecha 30 de diciembre de 1991, ratificado por la Ley Nº 25.845, y el Decreto Nº 684 de fecha 22 de septiembre de 2025.\nPor ello,\nEL PRESIDENTE DEL DIRECTORIO DEL INSTITUTO NACIONAL DE SEMILLAS\nRESUELVE:\nARTÍCULO 1º.- Ordénese la inscripción en el Registro Nacional de Cultivares y en el Registro Nacional de la Propiedad de Cultivares, de este INSTITUTO NACIONAL DE SEMILLAS, organismo descentralizado en la órbita de la SECRETARÍA DE AGRICULTURA, GANADERÍA y PESCA del MINISTERIO DE ECONOMÍA,creados por la Ley de Semillas y Creaciones Fitogenéticas Nº 20.247, de la creación fitogenética de festuca alta ( Festuca arundinacea Schreb.) de denominación REAL INTA, solicitada por el INSTITUTO NACIONAL DE TECNOLOGÍA AGROPECUARIA.\nARTÍCULO 2º.- Por la DIRECCIÓN NACIONAL DE REGISTRO DE VARIEDADES, expídase el respectivo título de propiedad, una vez cumplido el artículo 3°.\nARTÍCULO 3º.- Comuníquese, publíquese a cargo del interesado en la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMartin Famulari\ne. 29/12/2026 N° 97837/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-457-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352470",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:23+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352470.html.gz",
+    "sha256": "906d2410727fb7d5697e3f6730a7b3760a5d53db1a044b3658aea3e630ee559d",
+    "bytes": 55156
+  },
+  "texto_sha256": "c22e1d9aef2443b089a3cd293bb101f0c77384d03727cb693b0444b1aa37905a",
+  "estado": "duplicado",
+  "duplicado_de": "boletin_oficial--351888"
+}

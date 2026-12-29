@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352472",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición 99/2026 - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL OESTE",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352472/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición 99/2026",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL OESTE",
+  "sumario_oficial": "DI-2026-99-E-ARCA-DIROES#SDGOPIM",
+  "texto": "Caseros, Buenos Aires, 23/12/2026\nVISTO la NO-2026-04034938-ARCA-DVOFI1#SDGOPIM del 22 de diciembre de 2026 y;\nCONSIDERANDO:\nQue por las razones operativas invocadas por la jefatura de la División Fiscalización N° 1 (DI ROES), resulta necesario modificar el régimen de reemplazos establecido mediante la DI-2024-114-E-AFIP-DIROES#SDGOPIM del 20 de Diciembre de 2024, para casos de ausencia o impedimento de la jefatura de la División Fiscalización N° 1 de la Dirección Regional Oeste - ARCA - DGI.\nQue de acuerdo con las facultades delegadas por la Disposición DI-2026-50-E-ARCA-ARCA del 22 de abril de 2026 y a las atribuciones asignadas mediante las Disposiciones DI-2024-526-E-AFIP-SDGRHH del 04 de septiembre de 2024 y la DI-2025-87-E-ARCA-DGIMPO del 24 de Junio de 2025, procede a disponer en consecuencia.\nPor ello,\nEL JEFE DE LA DIVISIÓN FISCALIZACIÓN N° 2 (DI ROES) A CARGO\nDE LA DIRECCIÓN REGIONAL OESTE DE LA DIRECCIÓN GENERAL IMPOSITIVA\nDE LA AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO\nDISPONE:\nARTÍCULO 1°.- Modificar el Régimen de Reemplazos para los casos de ausencia o impedimento de la jefatura de la División Fiscalización N° 1 de la Dirección Regional Oeste - ARCA - DGI, el que quedará establecido de la siguiente forma:\nUNIDAD DE ESTRUCTURA\nREEMPLAZANTE (En el orden que se indica)\nDIV. FISCALIZACIÓN NRO. 1 (DI ROES)\n1° Reemplazo: Cont. Púb. VERA, Mónica Patricia - Legajo N° 36.002/13 - CUIL N°: 27-21888869-6 (*)\n2° Reemplazo: Cont. Púb. CORTESE, Federico - Legajo N° 41255/81 - CUIL N°: 20-28694822-8 (*)\n3° Reemplazo: Lic. RIVALDEZ, Gustavo Hernán - Legajo N° 41.006/12 - CUIL N°: 20-23256094-1 (*)\n(*) Corresponde al ejercicio de Juez Administrativo.\nARTÍCULO 2°.- Déjase sin efecto la DI-2024-114-E-AFIP-DIROES#SDGOPIM del 20 de Diciembre de 2024 y toda aquella Disposición anterior que nombrara reemplazos en la unidad de estructura aludida en el artículo precedente.\nARTÍCULO 3°.- Comuníquese, dese a la Dirección Nacional del Registro Oficial para su publicación, notifíquese y regístrese. Cumplido archívese\nHernan Diego Di Giacovo\ne. 29/12/2026 N° 97647/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-99-2026",
+    "rubro": "DISPOSICIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352472",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:24+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352472.html.gz",
+    "sha256": "f70851cd6f402f06314e196862cb068c00ac8839b30b0e955a35c1b5d8f8327a",
+    "bytes": 55020
+  },
+  "texto_sha256": "47e2e5b382c9a2a7e35d10b071fd4c5d32a905788f25e942d841cf52e7c395b5",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Modifica una norma",
+    "regla": "modificase la ley|modificase el (decreto|articulo)|modificanse|modificase\\b|modificar\\b",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Disposición 99/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL OESTE): Modificar el Régimen de Reemplazos para los casos de ausencia o impedimento de la jefatura de la División Fiscalización N° 1 de la Dirección Regional Oeste - A…"
+  }
+}

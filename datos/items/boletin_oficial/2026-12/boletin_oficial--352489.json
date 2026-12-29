@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352489",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352489/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+  "sumario_oficial": "",
+  "texto": "SINTESIS: RESOL-2026-545-APN-SSN#MEC Fecha: 28/12/2026\nVisto el EX-2026-109940024-APN-GAYR#SSN ...Y CONSIDERANDO... EL SUPERINTENDENTE DE SEGUROS DE LA NACIÓN RESUELVE: Inscribir en el Registro de Sociedades de Productores de Seguros, para ejercer la actividad de intermediación en seguros, en el Territorio Nacional y en todas las ramas del seguro a ORGANIZACIÓN GLINKA SOCIEDAD DE PRODUCTORES ASESORES DE SEGUROS S.R.L. (CUIT 30-71962481-9).\nFdo. Guillermo PLATE – Superintendente de Seguros de la Nación.\nNOTA: La versión completa de la presente Resolución puede ser consultada en https://kronos.ssn.gob.ar/ o personalmente en Avda. Julio A. Roca 721 de esta Ciudad de Buenos Aires.\nRamon Luis Conde, a cargo de Despacho, Gerencia Administrativa.\ne. 29/12/2026 N° 97827/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352489",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:42+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352489.html.gz",
+    "sha256": "42aa76dc6b92a736a07caa82c9c7c82960a595c8630750d95f99b953439a5ec9",
+    "bytes": 52661
+  },
+  "texto_sha256": "5794050a80b4d72179d5763920e4f24e1f7468a492f46c1d8e7f3f817363f389",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Inscripción en un registro",
+    "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN): Inscribir en el Registro de Sociedades de Productores de Seguros, para ejercer la actividad de intermediación en seguros, en el Territorio Nacional y en todas…",
+    "fecha": "2026-12-29T20:33:25+00:00"
+  }
+}

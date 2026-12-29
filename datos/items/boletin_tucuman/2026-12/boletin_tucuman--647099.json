@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647099",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 5063 (DGC) del 23/12/2026",
+  "fecha": "2026-12-29",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647099/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 5063",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 5063 (DGC) del 23/12/2026\nBoletin n°: 31.351 - Aviso n°: 276.676 - Fecha Boletín: 29/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647099/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-5063-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31351,
+    "numero_aviso": 276676,
+    "edicion": "Número 31.351 del martes, 29 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647099",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-29T20:33:02+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--647099.html.gz",
+    "sha256": "376e5c44e47b01f57855cbc9f9f5a008338abbc068deaf74b15895c03be1bbe6",
+    "bytes": 4657
+  },
+  "texto_sha256": "274f7054d11a382898c30cd1800cee4a730d57738e063451da3c10f3bed859a0",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "Sin texto para leer: la decide la IA con el título",
+    "regla": null,
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 5063 (DGC): DGC"
+  }
+}

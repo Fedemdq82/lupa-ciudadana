@@ -80,3 +80,8 @@ senado--374-pe-2026
 senado--372-pe-2026
 senado--30-cd-2026
 senado--2044-s-2026
+senado--379-pe-2026
+senado--378-pe-2026
+senado--377-pe-2026
+senado--376-pe-2026
+senado--375-pe-2026

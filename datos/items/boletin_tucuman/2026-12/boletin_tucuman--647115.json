@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647115",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3021/3 (SH) del 03/12/2026",
+  "fecha": "2026-12-29",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647115/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3021/3",
+  "organismo": "SH",
+  "sumario_oficial": "DECRETO N° 3.021/3 (SH), del 03/12/2026.- \r\nEXPEDIENTE N° 2167/860-N-2026.- \r\nVISTO el expediente de referencia mediante el cual el Ministerio de Obras, Infraestructura y Transporte Público gestiona incremento presupuestario para atender la ejecución de obras de dragado y encauce del Río Marapa en la zona de Lamadrid, y \r\nCONSIDERANDO: \r\nQue corresponde efectuar una adecuación de crédito presupuestaria para incrementar la Jurisdicción 16 SAF MOITP - DIR. ADM. MIN. DE OBRAS, INFRAESTRUCTURA Y TRANSPORTE PUBLICO por la suma de $1.000.000.000.- \r\nQue a tal fin, resulta necesario dictar la respectiva medida administrativa, teniendo en cuenta las disposiciones del Artículo 10° del Decreto N° 2751/3(S.H.)-2026 y conforme lo informado por la Dirección General de Presupuesto fs. 2 y Contaduría General de la Provincia a foja 4. \r\nPor ello, y atento al pronunciamiento legal de la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a foja 5, y en mérito al Dictamen Fiscal N° 219",
+  "texto": "DECRETO N° 3021/3 (SH) del 03/12/2026\nBoletin n°: 31.351 - Aviso n°: 276.689 - Fecha Boletín: 29/12/2026\nDECRETO N° 3.021/3 (SH), del 03/12/2026.- \r\nEXPEDIENTE N° 2167/860-N-2026.- \r\nVISTO el expediente de referencia mediante el cual el Ministerio de Obras, Infraestructura y Transporte Público gestiona incremento presupuestario para atender la ejecución de obras de dragado y encauce del Río Marapa en la zona de Lamadrid, y \r\nCONSIDERANDO: \r\nQue corresponde efectuar una adecuación de crédito presupuestaria para incrementar la Jurisdicción 16 SAF MOITP - DIR. ADM. MIN. DE OBRAS, INFRAESTRUCTURA Y TRANSPORTE PUBLICO por la suma de $1.000.000.000.- \r\nQue a tal fin, resulta necesario dictar la respectiva medida administrativa, teniendo en cuenta las disposiciones del Artículo 10° del Decreto N° 2751/3(S.H.)-2026 y conforme lo informado por la Dirección General de Presupuesto fs. 2 y Contaduría General de la Provincia a foja 4. \r\nPor ello, y atento al pronunciamiento legal de la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a foja 5, y en mérito al Dictamen Fiscal N° 2199 del 3 de diciembre de 2026, adjunto a foja 7, de estos actuados, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA DECRETA: \r\n\r\nARTICULO 1°.- Efectúase la siguiente adecuación de créditos presupuestarios: \r\n-Extráese de la Jurisdicción 50 -5AF OBLIGACIONES A CARGO DEL TESORO - Programa 93 - EROGACIONES VARIAS, Finalidad/Función 199, Subprograma 00, Proyecto 02 \"Plan Pre-Lluvia\", Obra 51 \"Obras a Distribuir Pre-Lluvia\" Partida Subparcial 422 \"Construcciones en Bienes de Dominio Público, la suma de PESOS MIL MILLONE ($1.000.000.000.-)., Financiamiento 10 \"Recursos Tesoro General de la Provincia\". \r\n-Increméntase en la Jurisdicción 16 - SAF MOITP - D.A. MIN OBRAS INF. TRANSP. PUB., Programa 14 - \"SEOP - Obras Hídricas\" , Finalidad/Función 37 Subprograma 00, Proyecto 01 \"Obras Hídricas Varias\", Obra N° 54 \"Emergencia Hídrica Ley 7875\", Partida Subparcial 322 \"Alquiler de Maquinaria y Equipo\", por la suma de PESOS MIL MILLONES ($ 1.000.000.000.-)- Financiamiento 10 - Recursos Tesoro General de Provincia. \r\nTodo ello del Presupuesto General 2026. \r\nARTICULO 2°.- El presente decreto será refrendado por el señor Ministro de Economía Producción y firmado por el señor Secretario de Estado de Hacienda . \r\nARTICULO 3°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647115/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3021-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31351,
+    "numero_aviso": 276689,
+    "edicion": "Número 31.351 del martes, 29 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647115",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-29T20:33:15+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--647115.html.gz",
+    "sha256": "ecb06f406ea6492b77bd1c69527b127d6824684367bc19202d3c8955eba757c5",
+    "bytes": 7066
+  },
+  "texto_sha256": "ed60bcd72b616df065ebc54ec673d20eebf08ff600a5c77769552171ba748b78",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 3021/3 (SH): Efectúase la siguiente adecuación de créditos presupuestarios: -Extráese de la Jurisdicción 50 -5AF OBLIGACIONES A CARGO DEL TESORO - Programa 93 - EROGACIONES…"
+  }
+}

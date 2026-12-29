@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352480",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352480/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE",
+  "sumario_oficial": "",
+  "texto": "Desde el Expediente Electrónico GDE Nº EX-2026-00838472-ARCA-ADRIOG#SDGOAI (SUCOA N.º 049-SC-50-2026/5), caratulada “Cristal Flavia Gabriela SANTANA y Ramón AMARILLA s/psta. inf. art. 970 ap. 1º del C.A.“, se hace saber a Cristal Flavia Gabriela SANTANA, DNI N.º 37.521.340 y Ramón AMARILLA, DNI N.º 29.934.392 ... “RIO GRANDE, 31 AGOSTO 2026 VISTO... CÓRRASE VISTA a Cristal Flavia Gabriela SANTANA, DNI N.º 37.521.340 y Ramón AMARILLA, DNI N.º 29.934.392, por considerarlos presuntos responsables de la infracción prevista y penada por el art. 970 ap. 1° del Código Aduanero, al pago de PESOS SEIS MILLONES CIENTO CINCUENTA MIL SETECIENTOS ONCE CON SESENTA Y DOS CENTAVOS ($ 6.150.711,62), importe consistente en el valor de los tributos del rodado involucrado, conforme lo tipificado en el art. 970 ap. 1º del Código Aduanero, como pago voluntario del mínimo de la multa que eventualmente les correspondiere, con más la suma de DÓLARES ESTADOUNIDENSES SEIS MIL NOVECIENTOS TREINTA Y OCHO CON VEINTE CENTAVOS (USD 6.938,20), en concepto de tributos a fin de que dentro del plazo de (10) diez dias habiles de notificada la presente ejerza su derecho a defensa, ofrezcan las pruebas que tiene en su poder y agreguen la documental, o indiquen el lugar o la persona en cuyo poder se encontrare”. Firmado y sellado: SUAREZ MARCELO RUBEN Administrador Aduana Río Grande. Quedan Uds. debidamente notificados.\nMarcelo Ruben Suarez, Administrador de Aduana.\ne. 29/12/2026 N° 97736/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352480",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:32+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352480.html.gz",
+    "sha256": "40bebb5b755c29588ea7c422623fb62c8a5298478b0efa8ae4e7b99bfe1423d0",
+    "bytes": 53543
+  },
+  "texto_sha256": "138c932c6f4eec6b3cb32d6f2fe8919c8288baf794fb45bf268e16c8a292dff7",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE): Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE",
+    "fecha": "2026-12-29T20:33:25+00:00"
+  }
+}

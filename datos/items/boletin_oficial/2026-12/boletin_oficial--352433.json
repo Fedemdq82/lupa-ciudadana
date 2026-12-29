@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352433",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1542/2026 - SECRETARÍA DE CULTURA",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352433/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1542/2026",
+  "organismo": "SECRETARÍA DE CULTURA",
+  "sumario_oficial": "DECTO-2026-1542-APN-PTE - Transfiérese agente.",
+  "texto": "Ciudad de Buenos Aires, 28/12/2026\nVISTO el Expediente N° EX-2026-02116175-APN-DGDYD#SC, la Ley N° 25.164 y los Decretos Nros. 1421 del 8 de agosto de 2002 y sus modificatorios y 2098 del 3 de diciembre de 2008, sus modificatorios y complementarios, y\nCONSIDERANDO:\nQue por el Expediente citado en el Visto tramita la transferencia de la agente Marina Celeste GAYO, quien revista en UN (1) cargo Nivel C, Grado 7, Agrupamiento General, Tramo Intermedio del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/08, de la planta permanente del INSTITUTO NACIONAL DEL TEATRO, organismo descentralizado actuante en el ámbito de la SECRETARÍA DE CULTURA de la PRESIDENCIA DE LA NACIÓN, a la planta permanente de la SECRETARÍA DE CULTURA de la PRESIDENCIA DE LA NACIÓN.\nQue dicha transferencia obedece a que la referida agente posee un perfil que responde a las necesidades propias de los objetivos asignados al organismo de destino.\nQue la presente medida no implica menoscabo moral ni económico para la agente mencionada, quien ha prestado conformidad a la transferencia.\nQue han tomado la intervención de sus competencias los servicios jurídicos permanentes de la jurisdicción y de la entidad involucradas.\nQue la presente medida se dicta en ejercicio de las atribuciones conferidas por los artículos 99, inciso 1 de la CONSTITUCIÓN NACIONAL y 15, inciso b) apartado IV del Anexo I al Decreto Nº 1421/02 y sus modificatorios.\nPor ello,\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1º.- Transfiérese, a partir del dictado de la presente medida, a la agente Marina Celeste GAYO (D.N.I. Nº 27.660.894), quien revista en UN (1) cargo Nivel C, Grado 7, Agrupamiento General, Tramo Intermedio del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/08, de la planta permanente del INSTITUTO NACIONAL DEL TEATRO, organismo descentralizado actuante en el ámbito de la SECRETARÍA DE CULTURA de la PRESIDENCIA DE LA NACIÓN, a la planta permanente de dicha Secretaría, con su respectivo cargo y nivel escalafonario.\nARTÍCULO 2°.- Establécese que la agente transferida por el artículo 1° del presente decreto mantendrá su actual Nivel, Grado, Agrupamiento y Tramo de revista alcanzados en su carrera administrativa.\nARTÍCULO 3°.- Establécese que hasta tanto se efectúen las adecuaciones presupuestarias correspondientes, la atención de la erogación emergente de la transferencia dispuesta por el artículo 1° de la presente medida se efectuará con cargo a los créditos presupuestarios de la Entidad 117 – INSTITUTO NACIONAL DEL TEATRO.\nARTÍCULO 4°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Diego César Santilli\ne. 29/12/2026 N° 97996/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1542-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352433",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:31:45+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352433.html.gz",
+    "sha256": "92515be3af11e577152840588435ede4ade4efcbe422e3c4f6906b9071a034f5",
+    "bytes": 53699
+  },
+  "texto_sha256": "1c40bcbdcb3b2c3607df0f8967994fb7797de71e84a9153915277d05ac17e9b1",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 1542/2026 (SECRETARÍA DE CULTURA): Transfiérese, a partir del dictado de la presente medida, a la agente Marina Celeste GAYO (D.N.I. Nº 27.660.894), quien revista en UN (1) cargo Nivel C, Grado…"
+  }
+}

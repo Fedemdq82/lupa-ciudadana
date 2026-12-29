@@ -1,0 +1,47 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647109",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3044/5 (MED) del 04/12/2026",
+  "fecha": "2026-12-29",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647109/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3044/5",
+  "organismo": "MED",
+  "sumario_oficial": "DECRETO N° 3.044/5 (MEd), del 04/12/2026.- \r\nVISTO que se hace necesario autorizar al señor Secretario de Estado de Gestión Administrativa del Ministerio de Educación, CPN Rodolfo Edgardo Bunader Valperga, a trasladarse, con destino a la Ciudad Autónoma de Buenos Aires el día 04 de diciembre, con retorno el día 09 de diciembre del corriente año, y \r\nCONSIDERANDO: \r\nQue el señor Secretario de Estado de Gestión Administrativa participará en la \"158° Asamblea del Consejo Federal de Educación\", que se llevará a cabo en la Ciudad Autónoma de Buenos Aires el día 09 de diciembre de 2026. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA DECRETA: \r\n\r\nARTICULO 1°.- Autorízase en mérito a lo expresado precedentemente al señor Secretario de Estado de Gestión Administrativa del Ministerio de Educación, CPN Rodolfo Edgardo Bunader Valperga (DNI N° 14.352.360), a trasladarse con destino a la Ciudad Autónoma de Buenos Aires, el día 04 de diciembre, con regreso a la Provincia de Tucumán el día 09 de dicie",
+  "texto": "DECRETO N° 3044/5 (MED) del 04/12/2026\nBoletin n°: 31.351 - Aviso n°: 276.684 - Fecha Boletín: 29/12/2026\nDECRETO N° 3.044/5 (MEd), del 04/12/2026.- \r\nVISTO que se hace necesario autorizar al señor Secretario de Estado de Gestión Administrativa del Ministerio de Educación, CPN Rodolfo Edgardo Bunader Valperga, a trasladarse, con destino a la Ciudad Autónoma de Buenos Aires el día 04 de diciembre, con retorno el día 09 de diciembre del corriente año, y \r\nCONSIDERANDO: \r\nQue el señor Secretario de Estado de Gestión Administrativa participará en la \"158° Asamblea del Consejo Federal de Educación\", que se llevará a cabo en la Ciudad Autónoma de Buenos Aires el día 09 de diciembre de 2026. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA DECRETA: \r\n\r\nARTICULO 1°.- Autorízase en mérito a lo expresado precedentemente al señor Secretario de Estado de Gestión Administrativa del Ministerio de Educación, CPN Rodolfo Edgardo Bunader Valperga (DNI N° 14.352.360), a trasladarse con destino a la Ciudad Autónoma de Buenos Aires, el día 04 de diciembre, con regreso a la Provincia de Tucumán el día 09 de diciembre del corriente año. \r\nARTICULO 2°.- Déjase establecido que los viáticos correspondientes al día 09 de diciembre del corriente año y el pasaje de regreso, serán cubiertos con fondos provinciales. \r\nARTICULO 3°.- Impútase el gasto resultante de lo establecido en el artículo 1° del presente Decreto a las partidas específicas con que al efecto cuenta la U. O. N° 329 - Denominación: Ministerio de Educación - del Presupuesto General Año 2.026. \r\nARTICULO 4°.- El presente Decreto será refrendado por la señora Ministra de Educación. \r\nARTICULO 5°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647109/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3044-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31351,
+    "numero_aviso": 276684,
+    "edicion": "Número 31.351 del martes, 29 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647109",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-29T20:33:10+00:00",
+  "original": {
+    "ruta": "originales/boletin_tucuman/2026-12/boletin_tucuman--647109.html.gz",
+    "sha256": "b7efebcd7e8237bd8eaee44a2ea75f4cc7228707e57bc7c6e07f9e1bb9ecd096",
+    "bytes": 6360
+  },
+  "texto_sha256": "a1146a2886e9b23773897734c36fb0815d80a164a5b186c46697f7660066a15a",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, servicios)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "servicios"
+    ],
+    "resumen": "Decreto 3044/5 (MED): Autorízase en mérito a lo expresado precedentemente al señor Secretario de Estado de Gestión Administrativa del Ministerio de Educación, CPN Rodolfo Edgardo Bu…"
+  }
+}

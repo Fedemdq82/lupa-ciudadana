@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352452",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 2263/2026 - MINISTERIO DE ECONOMÍA",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352452/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 2263/2026",
+  "organismo": "MINISTERIO DE ECONOMÍA",
+  "sumario_oficial": "RESOL-2026-2263-APN-MEC",
+  "texto": "Ciudad de Buenos Aires, 25/12/2026\nVisto el expediente EX-2026-103006211- -APN-GAYF#OSFFESEG, y\nCONSIDERANDO:\nQue por el expediente citado en el Visto tramita la aprobación del Plan de Acción y Presupuesto para el ejercicio 2026 formulado por la Obra Social de las Fuerzas Federales de Seguridad (OSFFESEG), creada mediante el decreto 88 del 5 de febrero de 2026 como ente autárquico actuante en el ámbito del Ministerio de Seguridad Nacional.\nQue la ley 24.156 contiene en el capítulo III del título II, el Régimen Presupuestario de Empresas Públicas, Fondos Fiduciarios y Entes Públicos no comprendidos en la Administración Nacional.\nQue obra en el expediente señalado, el informe favorable de la Oficina Nacional de Presupuesto dependiente de la Subsecretaría de Presupuesto de la Secretaría de Hacienda del Ministerio de Economía, sobre la medida propiciada.\nQue el servicio jurídico permanente del Ministerio de Economía ha tomado la intervención que le compete.\nQue esta resolución se dicta en virtud de las facultades previstas en el artículo 49 de la ley 24.156 y en su decreto reglamentario 1344 del 4 de octubre de 2007.\nPor ello,\nEL MINISTRO DE ECONOMÍA\nRESUELVE:\nARTÍCULO 1°.- Apruébase el Plan de Acción y el Presupuesto para el ejercicio 2026 de la Obra Social de las Fuerzas Federales de Seguridad (OSFFESEG), ente autárquico actuante en el ámbito del Ministerio de Seguridad Nacional, de acuerdo al detalle que figura en los anexos I (IF-2026-106543062-APN-SSP#MEC) y II (IF-2026-106543258-APN-SSP#MEC), que integran esta medida.\nARTÍCULO 2°.- Estímanse en la suma de doscientos cuatro mil setecientos veinte millones trescientos treinta y cuatro mil cuatrocientos cuarenta y un pesos ($ 204.720.334.441) los ingresos corrientes y fíjanse en la suma de ciento sesenta y siete mil seiscientos treinta y cinco millones trescientos veinticinco mil cuatrocientos treinta y seis pesos ($ 167.635.325.436) los gastos corrientes, y como consecuencia de ello apruébese el Resultado Económico (Ahorro) estimado en la suma de treinta y siete mil ochenta y cinco millones nueve mil cinco pesos ($ 37.085.009.005), de acuerdo con el detalle que figura en las planillas del anexo II (IF-2026-106543258-APN-SSP#MEC) .\nARTÍCULO 3°.- Estímanse en la suma de cero pesos ($ 0) los recursos de capital y fíjanse en la suma de ciento setenta y cinco millones de pesos ($ 175.000.000) los gastos de capital, y como consecuencia de ello en conjunción con el Resultado Económico establecido en el artículo 2° de la presente medida, estímase el Resultado Financiero (Superávit) para el ejercicio 2026 en la suma de treinta y seis mil novecientos diez millones nueve mil cinco pesos ($ 36.910.009.005), de acuerdo con el detalle obrante en las planillas del anexo II (IF-2026- 106543258-APN-SSP#MEC).\nARTÍCULO 4°.- Comuníquese, publíquese, dese a la Dirección Nacional del Registro Oficial y archívese.\nLuis Andres Caputo\nNOTA: El/los Anexo/s que integra/n este(a) Resolución se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 29/12/2026 N° 97552/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-2263-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352452",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:04+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352452.html.gz",
+    "sha256": "d48d1b55e7649c56ff15a6fc898339857331cb5681fc81b3a1530a4a90c1d0dd",
+    "bytes": 57905
+  },
+  "texto_sha256": "a8ac854ecf43e96d81c2778d526e0471bb89d3caa4e44596824242cb08a34516",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Resolución 2263/2026 (MINISTERIO DE ECONOMÍA): Apruébase el Plan de Acción y el Presupuesto para el ejercicio 2026 de la Obra Social de las Fuerzas Federales de Seguridad (OSFFESEG), ente autárquico actuant…"
+  }
+}

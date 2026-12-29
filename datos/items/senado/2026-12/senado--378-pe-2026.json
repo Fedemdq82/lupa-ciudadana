@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "378-PE-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Remite nota que comunica la resolucion n° 2/26 del ministerio de relaciones exteriores, comercio internacional y culto, y del ministerio de seguridad de la nacion, que autorizan el ingreso al territorio nacional de los buques de la armada paraguaya p-01 \"cap. cabral\", y buque",
+  "fecha": "2026-12-29",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/378.26/PE/CE",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 378-PE-2026 (CE)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "JEFATURA DE GABINETE: REMITE NOTA QUE COMUNICA LA RESOLUCION N° 2/26 DEL MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO, Y DEL MINISTERIO DE SEGURIDAD DE LA NACION, QUE AUTORIZAN EL INGRESO AL TERRITORIO NACIONAL DE LOS BUQUES DE LA ARMADA PARAGUAYA P-01 \"CAP. CABRAL\", Y BUQUE",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "378-PE-2026",
+    "tipo_proyecto": "CE",
+    "autor": "JEFATURA DE GABINETE",
+    "exp_hcd": null
+  },
+  "id": "senado--378-pe-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:58+00:00",
+  "estado": "descargado"
+}

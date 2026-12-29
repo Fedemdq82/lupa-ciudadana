@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352478",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352478/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA",
+  "sumario_oficial": "",
+  "texto": "En los Sumarios Contenciosos de referencia, que se tramitan por ante esta División, se ha dispuesto notificar la Resolución Definitiva por la presunta comisión de la infracción prevista artículo 987 y 970 del C.A., en los cuales se intima a la persona citada seguidamente para que, en el plazo de quince (15) días notificada la presente, proceda a hacer efectiva la multa mínima impuesta, bajo apercibimiento de lo dispuesto en los artículos 924, 925, 1122 ss. y cc. del Código Aduanero. Hacer saber que, contra el presente podrá interponer, en forma optativa y excluyente, recurso de apelación ante el Tribunal Fiscal de la Nación o en su defecto, demanda contenciosa ante el Juzgado Federal de La Rioja, conforme lo descripto por el art. 1132 y s.s. C.A., en el plazo de quince (15) días de notificado la presente.\nSUM. 079-SC-\nART\nMulta $\nTributos U$D\nCausante/ I.D. N°\nResolución Nº\n28-2022/8\n987\n$238.288,46\n-\nBAÑOS MEJIA EDELMIRA ESTHER/94.241.745\n2026-230-E-ARCA-ADLARI#SDGOAI\n22-2021/1\n987\n$105.793,18\n-\nBAÑOS MEJIA EDELMIRA ESTHER/94.241.745\n2026-231-E-ARCA-ADLARI#SDGOAI\n34-2026/6\n987\n$720.958,07\n277,73\nREJAS CHAMBI ELIZABETH/94.548.786\n2026-232-E-ARCA-ADLARI#SDGOAI\n11-2026/5\n987\n$1.389.525,65\n396,23\nCARRILLO DAZA HERNAN/47.080.496\n2026-213-E-ARCA-ADLARI#SDGOAI\n64-2025/2\n987\n$5.354.325,42\n592,70\nFERNANDEZ MIRANDA NORMA ANOTNIA/94.634.049\n2026-183-E-ARCA-ADLARI#SDGOAI\n29-2025/0\n987\n$594.618,64\n140,04\nGALLARDO HIPOLITO/92.661.815\n2026-186-E-ARCA-ADLARI#SDGOAI\n36-2025/4\n987\n$3.353.817,98\n400,10\nCORONADO ALVARADO BRUNO/34.725.982\n2026-184-E-ARCA-ADLARI#SDGOAI\n50-2025/1\n987\n$3.369.118,26\n983,44\nMORALES BAZO EFRAIN EMILIANO/38.476.438\n2026-173-E-ARCA-ADLARI#SDGOAI\n35-2025/6\n987\n$426.627,72\n100,03\nCARVAJAL MAMANI ROGELIO/95.451.979\n2026-185-E-ARCA-ADLARI#SDGOAI\n51-2025/K\n987\n$335.834,66\n91,79\nFUENTES TIRANA EMILIO/94.894.676\n2026-214-E-ARCA-ADLARI#SDGOAI\n13-2026/1\n987\n$334.569,83\n97,66\nQUISPE FLORES LUCIA/C.I. 1.561.904\n2026-210-E-ARCA-ADLARI#SDGOAI\n21-2026/3\n987\n$1.025.456,53\n299,33\nALVAREZ EULALIA/94.194.699\n2026-211-E-ARCA-ADLARI#SDGOAI\n16-2024/K\n987\n$351.378,96\n649,71\nBEJARANO IVAN MARIA ALBANO/31.137.562\n2026-283-E-ARCA-ADLARI#SDGOAI\n12-2026/3\n987\n$702.596,66\n205,09\nCRUZ JARPA ESTANISLAO/95.184.979\n2026-287-E-ARCA-ADLARI#SDGOAI\nFDO.: Viñas, José Antonio – Administrador División Aduana La Rioja. Int.: Abog. Moya Pablo Gabriel – Jefe (i) Oficina Sumarios.\nJose Antonio Viñas, Administrador de Aduana.\ne. 29/12/2026 N° 97623/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352478",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:31+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352478.html.gz",
+    "sha256": "9a2527bf9f615eea972efebc71b3543e886f9e6f1e09ae6b8b916d5662daddc2",
+    "bytes": 55454
+  },
+  "texto_sha256": "da2269133727c5ccfeac1da3247c03af29c5eef2c9954ec5fe4068eed8a1f45f",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA): y s.s. C.A., en el plazo de quince (15) días de notificado la presente.",
+    "fecha": "2026-12-29T20:33:25+00:00"
+  }
+}

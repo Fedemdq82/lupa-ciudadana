@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "375-PE-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Remite respuesta y documentación solicitada por la comisión bicameral de reforma del estado y seguimiento de las privatizaciones - resolución 1994/2026 - privatización enarsa (tmb sa y tsm sa) -",
+  "fecha": "2026-12-23",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/375.26/PE/RP",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 375-PE-2026 (RP)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "JEFATURA DE GABINETE: REMITE RESPUESTA Y DOCUMENTACIÓN SOLICITADA POR LA COMISIÓN BICAMERAL DE REFORMA DEL ESTADO Y SEGUIMIENTO DE LAS PRIVATIZACIONES - RESOLUCIÓN 1994/2026 - PRIVATIZACIÓN ENARSA (TMB SA Y TSM SA) -",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "375-PE-2026",
+    "tipo_proyecto": "RP",
+    "autor": "JEFATURA DE GABINETE",
+    "exp_hcd": null
+  },
+  "id": "senado--375-pe-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:58+00:00",
+  "estado": "descargado"
+}

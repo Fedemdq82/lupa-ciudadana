@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352469",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 424/2026 - SINDICATURA GENERAL DE LA NACIÓN",
+  "fecha": "2026-12-29",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352469/20261229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 424/2026",
+  "organismo": "SINDICATURA GENERAL DE LA NACIÓN",
+  "sumario_oficial": "RESOL-2026-424-APN-SIGEN",
+  "texto": "Ciudad de Buenos Aires, 23/12/2026\nVISTO el Expediente N° EX-2026-121764999-APN-SIGEN, el Decreto N° 1.203 del 16 de octubre de 2026, y la Resolución de la SECRETARÍA DE TRANSFORMACIÓN DEL ESTADO Y FUNCIÓN PÚBLICA dependiente del MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO N° 43 del 22 de octubre de 2026, y\nCONSIDERANDO:\nQue por el Decreto N° 1.203/2026 se aprobó el Régimen de Retiro Voluntario aplicable al personal que revista en la planta permanente en los términos de la Ley N° 25.164 y al vinculado laboralmente por contratos por tiempo indeterminado, en los términos del artículo 90 y concordantes de la Ley N° 20.744, en las jurisdicciones y organismos que integran la Administración Pública Nacional centralizada.\nQue conforme lo establece el artículo 2° del citado decreto, la SECRETARÍA DE TRANSFORMACIÓN DEL ESTADO Y FUNCIÓN PÚBLICA del MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO es la Autoridad de Aplicación del aludido Régimen y se encuentra facultada para dictar las normas complementarias, aclaratorias e interpretativas que resulten necesarias para su aplicación.\nQue en ese marco, emitió la Resolución STEYFP N° 43/2026, que aprueba el “Procedimiento para la tramitación del Régimen de Retiro Voluntario aprobado por Decreto N° 1203/26”.\nQue dicho procedimiento establece la intervención de la respectiva Unidad de Auditoría Interna en la liquidación de la gratificación extraordinaria de egreso y sumas adicionales previstas en el citado decreto.\nQue las Unidades de Auditoría Interna actúan coordinadas técnicamente por la SINDICATURA GENERAL DE LA NACIÓN, órgano rector en materia de control interno del Sector Público Nacional.\nQue, en ese marco, resulta necesario establecer pautas para la intervención de las Unidades de Auditoría Interna prevista en la referida Resolución STEYFP N° 43/2026 y aprobar el modelo de informe que deben emitir.\nQue en otro orden, en el trámite de las liquidaciones de la gratificación extraordinaria de egreso y sumas adicionales correspondientes al personal civil de las Fuerzas Armadas que se adhiera al retiro voluntario previsto en el citado Régimen, la intervención prevista en los artículos 6° y 8° del Anexo I de la Resolución STEYFP N° 43/2026 será llevada a cabo por las Inspectorías Generales de la respectiva Fuerza Armada.\nQue la Gerencia de Asuntos Jurídicos ha tomado la intervención de su competencia.\nQue la presente se dicta en uso de las atribuciones conferidas por el artículo 104, inciso a), de la Ley N° 24.156.\nPor ello,\nEL SÍNDICO GENERAL DE LA NACIÓN\nRESUELVE:\nARTÍCULO 1°.- Establécese que la intervención de las Unidades de Auditoría Interna, prevista en los artículos 6° y 8° del Anexo I de la Resolución de la SECRETARÍA DE TRANSFORMACIÓN DEL ESTADO Y FUNCIÓN PÚBLICA del MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO N° 43/2026, se circunscribirá a verificar numéricamente las cifras consignadas en las liquidaciones de las gratificaciones extraordinarias de egreso y sumas adicionales.\nARTÍCULO 2°.- La intervención de las Unidades de Auditoría Interna prevista en los artículos 6° y 8° del Anexo I de la Resolución STEYFP N° 43/2026 se instrumentará en informes, cuyo modelo obra en el Anexo I (IF-2026-121769093-APN-GC#SIGEN) que forma parte integrante de la presente.\nARTÍCULO 3°.- En el trámite de las liquidaciones de la gratificación extraordinaria de egreso y sumas adicionales correspondientes al personal civil de las Fuerzas Armadas que se adhiera al retiro voluntario previsto en el Régimen aprobado por el Decreto N° 1203/2026, la intervención prevista en los artículos 6° y 8° del Anexo I de la Resolución STEYFP N° 43/2026 será llevada a cabo por las Inspectorías Generales de la respectiva Fuerza Armada.\nARTÍCULO 4°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nAlejandro Fabian Diaz\nNOTA: El/los Anexo/s que integra/n este(a) Resolución se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 29/12/2026 N° 97715/26 v. 29/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-424-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352469",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-29T20:32:21+00:00",
+  "original": {
+    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352469.html.gz",
+    "sha256": "b83c07374b0aad779374f0a7b7dd69a31bfab43b5c14b233645c9f7c0bb26299",
+    "bytes": 58254
+  },
+  "texto_sha256": "15525375ad5efb513e2e6fab278e307798af4716d245a29067c5b87b4a556c0b",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Resolución 424/2026 (SINDICATURA GENERAL DE LA NACIÓN): Establécese que la intervención de las Unidades de Auditoría Interna, prevista en los artículos 6° y 8° del Anexo I de la Resolución de la SECRETARÍA DE TRANSF…"
+  }
+}
