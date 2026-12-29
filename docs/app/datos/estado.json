@@ -7,19 +7,7 @@
   "problemas": [
     {
       "nivel": "problema",
-      "texto": "Hay una corrida de la ingesta esperando en la cola desde hace 1 h (desde el 29/12 16:04). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
-    },
-    {
-      "nivel": "problema",
       "texto": "Hay una corrida de la ingesta esperando en la cola desde hace 6 h (desde el 29/12 10:54). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
-    },
-    {
-      "nivel": "aviso",
-      "texto": "La PC no respondió: el guardián lanzó el plan B en los servidores de GitHub. Se actualiza todo menos Diputados, que se completa cuando vuelva la PC."
-    },
-    {
-      "nivel": "aviso",
-      "texto": "La corrida programada de «Qué hace cada legislador» del 29/12 10:37 no arrancó: GitHub la lleva atrasada 6 h. El guardián la dispara a mano."
     },
     {
       "nivel": "aviso",
@@ -38,7 +26,7 @@
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52418985058",
       "proxima": "2026-12-30T11:43:00+00:00",
-      "detalle": "Hay una corrida de la ingesta esperando en la cola desde hace 1 h (desde el 29/12 16:04). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
+      "detalle": "Hay una corrida de la ingesta esperando en la cola desde hace 6 h (desde el 29/12 10:54). Casi siempre es que la PC de la ingesta está apagada, suspendida o sin internet: prendela y fijate que el servicio del runner esté corriendo."
     },
     {
       "id": "compras_nacion",
@@ -62,7 +50,7 @@
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52433738389",
       "proxima": "2026-12-30T13:37:00+00:00",
-      "detalle": "La corrida programada de «Qué hace cada legislador» del 29/12 10:37 no arrancó: GitHub la lleva atrasada 6 h. El guardián la dispara a mano."
+      "detalle": null
     },
     {
       "id": "guardian",
@@ -70,12 +58,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-29T13:54:00Z",
+      "ultima": "2026-12-29T20:30:10Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52535223742",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52607511448",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-29T20:30:49+00:00"
+  "generado": "2026-12-29T20:31:44+00:00"
 }
