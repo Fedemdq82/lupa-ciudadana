@@ -4,9 +4,9 @@
  "anio": 2026,
  "fuente": "https://www.boletinoficial.gob.ar/seccion/tercera",
  "desde": "2026-11-02",
- "buscado": "2026-12-29",
+ "buscado": "2026-12-30",
  "pareto": 0.8,
- "total_ars": 4486437709.18,
+ "total_ars": 4798327309.18,
  "por_rubro": [
   {
    "clave": "obras",
@@ -14,7 +14,7 @@
    "icono": "🏗️",
    "total": 982379124.89,
    "compras": 5,
-   "participacion": 21.9
+   "participacion": 20.5
   },
   {
    "clave": "limpieza",
@@ -22,7 +22,7 @@
    "icono": "🧹",
    "total": 968508239.21,
    "compras": 7,
-   "participacion": 21.6
+   "participacion": 20.2
   },
   {
    "clave": "otros",
@@ -30,7 +30,7 @@
    "icono": "📦",
    "total": 879233849.42,
    "compras": 10,
-   "participacion": 19.6
+   "participacion": 18.3
   },
   {
    "clave": "alquileres",
@@ -38,7 +38,15 @@
    "icono": "🏢",
    "total": 579600000.0,
    "compras": 1,
-   "participacion": 12.9
+   "participacion": 12.1
+  },
+  {
+   "clave": "vehiculos",
+   "nombre": "Autos, combustible y transporte",
+   "icono": "🚗",
+   "total": 457185900.01,
+   "compras": 4,
+   "participacion": 9.5
   },
   {
    "clave": "oficina",
@@ -46,7 +54,7 @@
    "icono": "🖨️",
    "total": 346565140.0,
    "compras": 3,
-   "participacion": 7.7
+   "participacion": 7.2
   },
   {
    "clave": "comida",
@@ -54,15 +62,7 @@
    "icono": "🍞",
    "total": 327315000.0,
    "compras": 3,
-   "participacion": 7.3
-  },
-  {
-   "clave": "vehiculos",
-   "nombre": "Autos, combustible y transporte",
-   "icono": "🚗",
-   "total": 145296300.01,
-   "compras": 3,
-   "participacion": 3.2
+   "participacion": 6.8
   },
   {
    "clave": "seguridad",
@@ -70,7 +70,7 @@
    "icono": "🚓",
    "total": 112806243.0,
    "compras": 1,
-   "participacion": 2.5
+   "participacion": 2.4
   },
   {
    "clave": "ropa",
@@ -78,7 +78,7 @@
    "icono": "👕",
    "total": 108185288.0,
    "compras": 1,
-   "participacion": 2.4
+   "participacion": 2.3
   },
   {
    "clave": "campo",
@@ -116,7 +116,7 @@
    "decreto": "Licitación Pública 1/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 13.3,
+   "participacion": 12.5,
    "rubro": "limpieza",
    "rubro_por": "palabras"
   },
@@ -138,7 +138,7 @@
    "decreto": "Licitación Pública 11/26",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 12.9,
+   "participacion": 12.1,
    "rubro": "alquileres",
    "rubro_por": "palabras"
   },
@@ -160,7 +160,7 @@
    "decreto": "Licitación Pública 22/26",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 10.4,
+   "participacion": 9.7,
    "rubro": "otros",
    "rubro_por": "otros"
   },
@@ -182,7 +182,7 @@
    "decreto": "Licitación Pública 693/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 7.8,
+   "participacion": 7.3,
    "rubro": "obras",
    "rubro_por": "palabras"
   },
@@ -205,8 +205,30 @@
    "decreto": "Licitación Pública 33/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 7.7,
+   "participacion": 7.2,
    "rubro": "obras",
+   "rubro_por": "palabras"
+  },
+  {
+   "id": "bo3-2423045",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL ADUANERA CUYO",
+   "procedimiento": "Licitación Pública 05/25",
+   "objeto": "Servicio de Acarreo para la Aduana de Mendoza, su prórroga",
+   "fecha_boletin": "30/12/2026",
+   "fecha": "2026-12-30",
+   "aviso": "2423045",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423045/20261230",
+   "adjudicatarios": [
+    "Servicios Generales Litoral S.R.L."
+   ],
+   "monto": 311889600.0,
+   "moneda": "ARS",
+   "cita": "Total Adjudicado: PESOS TRESCIENTOS ONCE MILLONES OCHOCIENTOS OCHENTA Y NUEVE MIL SEISCIENTOS CON 00/100 ($311.889.600,00)",
+   "decreto": "Licitación Pública 05/25",
+   "boletin": "",
+   "en_pareto": true,
+   "participacion": 6.5,
+   "rubro": "vehiculos",
    "rubro_por": "palabras"
   },
   {
@@ -227,7 +249,7 @@
    "decreto": "Licitación Pública A0KJ000000-0021-LPU24",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 6.6,
+   "participacion": 6.2,
    "rubro": "comida",
    "rubro_por": "palabras"
   },
@@ -249,7 +271,7 @@
    "decreto": "Licitación Pública 20/26",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 6.2,
+   "participacion": 5.8,
    "rubro": "obras",
    "rubro_por": "palabras"
   },
@@ -271,7 +293,7 @@
    "decreto": "Licitación Pública de Etapa Única Nacional 31-0043-LPU24",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 5.8,
+   "participacion": 5.4,
    "rubro": "oficina",
    "rubro_por": "palabras"
   },
@@ -293,7 +315,7 @@
    "decreto": "Licitación Pública 0000013/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 4.6,
+   "participacion": 4.3,
    "rubro": "limpieza",
    "rubro_por": "palabras"
   },
@@ -315,7 +337,7 @@
    "decreto": "Contratación Directa Interadministrativa 23/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 4.4,
+   "participacion": 4.1,
    "rubro": "otros",
    "rubro_por": "otros"
   },
@@ -336,8 +358,8 @@
    "cita": "por la suma de PESOS CIENTO VEINTINUEVE MILLONES CUATROCIENTOS CUARENTA Y UN MIL NOVECIENTOS CON 00/100 ($129.441.900,00)",
    "decreto": "Licitación Pública 181/2026",
    "boletin": "",
-   "en_pareto": true,
-   "participacion": 2.9,
+   "en_pareto": false,
+   "participacion": 2.7,
    "rubro": "vehiculos",
    "rubro_por": "palabras"
   },
@@ -359,7 +381,7 @@
    "decreto": "Licitación Pública 0000019/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 2.5,
+   "participacion": 2.4,
    "rubro": "seguridad",
    "rubro_por": "palabras"
   },
@@ -384,7 +406,7 @@
    "decreto": "Licitación Pública 12/26",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 2.4,
+   "participacion": 2.3,
    "rubro": "ropa",
    "rubro_por": "palabras"
   },
@@ -406,7 +428,7 @@
    "decreto": "Licitación Pública 20/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 2.3,
+   "participacion": 2.2,
    "rubro": "limpieza",
    "rubro_por": "palabras"
   },
@@ -428,7 +450,7 @@
    "decreto": "Contratación Directa Por exclusividad 25/26",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 2.0,
+   "participacion": 1.8,
    "rubro": "otros",
    "rubro_por": "otros"
   },
@@ -450,7 +472,7 @@
    "decreto": "Licitación Pública 24/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 1.6,
+   "participacion": 1.5,
    "rubro": "oficina",
    "rubro_por": "palabras"
   },
@@ -472,7 +494,7 @@
    "decreto": "Contratación Directa Interadministrativa 21/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 1.6,
+   "participacion": 1.5,
    "rubro": "otros",
    "rubro_por": "otros"
   },
@@ -494,7 +516,7 @@
    "decreto": "Licitación Pública A0PC000000-0017-LPU25",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 1.0,
+   "participacion": 0.9,
    "rubro": "limpieza",
    "rubro_por": "palabras"
   },
@@ -848,7 +870,7 @@
    "decreto": "Contratación Directa 0000018/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.1,
+   "participacion": 0.0,
    "rubro": "limpieza",
    "rubro_por": "palabras"
   },
@@ -870,7 +892,7 @@
    "decreto": "Contratación Directa Modalidad Virtual 06/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.1,
+   "participacion": 0.0,
    "rubro": "limpieza",
    "rubro_por": "palabras"
   },
@@ -977,6 +999,26 @@
    "boletin": "",
    "rubro": "oficina",
    "rubro_por": "palabras"
+  },
+  {
+   "id": "bo3-2423046",
+   "organismo": "MINISTERIO PÚBLICO FISCAL - PROCURACIÓN GENERAL DE LA NACIÓN",
+   "procedimiento": "Licitación Pública 31/2026",
+   "objeto": "Sin descripción en el aviso",
+   "fecha_boletin": "30/12/2026",
+   "fecha": "2026-12-30",
+   "aviso": "2423046",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423046/20261230",
+   "adjudicatarios": [
+    "SILK TECH S.R.L."
+   ],
+   "monto": 269950.0,
+   "moneda": "USD",
+   "cita": "totalizando la suma de dólares estadounidenses doscientos sesenta y nueve mil novecientos cincuenta (U$S 269.950,00)",
+   "decreto": "Licitación Pública 31/2026",
+   "boletin": "",
+   "rubro": "otros",
+   "rubro_por": "otros"
   },
   {
    "id": "bo3-2422375",
@@ -1558,6 +1600,14 @@
    "objeto": "Adquisición de insumos de ferretería y para instalaciones sanitarias",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422977/20261229",
    "fecha_boletin": "29/12/2026"
+  },
+  {
+   "id": "bo3-2423044",
+   "organismo": "EMPRESA ARGENTINA DE NAVEGACIÓN AÉREA S.E.",
+   "procedimiento": "Licitación Pública (Modo IV) 18/2026",
+   "objeto": "Sin descripción en el aviso",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423044/20261230",
+   "fecha_boletin": "30/12/2026"
   }
  ]
 }
