@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296482",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA PRODUCCION DE INFORMACION SOBRE POBREZA, DESIGUALDAD Y DESARROLLO HUMANO DEL OBSERVATORIO DE LA DEUDA SOCIAL ARGENTINA DE LA UCA, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-12-15",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296482",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6714-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA PRODUCCION DE INFORMACION SOBRE POBREZA, DESIGUALDAD Y DESARROLLO HUMANO DEL OBSERVATORIO DE LA DEUDA SOCIAL ARGENTINA DE LA UCA, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6714-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MARCLAY, MARIANELA",
+    "autor_distrito": "ENTRE RIOS",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 6,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "EDUCACION"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 193",
+    "texto_pdf": "6b2140d1bebb4.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296482",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:55+00:00",
+  "estado": "descargado"
+}

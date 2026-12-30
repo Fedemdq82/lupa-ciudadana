@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296481",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR SOLIDARIDAD CON LA REPUBLICA POPULAR CHINA, POR LAS CONSECUENCIAS DEL TERREMOTO OCURRIDO EL 14 DE DICIEMBRE DE 2026.",
+  "fecha": "2026-12-15",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296481",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6729-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR SOLIDARIDAD CON LA REPUBLICA POPULAR CHINA, POR LAS CONSECUENCIAS DEL TERREMOTO OCURRIDO EL 14 DE DICIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6729-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "SANTILLAN JUAREZ BRAHIM, JULIANA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 193",
+    "texto_pdf": "6b217ab67f7ec.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296481",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:55+00:00",
+  "estado": "descargado"
+}

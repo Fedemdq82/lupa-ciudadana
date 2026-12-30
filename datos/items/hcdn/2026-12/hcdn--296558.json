@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296558",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PAGO OPORTUNO A PROVEEDORES MIPYME DEL ESTADO NACIONAL.",
+  "fecha": "2026-12-22",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296558",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6861-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PAGO OPORTUNO A PROVEEDORES MIPYME DEL ESTADO NACIONAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6861-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "PICON MARTINEZ, NANCY VIVIANA",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "PRODUCCION Y TRABAJO",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PEQUEÑAS Y MEDIANAS EMPRESAS",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 199",
+    "texto_pdf": "6b2ad5436a037.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296558",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:50+00:00",
+  "estado": "descargado"
+}

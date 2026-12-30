@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296553",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA CONMEMORACION DEL 113° ANIVERSARIO DE LA CREACION DEL DEPARTAMENTO ULLUM, PROVINCIA DE SAN JUAN, A CELEBRARSE EL 23 DE DICIEMBRE DE 2026.",
+  "fecha": "2026-12-21",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296553",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6824-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA CONMEMORACION DEL 113° ANIVERSARIO DE LA CREACION DEL DEPARTAMENTO ULLUM, PROVINCIA DE SAN JUAN, A CELEBRARSE EL 23 DE DICIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6824-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "ANDINO, CRISTIAN",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "POBLACION Y DESARROLLO HUMANO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 198",
+    "texto_pdf": "6b2957f3d1d0a.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296553",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:51+00:00",
+  "estado": "descargado"
+}

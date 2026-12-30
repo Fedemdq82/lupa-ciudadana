@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296498",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR PREOCUPACION POR LAS BARRERAS ADMINISTRATIVAS, TECNOLOGICAS Y OPERATIVAS QUE DIFICULTAN O IMPIDEN EL ACCESO A LOS PASAJES GRATUITOS EN LOS SERVICIOS DE TRANSPORTE AUTOMOTOR DE PASAJEROS DE MEDIA Y LARGA DISTANCIA DENUNCIADAS POR PERSONAS CON DISCAPACIDAD. OBSERVACION: PROYECTO RETIRADO EN TP N° 198.",
+  "fecha": "2026-12-17",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296498",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6773-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR PREOCUPACION POR LAS BARRERAS ADMINISTRATIVAS, TECNOLOGICAS Y OPERATIVAS QUE DIFICULTAN O IMPIDEN EL ACCESO A LOS PASAJES GRATUITOS EN LOS SERVICIOS DE TRANSPORTE AUTOMOTOR DE PASAJEROS DE MEDIA Y LARGA DISTANCIA DENUNCIADAS POR PERSONAS CON DISCAPACIDAD. OBSERVACION: PROYECTO RETIRADO EN TP N° 198.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6773-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES",
+      "DISCAPACIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 195",
+    "texto_pdf": "6b24283594f0e.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296498",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:53+00:00",
+  "estado": "descargado"
+}

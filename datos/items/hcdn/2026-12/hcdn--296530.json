@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296530",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "GARANTICESE LA PREVENCION, ASISTENCIA Y ERRADICACION DE LA VIOLENCIA SANITARIA.",
+  "fecha": "2026-12-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296530",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6785-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "GARANTICESE LA PREVENCION, ASISTENCIA Y ERRADICACION DE LA VIOLENCIA SANITARIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6785-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "BIELLA, BERNARDO",
+    "autor_distrito": "SALTA",
+    "autor_bloque": "ARGENTINA FEDERAL",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA",
+      "SEGURIDAD INTERIOR",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 197",
+    "texto_pdf": "6b255bcd9b29c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296530",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:53+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296500",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECONOCIMIENTO A LA DELEGACION FEMENINA SUB 14 DE LA ASOCIACION SANTACRUCEÑA DE HOCKEY PISTA Y CESPED, CAMPEONA DEL CAMPEONATO ARGENTINO DE SELECCIONES SUB 14 DAMAS PISTA, DISPUTADO DEL 19 AL 22 DE NOVIEMBRE DE 2026 EN COMODORO RIVADAVIA, PROVINCIA DE CHUBUT.",
+  "fecha": "2026-12-17",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296500",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6775-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECONOCIMIENTO A LA DELEGACION FEMENINA SUB 14 DE LA ASOCIACION SANTACRUCEÑA DE HOCKEY PISTA Y CESPED, CAMPEONA DEL CAMPEONATO ARGENTINO DE SELECCIONES SUB 14 DAMAS PISTA, DISPUTADO DEL 19 AL 22 DE NOVIEMBRE DE 2026 EN COMODORO RIVADAVIA, PROVINCIA DE CHUBUT.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6775-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "LANESAN SANCHO, MOIRA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 195",
+    "texto_pdf": "6b242aa1d9fd5.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296500",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:53+00:00",
+  "estado": "descargado"
+}

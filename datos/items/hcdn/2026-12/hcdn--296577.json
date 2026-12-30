@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296577",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR PREOCUPACION POR LAS DENUNCIAS DE PERSONAS CON DISCAPACIDAD RESPECTO POR EL IMPEDIMENTO DEL ACCESO A LOS PASAJES GRATUITOS EN LOS SERVICIOS DE TRANSPORTE AUTOMOTOR DE PASAJEROS DE JURISDICCION NACIONAL.",
+  "fecha": "2026-12-22",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296577",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6856-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR PREOCUPACION POR LAS DENUNCIAS DE PERSONAS CON DISCAPACIDAD RESPECTO POR EL IMPEDIMENTO DEL ACCESO A LOS PASAJES GRATUITOS EN LOS SERVICIOS DE TRANSPORTE AUTOMOTOR DE PASAJEROS DE JURISDICCION NACIONAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6856-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES",
+      "DISCAPACIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 199",
+    "texto_pdf": "6b2ac4d36444e.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296577",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:50+00:00",
+  "estado": "descargado"
+}

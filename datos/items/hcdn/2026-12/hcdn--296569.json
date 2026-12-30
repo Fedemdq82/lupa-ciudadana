@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296569",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "RECONOCIMIENTO DE EVALUACIONES TECNICAS DE PROVEEDORES MIPYME.",
+  "fecha": "2026-12-22",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296569",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6866-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "RECONOCIMIENTO DE EVALUACIONES TECNICAS DE PROVEEDORES MIPYME.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6866-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "PICON MARTINEZ, NANCY VIVIANA",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "PRODUCCION Y TRABAJO",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PEQUEÑAS Y MEDIANAS EMPRESAS",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 199",
+    "texto_pdf": "6b2ad846dc87c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296569",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:51+00:00",
+  "estado": "descargado"
+}

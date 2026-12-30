@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296531",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR PREOCUPACION POR INCUMPLIMIENTO DE LOS COMPROMISOS ECONOMICOS POR PARTE DE LA REPUBLICA ARGENTINA AL PROGRAMA DE COOPERACION IBEROAMERICANA PARA LAS ARTES ESCENICAS CORRESPONDIENTES A LOS AÑOS 2025 Y 2026.",
+  "fecha": "2026-12-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296531",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6786-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR PREOCUPACION POR INCUMPLIMIENTO DE LOS COMPROMISOS ECONOMICOS POR PARTE DE LA REPUBLICA ARGENTINA AL PROGRAMA DE COOPERACION IBEROAMERICANA PARA LAS ARTES ESCENICAS CORRESPONDIENTES A LOS AÑOS 2025 Y 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6786-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "POKOIK, LORENA",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 197",
+    "texto_pdf": "6b256c2be10b5.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296531",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:53+00:00",
+  "estado": "descargado"
+}

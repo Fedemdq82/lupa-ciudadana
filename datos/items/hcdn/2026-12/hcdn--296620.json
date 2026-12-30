@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296620",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO AL ATAQUE MILITAR PERPETRADO POR LOS ESTADOS UNIDOS DE AMÉRICA CONTRA LA REPÚBLICA DE CUBA, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-12-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296620",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6918-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO AL ATAQUE MILITAR PERPETRADO POR LOS ESTADOS UNIDOS DE AMÉRICA CONTRA LA REPÚBLICA DE CUBA, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6918-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "DEL PLA, ROMINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "PARTIDO OBRERO EN EL FRENTE DE IZQUIERDA Y DE TRABAJADORES-U",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 201",
+    "texto_pdf": "6b32962304cb5.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296620",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:49+00:00",
+  "estado": "descargado"
+}

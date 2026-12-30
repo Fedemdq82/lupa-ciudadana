@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296477",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA OBTENCION DE CAMPEONES DEL EQUIPO \"LOS BES\", DE LA LOCALIDAD DE EL CHALTEN, PROVINCIA DE SANTA CRUZ, EN LA COMPETENCIA NACIONAL DE MATECLUBES.",
+  "fecha": "2026-12-15",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296477",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6719-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA OBTENCION DE CAMPEONES DEL EQUIPO \"LOS BES\", DE LA LOCALIDAD DE EL CHALTEN, PROVINCIA DE SANTA CRUZ, EN LA COMPETENCIA NACIONAL DE MATECLUBES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6719-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "IANNI, ANA MARIA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "EDUCACION"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 193",
+    "texto_pdf": "6b216c93273c0.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296477",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:55+00:00",
+  "estado": "descargado"
+}

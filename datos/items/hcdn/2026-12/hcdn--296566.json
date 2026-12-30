@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296566",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN DE LIBERTAD DE INVERSION Y DESARROLLO DE LA ELECTROMOVILIDAD Y SU CADENA DE VALOR.",
+  "fecha": "2026-12-22",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296566",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6859-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN DE LIBERTAD DE INVERSION Y DESARROLLO DE LA ELECTROMOVILIDAD Y SU CADENA DE VALOR.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6859-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "JAIME QUIROGA, CARLOS GUSTAVO",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "PRODUCCION Y TRABAJO",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ENERGIA Y COMBUSTIBLES",
+      "TRANSPORTES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 199",
+    "texto_pdf": "6b2ad389b4b59.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296566",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:50+00:00",
+  "estado": "descargado"
+}

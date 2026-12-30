@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296562",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "ACCESO DE LAS MIPYMES A LAS COMPRAS PUBLICAS POR LOTES.",
+  "fecha": "2026-12-22",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296562",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6862-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "ACCESO DE LAS MIPYMES A LAS COMPRAS PUBLICAS POR LOTES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6862-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "PICON MARTINEZ, NANCY VIVIANA",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "PRODUCCION Y TRABAJO",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "OBRAS PUBLICAS",
+      "PEQUEÑAS Y MEDIANAS EMPRESAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 199",
+    "texto_pdf": "6b2ad5b3760f7.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296562",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:51+00:00",
+  "estado": "descargado"
+}

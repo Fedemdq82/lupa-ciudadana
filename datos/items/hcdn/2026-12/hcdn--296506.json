@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296506",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "APROBAR EL TRATADO DE SINGAPUR SOBRE EL DERECHO DE MARCAS, ADOPTADO EN SINGAPUR - REPUBLICA DE SINGAPUR- EL 27 DE MARZO DE 2006.",
+  "fecha": "2026-12-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296506",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 98-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "ARMONIZACION Y SIMPLIFICACION DE LOS PROCEDIMIENTOS ADMINISTRATIVOS DE REGISTRO DE MARCAS ANTE LAS OFICINAS DE LAS PARTES CONTRATANTES; ALCANCE A TODOS LOS SIGNOS REGISTRABLES SEGUN LA LEGISLACION DE CADA PARTE; MEDIDAS DE SUBSANACION POR INCUMPLIMIENTO DE PLAZOS; INSCRIPCION DE LICENCIAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "98-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "H. SENADO DE LA NACION",
+    "autor_distrito": null,
+    "autor_bloque": null,
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "SOBRE TABLAS",
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "ley",
+    "publicacion": "DAE 98",
+    "texto_pdf": "6b25a0433b15b.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296506",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:52+00:00",
+  "estado": "descargado"
+}

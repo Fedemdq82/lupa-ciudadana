@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296592",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL 20º ANIVERSARIO DE LA CAPILLA SAN ISIDRO LABRADOR, UBICADA EN LA LOCALIDAD DE SAN ISIDRO, DEPARTAMENTO DE SAN MARTIN, PROVINCIA DE SAN JUAN.",
+  "fecha": "2026-12-23",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296592",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6909-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL 20º ANIVERSARIO DE LA CAPILLA SAN ISIDRO LABRADOR, UBICADA EN LA LOCALIDAD DE SAN ISIDRO, DEPARTAMENTO DE SAN MARTIN, PROVINCIA DE SAN JUAN.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6909-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "ANDINO, CRISTIAN",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 200",
+    "texto_pdf": "6b2c3a7ea6b08.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296592",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:50+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296501",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LA DECISION DE NO PERMITIRLE ABORDAR UN SERVICIO DE TRANSPORTE PUBLICO DE LA PROVINCIA DE CORDOBA AL JUGADOR DE LA SELECCION ARGENTINA DE FUTBOL PARA CIEGOS, NICOLAS VELIZ, ACOMPAÑADO POR SU PERRO GUIA.",
+  "fecha": "2026-12-17",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296501",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6772-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LA DECISION DE NO PERMITIRLE ABORDAR UN SERVICIO DE TRANSPORTE PUBLICO DE LA PROVINCIA DE CORDOBA AL JUGADOR DE LA SELECCION ARGENTINA DE FUTBOL PARA CIEGOS, NICOLAS VELIZ, ACOMPAÑADO POR SU PERRO GUIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6772-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES",
+      "DISCAPACIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 195",
+    "texto_pdf": "6b2427b7f16fa.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296501",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:53+00:00",
+  "estado": "descargado"
+}

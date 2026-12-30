@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296491",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LAS ACCIONES INTIMIDATORIAS DIRIGIDAS CONTRA EL CENTRO DE ESTUDIOS LEGALES Y SOCIALES Y AMNISTIA INTERNACIONAL ARGENTINA EL 16 DE DICIEMBRE DE 2026.",
+  "fecha": "2026-12-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296491",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6747-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LAS ACCIONES INTIMIDATORIAS DIRIGIDAS CONTRA EL CENTRO DE ESTUDIOS LEGALES Y SOCIALES Y AMNISTIA INTERNACIONAL ARGENTINA EL 16 DE DICIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6747-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ROSSI, AGUSTIN OSCAR",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 11,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DERECHOS HUMANOS Y GARANTIAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 194",
+    "texto_pdf": "6b231afb4cb14.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296491",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:53+00:00",
+  "estado": "descargado"
+}

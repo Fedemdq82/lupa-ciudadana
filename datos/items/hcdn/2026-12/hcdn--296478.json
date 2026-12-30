@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296478",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA CLASIFICACION DE ESTUDIANTES DE LA ESCUELA INDUSTRIAL Nº 9 DE EL CALAFATE, PROVINCIA DE SANTA CRUZ, A LA INSTANCIA NACIONAL DE LA OLIMPIADA DE EDUCACION TECNICO PROFESIONAL.",
+  "fecha": "2026-12-15",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296478",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6718-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA CLASIFICACION DE ESTUDIANTES DE LA ESCUELA INDUSTRIAL Nº 9 DE EL CALAFATE, PROVINCIA DE SANTA CRUZ, A LA INSTANCIA NACIONAL DE LA OLIMPIADA DE EDUCACION TECNICO PROFESIONAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6718-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "IANNI, ANA MARIA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 6,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "EDUCACION"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 193",
+    "texto_pdf": "6b216cf6f0efd.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296478",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:55+00:00",
+  "estado": "descargado"
+}

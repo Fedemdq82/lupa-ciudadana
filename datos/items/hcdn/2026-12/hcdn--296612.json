@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296612",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LOS RECURSOS DEL FONDO FIDUCIARIO DE INFRAESTRUCTURA HIDRICA DURANTE LOS EJERCICIOS 2024, 2025 Y 2026.",
+  "fecha": "2026-12-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296612",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6936-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LOS RECURSOS DEL FONDO FIDUCIARIO DE INFRAESTRUCTURA HIDRICA DURANTE LOS EJERCICIOS 2024, 2025 Y 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6936-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FERNANDEZ, JORGE",
+    "autor_distrito": "SAN LUIS",
+    "autor_bloque": "PRIMERO SAN LUIS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "INTERESES MARITIMOS, FLUVIALES, PESQUEROS Y PORTUARIOS",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 201",
+    "texto_pdf": "6b32c2b7ca499.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296612",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:50+00:00",
+  "estado": "descargado"
+}

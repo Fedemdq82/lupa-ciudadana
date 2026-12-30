@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296549",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL ACUERDO GENERAL DE COOPERACION TECNICA SUSCRIPTO EL 8 DE DICIEMBRE DE 2026 ENTRE EL GOBIERNO DE LA PROVINCIA DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR Y EL INSTITUTO INTERAMERICANO DE COOPERACION PARA LA AGRICULTURA.",
+  "fecha": "2026-12-21",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296549",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6831-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL ACUERDO GENERAL DE COOPERACION TECNICA SUSCRIPTO EL 8 DE DICIEMBRE DE 2026 ENTRE EL GOBIERNO DE LA PROVINCIA DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR Y EL INSTITUTO INTERAMERICANO DE COOPERACION PARA LA AGRICULTURA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6831-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "TITA, PAULO AGUSTIN",
+    "autor_distrito": "TIERRA DEL FUEGO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 6,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "AGRICULTURA Y GANADERIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 198",
+    "texto_pdf": "6b297cb8e8eee.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296549",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:52+00:00",
+  "estado": "descargado"
+}

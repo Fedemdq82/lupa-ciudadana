@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296591",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECHAZO A LA CONCENTRACION DE TIERRAS RURALES EN LA ESTANCIA \"EL SOSNEADO\" DE LA PROVINCIA DE MENDOZA Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-12-23",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296591",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6907-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECHAZO A LA CONCENTRACION DE TIERRAS RURALES EN LA ESTANCIA \"EL SOSNEADO\" DE LA PROVINCIA DE MENDOZA Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6907-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "DEL CAÑO, NICOLAS",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD",
+    "cantidad_firmantes": 4,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL",
+      "AGRICULTURA Y GANADERIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 200",
+    "texto_pdf": "6b2c3656d5c33.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296591",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:50+00:00",
+  "estado": "descargado"
+}

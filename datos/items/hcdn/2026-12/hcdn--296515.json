@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296515",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "MODIFICACION DE LA LEY 27078, ARGENTINA DIGITAL Y SUS MODIFICATORIAS.",
+  "fecha": "2026-12-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296515",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 2149-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: INCORPORAR AL REGIMEN DE LAS TECNOLOGIAS DE LA INFORMACION Y LAS COMUNICACIONES LA PROTECCION DE INFRAESTRUCTURAS CRITICAS Y LOS REQUERIMIENTOS DE DEFENSA NACIONAL, SEGURIDAD PUBLICA Y CIBERSEGURIDAD; LEY 27078: SUSTITUCION DE LOS ARTICULOS 1 (OBJETO), 16 (HOMOLOGACION Y CERTIFICACION), 44 (ARQUITECTURA ABIERTA) Y 62 INCISO I) (DEFENSA Y CIBERSEGURIDAD); INCORPORACION DEL INCISO K) AL ARTICULO 6 (INFRAESTRUCTURAS CRITICAS); ADECUACION DE REDES PREEXISTENTES; VIGENCIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2149-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "H. SENADO DE LA NACION",
+    "autor_distrito": null,
+    "autor_bloque": null,
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "SOBRE TABLAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 99",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296515",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:52+00:00",
+  "estado": "descargado"
+}

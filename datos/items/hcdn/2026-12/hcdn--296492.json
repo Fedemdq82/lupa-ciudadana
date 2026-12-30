@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296492",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECHAZO AL VIDEO QUE MUESTRA AL PRESIDENTE DE LA NACION AGREDIENDO FISICAMENTE A PERIODISTAS, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-12-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296492",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6740-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECHAZO AL VIDEO QUE MUESTRA AL PRESIDENTE DE LA NACION AGREDIENDO FISICAMENTE A PERIODISTAS, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6740-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MONZON, ROXANA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LIBERTAD DE EXPRESION",
+      "ASUNTOS CONSTITUCIONALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 194",
+    "texto_pdf": "6b22c4655cc26.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296492",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:53+00:00",
+  "estado": "descargado"
+}

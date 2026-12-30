@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296512",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "APROBAR EL ACUERDO ENTRE LA REPUBLICA ARGENTINA Y LOS ESTADOS UNIDOS DE AMERICA SOBRE COMERCIO E INVERSION RECIPROCOS, SUSCRIPTO EN LA CIUDAD DE WASHINGTON D.C.- ESTADOS UNIDOS DE AMERICA- EL 5 DE FEBRERO DE 2026, Y EL PROTOCOLO DE ENMIENDA AL ACUERDO ENTRE LA REPUBLICA ARGENTINA Y LOS ESTADOS UNIDOS DE AMERICA SOBRE COMERCIO E INVERSION RECIPROCOS, SUSCRIPTO EN LA CIUDAD DE WASHINGTON D.C.- ESTADOS UNIDOS DE AMERICA-, EL 14 DE OCTUBRE DE 2026.",
+  "fecha": "2026-12-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296512",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 2147-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "ARANCELES Y CONTINGENTES: ARGENTINA APLICA A LAS MERCANCIAS ORIGINARIAS DE\nLOS ESTADOS UNIDOS EL DERECHO DE IMPORTACION DE LA LISTA 1 DEL ANEXO 2, Y LOS ESTADOS UNIDOS APLICAN A LAS ORIGINARIAS DE ARGENTINA UN ARANCEL RECIPROCO REVISADO CONFORME LA LISTA 2 DEL ANEXO 1; BARRERAS NO ARANCELARIAS: LICENCIAS DE IMPORTACION, REGLAMENTOS TECNICOS, NORMAS Y EVALUACION DE LA CONFORMIDAD, MEDIDAS SANITARIAS Y FITOSANITARIAS, INDICACIONES GEOGRAFICAS; PROPIEDAD INTELECTUAL, SERVICIOS Y BUENAS PRACTICAS REGULATORIAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2147-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "H. SENADO DE LA NACION",
+    "autor_distrito": null,
+    "autor_bloque": null,
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "SOBRE TABLAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 98",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296512",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:52+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296488",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA SITUACION DE LOS JUBILADOS Y PENSIONADOS AFILIADOS AL PAMI.",
+  "fecha": "2026-12-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296488",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6735-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA SITUACION DE LOS JUBILADOS Y PENSIONADOS AFILIADOS AL PAMI.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6735-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "DEL PLA, ROMINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "PARTIDO OBRERO EN EL FRENTE DE IZQUIERDA Y DE TRABAJADORES-U",
+    "cantidad_firmantes": 4,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 194",
+    "texto_pdf": "6b22b4e6c4232.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296488",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:53+00:00",
+  "estado": "descargado"
+}

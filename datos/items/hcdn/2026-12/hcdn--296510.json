@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296510",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "APROBAR EL TRATADO SOBRE EL DERECHO DE PATENTES, CELEBRADO EN LA CIUDAD DE GINEBRA, - CONFEDERACION SUIZA -, EL 1 DE JUNIO DE 2000.",
+  "fecha": "2026-12-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296510",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 2145-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "ARMONIZACION Y SIMPLIFICACION DE LOS REQUISITOS DE FORMA DE LAS SOLICITUDES DE PATENTE NACIONALES Y REGIONALES; LIMITE A LAS EXIGENCIAS QUE LAS OFICINAS PUEDEN IMPONER; FECHA DE PRESENTACION; MEDIDAS DE SUBSANACION PARA EVITAR LA PERDIDA DE DERECHOS POR INCUMPLIMIENTO DE PLAZOS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2145-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "H. SENADO DE LA NACION",
+    "autor_distrito": null,
+    "autor_bloque": null,
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "SOBRE TABLAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 98",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296510",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:52+00:00",
+  "estado": "descargado"
+}

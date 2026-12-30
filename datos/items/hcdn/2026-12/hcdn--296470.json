@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296470",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CUIDADO DE LA SALUD MENTAL DE BOMBEROS VOLUNTARIOS, BRIGADISTAS Y COMBATIENTES DE INCENDIOS FORESTALES Y RURALES, EN EL AMBITO DEL MINISTERIO DE SALUD DE LA NACION.",
+  "fecha": "2026-12-15",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296470",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6725-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "CUIDADO DE LA SALUD MENTAL DE BOMBEROS VOLUNTARIOS, BRIGADISTAS Y COMBATIENTES DE INCENDIOS FORESTALES Y RURALES, EN EL AMBITO DEL MINISTERIO DE SALUD DE LA NACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6725-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "LEIVA, ALDO",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA",
+      "ASUNTOS COOPERATIVOS, MUTUALES Y ORGANIZACIONES NO GUBERNAMENTALES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 193",
+    "texto_pdf": "6b21717a165b2.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296470",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:55+00:00",
+  "estado": "descargado"
+}

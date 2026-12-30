@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296589",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECONOCIMIENTO POR LA DESIGNACION DE LA ALUMNA CON DISCAPACIDAD DELFINA PAEZ, COMO ABANDERADA DE LA \"ESCUELA AUTONOMIA CIUDAD DE BAILEN\" , PROVINCIA DE SAN JUAN, PARA EL CICLO LECTIVO 2027.",
+  "fecha": "2026-12-23",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296589",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6888-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECONOCIMIENTO POR LA DESIGNACION DE LA ALUMNA CON DISCAPACIDAD DELFINA PAEZ, COMO ABANDERADA DE LA \"ESCUELA AUTONOMIA CIUDAD DE BAILEN\" , PROVINCIA DE SAN JUAN, PARA EL CICLO LECTIVO 2027.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6888-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "ANDINO, CRISTIAN",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "EDUCACION",
+      "DISCAPACIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 200",
+    "texto_pdf": "6b2bdf47439b6.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296589",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:50+00:00",
+  "estado": "descargado"
+}

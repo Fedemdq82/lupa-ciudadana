@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296532",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE LA CAIDA DE LOS SISTEMAS INFORMATICOS DE LA COMISION NACIONAL DE REGULACION DEL TRANSPORTE (CNRT) PARA LA ADQUISICION DE PASAJES PARALAS PERSONAS CON DISCAPACIDAD, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-12-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296532",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6783-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE LA CAIDA DE LOS SISTEMAS INFORMATICOS DE LA COMISION NACIONAL DE REGULACION DEL TRANSPORTE (CNRT) PARA LA ADQUISICION DE PASAJES PARALAS PERSONAS CON DISCAPACIDAD, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6783-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ESTEVEZ, GABRIELA BEATRIZ",
+    "autor_distrito": "CORDOBA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES",
+      "DISCAPACIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 197",
+    "texto_pdf": "6b25500f2994c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296532",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:53+00:00",
+  "estado": "descargado"
+}

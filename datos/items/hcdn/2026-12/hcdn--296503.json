@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296503",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA DISTINCION OTORGADA EL 10 DE DICIEMBRE A LA LOCALIDAD DE EL TRAPICHE, DEPARTAMENTO PRINGLES, PROVINCIA DE SAN LUIS, COMO UNO DE LOS BEST TOURISM VILLAGES 2026 DE ONU TURISMO.",
+  "fecha": "2026-12-17",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296503",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6778-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA DISTINCION OTORGADA EL 10 DE DICIEMBRE A LA LOCALIDAD DE EL TRAPICHE, DEPARTAMENTO PRINGLES, PROVINCIA DE SAN LUIS, COMO UNO DE LOS BEST TOURISM VILLAGES 2026 DE ONU TURISMO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6778-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "FERNANDEZ, JORGE",
+    "autor_distrito": "SAN LUIS",
+    "autor_bloque": "PRIMERO SAN LUIS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TURISMO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 195",
+    "texto_pdf": "6b24427009c89.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296503",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:53+00:00",
+  "estado": "descargado"
+}

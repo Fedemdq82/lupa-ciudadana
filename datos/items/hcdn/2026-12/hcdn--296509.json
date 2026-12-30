@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296509",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "APROBAR EL ACTA DE GINEBRA DEL ARREGLO DE LA HAYA RELATIVO AL REGISTRO INTERNACIONAL DE DIBUJOS Y MODELOS INDUSTRIALES, ADOPTADA EN LA CIUDAD DE GINEBRA -CONFEDERACION SUIZA- EL 2 DE JULIO DE 1999.",
+  "fecha": "2026-12-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296509",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 101-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: INCORPORAR AL PAIS AL SISTEMA INTERNACIONAL DE PROTECCION DE DISEÑOS INDUSTRIALES MEDIANTE UNA SOLICITUD UNICA, CON TEXTO DE TREINTA Y CUATRO ARTICULOS COMO ANEXO EN IDIOMA ESPAÑOL. REGISTRO INTERNACIONAL DE DIBUJOS Y MODELOS INDUSTRIALES MEDIANTE UNA UNICA SOLICITUD CON EFECTO EN LAS PARTES CONTRATANTES DESIGNADAS; CONTENIDO DE LA SOLICITUD; PUBLICACION; PLAZO DE PROTECCION Y RENOVACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "101-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "H. SENADO DE LA NACION",
+    "autor_distrito": null,
+    "autor_bloque": null,
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "SOBRE TABLAS",
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "ley",
+    "publicacion": "DAE 98",
+    "texto_pdf": "6b25a168952b5.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296509",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:52+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296494",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA LABOR EN LA IDENTIFICACION Y RESTITUCION DE LOS RESTOS DEL DIRIGENTE SINDICAL RENE SALAMANCA, POR PARTE DEL EQUIPO ARGENTINO DE ANTROPOLOGIA FORENSE Y EL INSTITUTO DE MEDICINA FORENSE DEL PODER JUDICIAL DE LA PROVINCIA DE CORDOBA, HALLADOS EN EL EX CENTRO CLANDESTINO \"LA PERLA\".",
+  "fecha": "2026-12-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296494",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6744-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA LABOR EN LA IDENTIFICACION Y RESTITUCION DE LOS RESTOS DEL DIRIGENTE SINDICAL RENE SALAMANCA, POR PARTE DEL EQUIPO ARGENTINO DE ANTROPOLOGIA FORENSE Y EL INSTITUTO DE MEDICINA FORENSE DEL PODER JUDICIAL DE LA PROVINCIA DE CORDOBA, HALLADOS EN EL EX CENTRO CLANDESTINO \"LA PERLA\".",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6744-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "ESTEVEZ, GABRIELA BEATRIZ",
+    "autor_distrito": "CORDOBA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DERECHOS HUMANOS Y GARANTIAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 194",
+    "texto_pdf": "6b22fd4f1d0ac.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296494",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:53+00:00",
+  "estado": "descargado"
+}

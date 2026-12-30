@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296505",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "APROBAR EL TRATADO DE BUDAPEST SOBRE EL RECONOCIMIENTO INTERNACIONAL DEL DEPOSITO DE MICROORGANISMOS A LOS FINES DEL PROCEDIMIENTO EN MATERIA DE PATENTES, ADOPTADO EN BUDAPEST -HUNGRIA- EL 28 DE ABRIL DE 1977 Y ENMENDADO EL 26 DE SEPTIEMBRE DE 1980.",
+  "fecha": "2026-12-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296505",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 97-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "RECONOCIMIENTO POR LOS ESTADOS CONTRATANTES DEL DEPOSITO DE UN MICROORGANISMO EFECTUADO ANTE UNA AUTORIDAD INTERNACIONAL DE DEPOSITO, A LOS FINES DEL PROCEDIMIENTO EN MATERIA DE PATENTES; UN UNICO DEPOSITO SURTE EFECTO ANTE TODAS LAS OFICINAS DE LAS PARTES; REQUISITOS Y OBLIGACIONES DE LAS AUTORIDADES INTERNACIONALES DE DEPOSITO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "97-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "H. SENADO DE LA NACION",
+    "autor_distrito": null,
+    "autor_bloque": null,
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "SOBRE TABLAS",
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "ley",
+    "publicacion": "DAE 98",
+    "texto_pdf": "6b259fbbbf9e2.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296505",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:52+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296601",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "COMPETITIVIDAD - LEY 25.413 - INCORPORACION DE LA EXENCION A LAS MICRO, PEQUEÑAS Y MEDIANAS EMPRESAS EN EL IMPUESTO SOBRE LOS CREDITOS Y DEBITOS EN CUENTAS BANCARIAS Y OTRAS OPERATORIAS.",
+  "fecha": "2026-12-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296601",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6942-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "COMPETITIVIDAD - LEY 25.413 - INCORPORACION DE LA EXENCION A LAS MICRO, PEQUEÑAS Y MEDIANAS EMPRESAS EN EL IMPUESTO SOBRE LOS CREDITOS Y DEBITOS EN CUENTAS BANCARIAS Y OTRAS OPERATORIAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6942-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "PAGANO, MARCELA MARINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "COHERENCIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA",
+      "FINANZAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 201",
+    "texto_pdf": "6b32e6b1d58b9.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296601",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:50+00:00",
+  "estado": "descargado"
+}

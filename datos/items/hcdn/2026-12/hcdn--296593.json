@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296593",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DERECHO A LA REVISION FARMACOTERAPEUTICA Y DESPRESCRIPCION SEGURA. REGIMEN.",
+  "fecha": "2026-12-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296593",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6920-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DERECHO A LA REVISION FARMACOTERAPEUTICA Y DESPRESCRIPCION SEGURA. REGIMEN.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6920-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "PICON MARTINEZ, NANCY VIVIANA",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "PRODUCCION Y TRABAJO",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 201",
+    "texto_pdf": "6b32a5770a3ba.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296593",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:49+00:00",
+  "estado": "descargado"
+}

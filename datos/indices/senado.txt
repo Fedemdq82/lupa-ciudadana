@@ -85,3 +85,4 @@ senado--378-pe-2026
 senado--377-pe-2026
 senado--376-pe-2026
 senado--375-pe-2026
+senado--609-ov-2026

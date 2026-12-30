@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296610",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR EL DICTADO DEL DECRETO 1515/2026, SOBRE LA REESTRUCTURACION DEL MINISTERIO DE ECONOMIA Y DESARTICULACION DEL INSTITUTO NACIONAL DEL AGUA (INA), Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-12-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296610",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6917-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR EL DICTADO DEL DECRETO 1515/2026, SOBRE LA REESTRUCTURACION DEL MINISTERIO DE ECONOMIA Y DESARTICULACION DEL INSTITUTO NACIONAL DEL AGUA (INA), Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6917-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "OLMOS, KELLY",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA",
+      "ASUNTOS CONSTITUCIONALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 201",
+    "texto_pdf": "6b328dd588590.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296610",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:49+00:00",
+  "estado": "descargado"
+}

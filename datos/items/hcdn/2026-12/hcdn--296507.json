@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296507",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "APROBAR EL PROTOCOLO CONCERNIENTE AL ARREGLO DE MADRID RELATIVO AL REGISTRO INTERNACIONAL DE MARCAS, ADOPTADO EN MADRID -REINO DE ESPAÑA- EL 27 DE JUNIO DE 1989 Y MODIFICADO EL 3 DE OCTUBRE DE 2006 Y EL 12 DE NOVIEMBRE DE 2007.",
+  "fecha": "2026-12-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296507",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 99-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "PROTECCION DE UNA MARCA EN VARIAS PARTES CONTRATANTES MEDIANTE UN UNICO REGISTRO INTERNACIONAL PRESENTADO ANTE LA OFICINA DE ORIGEN; DESIGNACION POSTERIOR DE OTRAS PARTES; EFECTOS EQUIVALENTES A LOS DEL REGISTRO NACIONAL; PLAZO DE PROTECCION Y RENOVACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "99-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "H. SENADO DE LA NACION",
+    "autor_distrito": null,
+    "autor_bloque": null,
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "SOBRE TABLAS",
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "ley",
+    "publicacion": "DAE 98",
+    "texto_pdf": "6b25a0be8a9ac.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296507",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:52+00:00",
+  "estado": "descargado"
+}

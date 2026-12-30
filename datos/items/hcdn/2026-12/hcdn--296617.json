@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296617",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "AMPLIACION DEL PEDIDO DE JUICIO POLITICO CONTRA EL PRESIDENTE DE LA NACION, JAVIER GERARDO MILEI, POR MAL DESEMPEÑO EN EL EJERCICIO DE SUS FUNCIONES - EXPEDIENTE 3586-D-2026.",
+  "fecha": "2026-12-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296617",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6941-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "AMPLIACION DEL PEDIDO DE JUICIO POLITICO CONTRA EL PRESIDENTE DE LA NACION, JAVIER GERARDO MILEI, POR MAL DESEMPEÑO EN EL EJERCICIO DE SUS FUNCIONES - EXPEDIENTE 3586-D-2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6941-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PAGANO, MARCELA MARINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "COHERENCIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "JUICIO POLITICO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 201",
+    "texto_pdf": "6b32e16c7bdab.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296617",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:50+00:00",
+  "estado": "descargado"
+}

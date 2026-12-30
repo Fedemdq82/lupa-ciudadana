@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296543",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECONOCIMIENTO A RODRIGO DE IULIIS POR LA OBTENCION DEL TITULO DE INGENIERO EN TELECOMUNICACIONES, OTORGADO POR LA UNIVERSIDAD NACIONAL DE SAN MARTIN.",
+  "fecha": "2026-12-21",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296543",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6830-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECONOCIMIENTO A RODRIGO DE IULIIS POR LA OBTENCION DEL TITULO DE INGENIERO EN TELECOMUNICACIONES, OTORGADO POR LA UNIVERSIDAD NACIONAL DE SAN MARTIN.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6830-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "TITA, PAULO AGUSTIN",
+    "autor_distrito": "TIERRA DEL FUEGO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 5,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "COMUNICACIONES E INFORMATICA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 198",
+    "texto_pdf": "6b297c44379e8.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296543",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:52+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296489",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "INSTAR AL PODER EJECUTIVO A CESAR LA INTERVENCION DEL PAMI Y A CONVOCAR A ELECCIONES DE LOS DIRECTORES REPRESENTANTES.",
+  "fecha": "2026-12-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296489",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6734-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "INSTAR AL PODER EJECUTIVO A CESAR LA INTERVENCION DEL PAMI Y A CONVOCAR A ELECCIONES DE LOS DIRECTORES REPRESENTANTES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6734-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "DEL PLA, ROMINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "PARTIDO OBRERO EN EL FRENTE DE IZQUIERDA Y DE TRABAJADORES-U",
+    "cantidad_firmantes": 4,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 194",
+    "texto_pdf": "6b22b80dd773f.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296489",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:53+00:00",
+  "estado": "descargado"
+}

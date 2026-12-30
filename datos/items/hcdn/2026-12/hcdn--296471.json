@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296471",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN DE PROMOCION DEL TRABAJO DECENTE PARA PERSONAS CON MAYORES BARRERAS DE ACCESO AL EMPLEO.",
+  "fecha": "2026-12-15",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296471",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6727-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN DE PROMOCION DEL TRABAJO DECENTE PARA PERSONAS CON MAYORES BARRERAS DE ACCESO AL EMPLEO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6727-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "LEIVA, ALDO",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION DEL TRABAJO",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 193",
+    "texto_pdf": "6b21725677119.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296471",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:55+00:00",
+  "estado": "descargado"
+}

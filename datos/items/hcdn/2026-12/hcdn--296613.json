@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296613",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PROMOVER JUICIO POLITICO AL PRESIDENTE DE LA NACION, LIC. JAVIER GERARDO MILEI, POR EL MAL DESEMPEÑO Y EVENTUALES DELITOS COMETIDOS EN EL EJERCICIO DE SUS FUNCIONES.",
+  "fecha": "2026-12-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296613",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6910-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PROMOVER JUICIO POLITICO AL PRESIDENTE DE LA NACION, LIC. JAVIER GERARDO MILEI, POR EL MAL DESEMPEÑO Y EVENTUALES DELITOS COMETIDOS EN EL EJERCICIO DE SUS FUNCIONES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6910-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "JUICIO POLITICO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 201",
+    "texto_pdf": "6b32569f7e2f4.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296613",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:49+00:00",
+  "estado": "descargado"
+}

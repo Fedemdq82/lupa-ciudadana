@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296578",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECONOCIMIENTO POR LA TRAYECTORIA DE LA TENIENTE CORONEL JULIETA SUSANA RETAMAR, PRIMERA MUJER DEL EJERCITO ARGENTINO EN OCUPAR EL CARGO DE JEFA DE UNA UNIDAD DE COMBATE.",
+  "fecha": "2026-12-22",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296578",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6839-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECONOCIMIENTO POR LA TRAYECTORIA DE LA TENIENTE CORONEL JULIETA SUSANA RETAMAR, PRIMERA MUJER DEL EJERCITO ARGENTINO EN OCUPAR EL CARGO DE JEFA DE UNA UNIDAD DE COMBATE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6839-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "ZAPATA, CARLOS RAUL",
+    "autor_distrito": "SALTA",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 10,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEFENSA NACIONAL",
+      "MUJERES Y DIVERSIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 199",
+    "texto_pdf": "6b2a843d95873.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296578",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:50+00:00",
+  "estado": "descargado"
+}

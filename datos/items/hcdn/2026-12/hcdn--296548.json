@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296548",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECONOCIMIENTO A MARIA VALENTINA GIORDANO POR EL TITULO DE LICENCIADA EN INTELIGENCIA ARTIFICIAL Y ROBOTICA OBTENIDO EL 14 DE DICIEMBRE DE 2026.",
+  "fecha": "2026-12-21",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296548",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6829-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECONOCIMIENTO A MARIA VALENTINA GIORDANO POR EL TITULO DE LICENCIADA EN INTELIGENCIA ARTIFICIAL Y ROBOTICA OBTENIDO EL 14 DE DICIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6829-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "TITA, PAULO AGUSTIN",
+    "autor_distrito": "TIERRA DEL FUEGO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 5,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CIENCIA, TECNOLOGIA E INNOVACION PRODUCTIVA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 198",
+    "texto_pdf": "6b297ba354f0c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296548",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:52+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296496",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECONOCIMIENTO A LA NADADORA ARGENTINA AGOSTINA HEIN, POR LA OBTENCION DE LA MEDALLA DE BRONCE EN LOS 400 METROS COMBINADOS EN EL MUNDIAL DISPUTADO EN BEIJING, REPUBLICA POPULAR CHINA.",
+  "fecha": "2026-12-17",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296496",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6771-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECONOCIMIENTO A LA NADADORA ARGENTINA AGOSTINA HEIN, POR LA OBTENCION DE LA MEDALLA DE BRONCE EN LOS 400 METROS COMBINADOS EN EL MUNDIAL DISPUTADO EN BEIJING, REPUBLICA POPULAR CHINA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6771-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PROPATO, AGUSTINA LUCRECIA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 195",
+    "texto_pdf": "6b2410253fe8d.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296496",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:53+00:00",
+  "estado": "descargado"
+}

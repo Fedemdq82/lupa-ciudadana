@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296508",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "APROBAR EL CONVENIO SOBRE LA DISTRIBUCION DE SEÑALES PORTADORAS DE PROGRAMAS TRANSMITIDAS POR SATELITE, ADOPTADO EN BRUSELAS -REINO DE BELGICA- EL 21 DE MAYO DE 1974.",
+  "fecha": "2026-12-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296508",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 100-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBLIGACION DE LOS ESTADOS CONTRATANTES DE ADOPTAR MEDIDAS ADECUADAS PARA IMPEDIR LA DISTRIBUCION EN SU TERRITORIO, O DESDE EL, DE SEÑALES PORTADORAS DE PROGRAMAS TRANSMITIDAS POR SATELITE POR DISTRIBUIDORES A QUIENES NO ESTABAN DESTINADAS; EXCEPCIONES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "100-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "H. SENADO DE LA NACION",
+    "autor_distrito": null,
+    "autor_bloque": null,
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "SOBRE TABLAS",
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "ley",
+    "publicacion": "DAE 98",
+    "texto_pdf": "6b25a121c3afa.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296508",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:52+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296614",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SOLICITAR AL PODER EJECUTIVO DISPONGA LA DISTRIBUCION ENTRE LAS PROVINCIAS Y LA CIUDAD AUTONOMA DE BUENOS AIRES DEL 50% DEL REMANENTE ACUMULADO Y NO DISTRIBUIDO DEL FONDO DE APORTES DEL TESORO NACIONAL A LAS PROVINCIAS PARA LA ATENCION DE EMERGENCIAS CLIMATICAS.",
+  "fecha": "2026-12-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296614",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6911-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "SOLICITAR AL PODER EJECUTIVO DISPONGA LA DISTRIBUCION ENTRE LAS PROVINCIAS Y LA CIUDAD AUTONOMA DE BUENOS AIRES DEL 50% DEL REMANENTE ACUMULADO Y NO DISTRIBUIDO DEL FONDO DE APORTES DEL TESORO NACIONAL A LAS PROVINCIAS PARA LA ATENCION DE EMERGENCIAS CLIMATICAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6911-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MARTINEZ, GERMAN PEDRO",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 201",
+    "texto_pdf": "6b325f1a9cf5a.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296614",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:49+00:00",
+  "estado": "descargado"
+}

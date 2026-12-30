@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296615",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LOS REITERADOS CORTES DEL SUMINISTRO DE ENERGIA ELECTRICA EN LA PROVINCIA DE SALTA.",
+  "fecha": "2026-12-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296615",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6916-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LOS REITERADOS CORTES DEL SUMINISTRO DE ENERGIA ELECTRICA EN LA PROVINCIA DE SALTA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6916-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "BIELLA, BERNARDO",
+    "autor_distrito": "SALTA",
+    "autor_bloque": "ARGENTINA FEDERAL",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ENERGIA Y COMBUSTIBLES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 201",
+    "texto_pdf": "6b3286be44d41.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296615",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:49+00:00",
+  "estado": "descargado"
+}

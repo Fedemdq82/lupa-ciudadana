@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296511",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "APROBAR LA CHARTER OF THE BOARD OF PEACE (CARTA DEL CONSEJO DE PAZ), SUSCRIPTA POR LA REPUBLICA ARGENTINA EN DAVOS, - CONFEDERACION SUIZA - EL 22 DE ENERO DE 2026.",
+  "fecha": "2026-12-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296511",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 2146-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "CREACION DEL CONSEJO DE PAZ COMO ORGANIZACION INTERNACIONAL DESTINADA A PROMOVER LA ESTABILIDAD Y LA CONSOLIDACION DE LA PAZ MEDIANTE LA COOPERACION PRACTICA DE UNA COALICION DE ESTADOS; MISION, PROPOSITOS Y FUNCIONES; CONDICION DE ESTADO MIEMBRO, PLAZO DE TRES AÑOS Y RENOVACION; TERMINACION DE LA MEMBRESIA Y RETIRO; GOBIERNO DEL CONSEJO, PRESIDENCIA Y REGIMEN DE VOTACION; DISOLUCION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2146-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "H. SENADO DE LA NACION",
+    "autor_distrito": null,
+    "autor_bloque": null,
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "SOBRE TABLAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 98",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296511",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:52+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296466",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "RECONOCIMIENTO, PROTECCION Y FOMENTO DE LAS FERIAS FRANCAS Y MERCADOS DE LA AGRICULTURA FAMILIAR. REGIMEN. INSTITUIR EL 26 DE AGOSTO DE CADA AÑO COMO DIA NACIONAL DE LAS FERIAS FRANCAS.",
+  "fecha": "2026-12-15",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296466",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6722-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "RECONOCIMIENTO, PROTECCION Y FOMENTO DE LAS FERIAS FRANCAS Y MERCADOS DE LA AGRICULTURA FAMILIAR. REGIMEN. INSTITUIR EL 26 DE AGOSTO DE CADA AÑO COMO DIA NACIONAL DE LAS FERIAS FRANCAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6722-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "LEIVA, ALDO",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "AGRICULTURA Y GANADERIA",
+      "LEGISLACION GENERAL",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 193",
+    "texto_pdf": "6b2178476a228.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296466",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:55+00:00",
+  "estado": "descargado"
+}

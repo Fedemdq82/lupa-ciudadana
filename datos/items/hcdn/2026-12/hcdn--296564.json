@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296564",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EDUCACION TECNICO PROFESIONAL - LEY 26058 - . MODIFICACIONES SOBRE INCORPORACION DE TECNICATURAS DIVERSIFICADAS Y MODELOS PEDAGOGICOS COMPLEMENTARIOS EN EL NIVEL MEDIO.",
+  "fecha": "2026-12-22",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296564",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6852-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EDUCACION TECNICO PROFESIONAL - LEY 26058 - . MODIFICACIONES SOBRE INCORPORACION DE TECNICATURAS DIVERSIFICADAS Y MODELOS PEDAGOGICOS COMPLEMENTARIOS EN EL NIVEL MEDIO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6852-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "MOLINA, JUAN CARLOS",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "EDUCACION",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 199",
+    "texto_pdf": "6b2abb7765ebf.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296564",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:50+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296555",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CODIGO PENAL DE LA NACION. MODIFICACIONES SOBRE EL COMPUTO DE LAS PENAS Y EL REGIMEN DE LIBERTAD CONDICIONAL.",
+  "fecha": "2026-12-22",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296555",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6846-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "CODIGO PENAL DE LA NACION. MODIFICACIONES SOBRE EL COMPUTO DE LAS PENAS Y EL REGIMEN DE LIBERTAD CONDICIONAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6846-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "PETRI, LUIS",
+    "autor_distrito": "MENDOZA",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION PENAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 199",
+    "texto_pdf": "6b2aa5fb0a122.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296555",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:50+00:00",
+  "estado": "descargado"
+}

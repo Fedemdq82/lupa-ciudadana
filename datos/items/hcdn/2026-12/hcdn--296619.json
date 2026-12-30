@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296619",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO AL ATAQUE MILITAR PERPETRADO POR LOS ESTADOS UNIDOS DE AMERICA CONTRA LA REPUBLICA DE CUBA EL 28 DE DICIEMBRE DE 2026, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-12-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296619",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6914-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO AL ATAQUE MILITAR PERPETRADO POR LOS ESTADOS UNIDOS DE AMERICA CONTRA LA REPUBLICA DE CUBA EL 28 DE DICIEMBRE DE 2026, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6914-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "TROTTA, NICOLAS ALFREDO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 201",
+    "texto_pdf": "6b3273ae39257.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296619",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:49+00:00",
+  "estado": "descargado"
+}

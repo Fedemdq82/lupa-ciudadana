@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296621",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO Y CONDENA AL ATAQUE MILITAR PERPETRADO POR LOS ESTADOS UNIDOS DE AMERICA CONTRA LA REPUBLICA DE CUBA.",
+  "fecha": "2026-12-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296621",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6932-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO Y CONDENA AL ATAQUE MILITAR PERPETRADO POR LOS ESTADOS UNIDOS DE AMERICA CONTRA LA REPUBLICA DE CUBA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6932-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "OSUNA, BLANCA INES",
+    "autor_distrito": "ENTRE RIOS",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 4,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 201",
+    "texto_pdf": "6b32aa60b376c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296621",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:50+00:00",
+  "estado": "descargado"
+}

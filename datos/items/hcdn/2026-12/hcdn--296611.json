@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296611",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "AMPLIACION DEL PEDIDO DE JUICIO POLITICO CONTRA EL PRESIDENTE DE LA NACION, JAVIER GERARDO MILEI, POR MAL DESEMPEÑO Y POSIBLE COMISION DE DELITOS EN EL EJERCICIO DE SUS FUNCIONES - EXPEDIENTE 7236-D-2025 - .",
+  "fecha": "2026-12-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296611",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6919-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "AMPLIACION DEL PEDIDO DE JUICIO POLITICO CONTRA EL PRESIDENTE DE LA NACION, JAVIER GERARDO MILEI, POR MAL DESEMPEÑO Y POSIBLE COMISION DE DELITOS EN EL EJERCICIO DE SUS FUNCIONES - EXPEDIENTE 7236-D-2025 - .",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6919-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MARINO, JUAN",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 11,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "JUICIO POLITICO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 201",
+    "texto_pdf": "6b32a4fb5552b.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296611",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T17:59:49+00:00",
+  "estado": "descargado"
+}
