@@ -18,9 +18,9 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
       "estado": "ok",
-      "ultima": "2026-12-30T18:42:13Z",
+      "ultima": "2026-12-30T20:11:51Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52815616907",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52830929866",
       "proxima": "2026-12-31T11:43:00+00:00",
       "detalle": null
     },
@@ -30,9 +30,9 @@
       "donde": "Servidores de GitHub",
       "cuando": "Lunes a viernes, 9:47 (respaldos 11:19 y 14:53)",
       "estado": "ok",
-      "ultima": "2026-12-30T17:57:20Z",
+      "ultima": "2026-12-30T20:47:16Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52807698993",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52836875735",
       "proxima": "2026-12-31T12:47:00+00:00",
       "detalle": null
     },
@@ -42,9 +42,9 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 10:37 (respaldos 12:51 y 16:23)",
       "estado": "ok",
-      "ultima": "2026-12-30T17:57:22Z",
+      "ultima": "2026-12-30T21:42:04Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52807703390",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52845812289",
       "proxima": "2026-12-31T13:37:00+00:00",
       "detalle": null
     },
@@ -54,12 +54,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-30T17:57:00Z",
+      "ultima": "2026-12-30T18:42:27Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52807640454",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52815658447",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-30T18:43:02+00:00"
+  "generado": "2026-12-30T21:53:56+00:00"
 }
