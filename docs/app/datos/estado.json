@@ -54,12 +54,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-30T18:42:27Z",
+      "ultima": "2026-12-30T21:53:17Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52815658447",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/52847565151",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-30T21:53:56+00:00"
+  "generado": "2026-12-30T21:54:30+00:00"
 }
