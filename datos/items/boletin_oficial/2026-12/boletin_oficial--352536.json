@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352536",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición 80/2026 - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL JUNÍN",
+  "fecha": "2026-12-30",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352536/20261230",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición 80/2026",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL JUNÍN",
+  "sumario_oficial": "DI-2026-80-E-ARCA-DIRJUN#SDGOPII",
+  "texto": "Junín, Buenos Aires, 29/12/2026\nVISTO las necesidades de orden funcional y operativas actuales en el ámbito de la Dirección Regional Junín, y\nCONSIDERANDO\nQue atendiendo a las mismas se torna necesario determinar un nuevo régimen de reemplazos para casos de ausencia o impedimiento de la jefaturas de la Div. Fiscalización Seg. Soc. (DI RJUN) y de la Div. Investigación (DI RJUN)\nQue la presente se dicta en ejercicio de las facultades delegadas por la DI-2025-196-AFIP-SDGOPII y los artículos 6 y 7 del Decreto 953/2024\nPor ello,\nEL DIRECTOR INTERINO DE LA DIRECCIÓN REGIONAL JUNÍN\nDE LA AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO\nDISPONE\nARTÍCULO 1°. Modificar el régimen de reemplazos transitorios para el caso de ausencia o impedimento de las jefaturas de las estructuras que se citan a continuación, quedando establecido según detalle que seguidamente se detalla:\nDIV. FISCALIZACIÓN SEG. SOC. (DI RJUN)\n1°) Cont. Púb. TOBARES, Valeria Solange - CUIL 27275633297\n2°) Cont. Púb. NASO, María Soledad - CUIL 23282594544\n3°) Abgda. DE CUNTO, María Triidad - CUIL 27301700216\nDIV. INVESTIGACIÓN (DI RJUN)\n1°) Cont. Púb. CARPANETO, Valeria - CUIL 27275633327\n2°) Cont. Púb. TOMICH, Leonardo Miguel - CUIL 20200356145\n3°) Cont. Púb. AISPURU, María Laura - CUIL 27286015714\nARTÍCULO 2°. Notifíquese a los interesados, póngase en conocimiento a las dependencias involucradas, regístrese en SARHA, remítase a la Dirección Nacional del Registro Oficial para su publicación en el Boletín Oficial y archívese.\nMarcelo Ruben Loyarte\ne. 30/12/2026 N° 98297/26 v. 30/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-80-2026",
+    "rubro": "DISPOSICIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352536",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T13:23:16+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352536.html.gz",
+    "sha256": "4e142c61e944c646cf6744c926d2da707c8ed195e8544f931e1b2bbba5874a99",
+    "bytes": 54320
+  },
+  "texto_sha256": "460bb06081062a554ad7b8ea9b3a878894dea8be5cd604410f163abd95245df7",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Modifica una norma",
+    "regla": "modificase la ley|modificase el (decreto|articulo)|modificanse|modificase\\b|modificar\\b",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Disposición 80/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL JUNÍN): Modificar el régimen de reemplazos transitorios para el caso de ausencia o impedimento de las jefaturas de las estructuras que se citan a continuación, quedand…"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647189",
+  "tipo": "norma_vigente",
+  "titulo": "ACUERDO N° 5015/ (TC) del 23/12/2026",
+  "fecha": "2026-12-30",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647189/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": null,
+  "organismo": null,
+  "sumario_oficial": "TRIBUNAL DE CUENTAS. ACUERDO N° 5015, del 23/12/2026.\r\nVISTO:\r\nLa proximidad de las festividades de Navidad y Fin de Año y;\r\nCONSIDERANDO:\r\nQue a los fines de posibilitar el acercamiento familiar, teniendo presente además los casos en los cuales el lugar de reunión se encuentra distante del radio laboral, lo que impide, en muchas situaciones, el propósito perseguido cual es la reunión de las familias para la celebración de estas festividades, y con el fin de posibilitar el acercamiento y unidad familiar en los tradicionales festejos, resulta conveniente declarar asueto administrativo e inhábil a todos los efectos en el ámbito de este Tribunal de Cuentas los días 24 y 31-12-2026, como así también asueto administrativo los días 23 y 30-12-2026 a partir de las 13 horas.\r\nPor ello;\r\n\r\nEL TRIBUNAL DE CUENTAS\r\nACUERDA\r\n\r\nARTICULO 1°: DECLARAR ASUETO ADMINISTRATIVO E INHABIL a todos los efectos en el ámbito de este Tribunal de Cuentas los días 24 y 31 de Diciembre del corriente año, en razón ",
+  "texto": "ACUERDO N° 5015/ (TC) del 23/12/2026\nBoletin n°: 31.352 - Aviso n°: 276.739 - Fecha Boletín: 30/12/2026\nTRIBUNAL DE CUENTAS. ACUERDO N° 5015, del 23/12/2026.\r\nVISTO:\r\nLa proximidad de las festividades de Navidad y Fin de Año y;\r\nCONSIDERANDO:\r\nQue a los fines de posibilitar el acercamiento familiar, teniendo presente además los casos en los cuales el lugar de reunión se encuentra distante del radio laboral, lo que impide, en muchas situaciones, el propósito perseguido cual es la reunión de las familias para la celebración de estas festividades, y con el fin de posibilitar el acercamiento y unidad familiar en los tradicionales festejos, resulta conveniente declarar asueto administrativo e inhábil a todos los efectos en el ámbito de este Tribunal de Cuentas los días 24 y 31-12-2026, como así también asueto administrativo los días 23 y 30-12-2026 a partir de las 13 horas.\r\nPor ello;\r\n\r\nEL TRIBUNAL DE CUENTAS\r\nACUERDA\r\n\r\nARTICULO 1°: DECLARAR ASUETO ADMINISTRATIVO E INHABIL a todos los efectos en el ámbito de este Tribunal de Cuentas los días 24 y 31 de Diciembre del corriente año, en razón y atento a lo considerado.\r\nARTICULO 2°: DECLARAR ASUETO ADMINISTRATIVO a partir de las 13:00 horas los días 23 y 30 de Diciembre del corriente año en el ámbito de este Tribunal de Cuentas, en razón y atento a lo considerado.\r\nARTICULO 3°: Comuníquese y oportunamente archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647189/2",
+  "extra": {
+    "clave_norma": null,
+    "rubro": "ACUERDO",
+    "seccion": "normas",
+    "numero_boletin": 31352,
+    "numero_aviso": 276739,
+    "edicion": "Número 31.352 del miércoles, 30 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647189",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-30T13:24:18+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647189.html.gz",
+    "sha256": "888566cca553568a224935f82364778d87acbf9d9b372b03bf63321d7685af59",
+    "bytes": 5835
+  },
+  "texto_sha256": "fba468d5b76996dc5bdbb1959b8bf7e99ca566038ffb89e61e7e08e6f4e3a6d9",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "ACUERDO N° 5015/ (TC) del 23/12/2026: DECLARAR ASUETO ADMINISTRATIVO E INHABIL a todos los efectos en el ámbito de este Tribunal de Cuentas los días 24 y 31 de Diciembre del corriente año, en razón…",
+    "fecha": "2026-12-30T13:25:23+00:00"
+  }
+}

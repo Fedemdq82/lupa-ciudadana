@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647167",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3123/1 (FE) del 11/12/2026",
+  "fecha": "2026-12-30",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647167/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3123/1",
+  "organismo": "FE",
+  "sumario_oficial": "DECRETO N° 3.123/1 (FE), del 11/12/2026.- \r\nEXPEDIENTE N° 1.772/170-DGE-2026.- \r\nVISTO, las presentes actuaciones mediante las cuales la Dirección General del Empleo Público, eleva una nómina de agentes en condición de activos de la Administración Pública Provincial, que, según el control efectuado por su Departamento de Planificación y Administración, han obtenido el beneficio jubilatorio, y \r\nCONSIDERANDO: \r\nQue a fs. 3/73 se adjuntan las fojas de servicios de cada agente y consultas efectuadas en el sitio web de la A.N.S.E.S., donde consta que los agentes ya obtuvieron la prestación previsional. \r\nQue el artículo 9° inciso 4) de la Ley N° 5.473 (T. C.) dispone que el agente dejará de pertenecer a la Administración Pública por la obtención del beneficio de la jubilación ordinaria. \r\nQue en consecuencia, corresponde el dictado del acto administrativo que disponga al respecto. \r\nPor ello, y en virtud del Dictamen Fiscal N° 2.152 de fecha 30 de noviembre de 2026, obrante a fs. 74, \r\n\r\nE",
+  "texto": "DECRETO N° 3123/1 (FE) del 11/12/2026\nBoletin n°: 31.352 - Aviso n°: 276.717 - Fecha Boletín: 30/12/2026\nDECRETO N° 3.123/1 (FE), del 11/12/2026.- \r\nEXPEDIENTE N° 1.772/170-DGE-2026.- \r\nVISTO, las presentes actuaciones mediante las cuales la Dirección General del Empleo Público, eleva una nómina de agentes en condición de activos de la Administración Pública Provincial, que, según el control efectuado por su Departamento de Planificación y Administración, han obtenido el beneficio jubilatorio, y \r\nCONSIDERANDO: \r\nQue a fs. 3/73 se adjuntan las fojas de servicios de cada agente y consultas efectuadas en el sitio web de la A.N.S.E.S., donde consta que los agentes ya obtuvieron la prestación previsional. \r\nQue el artículo 9° inciso 4) de la Ley N° 5.473 (T. C.) dispone que el agente dejará de pertenecer a la Administración Pública por la obtención del beneficio de la jubilación ordinaria. \r\nQue en consecuencia, corresponde el dictado del acto administrativo que disponga al respecto. \r\nPor ello, y en virtud del Dictamen Fiscal N° 2.152 de fecha 30 de noviembre de 2026, obrante a fs. 74, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA DECRETA: \r\n\r\nARTICULO 1°.- Dispónese el cese -sin derecho a indemnización- de los agentes que se detallan en el Anexo Único que forma parte integrante del presente instrumento legal, conforme a lo normado por el artículo 9° inciso 4) de la Ley 5.473 (T. C.), en virtud de lo considerado. \r\nARTICULO 2°.- La Dirección General del Empleo Público será la encargada de supervisar las medidas conducentes para disponer el egreso de los agentes. ARTICULO 3°.- El presente Decreto será refrendado por el señor Ministro de Gobierno y Justicia. \r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647167/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3123-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31352,
+    "numero_aviso": 276717,
+    "edicion": "Número 31.352 del miércoles, 30 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647167",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-30T13:24:36+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647167.html.gz",
+    "sha256": "db1ecdde307ac4819c1171fd0795417d10dc91e904a365bec7d09d17199bdbbb",
+    "bytes": 6639
+  },
+  "texto_sha256": "ed86864756ba5f284d31d4c829419744e9ad0784e570d681a63a736749565f60",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Decreto 3123/1 (FE): Dispónese el cese -sin derecho a indemnización- de los agentes que se detallan en el Anexo Único que forma parte integrante del presente instrumento legal, con…"
+  }
+}

@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352492",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:32:45+00:00",
+  "descargado": "2026-12-30T13:12:17+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352492.html.gz",
-    "sha256": "eaf8d8569674db8b593cb7d65d39e511a21acbcf6990ddc86e956be9ca6a3582",
-    "bytes": 53251
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352492.html.gz",
+    "sha256": "377e35028d16c7defb5726a9d7ca3cdcf3ff48043067965977873d9733988e13",
+    "bytes": 53262
   },
   "texto_sha256": "5f6fff22ca2f6f9c68e2b1bbb01798cad84a8eeef4c37ca7f3839d2bff3fe14f",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "rubro: avisos oficiales",
     "decidio": "reglas",
     "resumen": "Aviso Oficial (TRIBUNAL FISCAL DE LA NACIÓN): Pasen los autos a la Coordinación General de este Tribunal a fin de notificar a la actora la providencia 356 por edictos, en la forma de estilo.” Fdo. Claudio…",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

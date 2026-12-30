@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352426",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:31:39+00:00",
+  "descargado": "2026-12-30T13:10:57+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352426.html.gz",
-    "sha256": "3615e9d3ae7da97a8c803529af143b3c8df3e55a4acf2f2158257900dddf8a63",
-    "bytes": 63359
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352426.html.gz",
+    "sha256": "45f9e79154dc1b17056fe37b4dc9fdf33deab1395db2204b9f276bef64f4d4df",
+    "bytes": 61811
   },
   "texto_sha256": "b9b33ea2ecc1f016c63f619a5a521dc72c8a293878247b0fbd09f4561e0b1365",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "apruebase la estructura organizativa|apruebanse las estructuras|modificar el organigrama|modificase el organigrama|suprimense las unidades|suprimase la unidad",
     "decidio": "reglas",
     "resumen": "Decreto 1532/2026 (AGENCIA DE PROGRAMAS DE CIUDADANÍA POR INVERSIÓN): Apruébase la estructura organizativa de primer nivel operativo de la AGENCIA DE PROGRAMAS DE CIUDADANÍA POR INVERSIÓN, organismo descentralizado actuante en el…",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

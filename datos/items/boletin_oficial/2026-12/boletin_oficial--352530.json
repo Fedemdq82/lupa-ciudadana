@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352530",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución General 5944/2026 - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+  "fecha": "2026-12-30",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352530/20261230",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución General 5944/2026",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+  "sumario_oficial": "RESOG-2026-5944-E-ARCA-ARCA - Resolución General N° 5938. Su abrogación.",
+  "texto": "Ciudad de Buenos Aires, 29/12/2026\nVISTO el Expediente Electrónico N° EX-2026-03763268- -ARCA-DEGIIN#SDGFIS, la Resolución General N° 5.938 del 21 de diciembre de 2026 y\nCONSIDERANDO:\nQue el acto administrativo citado en el VISTO, dispone en el artículo 19 que entrará en vigencia desde su publicación en el Boletín Oficial, y que sus disposiciones serán aplicables para la información correspondiente al año calendario 2027 y siguientes, por lo tanto, aún no ha tenido principio de ejecución dicha normativa, por lo que corresponde proceder a su abrogación, con la finalidad de realizar nuevos análisis sobre la misma, a través de la intervención de las áreas competentes.\nQue, en defintiva, cuestiones de oportunidad, mérito y conveniencia llevan a la abrogación de la citada resolución general.\nQue han tomado la intervención que les compete las Subdirecciones Generales de Asuntos Jurídicos, Fiscalización, Institucional y Sistemas y Telecomunicaciones.\nQue la presente se dicta en ejercicio de las facultades conferidas por el artículo 7° del Decreto N° 618 del 10 de julio de 1997, sus modificatorios y sus complementarios, por el Decreto N° 953 del 24 de octubre del 2024, y por el artículo 8° del Decreto N° 13 del 6 de enero de 2025 y su modificatorio.\nPor ello,\nEL DIRECTOR EJECUTIVO DE LA AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO\nRESUELVE:\nARTÍCULO 1°.- Abrogar la Resolución General N° 5.938 del 21 de diciembre de 2026, desde la fecha que fuera publicada en el Boletín Oficial (23/12/2026), a tenor de los fundamentos expuestos en el Considerando de la presente.\nARTÍCULO 2°.- Comuníquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL para su publicación en el Boletín Oficial y archívese.\nAndres Edgardo Vazquez\ne. 30/12/2026 N° 98268/26 v. 30/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-general-5944-2026",
+    "rubro": "RESOLUCIONES GENERALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352530",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T13:23:10+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352530.html.gz",
+    "sha256": "447d2819af5c5f3606b9c2fb273f84f49d46ac64bbe50d6a032c57766fffabf2",
+    "bytes": 54535
+  },
+  "texto_sha256": "4edb9da239746f828a83236c02a43c7e30a1a8dc9aad4a09303d861571fb36f0",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Resolución General 5944/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO): Abrogar la Resolución General N° 5.938 del 21 de diciembre de 2026, desde la fecha que fuera publicada en el Boletín Oficial (23/12/2026), a tenor de los funda…",
+    "fecha": "2026-12-30T13:25:22+00:00"
+  }
+}

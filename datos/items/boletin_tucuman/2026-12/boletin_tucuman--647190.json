@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647190",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 112 (DGR) del 29/12/2026",
+  "fecha": "2026-12-30",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647190/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 112",
+  "organismo": "DGR",
+  "sumario_oficial": "DIRECCION GENERAL DE RENTAS. RESOLUCIÓN GENERAL Nº 112/26, del 29/12/2026.\r\nVISTO las RG (DGR) Nros. 18/26, 23/26, 36/26, 42/26 y 45/26, y\r\nCONSIDERANDO:\r\nQue mediante la resolución general citada en primer término en el Visto, se aprobó el Sistema Informático denominado “Guía Electrónica de Traslado de Azúcar y sus Derivados”, destinado a la generación y emisión del Formulario N° 3000 (F.3000), encontrándose obligados a utilizarlo todos aquellos contribuyentes que transporten azúcar y sus derivados, por sí o por intermedio de terceros, cuyo origen sea la Provincia de Tucumán;\r\nQue a través de la RG (DGR) N° 23/26 y sus sucesivas prórrogas se suspendió, hasta el 31 de Diciembre de 2026 respectivamente, la aplicación obligatoria del referido Sistema Informático;\r\nQue persistiendo las causales que motivaron la suspensión citada en el Considerando que antecede, corresponde extenderla nuevamente hasta el 31 de Mayo de 2027, inclusive;\r\nQue han tomado la intervención que les compete los Dep",
+  "texto": "RESOLUCIONES N° 112 (DGR) del 29/12/2026\nBoletin n°: 31.352 - Aviso n°: 276.740 - Fecha Boletín: 30/12/2026\nDIRECCION GENERAL DE RENTAS. RESOLUCIÓN GENERAL Nº 112/26, del 29/12/2026.\r\nVISTO las RG (DGR) Nros. 18/26, 23/26, 36/26, 42/26 y 45/26, y\r\nCONSIDERANDO:\r\nQue mediante la resolución general citada en primer término en el Visto, se aprobó el Sistema Informático denominado “Guía Electrónica de Traslado de Azúcar y sus Derivados”, destinado a la generación y emisión del Formulario N° 3000 (F.3000), encontrándose obligados a utilizarlo todos aquellos contribuyentes que transporten azúcar y sus derivados, por sí o por intermedio de terceros, cuyo origen sea la Provincia de Tucumán;\r\nQue a través de la RG (DGR) N° 23/26 y sus sucesivas prórrogas se suspendió, hasta el 31 de Diciembre de 2026 respectivamente, la aplicación obligatoria del referido Sistema Informático;\r\nQue persistiendo las causales que motivaron la suspensión citada en el Considerando que antecede, corresponde extenderla nuevamente hasta el 31 de Mayo de 2027, inclusive;\r\nQue han tomado la intervención que les compete los Departamentos Técnico Tributario, Técnico Legal, Fiscalización, Inteligencia Fiscal e Informática;\r\nPor ello, y en uso de las facultades conferidas por el artículo 9° y concordantes del Código Tributario Provincial, \r\n\r\nLA DIRECTORA GENERAL DE LA DIRECCIÓN GENERAL DE RENTAS\r\nRESUELVE:\r\n\r\nArtículo 1º.- Prorrogar el plazo dispuesto por la RG (DGR) Nº 23/26, hasta el 31 de Mayo de 2027, inclusive.-\r\nArtículo 2º.- La presente resolución general entrará en vigencia a partir del día de su publicación en el Boletín Oficial.-\r\nArtículo 3º.- Notifíquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647190/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-112-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31352,
+    "numero_aviso": 276740,
+    "edicion": "Número 31.352 del miércoles, 30 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647190",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-30T13:24:09+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647190.html.gz",
+    "sha256": "c3ebc2eb6bd8bbb264010e9a1a7fcb9ee0607b9dfaab454a3dc9faccac1c13e1",
+    "bytes": 6296
+  },
+  "texto_sha256": "76152c5ac4d0b892868f005da3a9215d90ecb81232d9fbae6c4e20cda10e9646",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Resolución 112 (DGR): Prorrogar el plazo dispuesto por la RG (DGR) Nº 23/26, hasta el 31 de Mayo de 2027, inclusive.- Artículo 2º.- La presente resolución general entrará en vigenci…",
+    "fecha": "2026-12-30T13:25:23+00:00"
+  }
+}

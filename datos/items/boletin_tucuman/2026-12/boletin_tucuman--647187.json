@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647187",
+  "tipo": "norma_vigente",
+  "titulo": "ACUERDO N° 5008/ (TC) del 23/12/2026",
+  "fecha": "2026-12-30",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647187/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": null,
+  "organismo": null,
+  "sumario_oficial": "TRIBUNAL DE CUENTAS. ACUERDO N° 5008, del 23/12/2026.\r\nVISTO:\r\nEl Expediente N° 1849-270-RCCR-26, por el que se tramita un Juicio de Cuentas ordenado por Acuerdo Nº 4209 de fecha 28 de octubre de 2026 (fs. 15/16) al Sr. JUAN CARLOS NORRY, DNI. 16.222.552 y al Sr. RICARDO ABEL SALINAS, DNI. 28.124.051, Comisionado Comunal y Secretario Habilitado respectivamente de la Comuna Rural de SANTA LUCIA en el periodo respectivo, en razón de la falta de regularización del Comprobante de Observación N° 3141 (5° Bim./2025) por la suma de $ 89.324.484,27, y\r\nCONSIDERANDO:\r\nQue habiendo la Instrucción citado a los imputados a tomar intervención y constituir domicilio de ley, siendo debidamente notificados conforme constancia obrante en autos a fs. 21, los mismos no comparecieron.\r\nQue a fs. 22 obra Dictamen nº 3221/2026 de Asesoría Jurídica.\r\nEncontrándose vencido el plazo que acuerda la ley, ante la incomparecencia de los responsables, habiendo sido fehacientemente notificados del juicio de marras y",
+  "texto": "ACUERDO N° 5008/ (TC) del 23/12/2026\nBoletin n°: 31.352 - Aviso n°: 276.737 - Fecha Boletín: 30/12/2026\nTRIBUNAL DE CUENTAS. ACUERDO N° 5008, del 23/12/2026.\r\nVISTO:\r\nEl Expediente N° 1849-270-RCCR-26, por el que se tramita un Juicio de Cuentas ordenado por Acuerdo Nº 4209 de fecha 28 de octubre de 2026 (fs. 15/16) al Sr. JUAN CARLOS NORRY, DNI. 16.222.552 y al Sr. RICARDO ABEL SALINAS, DNI. 28.124.051, Comisionado Comunal y Secretario Habilitado respectivamente de la Comuna Rural de SANTA LUCIA en el periodo respectivo, en razón de la falta de regularización del Comprobante de Observación N° 3141 (5° Bim./2025) por la suma de $ 89.324.484,27, y\r\nCONSIDERANDO:\r\nQue habiendo la Instrucción citado a los imputados a tomar intervención y constituir domicilio de ley, siendo debidamente notificados conforme constancia obrante en autos a fs. 21, los mismos no comparecieron.\r\nQue a fs. 22 obra Dictamen nº 3221/2026 de Asesoría Jurídica.\r\nEncontrándose vencido el plazo que acuerda la ley, ante la incomparecencia de los responsables, habiendo sido fehacientemente notificados del juicio de marras y de la obligación de comparecer a estar a derecho, en resguardo del debido proceso legal y la defensa en Juicio, atento el estado de la causa, corresponde declarar la Rebeldía de los mismos, a tenor de lo prescripto por el Art. 183 de la Ley de Administración Financiera.\r\nPor ello,\r\n\r\nEL TRIBUNAL DE CUENTAS\r\nACUERDA\r\n\r\nARTICULO 1°: DECLARAR LA REBELDIA de los Sres. JUAN CARLOS NORRY, DNI. 16.222.552 y RICARDO ABEL SALINAS, DNI. 28.124.051, Comisionado Comunal y Secretario Habilitado respectivamente de la Comuna Rural de SANTA LUCIA, en el Juicio de Cuentas dispuesto por Acuerdo Nº 4209 de fecha 28 de octubre de 2026, conforme lo expuesto en los Considerandos que anteceden.\r\nARTICULO 2°: Comuníquese, publíquese en el Boletín Oficial por un (1) día y oportunamente archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647187/2",
+  "extra": {
+    "clave_norma": null,
+    "rubro": "ACUERDO",
+    "seccion": "normas",
+    "numero_boletin": 31352,
+    "numero_aviso": 276737,
+    "edicion": "Número 31.352 del miércoles, 30 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647187",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-30T13:24:16+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647187.html.gz",
+    "sha256": "b19b60c71774654c14602641db63760b8a2dc7e6e1cf7055641463617fdb6480",
+    "bytes": 6343
+  },
+  "texto_sha256": "7fb98307e809f7769f83662fe564db3cb4061665c327b30c8e59191d26ba850e",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: derechos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "ACUERDO N° 5008/ (TC) del 23/12/2026: de la Ley de Administración Financiera."
+  }
+}

@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352482",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:32:35+00:00",
+  "descargado": "2026-12-30T13:12:03+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352482.html.gz",
-    "sha256": "6bdaadf7d1ec1959fdd096ebb19e345e7668f6ab1a59a7b9c1201e97cc723f8e",
-    "bytes": 53346
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352482.html.gz",
+    "sha256": "d25fa35b0ee9920f5dd714ccddaaa47759f1c067018b5abf5affa292fd9a7064",
+    "bytes": 53357
   },
   "texto_sha256": "d0f9e06e10f213fcf11fbb8082c6fe5f388600ddd26e7ac484908338f418daeb",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "rubro: avisos oficiales",
     "decidio": "reglas",
     "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE): Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

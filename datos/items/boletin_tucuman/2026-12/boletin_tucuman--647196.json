@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647196",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 584 (MPF) del 14/12/2026",
+  "fecha": "2026-12-30",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647196/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 584",
+  "organismo": "MPF",
+  "sumario_oficial": "MINISTERIO PUBLICO FISCAL. RESOLUCION N° 584, del 14/12/2026\r\nVISTO:\r\nLa necesidad de fijar la competencia por turno de las Unidades Fiscales Adversariales del Ministerio Publico Fiscal,\r\nY CONSIDERANDO:\r\nQue a los fines de una adecuada distribución de trabajo entre las Unidades Fiscales Adversariales, conforme los criterios de especialización previamente establecidos, y respetando los estándares de organización o vigentes, se dispondrá la aprobación del cronograma de turnos vigentes para el segundo semestre del año 2027.\r\nPor ello, y en uso de las facultades conferidas por la Ley Orgánica del Poder Judicial Nº 6238 (Texto consolidado y modificado por Ley Nº 8983),\r\n\r\nEL MINISTRO FISCAL,\r\nRESUELVE:\r\n\r\nI). APROBAR los cronogramas de turnos de las Unidades Fiscales Adversariales del Ministerio Publico Fiscal correspondientes al primer semestre del año 2027 que se agregan en Anexo I (Centro Judicial Capital) y Anexo II (Centro Judicial Concepción) de la presente.\r\nII). PUBLIQUESE, a travé",
+  "texto": "RESOLUCIONES N° 584 (MPF) del 14/12/2026\nBoletin n°: 31.352 - Aviso n°: 276.746 - Fecha Boletín: 30/12/2026\nMINISTERIO PUBLICO FISCAL. RESOLUCION N° 584, del 14/12/2026\r\nVISTO:\r\nLa necesidad de fijar la competencia por turno de las Unidades Fiscales Adversariales del Ministerio Publico Fiscal,\r\nY CONSIDERANDO:\r\nQue a los fines de una adecuada distribución de trabajo entre las Unidades Fiscales Adversariales, conforme los criterios de especialización previamente establecidos, y respetando los estándares de organización o vigentes, se dispondrá la aprobación del cronograma de turnos vigentes para el segundo semestre del año 2027.\r\nPor ello, y en uso de las facultades conferidas por la Ley Orgánica del Poder Judicial Nº 6238 (Texto consolidado y modificado por Ley Nº 8983),\r\n\r\nEL MINISTRO FISCAL,\r\nRESUELVE:\r\n\r\nI). APROBAR los cronogramas de turnos de las Unidades Fiscales Adversariales del Ministerio Publico Fiscal correspondientes al primer semestre del año 2027 que se agregan en Anexo I (Centro Judicial Capital) y Anexo II (Centro Judicial Concepción) de la presente.\r\nII). PUBLIQUESE, a través de la Oficina de Comunicaciones Judiciales, en el Boletín Oficial de la Provincia de Tucumán.\r\nIII). DISPONER que la Oficina de Comunicaciones Judiciales realice las notificaciones pertinentes.\r\nIV). NOTIFIQUESE el contenido de la presente resolutiva.\r\nV). PROTOCOLICESE y REGISTRESE.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647196/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-584-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31352,
+    "numero_aviso": 276746,
+    "edicion": "Número 31.352 del miércoles, 30 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647196",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-30T13:24:15+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647196.html.gz",
+    "sha256": "ae081f33da298c6b4b189f28ead772c7963cb003d7b66ea16eee46f784a309ea",
+    "bytes": 6130
+  },
+  "texto_sha256": "62a757bc5d9caf75f1168cc710f8e8e87b27b8b9e0f44911e3bfb5b95b7970f9",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Resolución 584 (MPF): I).",
+    "fecha": "2026-12-30T13:25:23+00:00"
+  }
+}

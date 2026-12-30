@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352552",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS",
+  "fecha": "2026-12-30",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352552/20261230",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS",
+  "sumario_oficial": "",
+  "texto": "Por ignorarse los domicilios se notifica a las personas que más abajo se mencionan, que en las actuaciones tramitadas por ante esta dependencia en las que se encuentran involucradas como imputados, han recaído resoluciones Fallos que disponen la desestimación de la denuncia incoada y archivo de las actuaciones, por la comisión de la infracción mencionada para cada caso.\nSC/DN 46-\nIMPUTADO\nDOC. IDENTIDAD\nART\nOBSERVACIONES\n578-\n2022/9\nSUETA LORENZO FERNANDO JESUS\nDNI 28.658.998\n970\nRESOLUCION FALLO N° 467/2023 (AD POSA) Y RESOL-2025-161-E-AFIP-DILEGA#SDGTLA\n3182-\n2023/2\nCACERES LEGUIZAMON SANDRA LORENA\nCI (PY) 5515153\n863/4 y 871\nRESOL-2025-1432-E-ARCA-ADPOSA#SDGOAI Y RESOL-2026-29-E-ARCA-DILEGA#SDGTLA\n3182-\n2023/2\nGUERRERO RODRIGUEZ TERESA DE JESUS\nCI (PY) 6187935\n863/4 y 871\nRESOL-2025-1432-E-ARCA-ADPOSA#SDGOAI Y RESOL-2026-29-E-ARCA-DILEGA#SDGTLA\n1258-\n2024/2\nPEREIRA LEONELA EVELIN\nDNI 34.234.831\n874 986 y 987\nRESOL-2025-1432-E-ARCA-ADPOSA#SDGOAI Y RESOL-2026-29-E-ARCA-DILEGA#SDGTLA\n1698-\n2024/3\nLUNA DE CARDOZO MIRIAN SOLEDAD\nCI (PY) 4215072\n863/4 y 871\nRESOL-2026-2392-E-ARCA-ADPOSA#SDGOAI\nRoberto Eduardo Zalazar, Administrador de Aduana.\ne. 30/12/2026 N° 98080/26 v. 30/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352552",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T13:23:32+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352552.html.gz",
+    "sha256": "946eb88316f511a8f307206c3020394cae7c9f9d3821f95cfb445b7b7fb4f06a",
+    "bytes": 53647
+  },
+  "texto_sha256": "b97e2826f6498f51e4de04e81d6f85d8bad1cd68565fd20241fa1d8d61fa9a59",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS): Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA POSADAS",
+    "fecha": "2026-12-30T13:25:22+00:00"
+  }
+}

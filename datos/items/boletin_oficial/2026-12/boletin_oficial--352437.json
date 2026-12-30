@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352437",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:31:49+00:00",
+  "descargado": "2026-12-30T13:11:09+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352437.html.gz",
-    "sha256": "96e5115874e50543606f86b7a6e171fd2b84603f7fbfdd04e33ebed7e15ecbea",
-    "bytes": 61009
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352437.html.gz",
+    "sha256": "14cad4bf856986602352d72fa2e06f554a299ae3bfe91324a1060f12b0eeb8cf",
+    "bytes": 61020
   },
   "texto_sha256": "aa71ce0376ab34ab4f4019cfc49989a2e55f5296cd8c839b32609c08ff70c850",
   "estado": "descargado",

@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647188",
+  "tipo": "norma_vigente",
+  "titulo": "ACUERDO N° 5014/ (TC) del 23/12/2026",
+  "fecha": "2026-12-30",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647188/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": null,
+  "organismo": null,
+  "sumario_oficial": "TRIBUNAL DE CUENTAS. ACUERDO N° 5014, del 23/12/2026.\r\nVISTO:\r\nLa necesidad de resolver la Feria Anual 2027; y\r\nCONSIDERANDO:\r\nQue ello conforme lo dispuesto en el artículo 131 inc. 17) de la Ley de Administración Financiera y en concordancia con la Ley N° 6238 -Orgánica del Poder Judicial de la Provincia, resulta conveniente expedirse al respecto.\r\nPor ello,\r\n\r\nEL TRIBUNAL DE CUENTAS\r\nACUERDA\r\n\r\nARTICULO 1°: DECRETAR FERIA ANUAL a partir del día 1° y hasta el 31 de Enero del año 2027 inclusive para la atención de asuntos urgentes, en el horario de 8:00 a 13:00 horas.\r\nARTICULO 2°: DURANTE LA FERIA ANUAL 2027 quedará a cargo de la Presidencia su titular CPN. Miguel Chaibén Terraf. En su carácter de Vocal prestará servicio el Dr. Sergio Miguel Diaz Ricci.\r\nARTICULO 3°: Comuníquese y oportunamente archívese.",
+  "texto": "ACUERDO N° 5014/ (TC) del 23/12/2026\nBoletin n°: 31.352 - Aviso n°: 276.738 - Fecha Boletín: 30/12/2026\nTRIBUNAL DE CUENTAS. ACUERDO N° 5014, del 23/12/2026.\r\nVISTO:\r\nLa necesidad de resolver la Feria Anual 2027; y\r\nCONSIDERANDO:\r\nQue ello conforme lo dispuesto en el artículo 131 inc. 17) de la Ley de Administración Financiera y en concordancia con la Ley N° 6238 -Orgánica del Poder Judicial de la Provincia, resulta conveniente expedirse al respecto.\r\nPor ello,\r\n\r\nEL TRIBUNAL DE CUENTAS\r\nACUERDA\r\n\r\nARTICULO 1°: DECRETAR FERIA ANUAL a partir del día 1° y hasta el 31 de Enero del año 2027 inclusive para la atención de asuntos urgentes, en el horario de 8:00 a 13:00 horas.\r\nARTICULO 2°: DURANTE LA FERIA ANUAL 2027 quedará a cargo de la Presidencia su titular CPN. Miguel Chaibén Terraf. En su carácter de Vocal prestará servicio el Dr. Sergio Miguel Diaz Ricci.\r\nARTICULO 3°: Comuníquese y oportunamente archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647188/2",
+  "extra": {
+    "clave_norma": null,
+    "rubro": "ACUERDO",
+    "seccion": "normas",
+    "numero_boletin": 31352,
+    "numero_aviso": 276738,
+    "edicion": "Número 31.352 del miércoles, 30 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647188",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-30T13:24:17+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647188.html.gz",
+    "sha256": "e2ad2f33ebb859db1aec07e1b0b13ceef88f919fe7d43ee8ab5b8a21da75497a",
+    "bytes": 5334
+  },
+  "texto_sha256": "072f22dec06f2d1bfecb1cc3e7eea9193ef1f4a2b5c471adbaa846c5005c2b82",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "ACUERDO N° 5014/ (TC) del 23/12/2026: inc. 17) de la Ley de Administración Financiera y en concordancia con la Ley N° 6238 -Orgánica del Poder Judicial de la Provincia, resulta conveniente expedirs…",
+    "fecha": "2026-12-30T13:25:23+00:00"
+  }
+}

@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352447",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:31:59+00:00",
+  "descargado": "2026-12-30T13:11:20+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352447.html.gz",
-    "sha256": "2a5272ea38ed49e193ac401f763157be2c0f83ba810e42470e037e3412bab102",
-    "bytes": 58091
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352447.html.gz",
+    "sha256": "7146380d8acfe2426dc60369ff16dc512a0e5a23e38344229e3d1ad893394b8d",
+    "bytes": 58102
   },
   "texto_sha256": "e0eaba3d88ad5368c37667c57659e1c6468b196797f30052982bb19d9a871e9e",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "dase por prorrogad.*designaci|danse por prorrogad.*designaci",
     "decidio": "reglas",
     "resumen": "Resolución 2251/2026 (MINISTERIO DE ECONOMÍA): Dase por prorrogada, a partir de la fecha indicada en cada caso y por el término de ciento ochenta (180) días hábiles, las designaciones transitorias de los fu…",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

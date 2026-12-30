@@ -1,0 +1,47 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647171",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3111/3 (SH) del 11/12/2026",
+  "fecha": "2026-12-30",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647171/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3111/3",
+  "organismo": "SH",
+  "sumario_oficial": "DECRETO N° 3.111/3 (SH), del 11/12/2026.- \r\nEXPEDIENTE N° 4300/232-S-2026.- \r\nVISTO el presente expediente mediante el cual el Ente Cultural de Tucumán solicita un Aporte Financiero No Reintegrable, y \r\nCONSIDERANDO: \r\nQue a fs. 1/2, el organismo informa que los fondos serán destinados é afrontar gastos corrientes en bienes de consumo, servicios no personales y transferencias para el funcionamiento del organismo correspondientes al mes de octubre de 2026. \r\nQue corresponde dictar la medida administrativa tendiente a autorizar é la Dirección de Administración del Ministerio de Economía y Producción a emitir la respectiva orden de pago, teniendo en cuenta los informes de la Contaduría General de la Provincia é fs. 6, Dirección General de Presupuesto a fs. 7 y Tesorería General de la Provincia a fs. 8. \r\nPor ello, atento al pronunciamiento legal emitido por la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a fs. 9 y el Dictamen Fisca W 1818 del 15 de octubre de 2026",
+  "texto": "DECRETO N° 3111/3 (SH) del 11/12/2026\nBoletin n°: 31.352 - Aviso n°: 276.721 - Fecha Boletín: 30/12/2026\nDECRETO N° 3.111/3 (SH), del 11/12/2026.- \r\nEXPEDIENTE N° 4300/232-S-2026.- \r\nVISTO el presente expediente mediante el cual el Ente Cultural de Tucumán solicita un Aporte Financiero No Reintegrable, y \r\nCONSIDERANDO: \r\nQue a fs. 1/2, el organismo informa que los fondos serán destinados é afrontar gastos corrientes en bienes de consumo, servicios no personales y transferencias para el funcionamiento del organismo correspondientes al mes de octubre de 2026. \r\nQue corresponde dictar la medida administrativa tendiente a autorizar é la Dirección de Administración del Ministerio de Economía y Producción a emitir la respectiva orden de pago, teniendo en cuenta los informes de la Contaduría General de la Provincia é fs. 6, Dirección General de Presupuesto a fs. 7 y Tesorería General de la Provincia a fs. 8. \r\nPor ello, atento al pronunciamiento legal emitido por la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a fs. 9 y el Dictamen Fisca W 1818 del 15 de octubre de 2026, obrante a fs. 11 de estos actuados, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA DECRETA: \r\n\r\nARTICULO 1°.- OTÓRGASE, al ENTE CULTURAL DE TUCUMÁN un Aporte Financiero No Reintegrable, por la suma de PESOS CUARENTA Y CUATRO MILLONES TRESCIENTOS ONCE MIL ($ 44.311.000.-), que será destinado al pago de gastos corrientes en bienes de consumo, servicios no personales y transferencias, para el funcionamiento del organismo correspondientes al mes de OCTUBRE de 2026. \r\nARTICULO 2°.- AUTORIZASE la DIRECCIÓN DE ADMINISTRACIÓN DEL MINISTERIO DE ECONOMIA Y PRODUCCIÓN a emitir la respectiva orden de pago, a favor del ENTE CULTURAL DE TUCUMÁN, por la suma y el concepto citados en el artículo precedente, con imputación a la Jurisdicción 50: SAF OBLIGACIONES A CARGO DEL TESORO, Programé 97: Transferencias a Organismos Descentralizados y Autárquicos que Consolidan Finalidad/Función 199, Subprograma 00, Proyecto 00, Actividad 11 : Transferencias Figurativas al E.C.T., Partida Subparcial 912: Contribuciones a Instituciones Descentralizadas y Autárquicos que Consolidan, Financiamiento 10: Recursos Tesoro General de la Provincia, del Presupuesto General 2026. \r\nARTICULO 3°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción, y firmado por el señor Secretario de Estado de Hacienda \r\nARTICULO 4°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en e Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647171/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3111-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31352,
+    "numero_aviso": 276721,
+    "edicion": "Número 31.352 del miércoles, 30 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647171",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-30T13:24:42+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647171.html.gz",
+    "sha256": "9b39755e06eb784dd93a8a483fd0235ac30faffe9acdf266a6670ee6c2069e94",
+    "bytes": 7080
+  },
+  "texto_sha256": "f3da043e5669726aa642dfea9f727ba8816e3714798f3399cc1b894bb637feff",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 2: plata, impuestos)",
+    "regla": null,
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "impuestos"
+    ],
+    "resumen": "Decreto 3111/3 (SH): OTÓRGASE, al ENTE CULTURAL DE TUCUMÁN un Aporte Financiero No Reintegrable, por la suma de PESOS CUARENTA Y CUATRO MILLONES TRESCIENTOS ONCE MIL ($ 44.311.000.…"
+  }
+}

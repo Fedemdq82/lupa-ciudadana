@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352542",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición 332/2026 - MINISTERIO DE JUSTICIA - DIRECCIÓN NACIONAL DE LOS REGISTROS NACIONALES DE LA PROPIEDAD DEL AUTOMOTOR Y DE CRÉDITOS PRENDARIOS",
+  "fecha": "2026-12-30",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352542/20261230",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición 332/2026",
+  "organismo": "MINISTERIO DE JUSTICIA - DIRECCIÓN NACIONAL DE LOS REGISTROS NACIONALES DE LA PROPIEDAD DEL AUTOMOTOR Y DE CRÉDITOS PRENDARIOS",
+  "sumario_oficial": "DI-2026-332-APN-DNRNPACP#MJ",
+  "texto": "Ciudad de Buenos Aires, 28/12/2026\nVISTO la Resolución M.J. y D.H. Nº 314 del 16 de mayo de 2002 y sus modificatorias, y la Disposición N° DI-2026-160-APN-DNRNPACP#MJ de fecha 3 de agosto de 2026, y\nCONSIDERANDO:\nQue por la Resolución citada en el Visto se establecen los aranceles que deben percibir los Registros Seccionales de la Propiedad del Automotor y los Registros Seccionales de la Propiedad del Automotor con competencia exclusiva en Motovehículos por los trámites que realizan.\nQue, en ese marco, compete a esta Dirección Nacional la aprobación de la tabla de valores de referencia de los automotores y motovehículos, a los fines del cálculo de los aranceles que perciben los Registros Seccionales por los trámites de inscripción inicial y de transferencia de dichos bienes.\nQue se encuentran vigentes los valores de la tabla oportunamente aprobados mediante la Disposición N° DI-2026-160-APN-DNRNPACP#MJ.\nQue mediante la Disposición N° DI-2016-509-APN-DNRNPACP#MJ, modificada por su similar N° DI-2020-165-APN-DNRNPACP#MJ, se aprobó el procedimiento para la confección de la Tabla de Valuación de los Automotores y Motovehículos, en el que participan el DEPARTAMENTO CONTROL DE INSCRIPCIONES y el DEPARTAMENTO SERVICIOS INFORMÁTICOS de esta DIRECCIÓN NACIONAL.\nQue el procedimiento señalado dispone confrontar la tabla anterior con “los valores provistos por organismos públicos u organismos que nucleen a comerciantes habitualistas y fabricantes”, en cuyo marco se han consultado los valores que surgen de las tablas que mensualmente publican tanto la Asociación de Concesionarios de Automotores de la República Argentina (A.C.A.R.A.) como la Cámara del Comercio Automotor (C.C.A.).\nQue en el presente caso se ha dado cumplimiento con el procedimiento arriba indicado, según da cuenta el Informe técnico N° IF-2026- 123742684 -APN-DTRR#MJ, producido por el DEPARTAMENTO CONTROL DE INSCRIPCIONES de la DIRECCIÓN TÉCNICA.\nQue, en consecuencia, corresponde sustituir la tabla de valuación oportunamente puesta en vigencia por la Disposición N° DI-2026-160-APN-DNRNPACP#MJ.\nQue ha tomado debida intervención la COORDINACIÓN DE ASUNTOS JURÍDICOS de esta Dirección Nacional.\nQue la presente medida se dicta en uso de las facultades conferidas por la Resolución M.J. y D.H. Nº 314 del 16 de mayo de 2002 y sus modificatorias.\nPor ello,\nEL DIRECTOR NACIONAL DE LOS REGISTROS NACIONALES\nDE LA PROPIEDAD DEL AUTOMOTOR Y DE CRÉDITOS PRENDARIOS\nDISPONE:\nARTÍCULO 1°.- Sustitúyese la Tabla de Valuación de los Automotores y Motovehículos, oportunamente puesta en vigencia por Disposición N° DI-2026-160-APN-DNRNPACP#MJ para el cálculo de los aranceles establecidos por Resolución M.J. y D.H. Nº 314 del 16 de mayo de 2002 y sus modificatorias para los trámites de Inscripción Inicial y Transferencia, por la Tabla de Valuación de los Automotores y Motovehículos que obra como Anexo de la presente (IF-2026-123749400-APN-DT#MJ)\nARTÍCULO 2°.- A los fines del cálculo del valor de aquellos automotores y motovehículos cuyo modelo y año no estuviere valuado en tabla, el Registro Seccional interviniente deberá adicionarle un OCHO POR CIENTO (8%) al valor establecido para el año inmediato anterior. En su defecto, serán de aplicación para la valuación las previsiones contenidas en la Resolución M.J. y D.H. Nº 314 del 16 de mayo de 2002 y sus modificatorias.\nARTÍCULO 3°.- La presente entrará en vigencia a partir del día 1° de enero de 2027.\nARTÍCULO 4°.- Comuníquese, atento su carácter de interés general, dese para su publicación a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nPatricio Quinto José Gilligan\nNOTA: El/los Anexo/s que integra/n este(a) Disposición no se publica/n. El/los mismo/s podrá/n ser consultado/s en https://www.dnrpa.gov.ar/\ne. 30/12/2026 N° 98449/26 v. 30/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-332-2026",
+    "rubro": "DISPOSICIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352542",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T13:23:22+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352542.html.gz",
+    "sha256": "d77f0f032d32737bc6b5d9a7eb9d574fdb06db9a88af6c0ed825a5e43ba7f17b",
+    "bytes": 57074
+  },
+  "texto_sha256": "7be9a1cbf5da95d41bdad12c94a6e75e0da06d369b83e7344edd5fab9df0ca65",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Reemplaza el texto de una norma",
+    "regla": "sustituyese|sustituyense|sustituir\\b",
+    "puntaje": 1,
+    "senales": [
+      "impuestos"
+    ],
+    "resumen": "Disposición 332/2026 (MINISTERIO DE JUSTICIA - DIRECCIÓN NACIONAL DE LOS REGISTROS NACIONALES DE LA PROPIEDAD DEL AUTOMOTOR Y DE CRÉDITOS PRENDARIOS): Sustitúyese la Tabla de Valuación de los Automotores y Motovehículos, oportunamente puesta en vigencia por Disposición N° DI-2026-160-APN-DNRNPACP#MJ para el c…"
+  }
+}

@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352475",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:32:27+00:00",
+  "descargado": "2026-12-30T13:11:55+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352475.html.gz",
-    "sha256": "3c667e4855d8f560519fd49ea28289eb8b271898010489b708a3679d0608b615",
-    "bytes": 56185
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352475.html.gz",
+    "sha256": "e8ebd7d3d4a431d3c84edb71864284a406debfd92ca35db4f9e3c10c8a83dc01",
+    "bytes": 56196
   },
   "texto_sha256": "9fbb589083d63f6ad57b96d53046de58d8b72c185d50d13782162a1cf2411168",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "rubro: avisos oficiales",
     "decidio": "reglas",
     "resumen": "Aviso Oficial (BANCO DE LA NACIÓN ARGENTINA): del decreto 13.477/56, hace conocer que los préstamos con caución de certificados de obras se instrumentan por vía de adelantos en cuentas corrientes en los cu…",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

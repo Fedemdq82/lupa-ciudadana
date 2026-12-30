@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352477",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:32:29+00:00",
+  "descargado": "2026-12-30T13:11:57+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352477.html.gz",
-    "sha256": "0f4a3bbe6a28394c2aba06811ae15ba777a13c187ef355315124239475357853",
-    "bytes": 55720
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352477.html.gz",
+    "sha256": "8eda15856dabaae36a75e235fd3cd79be1ff306f1863dd77a446325504d13dff",
+    "bytes": 55731
   },
   "texto_sha256": "f9f22854bc00a452ae1e30fe5f19d52a414d175a95fc1b80cd20aa022b39541d",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "rubro: avisos oficiales",
     "decidio": "reglas",
     "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA LA RIOJA): C.A.).",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

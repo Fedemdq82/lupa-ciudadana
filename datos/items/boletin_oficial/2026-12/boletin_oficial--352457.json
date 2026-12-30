@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352457",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:32:09+00:00",
+  "descargado": "2026-12-30T13:11:32+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352457.html.gz",
-    "sha256": "ce7d7ba0536bdf8747836dd3c1593ffa448cd7271a249aa404849bfb7f70aaec",
-    "bytes": 58441
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352457.html.gz",
+    "sha256": "fc64284be0ae875bac3e5bd468097053f30e9225ac6adbee572c3ff43e8461ec",
+    "bytes": 58452
   },
   "texto_sha256": "5e80f61e9ba803f80f6499aeda979a51ef195e73a14003dea613d8018e9c250a",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "promuevase|reconocese los servicios|reconocense los servicios",
     "decidio": "reglas",
     "resumen": "Resolución 1337/2026 (MINISTERIO DE SEGURIDAD NACIONAL): Promuévase al grado inmediato superior, al 31 de diciembre de 2026, al Personal Superior de GENDARMERÍA NACIONAL, que se menciona en el ANEXO I (IF-2026-104787…",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

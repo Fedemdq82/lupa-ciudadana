@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647193",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 223 (IPAAT) del 28/12/2026",
+  "fecha": "2026-12-30",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647193/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 223",
+  "organismo": "IPAAT",
+  "sumario_oficial": "IPAAT. RESOLUCION N° 223/2026 (Gerencia-IPAAT), del 28/12/2026. \r\nVISTO: lo dispuesto en la Resolución N°210/2026 (Gerencia IPAAT), y el artículo 9 de la Ley N° 9.312, y\r\nCONSIDERANDO:\r\nQue, por medio de la Resolución citada en el Visto, la Gerencia del IPAAT dispuso acordar al personal del Instituto el goce de la Vacación Anual Ordinaria prevista en la Ley N°5.473 (artículo 26°), y en el Decreto N°646/1-83 (artículo 34°) conforme turnos asignados para enero/febrero 2027.\r\nQue, teniendo en cuenta las necesidades de servicio y el personal afectado a la prestación de los mismos durante el mes de enero 2027, corresponde disponer el horario matutino (de 8:00 a 13:00 horas), para la atención al público por medio de la Mesa de Entradas del Instituto.\r\nQue, por ello, en ejercicio de la atribución de dirección administrativa de la entidad, asignada en el artículo 9 de la Ley N°9.312, \r\n\r\nLA GERENCIA DEL INSTITUTO DE PROMOCIÓN DEL AZÚCAR Y ALCOHOL DE TUCUMÁN\r\nRESUELVE:\r\n\r\nArtículo 1°. - Estable",
+  "texto": "RESOLUCIONES N° 223 (IPAAT) del 28/12/2026\nBoletin n°: 31.352 - Aviso n°: 276.743 - Fecha Boletín: 30/12/2026\nIPAAT. RESOLUCION N° 223/2026 (Gerencia-IPAAT), del 28/12/2026. \r\nVISTO: lo dispuesto en la Resolución N°210/2026 (Gerencia IPAAT), y el artículo 9 de la Ley N° 9.312, y\r\nCONSIDERANDO:\r\nQue, por medio de la Resolución citada en el Visto, la Gerencia del IPAAT dispuso acordar al personal del Instituto el goce de la Vacación Anual Ordinaria prevista en la Ley N°5.473 (artículo 26°), y en el Decreto N°646/1-83 (artículo 34°) conforme turnos asignados para enero/febrero 2027.\r\nQue, teniendo en cuenta las necesidades de servicio y el personal afectado a la prestación de los mismos durante el mes de enero 2027, corresponde disponer el horario matutino (de 8:00 a 13:00 horas), para la atención al público por medio de la Mesa de Entradas del Instituto.\r\nQue, por ello, en ejercicio de la atribución de dirección administrativa de la entidad, asignada en el artículo 9 de la Ley N°9.312, \r\n\r\nLA GERENCIA DEL INSTITUTO DE PROMOCIÓN DEL AZÚCAR Y ALCOHOL DE TUCUMÁN\r\nRESUELVE:\r\n\r\nArtículo 1°. - Establecer que, durante el mes de enero de 2027, el horario de atención al público por medio de la Mesa de Entradas del Instituto de Promoción del Azúcar y Alcohol de Tucumán se realizará en el turno matutino (de 8:00 a 13:00 horas).\r\nArtículo 2º.- Notifíquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647193/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-223-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31352,
+    "numero_aviso": 276743,
+    "edicion": "Número 31.352 del miércoles, 30 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647193",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-30T13:24:11+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647193.html.gz",
+    "sha256": "8e040249f39fa31f6f71438b6f9a979e84bb71b98f9684b1e8cc72e1c7d4115d",
+    "bytes": 5910
+  },
+  "texto_sha256": "0bccbaa7f5c62efb99cee34351391638c2cddf851a1452d6f47e879239c9ca12",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Establece una regla",
+    "regla": "establecese|establecense|establecer\\b",
+    "puntaje": 0,
+    "senales": [],
+    "resumen": "Resolución 223 (IPAAT): Establecer que, durante el mes de enero de 2027, el horario de atención al público por medio de la Mesa de Entradas del Instituto de Promoción del Azúcar y Alc…"
+  }
+}

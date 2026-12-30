@@ -1,0 +1,45 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352524",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 121/2026 - REGISTRO NACIONAL DE TRABAJADORES RURALES Y EMPLEADORES",
+  "fecha": "2026-12-30",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352524/20261230",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 121/2026",
+  "organismo": "REGISTRO NACIONAL DE TRABAJADORES RURALES Y EMPLEADORES",
+  "sumario_oficial": "",
+  "texto": "Ciudad de Buenos Aires, 29/12/2026\nVISTO:\nLa Ley N° 25.191 y su Decreto Reglamentario N° 453/2001, la Resolución RENATRE N° 01/2026 (B.O. 06.01.2026), la Resolución RENATRE N° 102/2026 (B.O.02.11.2026), el Acta de Directorio N° 168/26 y el Expediente Administrativo RENATRE N° EX-2026-29421-M-D; y\nCONSIDERANDO QUE\nLa Ley Nº 25.191 dispuso la creación del REGISTRO NACIONAL DE TRABAJADORES RURALES Y EMPLEADORES —RENATRE— como ente autárquico de derecho público no estatal, integrado por miembros de organizaciones de todo el sector rural y cuya dirección está a cargo de representantes de las entidades empresarias y sindicales de la actividad.\nA través del artículo 16 de la Ley N° 25.191 se instituye el Sistema Integral de Prestaciones por Desempleo.\nA los fines del financiamiento del Sistema, el artículo 14 de la Ley N° 25.191 establece que el empleador rural deberá aportar una contribución mensual con destino al REGISTRO NACIONAL DE TRABAJADORES RURALES Y EMPLEADORES (RENATRE) del UNO Y MEDIO POR CIENTO (1,5 %) del total de la remuneración abonada a cada trabajador.\nMediante Resolución RENATRE N° 102 de fecha 29 de octubre de 2026 (B.O. 02.11.2026) se aprobó el incremento del beneficio ordinario para la Prestación por Desempleo, estableciendo el monto máximo en PESOS CUATROCIENTOS VEINTE MIL ($ 420.000) y el monto mínimo en PESOS DOSCIENTOS DIEZ MIL ($ 210.000), a partir del 01.11.2026.\nEn ese marco, el Cuerpo Directivo del RENATRE, mediante Acta N° 168/26, aprobó un incremento del CINCO POR CIENTO (5%) del beneficio ordinario para la Prestación por Desempleo del SISTEMA INTEGRAL DE PRESTACIONES POR DESEMPLEO, instituida por la Ley N° 25.191, a partir del 01.01.2027.\nEn virtud del incremento aprobado, se establece, para la Prestación por Desempleo, el monto máximo en PESOS CUATROCIENTOS CUARENTA Y UN MIL ($441.000) y el monto mínimo en PESOS DOSCIENTOS VEINTE MIL QUINIENTOS ($220.500).\nLa Gerencia General, la Subgerencia, el Departamento de Recaudación, Contabilidad y Finanzas, el Departamento de Gestión de Prestaciones de la Seguridad Social Rural y el Departamento de Asuntos Jurídicos del RENATRE han tomado la intervención que les compete.\nLa presente medida se dicta en virtud de las facultades conferidas por el art. 8 de la Ley Nº 25.191.\nPor ello,\nEL DIRECTORIO DEL REGISTRO NACIONAL DE TRABAJADORES RURALES Y EMPLEADORES (RENATRE)\nRESUELVE:\nARTÍCULO 1°: Derógase la Resolución RENATRE N° 102 de fecha 29.10.2026 (B.O. 02.11.2026).\nARTÍCULO 2°: Apruébase un incremento del CINCO POR CIENTO (5%) del beneficio ordinario para la Prestación por Desempleo del SISTEMA INTEGRAL DE PRESTACIONES POR DESEMPLEO, instituida por la Ley N° 25.191, estableciéndose el monto máximo en PESOS CUATROCIENTOS CUARENTA Y UN MIL ($441.000) y el monto mínimo en PESOS DOSCIENTOS VEINTE MIL QUINIENTOS ($220.500), a partir del 01.01.2027.\nARTÍCULO 3°: Atiéndase con los recursos financieros provenientes del artículo 13 de la Ley N° 25.191, las erogaciones financieras necesarias que demande la presente medida.\nARTÍCULO 4°: Regístrese en el Registro de Resoluciones del RENATRE. Comuníquese. Publíquese. Dese a la Dirección Nacional del Registro Oficial y archívese.\nAbel F. Guerrieri - Carolina Llanos\ne. 30/12/2026 N° 98315/26 v. 30/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-121-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352524",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T13:23:04+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352524.html.gz",
+    "sha256": "90c5419a8480e72a771f6c0157b7caca4aa540342f5c0fac119a0beb7fa04fbf",
+    "bytes": 55706
+  },
+  "texto_sha256": "4ace7a64196b1a3c9ff0b33375bd1f2a1a24272bc9b50e18b876cf51f38bb488",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Deroga una norma",
+    "regla": "derogase|deroganse|derogar\\b",
+    "puntaje": 2,
+    "senales": [
+      "plata",
+      "derechos"
+    ],
+    "resumen": "Resolución 121/2026 (REGISTRO NACIONAL DE TRABAJADORES RURALES Y EMPLEADORES): Derógase la Resolución RENATRE N° 102 de fecha 29.10.2026 (B.O. 02.11.2026)."
+  }
+}

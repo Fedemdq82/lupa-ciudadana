@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352493",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:32:46+00:00",
+  "descargado": "2026-12-30T13:12:19+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352493.html.gz",
-    "sha256": "a97418bd7444b57efdd3d3e6cea77aa8b07b63898d599a367d7bc71efbc89342",
-    "bytes": 52848
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352493.html.gz",
+    "sha256": "a3290190c93bcb1b8b707328dfccef4ac61fabff2f10e5fdfda37daf9193033e",
+    "bytes": 52859
   },
   "texto_sha256": "4793898e97ab2c947174cb288cca1dac5b9b768fa1fa80d0ae4cf3bbd0053c94",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "rubro: avisos oficiales",
     "decidio": "reglas",
     "resumen": "Aviso Oficial (MINISTERIO DE SALUD): Aviso Oficial - MINISTERIO DE SALUD",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

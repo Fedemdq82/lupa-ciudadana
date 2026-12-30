@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352495",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:32:48+00:00",
+  "descargado": "2026-12-30T13:12:22+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352495.html.gz",
-    "sha256": "3f235f0c59a025a216552b02cdb83494c9dfa8f17b057c30067f14d1991680a8",
-    "bytes": 55855
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352495.html.gz",
+    "sha256": "e09ccc719ad8fbce1c04924f3b93c8d7f8a876960732a0a2a7b667fd9824914f",
+    "bytes": 55866
   },
   "texto_sha256": "2c158c66ac291ee4f72700621a69f0094fe82dd5ff89391abaa193343edd6ac6",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "rubro: avisos oficiales",
     "decidio": "reglas",
     "resumen": "Aviso Oficial (MINISTERIO DE SALUD - SECRETARÍA NACIONAL DE DISCAPACIDAD): Aviso Oficial - MINISTERIO DE SALUD - SECRETARÍA NACIONAL DE DISCAPACIDAD",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

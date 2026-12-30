@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352503",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 223/2026 - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA OBERÁ",
+  "fecha": "2026-12-30",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352503/20261230",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 223/2026",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA OBERÁ",
+  "sumario_oficial": "RESOL-2026-223-E-ARCA-ADOBER#SDGOAI",
+  "texto": "Oberá, Misiones, 29/12/2026\nVISTO la Disposición DI-2026-63-E-ARCA-ADOBER#SDGOAI, y\nCONSIDERANDO:\nQue, mediante la Disposición del Visto, se autorizó la venta de las mercaderías a través del mecanismo de subasta electrónica por intermedio del Banco Ciudad de Buenos Aires.\nQue, dicho acto se llevó a cabo el día 03/12/2026 bajo la modalidad electrónica, a través de la página web del Banco ciudad de Buenos Aires mediante SUBASTA Nº 4001.\nQue, dicha subasta fue realizada por el Banco Ciudad de Buenos Aires, por cuenta, orden y en nombre de la Agencia de Recaudación y Control Aduanero, con base y resultados sujeto a la aprobación de la misma.\nQue, el Banco informa que se han vendido los lotes detallados en el Anexo IF-2026-04079998-ARCA-ADOBER#SDGOAI.\nQue en virtud de las facultades conferidas por la Ley 22415, el Decreto Nº 618/97 (AFIP) y decreto N° 953/24.\nPor ello,\nEL ADMINISTRADOR DE LA DIVISION ADUANA DE OBERÁ\nRESUELVE:\nARTICULO 1: APROBAR la venta de los Lotes detallados en el Anexo IF-2026-04079998-ARCA-ADOBER#SDGOAI que forman parte integrante del presente acto, comercializados en Subasta Electrónica Nº 4001.\nARTICULO 2: AUTORIZAR a los respectivos compradores al retiro de las mercaderías subastadas, a su cuenta y cargo, luego que los mismos hayan abonado los saldos pendientes y los impuestos correspondientes en su caso. Todo de conformidad a las cláusulas del convenio y las generales de venta suscripta con el BANCO CIUDAD DE BUENOS AIRES.\nARTICULO 3.- Regístrese y comuníquese a la División de Secuestros y Rezagos para la continuación del trámite. Dese a la Dirección Nacional del Registro Oficial para su publicación. Cumplido, archívese.\nSergio Gabriel Bezus\nNOTA: El/los Anexo/s que integra/n este(a) Resolución se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 30/12/2026 N° 98366/26 v. 30/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-223-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352503",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T13:12:35+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352503.html.gz",
+    "sha256": "4d1070c2b52bdf27bbc02a07b02795ed0468c0e8af33278a2795e42941e17d4b",
+    "bytes": 56187
+  },
+  "texto_sha256": "97280667ed7a99f467529271a135967da6a7cc64e1f349b211a52e9468ce7b77",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: impuestos)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "impuestos"
+    ],
+    "resumen": "Resolución 223/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA OBERÁ): APROBAR la venta de los Lotes detallados en el Anexo IF-2026-04079998-ARCA-ADOBER#SDGOAI que forman parte integrante del presente acto, comercializados en Suba…"
+  }
+}

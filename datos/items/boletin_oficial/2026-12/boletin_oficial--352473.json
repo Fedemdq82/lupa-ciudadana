@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352473",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:32:26+00:00",
+  "descargado": "2026-12-30T13:11:52+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352473.html.gz",
-    "sha256": "2234032e1c709d2712feb783166e0f5065106398d329b1303909cf3eec842a35",
-    "bytes": 59540
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352473.html.gz",
+    "sha256": "13b8f1ad4702e75ecc334b04c53c883768e2391151b8f8066b7a03ff87a29358",
+    "bytes": 59551
   },
   "texto_sha256": "e082776de072e291c769fb33a9a8af9712cb1204f37d36147da0a2404f76802c",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "dase por prorrogad.*designaci|danse por prorrogad.*designaci",
     "decidio": "reglas",
     "resumen": "Disposición 565/2026 (MINISTERIO DE JUSTICIA - SUBSECRETARÍA DE GESTIÓN ADMINISTRATIVA): Dase por prorrogada, a partir del 22 de octubre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria de la abogada Paula S…",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

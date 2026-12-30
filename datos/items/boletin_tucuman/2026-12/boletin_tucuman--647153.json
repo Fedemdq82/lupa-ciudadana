@@ -1,0 +1,43 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647153",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3156/1 del 14/12/2026",
+  "fecha": "2026-12-30",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647153/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3156/1",
+  "organismo": null,
+  "sumario_oficial": "DECRETO N° 3.156/1, del 14/12/2026.  \r\nVISTO, que el Titular del Poder Ejecutivo debe ausentarse de la Provincia, en misión oficial, el día 14 de diciembre del corriente año, y \r\nCONSIDERANDO: \r\nQue corresponde dar cumplimiento con lo dispuesto por el Artículo 91° de la Constitución de la Provincia. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Queda interinamente en ejercicio del Poder Ejecutivo de la Provincia el señor Vice-Gobernador de la Provincia, C.P.N. Miguel Ángel Acevedo, a partir del día 14 de diciembre del corriente año. \r\nARTICULO 2°.- El presente decreto será refrendado por el señor Ministro de Gobierno y Justicia, y firmado por el señor Secretario General de la Gobernación. \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "texto": "DECRETO N° 3156/1 del 14/12/2026\nBoletin n°: 31.352 - Aviso n°: 276.703 - Fecha Boletín: 30/12/2026\nDECRETO N° 3.156/1, del 14/12/2026.  \r\nVISTO, que el Titular del Poder Ejecutivo debe ausentarse de la Provincia, en misión oficial, el día 14 de diciembre del corriente año, y \r\nCONSIDERANDO: \r\nQue corresponde dar cumplimiento con lo dispuesto por el Artículo 91° de la Constitución de la Provincia. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Queda interinamente en ejercicio del Poder Ejecutivo de la Provincia el señor Vice-Gobernador de la Provincia, C.P.N. Miguel Ángel Acevedo, a partir del día 14 de diciembre del corriente año. \r\nARTICULO 2°.- El presente decreto será refrendado por el señor Ministro de Gobierno y Justicia, y firmado por el señor Secretario General de la Gobernación. \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647153/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3156-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31352,
+    "numero_aviso": 276703,
+    "edicion": "Número 31.352 del miércoles, 30 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647153",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-30T13:24:19+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647153.html.gz",
+    "sha256": "3d410763a71f8811faf3e7bc5716031576b14feffd7d53cce26a74b7fc2e7fd0",
+    "bytes": 5388
+  },
+  "texto_sha256": "82f66826fca15e4b2f0855f37487fe54acf0ff8e4344965cb4ff70438a7e452c",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Decreto 3156/1: Queda interinamente en ejercicio del Poder Ejecutivo de la Provincia el señor Vice-Gobernador de la Provincia, C.P.N. Miguel Ángel Acevedo, a partir del día 14…",
+    "fecha": "2026-12-30T13:25:23+00:00"
+  }
+}

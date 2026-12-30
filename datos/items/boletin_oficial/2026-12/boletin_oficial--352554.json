@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352554",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE",
+  "fecha": "2026-12-30",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352554/20261230",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE",
+  "sumario_oficial": "",
+  "texto": "Desde el Expediente Electrónico GDE Nº EX-2026-03021412-ARCA-SSUMADRIOG#SDGOAI (SUCOA N.º 049-SC-85-2026/0), caratulada “José Nicolás GEREZ, Miriam del Valle VILLAGRA y Daiana de los Ángeles DELGADILLO s/psta. inf. art. 977 ap. 1º del C.A.“, se hace saber a José Nicolás GEREZ, DNI N.º 41.180.329 ... “RIO GRANDE, 15 OCTUBRE 2026 VISTO... CÓRRASE VISTA a José Nicolás GEREZ, DNI N.º 41.180.329, por considerarlo presunto responsable de la infracción prevista y penada por el art. 977 ap. 1° del Código Aduanero, al pago de PESOS TRES MILLONES CUATROCIENTOS QUINCE MIL NOVENTA Y SIETE CON OCHENTA Y CINCO CENTAVOS ($ 3.415.097,85), importe consistente en el valor en aduana de las mercaderías involucradas conforme lo tipificado en el art. 977 ap. 1° del Código Aduanero, como pago voluntario del mínimo de la multa que eventualmente les correspondiere, con más la suma de PESOS NOVENTA Y NUEVE MIL SETECIENTOS SETENTA Y CUATRO CON TREINTA Y DOS CENTAVOS ($ 99.774,32) correspondientes a $ 76.749,48 IVA Adicional y $ 23.024,84 Imp. a las Ganancias; con más la suma de DÓLARES ESTADOUNIDENSES NOVENTA Y NUEVE CON CINCUENTA Y CINCO CENTAVOS (USD 99,55) (USD 40,15 Der.Importación, USD 6,21 Tasa de Estadística y USD 53,19 I.V.A.), a fin de que dentro del plazo de(10) diez dias habiles de notificada la presente ejerza su derecho a defensa, ofrezca las pruebas que tiene en su poder y agregue la documental, o indique el lugar o la persona en cuyo poder se encontrare”. Firmado y sellado: SUAREZ MARCELO RUBEN Administrador Aduana Río Grande. Queda Ud. debidamente notificado.\nMarcelo Ruben Suarez, Administrador de Aduana.\ne. 30/12/2026 N° 98359/26 v. 30/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352554",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T13:23:34+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352554.html.gz",
+    "sha256": "954167fa72dbbaef0f8ffffa0f8b6bfcb5bb61c34eff4060f10d11d27976ac46",
+    "bytes": 53732
+  },
+  "texto_sha256": "f2f3805d51f0b955b28d68f6bea253bb0d2c9bd9e420a549d40a63655396984c",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE): Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE",
+    "fecha": "2026-12-30T13:25:22+00:00"
+  }
+}

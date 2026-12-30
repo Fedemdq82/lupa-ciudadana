@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352557",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+  "fecha": "2026-12-30",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352557/20261230",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+  "sumario_oficial": "",
+  "texto": "Se comunica a todos los agentes del MERCADO ELÉCTRICO MAYORISTA (MEM) que la empresa SOLAR EL ALPATACO S.A. solicita su ingreso al MEM como Agente Generador para su Parque Solar Fotovoltaico El Alpataco con una potencia de 45 MW, ubicado en el Departamento de Chilecito, Provincia de LA RIOJA, a vincularse al Sistema Argentino de Interconexión (SADI) en barras de 132 kV de la futura E.T. El Alpataco, que se vinculará a la E.T. Malligasta, jurisdicción de Transporte de Energía Eléctrica por Distribución Troncal del Noroeste Argentino Sociedad Anónima (TRANSNOA S.A.).\nLa presente solicitud se tramita bajo el expediente EX-2024-88345008- -APN-DGDA#MEC. El plazo para la presentación de objeciones u oposiciones es de dos (2) días hábiles a partir de la fecha de la presente publicación.\nMarcelo Daniel Positino, Director Nacional, Dirección Nacional de Regulación y Desarrollo del Sector Eléctrico.\ne. 30/12/2026 N° 98336/26 v. 30/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352557",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T13:23:37+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352557.html.gz",
+    "sha256": "cb24ede74de8a6fe1c7da21ecc0eb82890cebcc551fc4923487007012ab474bc",
+    "bytes": 52998
+  },
+  "texto_sha256": "91fbcccec2d0f6b74236bfc601b6251f9fa7bf0777024ae6b1415dcd58983f05",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA): Aviso Oficial - MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+    "fecha": "2026-12-30T13:25:22+00:00"
+  }
+}

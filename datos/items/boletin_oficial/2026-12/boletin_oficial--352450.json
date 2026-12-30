@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352450",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:32:02+00:00",
+  "descargado": "2026-12-30T13:11:23+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352450.html.gz",
-    "sha256": "e3f48646acc17bb607c32971c57c837d198e7e9b6e40875d0ff4765c05cfbecd",
-    "bytes": 63550
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352450.html.gz",
+    "sha256": "0c50ed02c4f76408fcdbe0a1ee02ef2150994024489e2f9162abe32ff53c83fb",
+    "bytes": 63561
   },
   "texto_sha256": "5d8e8f073d2cb0ecb2f6ca0bb2ac319c28855e7a13aaedadb6f81d580918e798",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "dase por designad|danse por designad|dese por designad",
     "decidio": "reglas",
     "resumen": "Resolución 2259/2026 (MINISTERIO DE ECONOMÍA): Danse por designados transitoriamente, a partir de la fecha y por el término indicado en cada caso, a los funcionarios mencionados en el anexo I (IF-2026-12034…",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352491",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:32:43+00:00",
+  "descargado": "2026-12-30T13:12:16+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352491.html.gz",
-    "sha256": "cec55eae24dd9ec722686f6f2a4088d9b3105ff9c0e62c51c1b3ac91be33b5f5",
-    "bytes": 52655
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352491.html.gz",
+    "sha256": "c484240be208018e98eb84ff4c36b071c78533b7cfc08bc3532b3a210cf9be9a",
+    "bytes": 52666
   },
   "texto_sha256": "3b92aa9545ae1ccfe1d60cf9db438037c642a5b102212de5d4dba415331460b8",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "inscribase|inscribanse|inscribir\\b|ordenase la inscripcion|inscripcion\\b",
     "decidio": "reglas",
     "resumen": "Aviso Oficial (SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN): Inscribir en el Registro de Sociedades de Productores de Seguros, para ejercer la actividad de intermediación en seguros, en el Territorio Nacional y en todas…",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

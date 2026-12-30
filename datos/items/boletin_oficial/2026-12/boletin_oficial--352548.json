@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352548",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA CÓRDOBA",
+  "fecha": "2026-12-30",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352548/20261230",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA CÓRDOBA",
+  "sumario_oficial": "",
+  "texto": "En los Sumarios Contenciosos de referencia, que se tramitan por ante esta Aduana de Córdoba, el Administrador de la División Aduana Córdoba ha dispuesto notificar los actos administrativos mediante los cuales se resolvió el archivo temporal de los notificados por la comisión de la infracción prevista en los Artículos 986 y art. 987 del Código Aduanero. Se les hace saber que en contra de la resoluciones definitivas podrán interponer en forma optativa y excluyente recurso de apelación ante el Tribunal Fiscal de la Nación o demanda contenciosa ante el juzgado competente. Fdo. CASTRO ZALLOCCO Daniel -Administrador de la División Aduana de Córdoba -\nSumario / Expediente\nInteresado\nDocumento\nInf. Art\nTributos\nComiso\n17514-54-2025\nASTRADA, PEDRO NORBERTO\nD.N.I. 23108895\n987\nu$s 38,01\nSI\n17514-69-2025\nCUEVAS MENDOZA, NIMIA\nD.N.I. 94813084\n987\nu$s 48,85\nSI\n20801-7-2024/9\nDELGADO NORBERTO MARCELO\nD.N.I. 21730611\n986\nu$s 117,21\nSI\n17514-54-2021\nGALLEGOS YUCRA, HUGO\nD.N.I. 95687947\n987\nu$s 1.308,52\nSI\n17514-71-2024\nLERIN HAROLD JOSE\nD.N.I. 20310373\n987\nu$s 43,96\nSI\n17514-30-2024\nLOPEZ, ROCIO DEL MILAGRO\nD.N.I. 38649112\n987\nu$s 19,54\nSI\n17514-88-2025\nMACIEL, ADRIAN\nD.N.I. 35603217\n987\nu$s 63,50\nSI\n17514-41-2025\nMARINO SERRANO AYDE\nD.N.I. 94629640\n987\nu$s 39,08\nSI\n17514-20-2025\nMARQUEZ CONSTANCIO, EDGAR RICARDO\nD.N.I. 18790848\n987\nu$s 19,54\nSI\n17514-56-2024\nSEGUNDO, ROBERTO DANIEL\nD.N.I. 28275848\n987\nu$s 9,77\nSI\n17514-62-2024\nSORUCO LENIS, JUANA\nD.N.I. 94159852\n987\nu$s 46,89\nSI\n17514-31-2024\nSOTELO, RICARDO ALFREDO\nD.N.I. 17033580\n987\nu$s 39,08\nSI\n17514-17-2025\nTRUJILLO ELIZABETH\nD.N.I. 92710464\n987\nu$s 19,54\nSI\nDaniel Alejandro Castro Zallocco, Administrador de Aduana.\ne. 30/12/2026 N° 97924/26 v. 30/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352548",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T13:23:28+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352548.html.gz",
+    "sha256": "05fa6dcbc6da997ddd7061c83e69f65d8e1ec57d406906362994b88fcc94e57a",
+    "bytes": 54653
+  },
+  "texto_sha256": "3a5f724a57ccc2e2ad6d5565ed1cd3a8a7ee0b8bb80ec0c60c52e43b28d29156",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA CÓRDOBA): Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA CÓRDOBA",
+    "fecha": "2026-12-30T13:25:22+00:00"
+  }
+}

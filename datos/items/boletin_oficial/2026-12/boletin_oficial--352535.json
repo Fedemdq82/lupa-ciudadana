@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352535",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición 63/2026 - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL CÓRDOBA",
+  "fecha": "2026-12-30",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352535/20261230",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición 63/2026",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL CÓRDOBA",
+  "sumario_oficial": "DI-2026-63-E-ARCA-DIRCOR#SDGOPII",
+  "texto": "Córdoba, Córdoba, 29/12/2026\nVISTO el Régimen de Reemplazos de la Dirección Regional Córdoba, y\nCONSIDERANDO:\nQue por la Disposición DI-2025-44-E-AFIP-DIRCOR#SDGOPII se establece el Régimen de Reemplazos de Jefaturas en distintas dependencias de la Dirección Regional Córdoba.\nQue la Jefatura de la División Fiscalización N° 4 (DI RCOR) solicita modificar en el ámbito de su División, el régimen de reemplazos para casos de ausencia o impedimento.\nQue dichas modificaciones cuentan con la conformidad de ésta Instancia.\nQue en ejercicio de las atribuciones conferidas por la Disposición N° 146/00(AFIP), Disposición DI-2018-7-E-AFIP-AFIP y la Disposición DI-2025-20-E-AFIP-ARCA, se procede disponer en consecuencia.\nPor ello,\nEL DIRECTOR (INT.) DE LA DIRECCION REGIONAL CORDOBA\nDE LA DIRECCION GENERAL IMPOSITIVA\nDISPONE:\nARTICULO 1°. Modificar el Régimen de Reemplazos en el ámbito de la División Fiscalización N° 4 (DI RCOR), para casos de ausencia o impedimento, el que quedará como se detalla a continuación:\nDEPENDENCIA: DIVISION FISCALIZACIÓN N° 4 (DI RCOR)\n1° REEMPLAZANTE: MONTI, MARIA FLORENCIA - CUIL N° 27213935858\n2° REEMPLAZANTE: NININ, ALEJANDRA ISABEL – CUIL N° 27216273546\nARTICULO 2º. Notifíquese a la División Administrativa (DI RCOR), a la División Fiscalización N° 4 (DI RCOR) y por su intermedio a los interesados, remítase a la Dirección Nacional de Registro Oficial para su publicación y archívese\nEduardo Cesar Neil\ne. 30/12/2026 N° 98141/26 v. 30/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-63-2026",
+    "rubro": "DISPOSICIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352535",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T13:23:15+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352535.html.gz",
+    "sha256": "48ab822b9fcae0faa7a15206246ca87b294aec4572078248d30bdce8333b8149",
+    "bytes": 54247
+  },
+  "texto_sha256": "d3946ff43827ffebe7fd0e0468b73a874b2cd2d7fb22d6d5086c464b3adede4c",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "pasa",
+    "motivo": "Modifica una norma",
+    "regla": "modificase la ley|modificase el (decreto|articulo)|modificanse|modificase\\b|modificar\\b",
+    "puntaje": 1,
+    "senales": [
+      "derechos"
+    ],
+    "resumen": "Disposición 63/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL CÓRDOBA): Modificar el Régimen de Reemplazos en el ámbito de la División Fiscalización N° 4 (DI RCOR), para casos de ausencia o impedimento, el que quedará como se detal…"
+  }
+}

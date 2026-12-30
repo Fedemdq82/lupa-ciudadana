@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352468",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:32:20+00:00",
+  "descargado": "2026-12-30T13:11:46+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352468.html.gz",
-    "sha256": "8d4e3a88bf7b17e885989966d06105bcd0c36a38f6d61d32757cea676b14e06e",
-    "bytes": 58843
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352468.html.gz",
+    "sha256": "0b9e4b9a3f83ffbf99bfb8175d477888548bd7028b5b40eeb6882f7321022830",
+    "bytes": 58854
   },
   "texto_sha256": "99e3009bbdfee7dfda6656558c1ccc7bd6a56751c08c51c3e485ea831b27f6c5",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "dase por prorrogad.*designaci|danse por prorrogad.*designaci",
     "decidio": "reglas",
     "resumen": "Resolución 1380/2026 (SECRETARÍA DE CULTURA): Dase por prorrogada, a partir del 21 de diciembre de 2026 y por el término de CIENTO OCHENTA (180) días hábiles, la designación transitoria del señor Juan Igna…",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

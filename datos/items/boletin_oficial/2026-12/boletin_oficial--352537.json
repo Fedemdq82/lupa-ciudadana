@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352537",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición 102/2026 - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL OESTE",
+  "fecha": "2026-12-30",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352537/20261230",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición 102/2026",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL OESTE",
+  "sumario_oficial": "DI-2026-102-E-ARCA-DIROES#SDGOPIM",
+  "texto": "Caseros, Buenos Aires, 28/12/2026\nVisto el IF-2026-04002794-ARCA-AGM064#SDGOPIM de fecha 18 de Diciembre de 2026 del registro de la Agencia de Recaudación y Control Aduanero, y\nCONSIDERANDO:\nQue, en atención a las necesidades funcionales y operativas de la Agencia Nº 64 (DI ROES) y de acuerdo a la solicitud efectuada en el Informe referido en el VISTO, se considera oportuno la designación de un oficial de justicia “Ad Hoc” .\nQue, de acuerdo a lo establecido por articulo 95 de la Ley Nº 11683 (texto ordenado en 1998 y sus modificaciones) y de conformidad con lo dispuesto en los Artículos 4° y 6° del Decreto N° 618 del 10 de julio de 1997, sus modificatorios y complementarios y el Decreto N° 953 del 24 de octubre de 2024 y a las atribuciones asignadas mediante las Disposiciones DI-2024-726-E-AFIP-ASGRHH del 2 de diciembre de 2024 y la DI-2025-87-E-ARCA#DGIMPO del 24 de junio de 2025, procede a disponer en consecuencia.\nPor ello,\nLA JEFA DE LA DIVISIÓN FISCALIZACIÓN N° 1 (DI ROES)\nA CARGO DE LA DIRECCIÓN REGIONAL OESTE\nDE LA DIRECCIÓN GENERAL IMPOSITIVA\nDE LA AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO\nDISPONE:\nARTICULO 1°. Designar al agente Fernando Ezequiel PARED - Legajo N° 46.273/34 - CUIL N° 20-38496196-8, como OFICIAL DE JUSTICIA “AD-HOC” para actuar conforme a la Ley Nº 11683 (texto ordenado en 1998 y sus modificaciones) en jurisdicción de la Agencia Nº 64 (DI ROES), ejerciendo las tareas enunciadas en la Disposición AFIP N° 276/2008 del 26 de junio de 2008.\nARTICULO 2º.- Notifíquese, regístrese, publíquese en el Boletín Oficial de la República Argentina y archívese\nMaria Laura Gondra\ne. 30/12/2026 N° 98229/26 v. 30/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-102-2026",
+    "rubro": "DISPOSICIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352537",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T13:23:17+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352537.html.gz",
+    "sha256": "e396b05449ad4ef2df77d9b54574c0d2414434e90650a5379caff4796337883f",
+    "bytes": 54388
+  },
+  "texto_sha256": "ba6d123c32f99aa62a3b731249ab793d22aa61a9b8a5722cb1ac8b8ca8fe060c",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Nombramiento",
+    "regla": "designase|designanse|designese|designar\\b",
+    "decidio": "reglas",
+    "resumen": "Disposición 102/2026 (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL OESTE): Designar al agente Fernando Ezequiel PARED - Legajo N° 46.273/34 - CUIL N° 20-38496196-8, como OFICIAL DE JUSTICIA “AD-HOC” para actuar conforme a la Ley Nº 11…",
+    "fecha": "2026-12-30T13:25:22+00:00"
+  }
+}

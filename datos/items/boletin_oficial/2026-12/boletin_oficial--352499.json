@@ -1,0 +1,44 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352499",
+  "tipo": "norma_vigente",
+  "titulo": "Decisión Administrativa 34/2026 - MINISTERIO DE DEFENSA",
+  "fecha": "2026-12-30",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352499/20261230",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decisión Administrativa 34/2026",
+  "organismo": "MINISTERIO DE DEFENSA",
+  "sumario_oficial": "DA-2026-34-APN-JGM - Transfiérese agente.",
+  "texto": "Ciudad de Buenos Aires, 29/12/2026\nVISTO el Expediente N° EX-2026-39027129-APN-DPCYDC#MD, la Ley N° 25.164 y sus modificaciones, los Decretos Nros. 1421 del 8 de agosto de 2002 y sus modificatorios, 2098 del 3 de diciembre de 2008, sus modificatorios y complementarios, 2539 del 24 de noviembre de 2015 y sus modificatorios y la Resolución Conjunta de la SECRETARÍA DE TRANSFORMACIÓN DEL ESTADO Y FUNCIÓN PÚBLICA del MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO y del MINISTERIO DE DEFENSA N° 46 del 15 de septiembre de 2026, y\nCONSIDERANDO:\nQue por el Expediente citado en el Visto tramita la transferencia de la agente Romina Paula CASTELLI, quien revista en UN (1) cargo de la planta permanente del ESTADO MAYOR GENERAL DEL EJÉRCITO dependiente del MINISTERIO DE DEFENSA, Nivel III, Grado 10, Tramo Intermedio, Agrupamiento Técnico del Convenio Colectivo de Trabajo Sectorial para el Personal Civil y Docente Civil de las Fuerzas Armadas y de Seguridad (Leyes Nros. 20.239 y 17.409) y Personal del Instituto de Obra Social de las Fuerzas Armadas (IOSFA – ex-IOSE), homologado por el Decreto N° 2539/15, al MINISTERIO DE DEFENSA.\nQue dicha transferencia se fundamenta en que la referida agente posee un perfil que responde a las necesidades propias de los objetivos asignados al Organismo de destino.\nQue por la Resolución Conjunta de la SECRETARÍA DE TRANSFORMACIÓN DEL ESTADO Y FUNCIÓN PÚBLICA del MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO y del MINISTERIO DE DEFENSA N° 46/26 se reencasilló a la agente CASTELLI en el Nivel C, Grado 10, Agrupamiento General, Tramo Intermedio del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/08.\nQue la presente medida no implica menoscabo moral ni económico para la agente en cuestión, quien ha prestado conformidad a la presente transferencia.\nQue han tomado la intervención de su competencia los correspondientes servicios jurídicos permanentes.\nQue la presente medida se dicta en ejercicio de las atribuciones conferidas por los artículos 100, inciso 1 de la CONSTITUCIÓN NACIONAL y 15, inciso b) apartado IV del Anexo I del Decreto N° 1421/02 y sus modificatorios.\nPor ello,\nEL JEFE DE GABINETE DE MINISTROS\nDECIDE:\nARTÍCULO 1°.- Transfiérese, a partir del dictado de la presente medida, de la planta permanente del ESTADO MAYOR GENERAL DEL EJÉRCITO dependiente del MINISTERIO DE DEFENSA a la agente Romina Paula CASTELLI (D.N.I. N° 25.865.888), quien revista en UN (1) cargo Nivel III, Grado 10, Tramo Intermedio, Agrupamiento Técnico del Convenio Colectivo de Trabajo Sectorial para el Personal Civil y Docente Civil de las Fuerzas Armadas y de Seguridad (Leyes Nros. 20.239 y 17.409) y Personal del Instituto de Obra Social de las Fuerzas Armadas (IOSFA – ex-IOSE), homologado por el Decreto N° 2539/15, al MINISTERIO DE DEFENSA a UN (1) cargo Nivel C, Grado 10, Agrupamiento General, Tramo Intermedio del Convenio Colectivo de Trabajo Sectorial del Personal del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), homologado por el Decreto N° 2098/08, sus modificatorios y complementarios.\nARTÍCULO 2°.- Establécese que, hasta tanto se efectúen las adecuaciones presupuestarias correspondientes, la atención de la erogación emergente de la transferencia dispuesta por el artículo 1° de la presente medida será atendida con cargo a los créditos presupuestarios correspondientes al organismo de origen.\nARTÍCULO 3°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nDiego César Santilli - TG Carlos Alberto Presti\ne. 30/12/2026 N° 98573/26 v. 30/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decision-administrativa-34-2026",
+    "rubro": "DECISIONES ADMINISTRATIVAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352499",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T13:12:29+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352499.html.gz",
+    "sha256": "b014aff039bd097a47f171ee72bbbb98bb34dc0db4e7fcbe413ee07583fb7b62",
+    "bytes": 56169
+  },
+  "texto_sha256": "d26354d080ef0ad7b3d900077e744167c4f15e52eb758c0958ee4dcc84ea2291",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decisión Administrativa 34/2026 (MINISTERIO DE DEFENSA): Transfiérese, a partir del dictado de la presente medida, de la planta permanente del ESTADO MAYOR GENERAL DEL EJÉRCITO dependiente del MINISTERIO DE DEFENSA a…"
+  }
+}

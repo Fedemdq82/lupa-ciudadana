@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352556",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+  "fecha": "2026-12-30",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352556/20261230",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE SEMILLAS",
+  "sumario_oficial": "",
+  "texto": "En cumplimiento del Art. 32 del Decreto Nº 2183/91, se comunica a terceros interesados la solicitud de inscripción en el Registro Nacional de la Propiedad de Cultivares, de la creación fitogenética de TRIGO PAN ( Triticum aestivum L. emend. Fiori et Paol.) de nombre KLEIN LITIO obtenida por CRIADERO KLEIN S.A.\nSolicitante: CRIADERO KLEIN S.A.\nRepresentante legal: ROBERTO FEDERICO KLEIN\nIng. Agr. Patrocinante: FEDERICO CORRIÉS\nFundamentación de novedad: El cultivar más parecido a KLEIN LITIO por ciclo vegetativo es KLEIN NUTRIA. Se diferencia por las siguientes características: KLEIN LITIO posee color a espigazón verde grisáceo, pubescencia en el nudo superior ausente, forma del nudo más ancho que alto, color en macollaje verde claro, pubescencia (en macollaje) presente, hombro inclinado, cariopse forma ovalado, escudete en relieve dorsal oval o elíptico con hendidura longitudinal en comparación con KLEIN NUTRIA: color a espigazón verde oscuro, pubescencia en el nudo superior presente, forma del nudo superior cuadrado, color en macollaje verde oscuro, pubescencia (en macollaje) ausente, hombro elevado, cariopse de forma elíptica y escudete con relieve dorsal en punta de lanza.\nFecha de verificación de estabilidad: 10/07/2021\nSe recibirán las impugnaciones que se presenten dentro de los TREINTA (30) días de aparecido este aviso.\nMariano Alejandro Mangieri, a cargo de Despacho, Dirección Nacional de Registro de Variedades.\ne. 30/12/2026 N° 98073/26 v. 30/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352556",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T13:23:36+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352556.html.gz",
+    "sha256": "a80453a74c66c05c46f620f61d59fee98464bb01df57ada2278c61d759ccf358",
+    "bytes": 53307
+  },
+  "texto_sha256": "99161a7f9a585ac5f063c9d4719f53e7c54eb5ad3d917e42043df89347607dbf",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE SEMILLAS): Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
+    "fecha": "2026-12-30T13:25:22+00:00"
+  }
+}

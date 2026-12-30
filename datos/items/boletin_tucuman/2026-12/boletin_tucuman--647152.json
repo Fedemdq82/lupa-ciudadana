@@ -1,0 +1,48 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647152",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO ACUERDO N° 43/14 (MGyJ) del 18/12/2026",
+  "fecha": "2026-12-30",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647152/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto Acuerdo 43/14",
+  "organismo": "MGyJ",
+  "sumario_oficial": "DECRETO ACUERDO N° 43/14 (MGyJ), del 18/12/2026.  \r\nVISTO, el Decreto Acuerdo N° 60/1-88 y 151/3(SH)-92, sus modificatorios y ampliatorios, por los cuales se establecen los beneficios de Extensión Horaria, y/o dedicación funcional a funcionarios de la Administración Pública Provincial; y \r\nCONSIDERANDO: \r\nQue en la Subdirección de Despacho del Ministerio de Gobierno y Justicia existen tareas que, indispensablemente, requieren la prolongación horaria del personal que posibilite el normal desenvolvimiento del sector. \r\nQue, a los fines expresados, se debe dictar la pertinente medida administrativa. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA EN ACUERDO DE MINISTROS \r\nDECRETA: \r\n\r\nARTICULO 1°.- Inclúyese en los Regímenes de Extensión Horaria y Bonificación por Dedicación Funcional establecidos por los Decretos Acuerdos Nros. 60/1-88 y 151-(SH)-92, sus modificatorios y ampliatorios, en los términos y porcentajes que a \r\ncontinuación se indican, a partir del 01/10/2026 al siguiente funcio",
+  "texto": "DECRETO ACUERDO N° 43/14 (MGyJ) del 18/12/2026\nBoletin n°: 31.352 - Aviso n°: 276.702 - Fecha Boletín: 30/12/2026\nDECRETO ACUERDO N° 43/14 (MGyJ), del 18/12/2026.  \r\nVISTO, el Decreto Acuerdo N° 60/1-88 y 151/3(SH)-92, sus modificatorios y ampliatorios, por los cuales se establecen los beneficios de Extensión Horaria, y/o dedicación funcional a funcionarios de la Administración Pública Provincial; y \r\nCONSIDERANDO: \r\nQue en la Subdirección de Despacho del Ministerio de Gobierno y Justicia existen tareas que, indispensablemente, requieren la prolongación horaria del personal que posibilite el normal desenvolvimiento del sector. \r\nQue, a los fines expresados, se debe dictar la pertinente medida administrativa. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA EN ACUERDO DE MINISTROS \r\nDECRETA: \r\n\r\nARTICULO 1°.- Inclúyese en los Regímenes de Extensión Horaria y Bonificación por Dedicación Funcional establecidos por los Decretos Acuerdos Nros. 60/1-88 y 151-(SH)-92, sus modificatorios y ampliatorios, en los términos y porcentajes que a \r\ncontinuación se indican, a partir del 01/10/2026 al siguiente funcionario:  \r\nApellido y Nombres DNI N° - Bonif. 60/1-88 - Modif. 151/3 (SH)-92 y Modif. - Categoría \r\nHidalgo Enrico, Gabriela Judith 34.186.985 - 100% - 125% - 23\r\nARTICULO 2°.- Impútese la erogación resultante de lo dispuesto por el presente Decreto Acuerdo a las Partidas Presupuestarias específicas con que al efecto cuenta la Unidad de Organización N° 230: Ministerio de Gobierno y Justicia, todo ello en el Presupuesto General vigente.  \r\nARTICULO 3°.- El presente Decreto Acuerdo será refrendado por la señora Ministra de Educación y por los señores Ministros de Gobierno y Justicia, de Seguridad, de Economía y Producción, de Salud Pública, de Interior, de Desarrollo Social, de Obras, Infraestructura y Transporte Público.  \r\nARTICULO 4°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647152/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-acuerdo-43-2026",
+    "rubro": "DECRETO ACUERDO",
+    "seccion": "normas",
+    "numero_boletin": 31352,
+    "numero_aviso": 276702,
+    "edicion": "Número 31.352 del miércoles, 30 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647152",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-30T13:25:05+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647152.html.gz",
+    "sha256": "673af2a1508e60b6b59845c496378fccd797203ca240ff05bbd1f6e3b0f36d4e",
+    "bytes": 6525
+  },
+  "texto_sha256": "5a5a09b4e5065139475bff296d43a747bbef1962e97a3dd7d9e092fa93171043",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 3: plata, derechos, servicios)",
+    "regla": null,
+    "puntaje": 3,
+    "senales": [
+      "plata",
+      "derechos",
+      "servicios"
+    ],
+    "resumen": "Decreto Acuerdo 43/14 (MGyJ): Inclúyese en los Regímenes de Extensión Horaria y Bonificación por Dedicación Funcional establecidos por los Decretos Acuerdos Nros."
+  }
+}

@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352483",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:32:35+00:00",
+  "descargado": "2026-12-30T13:12:04+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352483.html.gz",
-    "sha256": "ee01904397f86087dd221faa08cbe4d7e7289688f9fabb4269ea47a782871f3d",
-    "bytes": 53656
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352483.html.gz",
+    "sha256": "8e7066aabc220a41180ecb62fd2c4f3f0216219357a3ce341998231bbcdf87a0",
+    "bytes": 53667
   },
   "texto_sha256": "a718a4e3eaacb357ed2b10b203c54dcafd0f31ad762131bd64775ca67a5a6142",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "rubro: avisos oficiales",
     "decidio": "reglas",
     "resumen": "Aviso Oficial (INSTITUTO NACIONAL DE SEMILLAS): Aviso Oficial - INSTITUTO NACIONAL DE SEMILLAS",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

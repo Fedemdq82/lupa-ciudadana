@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352446",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:31:58+00:00",
+  "descargado": "2026-12-30T13:11:19+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352446.html.gz",
-    "sha256": "e43559d7d017d14ce66e2f1c8d3b83b613cfcd962e46991aefc1b45f9d77dae6",
-    "bytes": 61694
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352446.html.gz",
+    "sha256": "50b6f6d1755fed2c6b2527252de5bd104766117951f390399d0c4a7cd3cf0d14",
+    "bytes": 61705
   },
   "texto_sha256": "3e84502835c109de507fb317164375fdf36c889663d76d7343de4634c3e78369",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "puntaje de impacto",
     "decidio": "reglas",
     "resumen": "Resolución 64/2026 (MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO - SECRETARÍA DE TRANSFORMACIÓN DEL ESTADO Y FUNCIÓN PÚBLICA): Déjase sin efecto la conformación del Comité Jurisdiccional de Acreditación para la Promoción de Tramo Escalafonario para funciones o puestos comprendidos en l…",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

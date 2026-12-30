@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352449",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:32:01+00:00",
+  "descargado": "2026-12-30T13:11:22+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352449.html.gz",
-    "sha256": "b4b71ffaab066e4b20f94e2a650172bd98102dfaea98fba9b95846adf9f2fecf",
-    "bytes": 57424
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352449.html.gz",
+    "sha256": "5054813cb835648c764170b158871a91a9f6463d6f1f867f769429e40db08386",
+    "bytes": 57435
   },
   "texto_sha256": "bc079786444ffa2fde696d5ec5b8ec41318585c884bfbc1dde84beb657d02bcc",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "dase por prorrogad.*designaci|danse por prorrogad.*designaci",
     "decidio": "reglas",
     "resumen": "Resolución 2254/2026 (MINISTERIO DE ECONOMÍA): Dase por prorrogada, a partir del 25 de noviembre de 2026 y por el término de ciento ochenta (180) días hábiles, la designación transitoria de Milagros Tapia (…",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

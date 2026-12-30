@@ -23,11 +23,11 @@
   },
   "id": "boletin_oficial--352431",
   "jurisdiccion_clave": "nacional",
-  "descargado": "2026-12-29T20:31:43+00:00",
+  "descargado": "2026-12-30T13:11:02+00:00",
   "original": {
-    "ruta": "originales/boletin_oficial/2026-12/boletin_oficial--352431.html.gz",
-    "sha256": "639a83b4ca2b3e3b4ef1fe02b4fdd34441e6344ad882d70290da9f05a663783d",
-    "bytes": 55729
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352431.html.gz",
+    "sha256": "eca952f9052e48c2a493d550df2c5b0f0e9df670d68fd651a999a3e43c94e000",
+    "bytes": 55740
   },
   "texto_sha256": "eba1bda627ba26a80323fc7b3bc14f55ffa4ec2294690ac8629b853eeee31f87",
   "estado": "archivado",
@@ -36,6 +36,6 @@
     "regla": "aceptase la renuncia|aceptanse las renuncias|aceptase,? a partir|aceptar la renuncia|renuncia\\b",
     "decidio": "reglas",
     "resumen": "Decreto 1543/2026 (ENTE EJECUTIVO PRESA EMBALSE “CASA DE PIEDRA”): Acéptase, a partir del 23 de junio de 2026, la renuncia presentada por el doctor Martín MATZKIN (D.N.I. N° 23.737.526) al cargo de Representante Titular del ES…",
-    "fecha": "2026-12-29T20:33:25+00:00"
+    "fecha": "2026-12-30T13:25:22+00:00"
   }
 }

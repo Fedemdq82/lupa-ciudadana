@@ -1,0 +1,46 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "647155",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3048/3 (SH) del 04/12/2026",
+  "fecha": "2026-12-30",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647155/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3048/3",
+  "organismo": "SH",
+  "sumario_oficial": "DECRETO N° 3.048/3 (SH), del 04/12/2026.  \r\nEXPEDIENTE N° 749/370-H-2026 \r\nVISTO las presentes actuaciones mediante las cuales la Honorable Legislatura de Tucumán gestiona un incremento de crédito presupuestario en las Partidas Principales 200- Bienes de Consumo, 300- Servicios No Personales, y 500 - Transferencias, y \r\nCONSIDERANDO: \r\nQue lo tramitado es a fin atender el pago de las obligaciones a su cargo hasta la finalización del presente ejercicio. \r\nQue teniendo en cuenta las disposiciones del Artículo 10° del Decreto N° 2751/3(SH)-2026, resulta menester efectuar las adecuaciones presupuestarias tendientes a incrementar las partidas de referencia. \r\nPor ello, atento a lo informado por Dirección General de Presupuesto a fs. 3, Contaduría General de la Provincia a fs. 4, la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a fs. 5 y al Dictamen Fiscal N° 2209 del 3 de diciembre de 2026 adjunto a fs. 7 de estos de actuados, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECR",
+  "texto": "DECRETO N° 3048/3 (SH) del 04/12/2026\nBoletin n°: 31.352 - Aviso n°: 276.705 - Fecha Boletín: 30/12/2026\nDECRETO N° 3.048/3 (SH), del 04/12/2026.  \r\nEXPEDIENTE N° 749/370-H-2026 \r\nVISTO las presentes actuaciones mediante las cuales la Honorable Legislatura de Tucumán gestiona un incremento de crédito presupuestario en las Partidas Principales 200- Bienes de Consumo, 300- Servicios No Personales, y 500 - Transferencias, y \r\nCONSIDERANDO: \r\nQue lo tramitado es a fin atender el pago de las obligaciones a su cargo hasta la finalización del presente ejercicio. \r\nQue teniendo en cuenta las disposiciones del Artículo 10° del Decreto N° 2751/3(SH)-2026, resulta menester efectuar las adecuaciones presupuestarias tendientes a incrementar las partidas de referencia. \r\nPor ello, atento a lo informado por Dirección General de Presupuesto a fs. 3, Contaduría General de la Provincia a fs. 4, la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a fs. 5 y al Dictamen Fiscal N° 2209 del 3 de diciembre de 2026 adjunto a fs. 7 de estos de actuados, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- EXTRÁESE de la Jurisdicción 50 SAF OBLIGACIONES A CARGO DEL TESORO, Programa 93 - Erogaciones Varias, Finalidad/Función 199, Subprograma 00, Proyecto 00, Actividad 03: Créditos Adicionales, Partida Subparcial 517 - Transf. A otras instituciones culturales y sociales sin fines de lucro, Financiamiento 10 - Recursos Tesoro General de la Provincia, la suma de PESOS MIL MILLONES ($ 1.000.000.000.-), del Presupuesto General 2026. \r\nARTICULO 2°.- INCREMÉNTASE en la Jurisdicción 01 - Poder Legislativo, Programa 11 - U.O N° 005- Honorable Legislatura, Finalidad/Función 110, Subprograma 00, Proyecto 00, Actividad 01 - U.O N° 005 - Honorable Legislatura, Financiamiento 10 -Recursos Tesoro General de la Provincia, Partida Subparcial 517 - Transferencias a otras instituciones culturales y sociales sin fines de lucro, la suma de PESOS MIL MILLONES ($ 1.000.000.000.-). \r\nTodo ello, del Presupuesto General 2026. \r\nARTICULO 3°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción, y firmado por el señor Secretario de Estado de Hacienda. \r\nARTICULO 4°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/647155/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3048-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31352,
+    "numero_aviso": 276705,
+    "edicion": "Número 31.352 del miércoles, 30 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--647155",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-30T13:24:22+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--647155.html.gz",
+    "sha256": "8d6bf9cddaf29f575fe89631ffe6f1b8918c01af22a4c1269e913835452cc8f2",
+    "bytes": 6854
+  },
+  "texto_sha256": "ed15fc4917af030ea9a5259c93b2c2caf67ba972edf291ea5e421a73172c1067",
+  "estado": "descargado",
+  "filtro": {
+    "decision": "duda",
+    "motivo": "La decide la IA (puntaje de impacto 1: plata)",
+    "regla": null,
+    "puntaje": 1,
+    "senales": [
+      "plata"
+    ],
+    "resumen": "Decreto 3048/3 (SH): EXTRÁESE de la Jurisdicción 50 SAF OBLIGACIONES A CARGO DEL TESORO, Programa 93 - Erogaciones Varias, Finalidad/Función 199, Subprograma 00, Proyecto 00, Activ…"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352531",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1116/2026 - ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
+  "fecha": "2026-12-30",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352531/20261230",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1116/2026",
+  "organismo": "ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
+  "sumario_oficial": "",
+  "texto": "Resolución RESFC-2026-1116-APN-DIRECTORIO#ENREGE\nExpediente EX-2025-126529877-APN-SD#ENRE\nBuenos Aires, 28 de DICIEMBRE de 2026\nEl Directorio del ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD ha resuelto ha resuelto: 1°. - Dase a publicidad la Solicitud de Acceso a la Capacidad de Transporte Existente presentada por la EMPRESA DISTRIBUIDORA DE ELECTRICIDAD DE MENDOZA SOCIEDAD ANÓNIMA (EDEMSA) a requerimiento de la empresa AFR SOLAR SOCIEDAD ANÓNIMA (AFR SOLAR S.A.), para el Parque Solar Fotovoltaico (PSFV) Costa de Araujo, con una potencia de VEINTICINCO CON CUARENTA Y CUATRO MEGAVATIOS (25,44 MW), a vincularse al Sistema Argentino de Interconexión (SADI) en barras de SESENTA Y SEIS KILOVOLTIOS (66 kV) de la Estación Transformadora (ET) Costa de Araujo, jurisdicción de EDEMSA, quien actuará en calidad de Prestador Adicional de la Función Técnica de Transporte (PAFTT), ubicado en el departamento de Lavalle, provincia de MENDOZA. 2°. - Hágase saber que la publicación ordenada en el artículo 1° de este acto se realizará mediante un AVISO en la página web del ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD (ENReGE), requiriendo a la COMPAÑÍA ADMINISTRADORA DEL MERCADO MAYORISTA ELÉCTRICO SOCIEDAD ANÓNIMA (CAMMESA) que haga lo propio en la suya, ambas publicaciones por un plazo de CINCO (5) días hábiles administrativos, otorgando un plazo de CINCO (5) días hábiles administrativos, contados desde el día siguiente de la última publicación efectuada, a fin que, quien lo considere procedente, presente un proyecto alternativo de Acceso que produzca una optimización del funcionamiento técnico-económico del SADI o presente observaciones u oposiciones sobre la base de la existencia de perjuicios para el mismo. 3°. - Establécese que, en caso de registrarse oposición común a varios usuarios o, la presentación de un proyecto alternativo al del solicitante u observaciones al mismo, se convocará a Audiencia Pública para permitir a las partes contestarlas y exponer sus argumentos. 4°. - Dispónese que, una vez operado el vencimiento de los plazos fijados en el artículo 2° del presente acto, sin que se registren presentaciones de oposición fundadas en los términos descriptos o proyecto alternativo de Acceso superador, se considerará otorgado el Acceso y se informará en el “Registro Informativo de Acceso a la Capacidad de Transporte Existente” de la página web del ENReGE. 5°. - Ordénase que, una vez aprobado el Acceso a la Capacidad de Transporte Existente, la empresa AFR SOLAR S.A. para el PSFV Costa de Araujo de 25,44 MW, deberá dar cumplimiento a los requerimientos técnicos efectuados por EDEMSA, por la EMPRESA DE TRANSPORTE DE ENERGÍA ELÉCTRICA POR DISTRIBUCIÓN TRONCAL DE CUYO SOCIEDAD ANÓNIMA (DISTROCUYO S.A.), por la EMPRESA DISTRIBUIDORA DE ELECTRICIDAD DEL ESTE SOCIEDAD ANÓNIMA (EDESTE S.A.), por CAMMESA y por la Unidad Seguridad Pública y Medio Ambiente (USPYMA) del ENReGE. 6°. - Notifíquese a EDEMSA, DISTROCUYO S.A., EDESTE S.A., CAMMESA, ENTE PROVINCIAL REGULADOR ELÉCTRICO (EPRE) DE MENDOZA y AFR SOLAR S.A. 7°. - Regístrese, comuníquese, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y Archívese.Firmado: Héctor Sergio Falzone - Griselda Lambertini - Marcelo Alejandro Nachon - Vicente Serra. -\nLohana Arturo, Asistente Administrativo, Unidad Secretaría de Directorio - Electricidad.\ne. 30/12/2026 N° 98347/26 v. 30/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1116-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352531",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T13:23:11+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352531.html.gz",
+    "sha256": "7748263c0c7ec2f49914a4ba4c1bb94dec05f37fbfe68bf0ff1b3e00a0516f28",
+    "bytes": 55815
+  },
+  "texto_sha256": "9a063cd62252877a35fef3e6998c4e58a12ee80391647c83510bc9bdbf833da8",
+  "estado": "duplicado",
+  "duplicado_de": "boletin_oficial--351629"
+}

@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352545",
+  "tipo": "norma_vigente",
+  "titulo": "Acordada 3/2026 - TRIBUNAL FISCAL DE LA NACIÓN",
+  "fecha": "2026-12-30",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352545/20261230",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Acordada 3/2026",
+  "organismo": "TRIBUNAL FISCAL DE LA NACIÓN",
+  "sumario_oficial": "ACORA-2026-3-APN-TFN#MEC",
+  "texto": "Ciudad de Buenos Aires, 23/12/2026\nEn la Ciudad Autónoma de Buenos Aires, a los 23 días del mes de diciembre de 2026, se reúnen los Vocales miembros del TRIBUNAL FISCAL DE LA NACIÓN, cuyas firmas obran al pie de la presente, con la presidencia del acto del Dr. Miguel Nathan LICHT, a efectos de considerar la integración de las Salas que funcionarán durante la Feria Judicial de verano del año 2027, entre los días 1° al 31 de enero. Luego de un cambio de opiniones, los señores Vocales\nACORDARON:\nARTÍCULO 1°: Disponer que durante la feria judicial del período comprendido entre 1° al 31 de enero del año 2027, actúe como Sala de Feria con competencia impositiva la integrada por los Dres. Pablo Alejandro PORPORATTO (desde el 1° al 16 de enero inclusive), Laura Amalia GUZMÁN (desde el 1° al 17 de enero inclusive), Agustina O’DONNELL (desde el 1° al 17 de enero inclusive), Daniel Alejandro MARTÍN (desde el 17 al 31 de enero inclusive), Armando MAGALLÓN (desde el 18 al 31 de enero inclusive) y Claudio Esteban LUIS (desde el 18 al 31 de enero inclusive). Como Sala de Feria con competencia aduanera, actuará la integrada por los Dres. Claudia Beatriz SARQUIS (desde el 1° al 31 de enero inclusive), Pablo Adrián GARBARINO (desde el 1° al 24 de enero inclusive), Horacio Joaquín SEGURA (desde el 1° al 10 de enero inclusive), Juan Manuel SORIA (desde el 11 al 17 y del 25 al 31 de enero inclusive) y Héctor Hugo JUÁREZ (desde el 18 al 31 de enero inclusive). La Mesa de Entradas y atención al público durante el período de feria judicial funcionará de 12:30 a 14:30hs., conforme lo dispuesto en el artículo 2° de la Resolución N° 34/2019 de este Tribunal.\nARTÍCULO 2°: Comuníquese, publíquese en el BOLETÍN OFICIAL DE LA REPÚBLICA ARGENTINA y en la página web del organismo y archívese.\nLaura Amalia Guzman - Armando Magallon - Jose Luis Perez - Viviana Marmillon - Claudio Esteban Luis - Edith Viviana Gomez - Agustina O’Donnell - Daniel Alejandro Martín - Juan Manuel Soria - Pablo Adrian Garbarino - Christian Marcelo Gonzalez Palazzo - Claudia Beatriz Sarquis - Horacio Joaquin Segura - Miguel Nathan Litch\ne. 30/12/2026 N° 98388/26 v. 30/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "acordada-3-2026",
+    "rubro": "ACORDADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352545",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T13:23:25+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352545.html.gz",
+    "sha256": "35cd639840d8133208192038f36d5b7139e8f824fcf6b37e9869740af44bd275",
+    "bytes": 54440
+  },
+  "texto_sha256": "6ec08a0bae3cc9d1bf5018f68c0ae8a95354ff9d9ccbc2afa929f140c27e81ab",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Sin señales de impacto (no toca plata, impuestos, precios, derechos ni servicios)",
+    "regla": "puntaje de impacto",
+    "decidio": "reglas",
+    "resumen": "Acordada 3/2026 (TRIBUNAL FISCAL DE LA NACIÓN): Disponer que durante la feria judicial del período comprendido entre 1° al 31 de enero del año 2027, actúe como Sala de Feria con competencia impositiva la int…",
+    "fecha": "2026-12-30T13:25:22+00:00"
+  }
+}

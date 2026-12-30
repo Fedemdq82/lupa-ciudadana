@@ -1,0 +1,41 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "352553",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE",
+  "fecha": "2026-12-30",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352553/20261230",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE",
+  "sumario_oficial": "",
+  "texto": "Desde el Expediente Electrónico GDE Nº EX-2026-03292767-ARCA-OESVSIOPRIOG#SDGOAI (SUCOA N.º 049-SC-89-2026/9), caratulada “Ramón Rodolfo DUETE y Lucas Miguel JUAN s/psta. inf. art. 970 ap. 1º del C.A..“, se hace saber a Lucas Miguel JUAN, DNI N.º 19.016.825 ... “RIO GRANDE, 02 NOVIEMBRE 2026 VISTO... CÓRRASE VISTA a Lucas Miguel JUAN, DNI N.º 19.016.825, por considerarlo presunto responsable de la infracción prevista y penada por el art. 970 ap. 1° del Código Aduanero, al pago de CINCO MILLONES VEINTIÚN MIL SETECIENTOS VEINTE CON CINCUENTA CENTAVOS ($ 5.021.720,50), importe consistente en el valor de los tributos de la mercadería involucrada, como pago voluntario del mínimo de la multa que eventualmente les correspondiere, con más la suma de PESOS CUATROCIENTOS SETENTA Y CINCO MIL SETECIENTOS VEINTIUNO CON NOVENTA Y SIETE CENTAVOS ($ 475.721,97), correspondientes a $ 365.939,98 de I.V.A. Adicional y $ 109.781,99; con más la suma de DÓLARES ESTADOUNIDENSES CUATRO MIL NOVECIENTOS OCHENTA Y SEIS CON OCHENTA Y UN CENTAVOS (USD 4.986,81), en concepto de tributos a fin de que dentro del plazo de (10) diez dias habiles de notificada la presente ejerza su derecho a defensa, ofrezca las pruebas que tiene en su poder y agregue la documental, o indique el lugar o la persona en cuyo poder se encontrare”. Firmado y sellado: SUAREZ MARCELO RUBEN Administrador Aduana Río Grande. Queda Ud. debidamente notificado.\nMarcelo Ruben Suarez, Administrador de Aduana.\ne. 30/12/2026 N° 98356/26 v. 30/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--352553",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-30T13:23:33+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--352553.html.gz",
+    "sha256": "2984f5d235e439449411e1ae8c6da201080a1b917d6a9e9a5c199ebaae2431ca",
+    "bytes": 53569
+  },
+  "texto_sha256": "435fa5e1381e48a441ccd00d430f14f91d95e17a6c4c65a8ef5eaffbf17e7414",
+  "estado": "archivado",
+  "archivo": {
+    "motivo": "Aviso oficial (notificación o trámite puntual)",
+    "regla": "rubro: avisos oficiales",
+    "decidio": "reglas",
+    "resumen": "Aviso Oficial (AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE): Aviso Oficial - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA RÍO GRANDE",
+    "fecha": "2026-12-30T13:25:22+00:00"
+  }
+}
