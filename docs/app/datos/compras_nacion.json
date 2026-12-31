@@ -4,9 +4,9 @@
  "anio": 2026,
  "fuente": "https://www.boletinoficial.gob.ar/seccion/tercera",
  "desde": "2026-11-02",
- "buscado": "2026-12-30",
+ "buscado": "2026-12-31",
  "pareto": 0.8,
- "total_ars": 4798327309.18,
+ "total_ars": 4804461530.84,
  "por_rubro": [
   {
    "clave": "obras",
@@ -14,7 +14,7 @@
    "icono": "🏗️",
    "total": 982379124.89,
    "compras": 5,
-   "participacion": 20.5
+   "participacion": 20.4
   },
   {
    "clave": "limpieza",
@@ -44,9 +44,9 @@
    "clave": "vehiculos",
    "nombre": "Autos, combustible y transporte",
    "icono": "🚗",
-   "total": 457185900.01,
-   "compras": 4,
-   "participacion": 9.5
+   "total": 459558401.67,
+   "compras": 5,
+   "participacion": 9.6
   },
   {
    "clave": "oficina",
@@ -70,14 +70,14 @@
    "icono": "🚓",
    "total": 112806243.0,
    "compras": 1,
-   "participacion": 2.4
+   "participacion": 2.3
   },
   {
    "clave": "ropa",
    "nombre": "Ropa y uniformes",
    "icono": "👕",
-   "total": 108185288.0,
-   "compras": 1,
+   "total": 111947008.0,
+   "compras": 3,
    "participacion": 2.3
   },
   {
@@ -116,7 +116,7 @@
    "decreto": "Licitación Pública 1/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 12.5,
+   "participacion": 12.4,
    "rubro": "limpieza",
    "rubro_por": "palabras"
   },
@@ -381,7 +381,7 @@
    "decreto": "Licitación Pública 0000019/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 2.4,
+   "participacion": 2.3,
    "rubro": "seguridad",
    "rubro_por": "palabras"
   },
@@ -852,6 +852,28 @@
    "rubro_por": "palabras"
   },
   {
+   "id": "bo3-2423090",
+   "organismo": "INSTITUTO NACIONAL DE TECNOLOGÍA INDUSTRIAL",
+   "procedimiento": "Contratación Directa 2/2026",
+   "objeto": "Contratación de Seguro de Aeronavegación para Drones",
+   "fecha_boletin": "31/12/2026",
+   "fecha": "2026-12-31",
+   "aviso": "2423090",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423090/20261231",
+   "adjudicatarios": [
+    "NACION SEGUROS S.A."
+   ],
+   "monto": 2372501.66,
+   "moneda": "ARS",
+   "cita": "por el importe total ofertado de PESOS DOS MILLONES TRESCIENTOS SETENTA Y DOS MIL QUINIENTOS UNO con 66/100 ($ 2.372.501,66)",
+   "decreto": "Contratación Directa 2/2026",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 0.0,
+   "rubro": "vehiculos",
+   "rubro_por": "palabras"
+  },
+  {
    "id": "bo3-2421731",
    "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCION REGIONAL JUNIN",
    "procedimiento": "Contratación Directa 0000018/2026",
@@ -894,6 +916,50 @@
    "en_pareto": false,
    "participacion": 0.0,
    "rubro": "limpieza",
+   "rubro_por": "palabras"
+  },
+  {
+   "id": "bo3-2423091",
+   "organismo": "INSTITUTO NACIONAL DE TECNOLOGÍA AGROPECUARIA - CENTRO REGIONAL TUCUMÁN-SANTIAGO DEL ESTERO",
+   "procedimiento": "Contratación Directa 01/2026",
+   "objeto": "Provisión ROPA DE TRABAJO MUDA 2026 Personal Femenino y Masculino CRTSE",
+   "fecha_boletin": "31/12/2026",
+   "fecha": "2026-12-31",
+   "aviso": "2423091",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423091/20261231",
+   "adjudicatarios": [
+    "SIMON ZEITUNE E HIJO S.A."
+   ],
+   "monto": 2184720.0,
+   "moneda": "ARS",
+   "cita": "TOTAL ADJUDICADO: $ 2.184.720",
+   "decreto": "Contratación Directa 01/2026",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 0.0,
+   "rubro": "ropa",
+   "rubro_por": "palabras"
+  },
+  {
+   "id": "bo3-2423092",
+   "organismo": "INSTITUTO NACIONAL DE TECNOLOGÍA AGROPECUARIA - CENTRO REGIONAL TUCUMÁN-SANTIAGO DEL ESTERO",
+   "procedimiento": "Contratación Directa 02/2026",
+   "objeto": "Provisión CALZADO 2026 Personal Femenino y Masculino CRTSE",
+   "fecha_boletin": "31/12/2026",
+   "fecha": "2026-12-31",
+   "aviso": "2423092",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423092/20261231",
+   "adjudicatarios": [
+    "HUMBERTO BATISTELLA S.A."
+   ],
+   "monto": 1577000.0,
+   "moneda": "ARS",
+   "cita": "TOTAL ADJUDICADO: $ 1.577.000.",
+   "decreto": "Contratación Directa 02/2026",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 0.0,
+   "rubro": "ropa",
    "rubro_por": "palabras"
   },
   {
@@ -1608,6 +1674,14 @@
    "objeto": "Sin descripción en el aviso",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423044/20261230",
    "fecha_boletin": "30/12/2026"
+  },
+  {
+   "id": "bo3-2423089",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL BAHÍA BLANCA",
+   "procedimiento": "Licitación Pública 16/2026",
+   "objeto": "Sin descripción en el aviso",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423089/20261231",
+   "fecha_boletin": "31/12/2026"
   }
  ]
 }
