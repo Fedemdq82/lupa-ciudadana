@@ -30,9 +30,9 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
       "estado": "problema",
-      "ultima": "2027-01-01T19:00:03Z",
+      "ultima": "2027-01-01T20:49:29Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53184455039",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53197662065",
       "proxima": "2027-01-04T11:43:00+00:00",
       "detalle": "boletin_oficial: la descarga falló (ConnectionError: HTTPSConnectionPool(host='www.boletinoficial.gob.ar', port=443): Max retries exceeded with url: /seccion/primera/20261229 (Caused by ProtocolError('Connection aborted.', ConnectionRes). Puede ser el sitio caído o un cambio de formato: correr «python -m ingesta diagnostico»."
     },
@@ -66,12 +66,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2027-01-01T20:23:45Z",
+      "ultima": "2027-01-01T20:31:24Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53194593937",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53195507544",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2027-01-01T20:32:13+00:00"
+  "generado": "2027-01-01T20:50:30+00:00"
 }
