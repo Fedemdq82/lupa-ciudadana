@@ -7,7 +7,7 @@
   "problemas": [
     {
       "nivel": "problema",
-      "texto": "La última corrida de «Qué hace cada legislador» (1/1 17:59) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
+      "texto": "La última corrida de «Qué hace cada legislador» (1/1 18:51) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
     },
     {
       "nivel": "problema",
@@ -30,9 +30,9 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
       "estado": "problema",
-      "ultima": "2027-01-01T20:49:29Z",
+      "ultima": "2027-01-01T22:22:26Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53197662065",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53208734693",
       "proxima": "2027-01-04T11:43:00+00:00",
       "detalle": "boletin_oficial: la descarga falló (ConnectionError: HTTPSConnectionPool(host='www.boletinoficial.gob.ar', port=443): Max retries exceeded with url: /seccion/primera/20261229 (Caused by ProtocolError('Connection aborted.', ConnectionRes). Puede ser el sitio caído o un cambio de formato: correr «python -m ingesta diagnostico»."
     },
@@ -54,11 +54,11 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 10:37 (respaldos 12:51 y 16:23)",
       "estado": "problema",
-      "ultima": "2027-01-01T20:59:17Z",
+      "ultima": "2027-01-01T21:51:13Z",
       "resultado": "failure",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53198797245",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53205034976",
       "proxima": "2027-01-04T13:37:00+00:00",
-      "detalle": "La última corrida de «Qué hace cada legislador» (1/1 17:59) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
+      "detalle": "La última corrida de «Qué hace cada legislador» (1/1 18:51) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
     },
     {
       "id": "guardian",
@@ -66,12 +66,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2027-01-01T20:49:39Z",
+      "ultima": "2027-01-01T21:20:56Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53197680296",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53201450455",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2027-01-01T21:21:18+00:00"
+  "generado": "2027-01-01T22:23:14+00:00"
 }
