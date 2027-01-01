@@ -3,7 +3,7 @@
   "estado": "problema",
   "fecha_datos": "2026-12-31",
   "ultima_ingesta": "2026-12-31T15:48:05+00:00",
-  "proxima_programada": "2027-01-01T11:43:00+00:00",
+  "proxima_programada": "2027-01-04T11:43:00+00:00",
   "problemas": [
     {
       "nivel": "problema",
@@ -33,7 +33,7 @@
       "ultima": "2026-12-31T21:59:56Z",
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53045017179",
-      "proxima": "2027-01-01T11:43:00+00:00",
+      "proxima": "2027-01-04T11:43:00+00:00",
       "detalle": "boletin_oficial: la descarga falló (ConnectionError: HTTPSConnectionPool(host='www.boletinoficial.gob.ar', port=443): Max retries exceeded with url: /seccion/primera/20261229 (Caused by ProtocolError('Connection aborted.', ConnectionRes). Puede ser el sitio caído o un cambio de formato: correr «python -m ingesta diagnostico»."
     },
     {
@@ -66,12 +66,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2026-12-31T22:52:38Z",
+      "ultima": "2027-01-01T03:09:23Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53051382571",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53080272662",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2027-01-01T03:10:13+00:00"
+  "generado": "2027-01-01T11:46:50+00:00"
 }
