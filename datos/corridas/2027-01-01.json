@@ -1,0 +1,46 @@
+{
+  "fecha": "2027-01-01",
+  "inicio": "2027-01-01T19:02:55+00:00",
+  "fuentes": {
+    "boletin_oficial": {
+      "desde": "2026-12-29",
+      "hasta": "2027-01-01",
+      "nuevos": 0,
+      "vistos": 0,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.boletinoficial.gob.ar', port=443): Max retries exceeded with url: /seccion/primera/20261229 (Caused by ProtocolError('Connection aborted.', ConnectionResetError(10054, 'Se ha forzado la interrupción de una conexión existente por el host remoto', None, 10054, None)))"
+    },
+    "hcdn": {
+      "desde": "2026-12-16",
+      "hasta": "2027-01-01",
+      "nuevos": 0,
+      "vistos": 119,
+      "ultima_en_fuente": "2026-12-28"
+    },
+    "senado": {
+      "desde": "2026-12-23",
+      "hasta": "2027-01-01",
+      "nuevos": 0,
+      "vistos": 0,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.senado.gob.ar', port=443): Max retries exceeded with url: /parlamentario/parlamentaria/ (Caused by ProtocolError('Connection aborted.', ConnectionResetError(10054, 'Se ha forzado la interrupción de una conexión existente por el host remoto', None, 10054, None)))"
+    },
+    "boletin_tucuman": {
+      "desde": "2026-12-30",
+      "hasta": "2027-01-01",
+      "nuevos": 0,
+      "vistos": 0
+    },
+    "legislatura_tucuman": {
+      "desde": "2026-12-17",
+      "hasta": "2027-01-01",
+      "nuevos": 0,
+      "vistos": 0
+    },
+    "concejo_smt": {
+      "desde": "2026-12-17",
+      "hasta": "2027-01-01",
+      "nuevos": 0,
+      "vistos": 0
+    }
+  },
+  "fin": "2027-01-01T19:07:46+00:00"
+}
