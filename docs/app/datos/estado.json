@@ -1,10 +1,18 @@
 {
   "version": 1,
   "estado": "problema",
-  "fecha_datos": "2026-12-31",
-  "ultima_ingesta": "2026-12-31T15:48:05+00:00",
+  "fecha_datos": "2027-01-01",
+  "ultima_ingesta": "2027-01-01T19:07:46+00:00",
   "proxima_programada": "2027-01-04T11:43:00+00:00",
   "problemas": [
+    {
+      "nivel": "aviso",
+      "texto": "La corrida programada de «Compras del país» del 1/1 09:47 no arrancó: GitHub la lleva atrasada 6 h. El guardián la dispara a mano."
+    },
+    {
+      "nivel": "aviso",
+      "texto": "La corrida programada de «Qué hace cada legislador» del 1/1 10:37 no arrancó: GitHub la lleva atrasada 5 h. El guardián la dispara a mano."
+    },
     {
       "nivel": "problema",
       "texto": "La última corrida de «Qué hace cada legislador» (31/12 21:49) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
@@ -30,9 +38,9 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:43 (respaldos 10:13 y 13:29)",
       "estado": "problema",
-      "ultima": "2026-12-31T21:59:56Z",
+      "ultima": "2027-01-01T19:00:03Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53045017179",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53184455039",
       "proxima": "2027-01-04T11:43:00+00:00",
       "detalle": "boletin_oficial: la descarga falló (ConnectionError: HTTPSConnectionPool(host='www.boletinoficial.gob.ar', port=443): Max retries exceeded with url: /seccion/primera/20261229 (Caused by ProtocolError('Connection aborted.', ConnectionRes). Puede ser el sitio caído o un cambio de formato: correr «python -m ingesta diagnostico»."
     },
@@ -45,8 +53,8 @@
       "ultima": "2026-12-31T22:52:27Z",
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53051363169",
-      "proxima": "2027-01-01T12:47:00+00:00",
-      "detalle": null
+      "proxima": "2027-01-04T12:47:00+00:00",
+      "detalle": "La corrida programada de «Compras del país» del 1/1 09:47 no arrancó: GitHub la lleva atrasada 6 h. El guardián la dispara a mano."
     },
     {
       "id": "congreso",
@@ -57,7 +65,7 @@
       "ultima": "2027-01-01T00:49:57Z",
       "resultado": "failure",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53064816493",
-      "proxima": "2027-01-01T13:37:00+00:00",
+      "proxima": "2027-01-04T13:37:00+00:00",
       "detalle": "La última corrida de «Qué hace cada legislador» (31/12 21:49) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
     },
     {
@@ -66,12 +74,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2027-01-01T03:09:23Z",
+      "ultima": "2027-01-01T11:46:08Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53080272662",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53133935665",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2027-01-01T11:46:50+00:00"
+  "generado": "2027-01-01T19:11:14+00:00"
 }
