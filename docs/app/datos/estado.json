@@ -7,7 +7,7 @@
   "problemas": [
     {
       "nivel": "problema",
-      "texto": "La última corrida de «Qué hace cada legislador» (1/1 16:11) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
+      "texto": "La última corrida de «Qué hace cada legislador» (1/1 17:59) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
     },
     {
       "nivel": "problema",
@@ -42,9 +42,9 @@
       "donde": "Servidores de GitHub",
       "cuando": "Lunes a viernes, 9:47 (respaldos 11:19 y 14:53)",
       "estado": "ok",
-      "ultima": "2027-01-01T20:31:14Z",
+      "ultima": "2027-01-01T21:20:48Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53195486599",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53201433435",
       "proxima": "2027-01-04T12:47:00+00:00",
       "detalle": null
     },
@@ -54,11 +54,11 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 10:37 (respaldos 12:51 y 16:23)",
       "estado": "problema",
-      "ultima": "2027-01-01T19:11:04Z",
+      "ultima": "2027-01-01T20:59:17Z",
       "resultado": "failure",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53185836369",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53198797245",
       "proxima": "2027-01-04T13:37:00+00:00",
-      "detalle": "La última corrida de «Qué hace cada legislador» (1/1 16:11) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
+      "detalle": "La última corrida de «Qué hace cada legislador» (1/1 17:59) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
     },
     {
       "id": "guardian",
@@ -66,12 +66,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2027-01-01T20:31:24Z",
+      "ultima": "2027-01-01T20:49:39Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53195507544",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53197680296",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2027-01-01T20:50:30+00:00"
+  "generado": "2027-01-01T21:21:18+00:00"
 }
