@@ -7,7 +7,7 @@
   "problemas": [
     {
       "nivel": "problema",
-      "texto": "La última corrida de «Qué hace cada legislador» (1/1 18:51) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
+      "texto": "La última corrida de «Qué hace cada legislador» (1/1 21:49) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
     },
     {
       "nivel": "problema",
@@ -54,11 +54,11 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 10:37 (respaldos 12:51 y 16:23)",
       "estado": "problema",
-      "ultima": "2027-01-01T21:51:13Z",
+      "ultima": "2027-01-02T00:49:37Z",
       "resultado": "failure",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53205034976",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53225348844",
       "proxima": "2027-01-04T13:37:00+00:00",
-      "detalle": "La última corrida de «Qué hace cada legislador» (1/1 18:51) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
+      "detalle": "La última corrida de «Qué hace cada legislador» (1/1 21:49) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
     },
     {
       "id": "guardian",
@@ -66,12 +66,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada hora",
       "estado": "ok",
-      "ultima": "2027-01-01T22:22:35Z",
+      "ultima": "2027-01-01T22:56:12Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53208751781",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/53212632904",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2027-01-01T22:56:39+00:00"
+  "generado": "2027-01-02T01:34:25+00:00"
 }
